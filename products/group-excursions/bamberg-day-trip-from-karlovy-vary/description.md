@@ -48,9 +48,32 @@ In a little over two hours, the spa colonnades of West Bohemia give way to the e
 
 Leave the spa town behind for a day and discover one of Germany's most remarkable historic towns.
 
-## Images
+## Images (6)
 
-TBD
+All free for commercial use with no credit required. Each license was checked on the photo's own page on 2026-11-24.
+
+All 6 photos in [images/](images/) are **4:3** and composed for the website gallery: about 20-30% background at the top, the main subject (50-60%) in the middle and 15-30% background at the bottom. They are JPEG, 3.64 MB in total. Further web optimization will be done in the app.
+
+| # | File | Shows | Alt text | Source | Photographer | License | Size |
+|---|---|---|---|---|---|---|---|
+| 1 (hero) | [01-bamberg-old-town-hall-regnitz-river.jpg](images/01-bamberg-old-town-hall-regnitz-river.jpg) | Old Town Hall between its bridges, autumn colours, deep blue sky | Bamberg Old Town Hall between two stone bridges over the Regnitz on a sunny autumn day | [Pexels](https://www.pexels.com/photo/picturesque-bamberg-town-hall-in-autumn-38084091/) | lichtblick800 | Pexels License (Free) | 2133x1600 |
+| 2 | [02-bamberg-little-venice-half-timbered-houses.jpg](images/02-bamberg-little-venice-half-timbered-houses.jpg) | Little Venice houses across the river | Colourful half-timbered fishermen's houses of Little Venice on the Regnitz in Bamberg | [Unsplash](https://unsplash.com/photos/hzS0rua7qBk) | Sebastian Puskeiler | Unsplash License | 1515x1136 |
+| 3 | [03-bamberg-regnitz-river-little-venice-view.jpg](images/03-bamberg-regnitz-river-little-venice-view.jpg) | Row of Little Venice houses along the river | Row of historic Little Venice houses along the Regnitz River in Bamberg on a sunny day | [Unsplash](https://unsplash.com/photos/e28dmgC12Co) | Raelinn Doty Schmitt | Unsplash License | 1750x1313 |
+| 4 | [04-bamberg-cathedral-city-view.jpg](images/04-bamberg-cathedral-city-view.jpg) | Cathedral with four green spires above the city, summer | Bamberg Cathedral and its four green spires rising above the old town on a summer day | [Unsplash](https://unsplash.com/photos/d_uRssE1_3s) | Ben sen | Unsplash License | 1800x1350 |
+| 5 | [05-bamberg-cathedral-vineyard-panorama.jpg](images/05-bamberg-cathedral-vineyard-panorama.jpg) | Vineyard, old town rooftops and cathedral | Panorama of Bamberg old town and the cathedral seen from a vineyard on the hillside | [Pexels](https://www.pexels.com/photo/scenic-view-of-bamberg-vineyard-and-cathedral-34255758/) | jelluh | Pexels License (Free) | 2400x1800 |
+| 6 | [06-bamberg-little-venice-riverfront.jpg](images/06-bamberg-little-venice-riverfront.jpg) | Little Venice riverfront with a river boat in warm sunlight | Little Venice riverfront and a river boat on the Regnitz in Bamberg in warm sunlight | [Pexels](https://www.pexels.com/photo/charming-riverside-in-bamberg-germany-39445808/) | Alexey K. | Pexels License (Free) | 1881x1410 |
+
+**Reserve (verified free, not downloaded):**
+- [Pexels 30050973](https://www.pexels.com/photo/picturesque-view-of-bamberg-s-iconic-altes-rathaus-30050973/): Old Town Hall under a dramatic blue sky (nbasak). Tall photo, so the Town Hall would fill a 4:3 frame tightly
+- [Pixabay 9623597](https://pixabay.com/photos/dom-church-architecture-bamberg-9623597/): cathedral towers above an old town street (jhenning). Only 1280 px
+- [Pexels 30384121](https://www.pexels.com/photo/old-town-hall-in-bamberg-germany-scenic-view-30384121/): Old Town Hall, wide view, overcast (Alyona Nagel)
+- [Pexels 37241524](https://www.pexels.com/photo/scenic-view-of-bamberg-s-historic-little-venice-37241524/): Little Venice (Carlos Henriques). Roofs are close to the top edge
+
+Rejected for composition (subject touches the top or bottom edge, so there is no background): Pexels 20803137, 39445807, 17200869, 17200907, 29642011, 39570728; Unsplash wSa5gDM1Jso, yrBXMhmDaLc, iDSA5nxyEBo.
+
+Rejected on the art-direction quality bar (flat grey light, dull colours, ordinary snapshot): Pexels 34274083, 34151025, 31300714; Unsplash esDj8sX_A5k, R7GxKV0VE7M, tI0dO692b2I.
+
+Not found on the approved sites: Neue Residenz rose garden, Schlenkerla, Franconian food.
 
 ## Notes / to verify (not for publication)
 

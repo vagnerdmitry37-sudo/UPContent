@@ -7,7 +7,7 @@
 4. Bamberg from Karlovy Vary: Day Trip to Franconia  (48)
 5. Bamberg Day Trip from Karlovy Vary: Cathedral & Old Town Hall  (61)
 
-User's choice: #2 (saved in products/group-excursions/bamberg-day-trip-from-karlovy-vary.md)
+User's choice: #2 (saved in products/group-excursions/bamberg-day-trip-from-karlovy-vary/description.md)
 
 ## Bad examples
 - "AMAZING Bamberg Tour - Best Price!" - hype, price wording, no departure point

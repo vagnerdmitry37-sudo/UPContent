@@ -68,6 +68,7 @@ If no research tool is available or research fails, write from the input and wel
 - Don't repeat the short description word for word. Expand on it, keeping its main keyword.
 - **SEO**: use the main keyword ("<destination> excursion/day trip from <departure>") naturally in the first paragraph and once or twice more. Mention related terms (landmark names, region, UNESCO) where they fit naturally. No keyword stuffing.
 - No price, meeting point, or booking or cancellation terms. Those belong in other product fields.
+- **Plain English letters only (A-Z).** No accented or foreign characters: "facade" not "façade", "cafe" not "café", "Gartnerstadt" or better the English name ("Market Gardeners' District"). Use a normal hyphen "-" instead of the en dash. Before showing the result, search the text for any non-ASCII character and replace it.
 
 ## 5. Structure (adapt as needed)
 

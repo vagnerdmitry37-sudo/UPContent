@@ -16,8 +16,9 @@ Any free text about the excursion: notes, supplier copy, an itinerary, a website
 5. **Benefit-oriented**: say what the traveler will see, do or feel.
 6. **Do not include** the price, meeting point, booking or cancellation terms, or contact details. Those belong in other fields.
 7. **No clickbait**: no ALL CAPS, no "!!!", no empty superlatives ("best ever", "amazing", "unforgettable" with nothing to back them up). No emoji unless the user asks for them.
-8. **Never invent facts.** Use only what is in the input. If something useful is unclear, leave it out.
-9. If the input is too thin to write anything concrete (e.g. only a city name), ask **one** short question first.
+8. **Plain English letters only (A-Z).** No accented or foreign characters ("facade", not "façade"; "cafe", not "café"). Use a normal hyphen "-", not an en dash.
+9. **Never invent facts.** Use only what is in the input. If something useful is unclear, leave it out.
+10. If the input is too thin to write anything concrete (e.g. only a city name), ask **one** short question first.
 
 ## Workflow
 1. Pull out the location, activity type, top 2–3 highlights and the duration from the input.

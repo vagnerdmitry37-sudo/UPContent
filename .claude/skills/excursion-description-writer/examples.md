@@ -21,6 +21,6 @@ Why: it invents lunch, a tasting and free time.
 
 ## Link to the departure point
 
-**Good:** "Just over two hours' drive west of Karlovy Vary, across the Czech–German border, Bamberg swaps Bohemian spa colonnades for Franconian half-timbered houses and brewery taverns."
+**Good:** "Just over two hours' drive west of Karlovy Vary, across the Czech-German border, Bamberg swaps Bohemian spa colonnades for Franconian half-timbered houses and brewery taverns."
 
 <!-- Add the user's approved and rejected passages here to refine the style. -->

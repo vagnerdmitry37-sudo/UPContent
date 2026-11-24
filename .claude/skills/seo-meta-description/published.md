@@ -1,0 +1,7 @@
+# Published meta descriptions
+
+One line per page, used to avoid near-duplicates. Add the user's approved description here.
+
+| Product | Meta description | Chars |
+|---|---|---|
+| Bamberg Day Trip from Karlovy Vary | Bamberg day trip from Karlovy Vary: explore a UNESCO-listed old town in Bavaria, from the Imperial Cathedral to the Old Town Hall in the river. Book your seat. | 159 |

@@ -78,7 +78,8 @@ products/<type>/<product-slug>/
 7. **Crop every photo to 4:3.** The UPWeb gallery (`UPWeb/app/products/[id]/_components/ProductGallery.tsx`) shows each slide in a **4:3 frame with `object-cover`**, so any other shape gets cut off by the browser. Tall photos suffer most.
    - Photos that are already 4:3 with a good composition need no crop.
    - For the others, choose a 4:3 crop box (`width / height = 1.333`) that keeps the whole subject and leaves **20-30% background above and below it** (rule 6). Usually: keep the full height and trim the sides, centred on the subject. Write the boxes to a `crops.json` **in the scratchpad**.
-   - Run `node .claude/skills/product-images/scripts/crop-4x3.cjs <imagesDir> <scratchpad>/crops.json C:/Users/DmitryVagner/Projects/my-projects/UPWeb`. It overwrites the photos in place as high-quality JPEGs and prints the sizes and total MB.
+   - Run `node .claude/skills/product-images/scripts/crop-4x3.cjs <imagesDir> <scratchpad>/crops.json C:/Users/DmitryVagner/Projects/my-projects/UPWeb`. It overwrites the photos in place as high-quality JPEGs and prints the sizes and total MB. For very large originals, add `--width 2400` to scale the cropped photo down to 2400x1800.
+   - **Photos the user adds by hand** (e.g. a file named like `pexels-<author>-<id>.jpg`) are handled the same way: rename the file to `NN-<destination>-<subject>.jpg`, choose its crop box, run the script, then add a row to the image table.
    - **Look at every result** (Read the jpg) and check the composition. If the subject touches an edge or there is no background below it, re-download that original and fix the box, or replace the photo with a better-composed one.
    - Check the total is at most 10 MB and that `images/` holds only the 6-8 photos.
 8. Fill `## Images` in `description.md` with the table below, plus a "Reserve" list of good extras.

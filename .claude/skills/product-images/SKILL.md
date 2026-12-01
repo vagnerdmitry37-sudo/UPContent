@@ -1,6 +1,6 @@
 ---
 name: product-images
-description: Find, verify and download 6-8 of the best free, commercial-use photos for a tour product (excursion or transfer) from the approved free stock sites only, and write their license record and SEO alt texts. Use when the user asks for "images", "photos" or "pictures" for an excursion or product.
+description: Find, verify and download the best free, commercial-use photos for a tour product (6-8 for an excursion, exactly 1 of the starting point for a transfer) from the approved free stock sites only, and write their license record and SEO alt texts. Use when the user asks for "images", "photos" or "pictures" for an excursion or product.
 ---
 
 # Product images
@@ -14,7 +14,7 @@ description: Find, verify and download 6-8 of the best free, commercial-use phot
    - picjumbo Premium images
    - Stockvault images marked non-commercial
    - anything unclear. When in doubt, leave it out.
-3. **6 to 8 photos per product.** Minimum 6, maximum 8. Quality beats quantity: take 8 only if all 8 are really good, otherwise stop at 6.
+3. **6 to 8 photos per excursion** (transfers: exactly 1, see "Transfers" below). Minimum 6, maximum 8. Quality beats quantity: take 8 only if all 8 are really good, otherwise stop at 6.
 4. **Only the real place.** Use the location tag, title and description, then **look at the image yourself** (download a small preview to the scratchpad and Read it). Reject look-alike towns and wrongly tagged photos (e.g. a different church sold as "the cathedral").
 5. **No people as the main subject.** A crowd in the background is fine; a face or portrait is not, because it would need a model release. No logos or brands as the focus, and no AI-generated images.
 6. **4:3 composition (the gallery shows 4:3).** Every final photo must look like this:
@@ -33,6 +33,13 @@ description: Find, verify and download 6-8 of the best free, commercial-use phot
    - **Reject** photos where the subject touches or nearly touches the top or bottom edge (the tower tip at the edge, the base cut off). Cropping can't add sky or ground. Close-ups and tight portrait shots of a building usually fail.
    - Wide-angle and panorama shots usually pass. A tall photo passes only if the subject sits in the middle with plenty of space above and below it.
 7. **Variety:** one hero shot plus different highlights. Don't fill the set with several near-identical shots of the same landmark.
+
+## Transfers (individual and group): one photo of the starting point
+Transfers don't get a destination gallery. They get **exactly one photo, showing where the transfer starts**, so the traveller recognises the pickup place.
+- From an airport: the airport itself, ideally the terminal exterior with readable signage (e.g. Prague: Terminal 1 with the "PRAHA" sign). From a station or city: that station or the city's most recognisable spot.
+- Search `<airport/city> airport`, `<airport name>`, `<city> terminal` on the approved sites. Confirm the place from the location tag, title and the visible signage.
+- Same license, 4:3 and quality rules as above. File name: `01-<start-place>-<subject>.jpg`. The image table has one row.
+- Rule 3 (6-8 photos) does not apply to transfers.
 
 ## Art direction (quality bar for every photo)
 Pick only photos that would fit a premium international travel magazine or a luxury travel agency website:

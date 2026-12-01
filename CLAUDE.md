@@ -9,7 +9,11 @@ This workspace helps create travel products (texts and data for product cards an
 
 ## Saved products
 Each product is one folder: `products/<type>/<slug>/` containing `description.md` (all texts) and `images/`. The `images/` folder holds only the final 6-8 photos, all cropped to 4:3 to fit the website gallery, at most 10 MB in total. The types are `group-excursions`, `individual-excursions`, `group-transfers` and `individual-transfers`. Follow the layout of `products/group-excursions/bamberg-day-trip-from-karlovy-vary/`.
+**Transfers are different:** their content is only name, short description and SEO meta description (in English, Czech and Russian: `description.md`, `description.cs.md`, `description.ru.md`), plus **exactly one photo of the starting point** (e.g. Prague Airport for a transfer from Prague Airport), not a destination gallery. No full description. Follow `products/individual-transfers/private-transfer-prague-airport-to-karlovy-vary/`.
 Images come only from the free stock sites approved in `.claude/skills/product-images/sources.md`, and each must be free for commercial use.
+
+## Publishing to the database
+`node tools/publish-product.cjs <productDir> [--price <n>] [--dry-run]` creates the product through the local UP API (`https://localhost:7215`; the UP API must be running), so it shows up in UPAdmin and UPWeb. It sends type, name, short description, SEO description, for individual transfers the route (the `Start` and `Destination` rows of the field table, both required), the price in the database's base currency, and the translations of name, short description, SEO description and, when a translation file has both `Start` and `Destination` rows, the translated route from every `description.<code>.md` (e.g. `cs`, `ru`; the language must exist in the database and must not be the default), and uploads `images/` in file order. It logs in with `%USERPROFILE%\.up-admin.json` (never print or commit it), refuses duplicates by name, and writes the new `Database ID` into `description.md`. Full description, duration, meeting point and alt texts have no database fields yet.
 
 ## Skills
 - `short-description`: card description of at most 200 characters for an excursion.

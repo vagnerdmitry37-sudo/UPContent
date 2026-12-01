@@ -8,9 +8,10 @@
 | Destination | Bamberg, Germany |
 | Main keyword | Bamberg day trip from Karlovy Vary |
 | Duration | TBD (1 day) |
-| Price | TBD |
+| Price | 90 |
 | Meeting point | TBD |
 | Status | Draft |
+| Database ID | 01a22d72-321c-736b-9b9e-a21c2531b367 |
 
 ## Short description (188 chars)
 

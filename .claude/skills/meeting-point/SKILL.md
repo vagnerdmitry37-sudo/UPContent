@@ -1,0 +1,103 @@
+---
+name: meeting-point
+description: Create or improve a meeting point (the reusable place where a driver or guide meets the traveller, e.g. an airport arrivals hall or a hotel lobby) with its name, description, Google Maps link and photo, in English, Czech and Russian, and save it to the database. Use when the user asks to create, check, review, translate or add a photo to a meeting point.
+---
+
+# Meeting point
+
+A meeting point is one place that many products reuse (`api/meeting-points` in the UP API). It has a translatable **Name** and **Description**, one **Map URL** and optional **photos**. Its only job is to get a traveller who has never been there to the exact spot. Every rule below serves that job.
+
+## 1. Input
+
+Ask in **one** short question for whatever is missing:
+- The place (airport and terminal, station, hotel, square).
+- The exact spot inside it (a café, a door, a sign, a column number).
+- Who waits there (driver or guide) and how the traveller recognises them.
+- A Google Maps place link to that exact spot.
+
+To check an existing meeting point, read it from the API by its ID. The ID is the `id` in the UPAdmin editor URL (`/meeting-points/editor?id=<id>`). Compare it with the rules below, then report what to fix before changing anything.
+
+## 2. Facts rule
+
+- Use only facts from the user, the map link, or a `confirmed` row of [service-standards.md](../individual-transfer-plan/service-standards.md). Never promise a `TBD` row, such as waiting time, the driver's phone or what to do if you can't find the driver. List it under "Please verify" instead.
+- No times, prices, phone numbers or booking terms. They depend on the product, not the place.
+- A useful fact the user did not give stays out of the text, even if it is true. Example: Terminal 1 in Prague handles flights from outside the Schengen area. Mention it to the user as a suggestion.
+
+## 3. Name
+
+Format: `<Place> – <exact spot>`, with an en dash (–). Aim for at most 70 characters (the API allows 200).
+
+- The exact spot in the name is the **same landmark the map pin points to** and the description ends at. Never name one spot in the name and another in the description.
+- Good: `Prague Airport Terminal 1 – Arrivals Hall, Mattoni Bar`
+- Bad: `Prague Airport Terminal 1 - Arrivals exit` (hyphen, and the pin and description say Mattoni Bar)
+
+## 4. Description
+
+One short paragraph, 1–3 sentences, about 150–400 characters (the API allows 2000), plain text.
+
+- Write the steps **in the order the traveller walks**: get off the plane or train, the signs to follow, the final spot.
+- Name the final spot **once**, at the end, together with who waits there and how to recognise them.
+- Write sign texts exactly as they appear on the signs, in capitals (`ARRIVALS / EXIT`), in every language, so the traveller can match them.
+- Address the traveller as "you". Use "your driver" or "your guide", never a name.
+
+Example (airport):
+> After you collect your luggage and pass through customs, follow the ARRIVALS / EXIT signs into the public arrivals hall. Your driver will be waiting in front of Mattoni Bar, holding a sign with your name.
+
+## 5. Languages
+
+Always English (`en`, the default language), Czech (`cs`) and Russian (`ru`). Translate the final English text; the meaning must be identical in all three.
+
+| Item | English | Czech | Russian |
+|---|---|---|---|
+| Prague Airport | Prague Airport | Letiště Praha | Аэропорт Праги |
+| Terminal 1 | Terminal 1 | Terminál 1 | Терминал 1 |
+| Arrivals hall | arrivals hall | příletová hala | зал прилёта |
+| Sign with your name | a sign with your name | cedulka s vaším jménem | табличка с вашим именем |
+
+- Keep brand and venue names in Latin letters (`Mattoni Bar`). Czech declines them naturally (`u Mattoni Baru`); Russian keeps them undeclined (`у Mattoni Bar`).
+- Sign texts stay as on the sign (usually English) in every language.
+
+## 6. Map URL
+
+- A Google Maps **place** link (`https://www.google.com/maps/place/<name>/...`) whose place name is the exact spot from the name. Check the name in the URL.
+- Stored exactly as pasted. Don't shorten it or swap it for coordinates.
+
+## 7. Photos
+
+A meeting point photo has one job: the traveller recognises the exact spot.
+
+- **Only the exact spot** (the café front, the door, the sign). A generic airport, station or city photo doesn't help and is never used, not even as a placeholder. A building exterior is acceptable only if the meeting spot is outside it.
+- **Completely free:** only from the approved sites in [product-images/sources.md](../product-images/sources.md), checked on the photo's own page (no payment, no required credit, commercial use allowed). Same exclusions as the `product-images` skill: no Unsplash+, sponsored results, people as the main subject or AI images.
+- **The user's own photo** taken on site is the best source and is always allowed.
+- 1 photo, at most 3. Crop to 4:3 with `node .claude/skills/product-images/scripts/crop-4x3.cjs` (see the `product-images` skill), at most 2400 px wide, at most 10 MB.
+- If no photo of the exact spot exists, leave `images/` empty and tell the user what to photograph. Stock sites rarely have airport interiors (searched Nov–Dec 2026: no photo of Prague Terminal 1 arrivals or Mattoni Bar on Pexels, Unsplash, Pixabay or Burst).
+
+## 8. Folder and saving
+
+Each meeting point is one folder: `meeting-points/<slug>/` with `meeting-point.json` and `images/`. Follow `meeting-points/prague-airport-terminal-1-arrivals-mattoni-bar/`.
+
+```json
+{
+  "id": "<filled in by the script after the first save>",
+  "name": { "en": "...", "cs": "...", "ru": "..." },
+  "description": { "en": "...", "cs": "...", "ru": "..." },
+  "mapUrl": "https://www.google.com/maps/place/...",
+  "images": [
+    { "file": "01-<slug>.jpg", "source": "<photo page URL or 'own photo'>", "photographer": "...", "license": "<checked on photo page, date>" }
+  ],
+  "verify": ["..."]
+}
+```
+
+Save with `node tools/publish-meeting-point.cjs meeting-points/<slug> [--images] [--dry-run]` (the UP API must be running at `https://localhost:7215`; it logs in with `%USERPROFILE%\.up-admin.json`):
+- **No `id`:** creates the meeting point, uploads `images/` in file order, and writes the new `id` into `meeting-point.json`.
+- **`id` present:** updates name, description and map URL. Photos are uploaded only with `--images`, and they are **added** to the existing ones, so remove old photos in UPAdmin first when replacing them.
+
+## 9. Checklist before saving
+
+- [ ] The name, the description's final spot and the map pin are the same landmark.
+- [ ] The steps are in walking order and the final spot is named once.
+- [ ] EN, CS and RU say the same thing. Sign texts are identical in all three.
+- [ ] No `TBD` promises, times, prices or phone numbers.
+- [ ] Photos show the exact spot and come from an approved site or the user.
+- [ ] Report "Please verify" items and any useful facts left out (for example another terminal) to the user.

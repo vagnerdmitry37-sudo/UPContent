@@ -1,0 +1,20 @@
+{
+  "id": "01a23722-1af7-7e9f-8e38-a2f99666ee60",
+  "name": {
+    "en": "Prague Airport Terminal 1 – Arrivals Hall, Mattoni Bar",
+    "cs": "Letiště Praha, Terminál 1 – příletová hala, Mattoni Bar",
+    "ru": "Аэропорт Праги, Терминал 1 – зал прилёта, Mattoni Bar"
+  },
+  "description": {
+    "en": "After you collect your luggage and pass through customs, follow the ARRIVALS / EXIT signs into the public arrivals hall. Your driver will be waiting in front of Mattoni Bar, holding a sign with your name.",
+    "cs": "Po vyzvednutí zavazadel a průchodu celní kontrolou pokračujte podle značení ARRIVALS / EXIT do veřejné příletové haly. Řidič na vás bude čekat u Mattoni Baru s cedulkou s vaším jménem.",
+    "ru": "Получив багаж и пройдя таможенный контроль, следуйте указателям ARRIVALS / EXIT в общий зал прилёта. Водитель будет ждать вас у Mattoni Bar с табличкой с вашим именем."
+  },
+  "mapUrl": "https://www.google.com/maps/place/Mattoni+Bar/@50.1079918,14.2672937,151m/data=!3m2!1e3!5s0x470bbf150e0319e7:0xfd89392be7cbac06!4m6!3m5!1s0x470bbf9ab34fa69b:0x99eda80554f7a831!8m2!3d50.1079882!4d14.2681658!16s%2Fg%2F11c475xw7q?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+  "images": [],
+  "verify": [
+    "No free photo of Mattoni Bar or the Terminal 1 arrivals hall exists on the approved sites (checked 2026-12-02). Take one on site: the Mattoni Bar front seen from the arrivals exit.",
+    "What the traveller does if they can't find the driver (service-standards.md row 8 is TBD).",
+    "Flights from Schengen countries usually arrive at Terminal 2; a separate Terminal 2 meeting point may be needed."
+  ]
+}

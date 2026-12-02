@@ -161,7 +161,7 @@ const call = async (method, url, { token, json, form } = {}) => {
   });
 
   const { price, ...productFields } = product;
-  const request = { ...productFields, prices: [{ currencyId: baseCurrency.id, amount: price }], translations };
+  const request = { ...productFields, status: "Draft", prices: [{ currencyId: baseCurrency.id, amount: price }], translations };
   const [created] = await call("POST", "/api/products", { token: accessToken, json: [request] });
   const languageCodes = (created.translations || []).map((t) => t.languageCode).join(", ") || "none";
   console.log(`Created product ${created.id} (price ${price} ${baseCurrency.code}, translations: ${languageCodes})`);

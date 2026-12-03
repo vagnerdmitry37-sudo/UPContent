@@ -18,7 +18,7 @@ Images come only from the free stock sites approved in `.claude/skills/product-i
 - **No `Database ID` yet:** it creates the product as a **Draft** with the price in the base currency, uploads `images/` in file order, refuses duplicates by name, and writes the new `Database ID` into `description.md`. A Draft shows up in UPAdmin only and appears in UPWeb once its status is set to Published there.
 - **`Database ID` present:** it updates that product's texts, Plan and route. It keeps the current status, prices, images and meeting points, and changes the base price only with `--price`.
 
-It logs in with `%USERPROFILE%\.up-admin.json` (never print or commit it). Duration and alt texts have no database fields yet; excursions' full description isn't sent yet. Meeting points exist in the database (see the `meeting-point` skill), but this script doesn't link them to products yet; link them in UPAdmin.
+It logs in with `%USERPROFILE%\.up-admin.json` (never print or commit it). Duration has a database field (`durationMinutes`, set in UPAdmin), but this script doesn't send it yet: it creates products without one and keeps the current value on update. Alt texts have no database field yet; excursions' full description isn't sent yet. Meeting points exist in the database (see the `meeting-point` skill), but this script doesn't link them to products yet; link them in UPAdmin.
 
 ## Skills
 - `short-description`: card description of at most 200 characters for an excursion.

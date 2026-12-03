@@ -20,6 +20,7 @@ if (!productDir || !fs.existsSync(path.join(productDir, "description.md"))) {
 if (/^https:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(API)) process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
 
 const ROUTE_TYPES = ["IndividualTransfer"];
+const RICH_TEXT_FIELDS = ["description", "included", "notIncluded"];
 const TYPES = {
   "group excursion": "GroupExcursion",
   "individual excursion": "IndividualExcursion",
@@ -43,9 +44,9 @@ const sectionIn = (text, heading) => {
   return m ? m[1].trim() : null;
 };
 const escapeHtml = (value) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const planHtmlIn = (text) => {
-  const section = sectionIn(text, "Plan");
-  if (!section) return null;
+const richTextHtmlIn = (text, heading) => {
+  const section = sectionIn(text, heading);
+  if (section === null) return null;
   return section
     .split(/\n\s*\n/)
     .map((block) => block.trim())
@@ -68,7 +69,10 @@ const textsIn = (text, code) => ({
   name: titleIn(text),
   shortDescription: firstParagraphAfterIn(text, "Short description"),
   seoDescription: firstParagraphAfterIn(text, "SEO meta description"),
-  plan: planHtmlIn(text),
+  description: richTextHtmlIn(text, "Description"),
+  plan: richTextHtmlIn(text, "Plan") || null,
+  included: richTextHtmlIn(text, "Included"),
+  notIncluded: richTextHtmlIn(text, "Not included"),
   route: hasRoute ? routeIn(text) : null,
 });
 
@@ -96,6 +100,9 @@ for (const t of allTexts) {
   if (!t.shortDescription || t.shortDescription.length > 200) problems.push(`${t.code}: short description missing or longer than 200`);
   if (!t.seoDescription || t.seoDescription.length > 160) problems.push(`${t.code}: SEO description missing or longer than 160`);
   if (t.plan && t.plan.length > 20000) problems.push(`${t.code}: plan HTML longer than 20000`);
+  for (const field of RICH_TEXT_FIELDS) {
+    if (t[field] && t[field].length > 20000) problems.push(`${t.code}: ${field} HTML longer than 20000`);
+  }
   if (t.route && (t.route.from.length > 200 || t.route.to.length > 200)) problems.push(`${t.code}: route location longer than 200`);
 }
 if (!databaseId && (price === null || !(price >= 0))) problems.push("price unknown: pass --price <number>");
@@ -111,10 +118,16 @@ if (problems.length) {
 }
 
 console.log(`${databaseId ? `Product to update (${databaseId})` : "Product to create"}:`);
+for (const field of RICH_TEXT_FIELDS) {
+  if (!allTexts.some((t) => t[field] !== null)) console.log(`  ${field}: no section in the files, ${databaseId ? "keeps the database value" : "sent empty"}`);
+}
 console.log(`  type:  ${type}\n  price: ${price ?? "keep current"}`);
 for (const t of allTexts) {
   console.log(`  ${t.code}: ${t.name} (short ${t.shortDescription.length}, seo ${t.seoDescription.length}${t.route ? ", route" : ""}${t.plan ? `, plan ${t.plan.length}` : ""})`);
   if (t.plan) console.log(`    plan: ${t.plan}`);
+  for (const field of RICH_TEXT_FIELDS) {
+    if (t[field] !== null) console.log(`    ${field}: ${t[field] || "(empty, clears the field)"}`);
+  }
 }
 if (!databaseId) console.log(`  images (${images.length}): ${images.join(", ")}`);
 if (DRY_RUN) {
@@ -136,9 +149,17 @@ const localized = (texts, pick) => Object.fromEntries(
   texts.map((t) => [t.code, pick(t)]).filter(([, value]) => value),
 );
 
-const productFields = (texts) => {
+const richTextFields = (texts, current) => Object.fromEntries(
+  RICH_TEXT_FIELDS.map((field) => [
+    field,
+    texts.some((t) => t[field] !== null) ? localized(texts, (t) => t[field]) : current?.[field] ?? {},
+  ]),
+);
+
+const productFields = (texts, current) => {
   const routeTexts = texts.filter((t) => t.route);
   return {
+    ...richTextFields(texts, current),
     type,
     name: localized(texts, (t) => t.name),
     shortDescription: localized(texts, (t) => t.shortDescription),
@@ -200,7 +221,7 @@ const saveDatabaseId = (id) => {
       ? keptPrices
       : [{ currencyId: baseCurrency.id, amount: price }, ...keptPrices.filter((p) => p.currencyId !== baseCurrency.id)];
     const meetingPointIds = current.meetingPoints.map((m) => m.id);
-    const request = { id: databaseId, status: current.status, prices, meetingPointIds, ...productFields(texts) };
+    const request = { id: databaseId, status: current.status, prices, meetingPointIds, ...productFields(texts, current) };
     const [updated] = await call("PUT", "/api/products", { token: accessToken, json: [request] });
     console.log(`Updated product ${updated.id} (status ${updated.status}, languages: ${Object.keys(updated.name).join(", ")}). Images were not changed.`);
     return;
@@ -211,7 +232,7 @@ const saveDatabaseId = (id) => {
   const duplicate = (existing.items || []).find((p) => p.name.trim().toLowerCase() === defaultName.toLowerCase());
   if (duplicate) throw new Error(`A product with this name already exists (id ${duplicate.id}). Nothing was created.`);
 
-  const request = { status: "Draft", prices: [{ currencyId: baseCurrency.id, amount: price }], meetingPointIds: [], ...productFields(texts) };
+  const request = { status: "Draft", prices: [{ currencyId: baseCurrency.id, amount: price }], meetingPointIds: [], ...productFields(texts, null) };
   const [created] = await call("POST", "/api/products", { token: accessToken, json: [request] });
   console.log(`Created product ${created.id} (price ${price} ${baseCurrency.code}, languages: ${Object.keys(created.name).join(", ")})`);
   await uploadImages(accessToken, created.id);

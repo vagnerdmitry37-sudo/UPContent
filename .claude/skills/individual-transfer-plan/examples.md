@@ -78,7 +78,6 @@ Užijte si soukromý přímý transfer do zvoleného cíle. Vůz je rezervován 
 
 These are placeholders, not facts. Add them only after `service-standards.md` confirms them.
 
-- `What's included` (after the steps, one item per line): private car and driver, meeting with a name sign, flight monitoring, [N minutes] free waiting, fuel, tolls and parking.
 - `Good to know`: child seats, vehicle and luggage capacity, what happens if a flight is cancelled.
 
 # Route-specific example: Prague Airport (PRG) to Karlovy Vary

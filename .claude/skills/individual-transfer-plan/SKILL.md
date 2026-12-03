@@ -1,11 +1,11 @@
 ---
 name: individual-transfer-plan
-description: Write the Plan text (the step-by-step "how your transfer works" section, saved to the product's Plan field) for an individual (private) transfer, in English, Czech and Russian. Use when the user asks for a plan, transfer plan, "how it works", steps, or what's included for an individual or private transfer product. Not for excursions or group transfers.
+description: Write the Plan text (the step-by-step "how your transfer works" section, saved to the product's Plan field) for an individual (private) transfer, in English, Czech and Russian. Use when the user asks for a plan, transfer plan, "how it works" or steps for an individual or private transfer product. Not for excursions or group transfers, and not for what's included (use transfer-inclusions).
 ---
 
 # Individual transfer Plan
 
-The Plan field holds a series of blocks. Each block is a header plus paragraphs. For an individual transfer, the Plan explains **how the service works, step by step**, from the client's point of view, and then **what is included**. Excursions have a different Plan (an itinerary), so this skill is only for individual transfers.
+The Plan field holds a series of blocks. Each block is a header plus paragraphs. For an individual transfer, the Plan explains **how the service works, step by step**, from the client's point of view. What is and isn't included are separate product fields, written with the `transfer-inclusions` skill, so the Plan never lists them. Excursions have a different Plan (an itinerary), so this skill is only for individual transfers.
 
 ## 1. Input
 
@@ -56,9 +56,10 @@ Headers have no numbers. `examples.md` has a route-specific example (Prague Airp
 
 **C. From a train station or another meeting point**: like A, but meeting at the station (main hall or platform, whichever is confirmed). No flight blocks.
 
-**Info blocks after the steps** (no numbers):
-- `What's included`: one item per line, only confirmed items. Always present, because it is an essential block.
+**Info block after the steps** (no number):
 - `Good to know`: child seats, luggage capacity, long delays. Only confirmed items; leave the block out if there are none.
+
+No `What's included` block: it is the product's Included field (`transfer-inclusions`).
 
 ## 4. Route research
 
@@ -90,10 +91,9 @@ Paragraph text.
 
 Second paragraph.
 
-### What's included
+### Flight monitoring
 
-Private car and driver only for your party
-Meeting in the arrivals hall with a name sign
+Paragraph text.
 ```
 
 - `###` header → `<h3>`, a blank-line-separated paragraph → `<p>`, a line break inside a paragraph → `<br>`. The backend keeps only `h3`, `p` and `br`, so don't use lists, bold, links or other markdown inside the Plan.

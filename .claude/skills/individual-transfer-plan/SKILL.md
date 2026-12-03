@@ -85,19 +85,20 @@ Write the Plan into each language file (`description.md`, `description.cs.md`, `
 ```
 ## Plan (142 words)
 
-### Meeting your driver
+### Meeting your driver {users}
 
 Paragraph text.
 
 Second paragraph.
 
-### Flight monitoring
+### Flight monitoring {send}
 
 Paragraph text.
 ```
 
-- `###` header → `<h3>`, a blank-line-separated paragraph → `<p>`, a line break inside a paragraph → `<br>`. The backend keeps only `h3`, `p` and `br`, so don't use lists, bold, links or other markdown inside the Plan.
-- `tools/publish-product.cjs` converts this section to HTML and sends it as the Plan.
+- Each `###` header is one plan step: the header is the step title, the paragraphs below it are its plain-text description. Don't use lists, bold, links or other markdown inside the Plan.
+- **Icons:** in `description.md` only, end each header with the step's icon in braces: an Optimus icon name. Pick the closest meaning: `users` (meeting the driver), `send` (flight monitoring), `briefcase` (luggage help, escort), `car` (the journey), `building` (arrival at the accommodation), `map-marker` (a drop-off or meeting place), `clock` (waiting time, timing), `ticket`, `camera`, `shop` (food), `compass` (walk), or `circle` when none fits. The `cs` and `ru` files have the same steps in the same order, without icons.
+- `tools/publish-product.cjs` sends the steps to the product's plan steps, replacing the old ones.
 
 ## 7. Workflow
 

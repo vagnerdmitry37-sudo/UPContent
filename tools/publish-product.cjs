@@ -58,6 +58,22 @@ const richTextHtmlIn = (text, heading) => {
     })
     .join("");
 };
+const DEFAULT_PLAN_ICON = "circle";
+const PLAN_ICON_PATTERN = /^[a-z0-9-]+$/;
+const planStepsIn = (text) => {
+  const section = sectionIn(text, "Plan");
+  if (section === null) return null;
+  const steps = [];
+  for (const block of section.split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean)) {
+    const heading = block.match(/^###\s+(.+?)(?:\s+\{([^}]+)\})?$/);
+    if (heading) {
+      steps.push({ title: heading[1].trim(), icon: heading[2] || null, paragraphs: [] });
+    } else if (steps.length) {
+      steps[steps.length - 1].paragraphs.push(block.split("\n").map((line) => line.trim()).join("\n"));
+    }
+  }
+  return steps.map(({ title, icon, paragraphs }) => ({ title, icon, description: paragraphs.join("\n\n") }));
+};
 const titleIn = (text) => (text.match(/^# (.+)$/m) || [])[1]?.trim();
 const routeIn = (text) => {
   const from = fieldIn(text, "Start");
@@ -70,7 +86,7 @@ const textsIn = (text, code) => ({
   shortDescription: firstParagraphAfterIn(text, "Short description"),
   seoDescription: firstParagraphAfterIn(text, "SEO meta description"),
   description: richTextHtmlIn(text, "Description"),
-  plan: richTextHtmlIn(text, "Plan") || null,
+  planSteps: planStepsIn(text),
   included: richTextHtmlIn(text, "Included"),
   notIncluded: richTextHtmlIn(text, "Not included"),
   route: hasRoute ? routeIn(text) : null,
@@ -86,6 +102,7 @@ const translationTexts = fs.readdirSync(productDir)
   .filter(Boolean)
   .map(([file, code]) => textsIn(readMarkdown(path.join(productDir, file)), code));
 const allTexts = [defaultTexts, ...translationTexts];
+const hasPlan = allTexts.some((t) => t.planSteps !== null);
 
 const priceArg = opt("price", null);
 const priceField = (fieldIn(md, "Price") || "").replace(/[^\d.]/g, "");
@@ -99,7 +116,13 @@ for (const t of allTexts) {
   if (!t.name || t.name.length > 200) problems.push(`${t.code}: name missing or longer than 200`);
   if (!t.shortDescription || t.shortDescription.length > 200) problems.push(`${t.code}: short description missing or longer than 200`);
   if (!t.seoDescription || t.seoDescription.length > 160) problems.push(`${t.code}: SEO description missing or longer than 160`);
-  if (t.plan && t.plan.length > 20000) problems.push(`${t.code}: plan HTML longer than 20000`);
+  for (const [index, step] of (t.planSteps || []).entries()) {
+    if (step.title.length > 200) problems.push(`${t.code}: plan step ${index + 1} title longer than 200`);
+    if (step.description.length > 2000) problems.push(`${t.code}: plan step ${index + 1} description longer than 2000`);
+  }
+  if (hasPlan && (t.planSteps || []).length !== (defaultTexts.planSteps || []).length) problems.push(`${t.code}: the Plan needs as many ### steps as description.md`);
+  if (t !== defaultTexts && (t.planSteps || []).some((step) => step.icon)) problems.push(`${t.code}: plan step icons belong in description.md only`);
+  for (const step of t.planSteps || []) if (step.icon && (step.icon.length > 50 || !PLAN_ICON_PATTERN.test(step.icon))) problems.push(`${t.code}: plan step icon "${step.icon}" must be an Optimus icon name (lowercase letters, digits, hyphens)`);
   for (const field of RICH_TEXT_FIELDS) {
     if (t[field] && t[field].length > 20000) problems.push(`${t.code}: ${field} HTML longer than 20000`);
   }
@@ -121,10 +144,14 @@ console.log(`${databaseId ? `Product to update (${databaseId})` : "Product to cr
 for (const field of RICH_TEXT_FIELDS) {
   if (!allTexts.some((t) => t[field] !== null)) console.log(`  ${field}: no section in the files, ${databaseId ? "keeps the database value" : "sent empty"}`);
 }
+if (!hasPlan) console.log(`  plan: no section in the files, ${databaseId ? "keeps the database steps" : "no steps"}`);
 console.log(`  type:  ${type}\n  price: ${price ?? "keep current"}`);
 for (const t of allTexts) {
-  console.log(`  ${t.code}: ${t.name} (short ${t.shortDescription.length}, seo ${t.seoDescription.length}${t.route ? ", route" : ""}${t.plan ? `, plan ${t.plan.length}` : ""})`);
-  if (t.plan) console.log(`    plan: ${t.plan}`);
+  console.log(`  ${t.code}: ${t.name} (short ${t.shortDescription.length}, seo ${t.seoDescription.length}${t.route ? ", route" : ""}${t.planSteps ? `, plan ${t.planSteps.length} steps` : ""})`);
+  for (const [index, step] of (t.planSteps || []).entries()) {
+    const icon = defaultTexts.planSteps[index]?.icon || DEFAULT_PLAN_ICON;
+    console.log(`    plan step ${index + 1} [${icon}]: ${step.title} | ${step.description}`);
+  }
   for (const field of RICH_TEXT_FIELDS) {
     if (t[field] !== null) console.log(`    ${field}: ${t[field] || "(empty, clears the field)"}`);
   }
@@ -164,11 +191,28 @@ const productFields = (texts, current) => {
     name: localized(texts, (t) => t.name),
     shortDescription: localized(texts, (t) => t.shortDescription),
     seoDescription: localized(texts, (t) => t.seoDescription),
-    plan: localized(texts, (t) => t.plan),
     individualTransfer: hasRoute
       ? { from: localized(routeTexts, (t) => t.route.from), to: localized(routeTexts, (t) => t.route.to) }
       : null,
   };
+};
+
+const planStepRequests = (texts) => (defaultTexts.planSteps || []).map((defaultStep, index) => ({
+  sortOrder: index + 1,
+  icon: defaultStep.icon || DEFAULT_PLAN_ICON,
+  title: localized(texts, (t) => t.planSteps[index].title),
+  description: localized(texts, (t) => t.planSteps[index].description),
+}));
+
+const replacePlanSteps = async (token, productId, texts) => {
+  if (!hasPlan) return;
+  const url = `/api/products/${productId}/plan-steps`;
+  const current = await call("GET", `${url}?rows=200`, { token });
+  const currentIds = (current.items || []).map((step) => step.id);
+  if (currentIds.length) await call("DELETE", `${url}?${currentIds.map((id) => `ids=${id}`).join("&")}`, { token });
+  const requests = planStepRequests(texts);
+  if (requests.length) await call("POST", url, { token, json: requests });
+  console.log(`Plan: replaced ${currentIds.length} steps with ${requests.length}.`);
 };
 
 const uploadImages = async (token, productId) => {
@@ -224,6 +268,7 @@ const saveDatabaseId = (id) => {
     const request = { id: databaseId, status: current.status, durationMinutes: current.durationMinutes, prices, meetingPointIds, ...productFields(texts, current) };
     const [updated] = await call("PUT", "/api/products", { token: accessToken, json: [request] });
     console.log(`Updated product ${updated.id} (status ${updated.status}, languages: ${Object.keys(updated.name).join(", ")}). Images were not changed.`);
+    await replacePlanSteps(accessToken, updated.id, texts);
     return;
   }
 
@@ -235,6 +280,7 @@ const saveDatabaseId = (id) => {
   const request = { status: "Draft", durationMinutes: null, prices: [{ currencyId: baseCurrency.id, amount: price }], meetingPointIds: [], ...productFields(texts, null) };
   const [created] = await call("POST", "/api/products", { token: accessToken, json: [request] });
   console.log(`Created product ${created.id} (price ${price} ${baseCurrency.code}, languages: ${Object.keys(created.name).join(", ")})`);
+  await replacePlanSteps(accessToken, created.id, texts);
   await uploadImages(accessToken, created.id);
   saveDatabaseId(created.id);
 })().catch((e) => {

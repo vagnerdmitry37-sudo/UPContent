@@ -35,23 +35,23 @@ Book your private airport transfer to Karlovy Vary in advance, and your driver w
 
 ## Plan (205 words)
 
-### Meeting your driver at Prague Airport
+### Meeting your driver at Prague Airport {users}
 
 Your private transfer from Prague Airport (PRG) to Karlovy Vary starts with a personal airport pickup. After you collect your luggage, your driver will be waiting in the arrivals hall at Vaclav Havel Airport, just outside the arrival exit, holding a sign with your name.
 
-### Flight monitoring
+### Flight monitoring {send}
 
 We monitor the arrival time of your flight to Prague and adjust the pickup if you land early or your flight is delayed, so the pickup follows your actual arrival time.
 
-### Personal assistance
+### Personal assistance {briefcase}
 
 Your driver will greet you, help with your luggage and walk you to the car. There is no need to queue for a taxi or look for a bus to Karlovy Vary.
 
-### Private and comfortable journey
+### Private and comfortable journey {car}
 
 The car and driver are reserved only for you and your travel companions, with no other passengers and no shared stops. The drive from Prague Airport to Karlovy Vary runs mainly on the D6 motorway and usually takes about 1.5 hours, depending on traffic.
 
-### Arrival in Karlovy Vary
+### Arrival in Karlovy Vary {building}
 
 Your door-to-door transfer ends at your hotel, spa hotel or any other address in Karlovy Vary that you give us. Your driver will help with your luggage when you arrive.
 

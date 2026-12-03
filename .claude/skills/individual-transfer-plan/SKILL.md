@@ -39,7 +39,14 @@ Decide the variant from `Start`:
 4. `Comfortable journey`: private and direct, the car only for your party.
 5. `Arrival at your destination`: directly to the hotel, accommodation or another requested address, with luggage help.
 
-For an airport route, start from the approved text in `examples.md`. Change it only to add newly confirmed facts. Headers have no numbers.
+For an airport route, take the block order, tone and confirmed promises from the generic reference in `examples.md`, then rewrite every block for this product. Don't just swap city names. Each Plan must be unique and specific to its route:
+- Name the start airport with its IATA code ("Prague Airport (PRG)", "Vaclav Havel Airport"), the destination, and the destination in the last header ("Arrival in Karlovy Vary").
+- Add sourced route facts from section 4 (main road, typical drive time) in the journey block. Leave out any figure on which the sources disagree.
+- Work the route keywords in naturally, about once each: "private transfer from <Start> to <Destination>", "<Start> to <Destination>", "airport pickup", "door-to-door transfer". No keyword stuffing.
+- Mention a local benefit only when it follows from confirmed facts (for example, no need to queue for a taxi or look for a bus).
+- Say nothing that holds for only some travellers. For example, leave out customs, because Schengen arrivals don't pass customs.
+
+Headers have no numbers. `examples.md` has a route-specific example (Prague Airport to Karlovy Vary). Never copy its paragraphs into another product.
 
 **B. To an airport** (e.g. a city to Prague Airport)
 1. `Pickup at your address`: the pickup time agreed in advance, and the driver's contact if confirmed.

@@ -23,27 +23,27 @@ Private transfer from Prague Airport to Karlovy Vary: a car only for your party,
 <meta name="description" content="Private transfer from Prague Airport to Karlovy Vary: a car only for your party, straight from Vaclav Havel Airport to the famous spa town. Book your ride.">
 ```
 
-## Plan (148 words)
+## Plan (205 words)
 
-### Meeting your driver
+### Meeting your driver at Prague Airport
 
-Your driver will be waiting for you in the airport arrivals hall, just outside the arrival exit, holding a personalized sign with your name. This makes it easy to recognize your driver and start your journey without any confusion.
+Your private transfer from Prague Airport (PRG) to Karlovy Vary starts with a personal airport pickup. After you collect your luggage, your driver will be waiting in the arrivals hall at Vaclav Havel Airport, just outside the arrival exit, holding a sign with your name.
 
 ### Flight monitoring
 
-We monitor your flight arrival time to adjust the pickup accordingly in case of delays or early arrivals. You don't need to worry about unexpected changes to your flight schedule.
+We monitor the arrival time of your flight to Prague and adjust the pickup if you land early or your flight is delayed, so the pickup follows your actual arrival time.
 
 ### Personal assistance
 
-Once you meet your driver, they will greet you and help you with your luggage. Your driver will then escort you to the waiting vehicle.
+Your driver will greet you, help with your luggage and walk you to the car. There is no need to queue for a taxi or look for a bus to Karlovy Vary.
 
-### Comfortable journey
+### Private and comfortable journey
 
-Enjoy a private, direct transfer to your selected destination. Your vehicle will be reserved exclusively for you and your travel companions.
+The car and driver are reserved only for you and your travel companions, with no other passengers and no shared stops. The drive from Prague Airport to Karlovy Vary runs mainly on the D6 motorway and usually takes about 1.5 hours, depending on traffic.
 
-### Arrival at your destination
+### Arrival in Karlovy Vary
 
-Your driver will take you directly to your hotel, accommodation, or another requested address, helping with your luggage upon arrival.
+Your door-to-door transfer ends at your hotel, spa hotel or any other address in Karlovy Vary that you give us. Your driver will help with your luggage when you arrive.
 
 ## Images (1)
 
@@ -59,7 +59,8 @@ The photo in [images/](images/) is **4:3** JPEG, 0.36 MB.
 
 ## Notes / to verify (not for publication)
 
-- Plan: the approved reference text (your example, 2026-12-02), saved verbatim. The Czech and Russian versions are native translations of it. The text is generic: it does not name the airport or Karlovy Vary.
+- Plan: rewritten for this route on 2026-12-03 (was the generic reference text from 2026-12-02). Same five blocks and the same confirmed service promises (rows 1, 2, 4, 9, 10 of `service-standards.md`), now naming Prague Airport (PRG), Vaclav Havel Airport and Karlovy Vary, with one sourced route fact: mainly via the D6, about 1.5 hours depending on traffic (sources below). Distance in km left out because the sources differ (115-135 km). Keywords used: private transfer from Prague Airport to Karlovy Vary, Prague Airport to Karlovy Vary, airport pickup, door-to-door transfer. Czech and Russian are native versions with the same facts.
+- Customs is not mentioned in the Plan: flights from Schengen countries arrive without customs control. The linked meeting point (Terminal 1, Mattoni Bar) still says "pass through customs" and is Terminal 1 only.
 - Still TBD in `service-standards.md`, so not in the Plan: flight number at booking, free waiting time, driver contact, what to do if you cannot find the driver, fuel/tolls/parking, child seats, vehicle and luggage capacity, stops on request. There is no "What's included" block yet.
 - Route facts kept for a possible route line: about 115-135 km, about 1.5 h via the D6 ([Rome2rio](https://www.rome2rio.com/s/Prague-Airport-Terminal-1-2/Karlovy-Vary), [FlixBus](https://www.flixbus.com/bus-routes/bus-prague-airport-karlovy-vary), [ADAC](https://maps.adac.de/routenplaner/route-von-prag-nach-karlsbad)).
 - Price is a 0 placeholder because the API requires a base-currency price.

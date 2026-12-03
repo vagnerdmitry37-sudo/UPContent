@@ -22,24 +22,24 @@ Soukromý transfer z letiště Praha do Karlových Varů: vůz jen pro vás, př
 <meta name="description" content="Soukromý transfer z letiště Praha do Karlových Varů: vůz jen pro vás, přímo z letiště Václava Havla do slavného lázeňského města. Rezervujte si transfer.">
 ```
 
-## Plan (119 words)
+## Plan (177 words)
 
-### Setkání s řidičem
+### Setkání s řidičem na letišti Praha
 
-Řidič na vás bude čekat v příletové hale letiště, hned u východu z příletového prostoru, s cedulkou s vaším jménem. Snadno ho tak poznáte a cestu zahájíte bez zbytečného hledání.
+Váš soukromý transfer z letiště Praha (PRG) do Karlových Varů začíná setkáním s řidičem přímo na letišti. Po vyzvednutí zavazadel na vás řidič bude čekat v příletové hale Letiště Václava Havla Praha, hned u východu z příletového prostoru, s cedulkou s vaším jménem.
 
 ### Sledování letu
 
-Sledujeme čas příletu vašeho letu a při zpoždění nebo dřívějším příletu podle něj upravíme čas vyzvednutí. Nemusíte se tak obávat nečekaných změn v letovém řádu.
+Sledujeme čas příletu vašeho letu do Prahy, a pokud přiletíte dříve nebo se let zpozdí, upravíme čas vyzvednutí podle skutečného příletu.
 
 ### Osobní asistence
 
-Po setkání vás řidič přivítá a pomůže vám se zavazadly. Poté vás doprovodí k připravenému vozu.
+Řidič vás přivítá, pomůže vám se zavazadly a doprovodí vás k vozu. Nemusíte stát ve frontě na taxi ani hledat autobus do Karlových Varů.
 
-### Pohodlná cesta
+### Soukromá a pohodlná cesta
 
-Užijte si soukromý přímý transfer do zvoleného cíle. Vůz je rezervován výhradně pro vás a vaše spolucestující.
+Vůz i řidič jsou rezervováni pouze pro vás a vaše spolucestující, bez dalších pasažérů a bez společných zastávek. Cesta z letiště Praha do Karlových Varů vede převážně po dálnici D6 a obvykle trvá přibližně 1,5 hodiny podle provozu.
 
-### Příjezd do cíle
+### Příjezd do Karlových Varů
 
-Řidič vás doveze přímo k hotelu, ubytování nebo na jinou požadovanou adresu a při příjezdu vám pomůže se zavazadly.
+Transfer ode dveří ke dveřím končí u vašeho hotelu, lázeňského hotelu nebo na jiné adrese v Karlových Varech, kterou nám sdělíte. Při příjezdu vám řidič pomůže se zavazadly.

@@ -5,6 +5,8 @@ Russian translation of [description.md](description.md). Facts, price, photos an
 | Field | Value |
 |---|---|
 | Language | Russian (ru) |
+| Start | Карловы Вары, Чехия |
+| Destination | Бамберг, Германия |
 | Product name | Экскурсия в Бамберг из Карловых Вар: город ЮНЕСКО (49 chars) |
 | Main keyword | экскурсия в Бамберг из Карловых Вар |
 

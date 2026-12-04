@@ -19,7 +19,6 @@ if (!productDir || !fs.existsSync(path.join(productDir, "description.md"))) {
 }
 if (/^https:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(API)) process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
 
-const ROUTE_TYPES = ["IndividualTransfer"];
 const RICH_TEXT_FIELDS = ["description", "included", "notIncluded"];
 const TYPES = {
   "group excursion": "GroupExcursion",
@@ -89,12 +88,11 @@ const textsIn = (text, code) => ({
   planSteps: planStepsIn(text),
   included: richTextHtmlIn(text, "Included"),
   notIncluded: richTextHtmlIn(text, "Not included"),
-  route: hasRoute ? routeIn(text) : null,
+  route: routeIn(text),
 });
 
 const typeLabel = (fieldIn(md, "Product type") || "").toLowerCase();
 const type = TYPES[typeLabel];
-const hasRoute = ROUTE_TYPES.includes(type);
 const databaseId = fieldIn(md, "Database ID");
 const defaultTexts = textsIn(md, DEFAULT_KEY);
 const translationTexts = fs.readdirSync(productDir)
@@ -114,7 +112,7 @@ const price = priceArg !== null ? Number(priceArg) : priceFromFile;
 
 const problems = [];
 if (!type) problems.push(`unknown product type "${typeLabel}"`);
-for (const t of allTexts) if (hasRoute && !t.route) problems.push(`${t.code}: transfer needs both Start and Destination rows`);
+for (const t of allTexts) if (!t.route) problems.push(`${t.code}: product needs both Start and Destination rows`);
 for (const t of allTexts) {
   if (!t.name || t.name.length > 200) problems.push(`${t.code}: name missing or longer than 200`);
   if (!t.shortDescription || t.shortDescription.length > 200) problems.push(`${t.code}: short description missing or longer than 200`);
@@ -152,7 +150,7 @@ if (!hasPlan) console.log(`  plan: no section in the files, ${databaseId ? "keep
 const durationLabel = durationMinutes === null ? (databaseId ? "keep current" : "none") : `${durationMinutes} min`;
 console.log(`  type:  ${type}\n  price: ${price ?? "keep current"}\n  duration: ${durationLabel}`);
 for (const t of allTexts) {
-  console.log(`  ${t.code}: ${t.name} (short ${t.shortDescription.length}, seo ${t.seoDescription.length}${t.route ? ", route" : ""}${t.planSteps ? `, plan ${t.planSteps.length} steps` : ""})`);
+  console.log(`  ${t.code}: ${t.name} (short ${t.shortDescription.length}, seo ${t.seoDescription.length}${t.planSteps ? `, plan ${t.planSteps.length} steps` : ""})`);
   for (const [index, step] of (t.planSteps || []).entries()) {
     const icon = defaultTexts.planSteps[index]?.icon || DEFAULT_PLAN_ICON;
     console.log(`    plan step ${index + 1} [${icon}]: ${step.title} | ${step.description}`);
@@ -189,16 +187,14 @@ const richTextFields = (texts, current) => Object.fromEntries(
 );
 
 const productFields = (texts, current) => {
-  const routeTexts = texts.filter((t) => t.route);
   return {
     ...richTextFields(texts, current),
     type,
     name: localized(texts, (t) => t.name),
     shortDescription: localized(texts, (t) => t.shortDescription),
     seoDescription: localized(texts, (t) => t.seoDescription),
-    individualTransfer: hasRoute
-      ? { from: localized(routeTexts, (t) => t.route.from), to: localized(routeTexts, (t) => t.route.to) }
-      : null,
+    from: localized(texts, (t) => t.route.from),
+    to: localized(texts, (t) => t.route.to),
   };
 };
 

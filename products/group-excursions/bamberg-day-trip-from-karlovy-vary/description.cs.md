@@ -5,6 +5,8 @@ Czech translation of [description.md](description.md). Facts, price, photos and 
 | Field | Value |
 |---|---|
 | Language | Czech (cs) |
+| Start | Karlovy Vary, Česká republika |
+| Destination | Bamberk, Německo |
 | Product name | Výlet do Bamberku z Karlových Varů: město UNESCO (48 chars) |
 | Main keyword | výlet do Bamberku z Karlových Varů |
 

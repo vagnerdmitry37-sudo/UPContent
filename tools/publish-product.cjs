@@ -255,6 +255,8 @@ const saveDatabaseId = (id) => {
   console.log(`Saved the database ID in ${descriptionFile}`);
 };
 
+const EVERY_DAY = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+
 (async () => {
   if (!fs.existsSync(CREDENTIALS)) throw new Error(`Credentials file not found: ${CREDENTIALS}`);
   const { email, password } = JSON.parse(fs.readFileSync(CREDENTIALS, "utf8"));
@@ -282,7 +284,7 @@ const saveDatabaseId = (id) => {
       ? keptPrices
       : [{ currencyId: baseCurrency.id, amount: price }, ...keptPrices.filter((p) => p.currencyId !== baseCurrency.id)];
     const meetingPointIds = current.meetingPoints.map((m) => m.id);
-    const request = { id: databaseId, status: current.status, durationMinutes: durationMinutes ?? current.durationMinutes, prices, meetingPointIds, ...productFields(texts, current) };
+    const request = { id: databaseId, status: current.status, durationMinutes: durationMinutes ?? current.durationMinutes, availableDays: current.availableDays, prices, meetingPointIds, ...productFields(texts, current) };
     const [updated] = await call("PUT", "/api/products", { token: accessToken, json: [request] });
     console.log(`Updated product ${updated.id} (status ${updated.status}, languages: ${Object.keys(updated.name).join(", ")}). Images were not changed.`);
     await replacePlanSteps(accessToken, updated.id, texts);
@@ -294,7 +296,7 @@ const saveDatabaseId = (id) => {
   const duplicate = (existing.items || []).find((p) => p.name.trim().toLowerCase() === defaultName.toLowerCase());
   if (duplicate) throw new Error(`A product with this name already exists (id ${duplicate.id}). Nothing was created.`);
 
-  const request = { status: "Draft", durationMinutes, prices: [{ currencyId: baseCurrency.id, amount: price }], meetingPointIds: [], ...productFields(texts, null) };
+  const request = { status: "Draft", durationMinutes, availableDays: EVERY_DAY, prices: [{ currencyId: baseCurrency.id, amount: price }], meetingPointIds: [], ...productFields(texts, null) };
   const [created] = await call("POST", "/api/products", { token: accessToken, json: [request] });
   console.log(`Created product ${created.id} (price ${price} ${baseCurrency.code}, languages: ${Object.keys(created.name).join(", ")})`);
   await replacePlanSteps(accessToken, created.id, texts);

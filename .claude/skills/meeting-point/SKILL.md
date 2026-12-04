@@ -60,6 +60,7 @@ Always English (`en`, the default language), Czech (`cs`) and Russian (`ru`). Tr
 ## 6. Map URL
 
 - A Google Maps **place** link (`https://www.google.com/maps/place/<name>/...`) whose place name is the exact spot from the name. Check the name in the URL.
+- Or a Google Maps **embed** link (`https://www.google.com/maps/embed?pb=...`, the `src` of the iframe from Share → Embed a map). UPWeb then shows the map itself and builds the "Open in Google Maps" link from the coordinates in it. Store only the `src` URL, not the whole iframe.
 - Stored exactly as pasted. Don't shorten it or swap it for coordinates.
 
 ## 7. Photos

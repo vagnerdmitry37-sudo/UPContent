@@ -34,7 +34,7 @@ for (const code of LANGUAGES) {
 }
 for (const [code, name] of Object.entries(data.name || {})) if (name.length > 200) problems.push(`name.${code} is longer than 200 characters`);
 for (const [code, text] of Object.entries(data.description || {})) if (text.length > 2000) problems.push(`description.${code} is longer than 2000 characters`);
-if (!/^https:\/\/(www\.)?google\.[a-z.]+\/maps\/place\//.test(data.mapUrl || "")) problems.push("mapUrl is not a Google Maps place link");
+if (!/^https:\/\/(www\.)?google\.[a-z.]+\/maps\/(place|embed)\b/.test(data.mapUrl || "")) problems.push("mapUrl is not a Google Maps place or embed link");
 if (images.length > 10) problems.push("more than 10 images (API limit per upload)");
 for (const f of images) if (fs.statSync(path.join(imagesDir, f)).size > 10 * 1024 * 1024) problems.push(`${f} is larger than 10 MB`);
 if (problems.length) {

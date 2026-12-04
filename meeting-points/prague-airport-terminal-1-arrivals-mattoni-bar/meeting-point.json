@@ -11,9 +11,17 @@
     "ru": "Получив багаж и пройдя таможенный контроль, следуйте указателям ARRIVALS / EXIT в общий зал прилёта. Водитель будет ждать вас у Mattoni Bar с табличкой с вашим именем."
   },
   "mapUrl": "https://www.google.com/maps/place/Mattoni+Bar/@50.1079918,14.2672937,151m/data=!3m2!1e3!5s0x470bbf150e0319e7:0xfd89392be7cbac06!4m6!3m5!1s0x470bbf9ab34fa69b:0x99eda80554f7a831!8m2!3d50.1079882!4d14.2681658!16s%2Fg%2F11c475xw7q?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
-  "images": [],
+  "images": [
+    {
+      "file": "01-prague-airport-terminal-1.jpg",
+      "source": "https://www.pexels.com/photo/praha-airport-terminal-1-with-yellow-taxis-36046866/",
+      "photographer": "YL Lew",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-01 (same photo as the Prague Airport transfer)",
+      "alt": "Prague Vaclav Havel Airport Terminal 1 with the large PRAHA sign on a sunny day"
+    }
+  ],
   "verify": [
-    "No free photo of Mattoni Bar or the Terminal 1 arrivals hall exists on the approved sites (checked 2026-12-02). Take one on site: the Mattoni Bar front seen from the arrivals exit.",
+    "Photo is the Terminal 1 exterior (illustration, used on request on 2026-12-04): no free photo of Mattoni Bar or the arrivals hall exists on the approved sites (searched again 2026-12-04). Replace it with an on-site photo of the Mattoni Bar front seen from the arrivals exit.",
     "What the traveller does if they can't find the driver (service-standards.md row 8 is TBD).",
     "Flights from Schengen countries usually arrive at Terminal 2; a separate Terminal 2 meeting point may be needed."
   ]

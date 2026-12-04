@@ -9,7 +9,7 @@
 | Main keyword | Prague day trip from Karlovy Vary |
 | Duration | About 10 hours (600 min) |
 | Price | 0 (placeholder, set the real price per group in UPAdmin) |
-| Meeting point | None (hotel pickup in Karlovy Vary) |
+| Meeting point | Karlovy Vary – Pickup at Your Hotel (01a2405f-11af-7374-8f90-f02a4f914f81, link it in UPAdmin) |
 | Status | Draft |
 | Database ID | 01a2404d-6607-7567-b35f-6b1fd2030ad0 |
 

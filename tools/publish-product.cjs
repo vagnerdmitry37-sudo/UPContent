@@ -2,6 +2,9 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 
+const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
+const imageType = (fileName) => IMAGE_TYPES[path.extname(fileName).toLowerCase()];
+
 const args = process.argv.slice(2);
 const productDir = args[0];
 const opt = (name, def) => {
@@ -223,7 +226,7 @@ const uploadImages = async (token, productId) => {
   form.append("entityId", productId);
   for (const f of images) {
     const buffer = fs.readFileSync(path.join(imagesDir, f));
-    form.append("files", new Blob([buffer], { type: "image/jpeg" }), f);
+    form.append("files", new Blob([buffer], { type: imageType(f) }), f);
   }
   const uploaded = await call("POST", "/api/images", { token, form });
   console.log(`Uploaded ${uploaded.length} images:`);

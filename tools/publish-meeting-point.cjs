@@ -2,6 +2,9 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 
+const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
+const imageType = (fileName) => IMAGE_TYPES[path.extname(fileName).toLowerCase()];
+
 const args = process.argv.slice(2);
 const opt = (name, fallback) => {
   const index = args.indexOf(`--${name}`);
@@ -66,7 +69,7 @@ const uploadImages = async (token, meetingPointId) => {
   const form = new FormData();
   form.append("entityType", "MeetingPoint");
   form.append("entityId", meetingPointId);
-  for (const f of images) form.append("files", new Blob([fs.readFileSync(path.join(imagesDir, f))], { type: "image/jpeg" }), f);
+  for (const f of images) form.append("files", new Blob([fs.readFileSync(path.join(imagesDir, f))], { type: imageType(f) }), f);
   const uploaded = await call("POST", "/api/images", { token, form });
   console.log(`Uploaded ${uploaded.length} images.`);
 };

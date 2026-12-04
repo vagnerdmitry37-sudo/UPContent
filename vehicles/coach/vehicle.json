@@ -13,9 +13,17 @@
   "passengerCapacity": 49,
   "largeSuitcases": 49,
   "smallSuitcases": 49,
-  "images": [],
+  "images": [
+    {
+      "file": "01-coach-blue.jpg",
+      "source": "https://pixabay.com/photos/coach-bus-holiday-modern-bus-3206326/",
+      "photographer": "Freedommail",
+      "license": "Pixabay Content License, checked on the photo page on 2026-12-04",
+      "alt": "Modern blue tourist coach on a white background"
+    }
+  ],
   "verify": [
     "Capacity is a proposal (2026-12-04), not a confirmed fact: 49 passengers (a common full-size coach), one large and one small suitcase per passenger. Change it to the coach you actually hire.",
-    "No model is named on purpose: the coach is hired as needed. A photo, if added, must be a generic coach with no visible brand, company livery or number plate."
+    "Photo is a generic blue coach cut out on a white background (Pixabay), with no brand, livery or number plate. White padding was added above and below to make it 4:3 (1280x960, the largest size Pixabay serves without login)."
   ]
 }

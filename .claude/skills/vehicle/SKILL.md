@@ -72,7 +72,9 @@ A vehicle photo shows the traveller what kind of vehicle arrives.
 - The vehicle is the main subject, seen from the side or front three-quarter. **No readable number plate, no company logo or livery** (it would look like another company's vehicle), no people as the main subject, no AI images.
 - A class with example models: a photo of one of those models, or a generic vehicle of the same class. A class with no models (Coach): a generic vehicle only.
 - 1 photo, at most 3. Crop to 4:3 with `node .claude/skills/product-images/scripts/crop-4x3.cjs`, at most 2400 px wide, at most 10 MB.
+- A cut-out vehicle on a white background is fine. Make it 4:3 by adding white space above and below instead of cutting off the vehicle.
 - If no suitable photo exists, leave `images/` empty and tell the user what to photograph.
+- Searched on 2026-12-04: Pexels has good Skoda Superb and Mercedes-Benz Vito / V-Class photos. Free photos of modern VW Transporters and Renault Trafics were not found (only vintage VW buses, or cargo and police vans). Coaches on stock sites usually show a company name, so check for logos.
 
 ## 7. Folder and saving
 

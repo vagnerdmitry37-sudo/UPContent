@@ -13,9 +13,17 @@
   "passengerCapacity": 8,
   "largeSuitcases": 6,
   "smallSuitcases": 4,
-  "images": [],
+  "images": [
+    {
+      "file": "01-minivan-mercedes-v-class.jpg",
+      "source": "https://www.pexels.com/photo/black-mercedes-v-class-parked-by-the-sidewalk-with-the-side-door-open-17455633/",
+      "photographer": "Yusuf Çelik",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-04",
+      "alt": "Black Mercedes-Benz V-Class passenger van with its sliding door open on a city street"
+    }
+  ],
   "verify": [
     "Capacity is a proposal (2026-12-04), not a confirmed fact: 8 passengers, 6 large and 4 small suitcases. With all 8 seats taken, the long-wheelbase version is needed to fit that luggage. Change the numbers here if your vans differ.",
-    "No photo yet. Use a photo of your own van, or a free stock photo of a similar van without a visible number plate or brand advertising."
+    "Photo is a stock Mercedes-Benz V-Class (Pexels), front three-quarter close-up, cropped to 4:3; the plate is blurred in the original. No free photo of a modern VW Transporter or Renault Trafic was found on Pexels, Unsplash or Pixabay (2026-12-04). Replace it with a photo of your own van when you have one."
   ]
 }

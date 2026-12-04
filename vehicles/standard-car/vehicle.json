@@ -13,9 +13,17 @@
   "passengerCapacity": 3,
   "largeSuitcases": 2,
   "smallSuitcases": 2,
-  "images": [],
+  "images": [
+    {
+      "file": "01-standard-car-skoda-superb.jpg",
+      "source": "https://www.pexels.com/photo/skoda-superb-parked-on-the-shore-15194850/",
+      "photographer": "Emrah AYVALI",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-04",
+      "alt": "Grey Skoda Superb parked by the sea under a blue sky"
+    }
+  ],
   "verify": [
     "Capacity is a proposal (2026-12-04), not a confirmed fact: 3 passengers, 2 large and 2 small suitcases. The car has 4 passenger seats, but 3 is the usual comfortable limit with luggage. Change the numbers here if your fleet differs.",
-    "No photo yet. Use a photo of your own car, or a free stock photo of a similar car without a visible number plate or brand advertising."
+    "Photo is a stock Skoda Superb (Pexels), cropped to 4:3. The number plate is small and not readable at card size. Replace it with a photo of your own car when you have one."
   ]
 }

@@ -5,3 +5,4 @@ One line per page, used to avoid near-duplicates. Add the user's approved descri
 | Product | Meta description | Chars |
 |---|---|---|
 | Bamberg Day Trip from Karlovy Vary | Bamberg day trip from Karlovy Vary: explore a UNESCO-listed old town in Bavaria, from the Imperial Cathedral to the Old Town Hall in the river. Book your seat. | 159 |
+| Prague Day Trip from Karlovy Vary: Private Guided Tour | Prague day trip from Karlovy Vary in a private car with your own guide: Prague Castle, Charles Bridge and Old Town Square, with hotel pickup. Book your day. | 156 |

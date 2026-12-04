@@ -104,6 +104,9 @@ const translationTexts = fs.readdirSync(productDir)
 const allTexts = [defaultTexts, ...translationTexts];
 const hasPlan = allTexts.some((t) => t.planSteps !== null);
 
+const durationMatch = (fieldIn(md, "Duration") || "").match(/(\d+)\s*min/);
+const durationMinutes = durationMatch ? Number(durationMatch[1]) : null;
+
 const priceArg = opt("price", null);
 const priceField = (fieldIn(md, "Price") || "").replace(/[^\d.]/g, "");
 const priceFromFile = databaseId ? null : priceField ? Number(priceField) : null;
@@ -128,6 +131,7 @@ for (const t of allTexts) {
   }
   if (t.route && (t.route.from.length > 200 || t.route.to.length > 200)) problems.push(`${t.code}: route location longer than 200`);
 }
+if (durationMinutes !== null && !(durationMinutes >= 1 && durationMinutes <= 10080)) problems.push("Duration must be 1-10080 minutes");
 if (!databaseId && (price === null || !(price >= 0))) problems.push("price unknown: pass --price <number>");
 const imagesDir = path.join(productDir, "images");
 const images = fs.existsSync(imagesDir)
@@ -145,7 +149,8 @@ for (const field of RICH_TEXT_FIELDS) {
   if (!allTexts.some((t) => t[field] !== null)) console.log(`  ${field}: no section in the files, ${databaseId ? "keeps the database value" : "sent empty"}`);
 }
 if (!hasPlan) console.log(`  plan: no section in the files, ${databaseId ? "keeps the database steps" : "no steps"}`);
-console.log(`  type:  ${type}\n  price: ${price ?? "keep current"}`);
+const durationLabel = durationMinutes === null ? (databaseId ? "keep current" : "none") : `${durationMinutes} min`;
+console.log(`  type:  ${type}\n  price: ${price ?? "keep current"}\n  duration: ${durationLabel}`);
 for (const t of allTexts) {
   console.log(`  ${t.code}: ${t.name} (short ${t.shortDescription.length}, seo ${t.seoDescription.length}${t.route ? ", route" : ""}${t.planSteps ? `, plan ${t.planSteps.length} steps` : ""})`);
   for (const [index, step] of (t.planSteps || []).entries()) {
@@ -265,7 +270,7 @@ const saveDatabaseId = (id) => {
       ? keptPrices
       : [{ currencyId: baseCurrency.id, amount: price }, ...keptPrices.filter((p) => p.currencyId !== baseCurrency.id)];
     const meetingPointIds = current.meetingPoints.map((m) => m.id);
-    const request = { id: databaseId, status: current.status, durationMinutes: current.durationMinutes, prices, meetingPointIds, ...productFields(texts, current) };
+    const request = { id: databaseId, status: current.status, durationMinutes: durationMinutes ?? current.durationMinutes, prices, meetingPointIds, ...productFields(texts, current) };
     const [updated] = await call("PUT", "/api/products", { token: accessToken, json: [request] });
     console.log(`Updated product ${updated.id} (status ${updated.status}, languages: ${Object.keys(updated.name).join(", ")}). Images were not changed.`);
     await replacePlanSteps(accessToken, updated.id, texts);
@@ -277,7 +282,7 @@ const saveDatabaseId = (id) => {
   const duplicate = (existing.items || []).find((p) => p.name.trim().toLowerCase() === defaultName.toLowerCase());
   if (duplicate) throw new Error(`A product with this name already exists (id ${duplicate.id}). Nothing was created.`);
 
-  const request = { status: "Draft", durationMinutes: null, prices: [{ currencyId: baseCurrency.id, amount: price }], meetingPointIds: [], ...productFields(texts, null) };
+  const request = { status: "Draft", durationMinutes, prices: [{ currencyId: baseCurrency.id, amount: price }], meetingPointIds: [], ...productFields(texts, null) };
   const [created] = await call("POST", "/api/products", { token: accessToken, json: [request] });
   console.log(`Created product ${created.id} (price ${price} ${baseCurrency.code}, languages: ${Object.keys(created.name).join(", ")})`);
   await replacePlanSteps(accessToken, created.id, texts);

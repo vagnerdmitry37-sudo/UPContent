@@ -44,23 +44,23 @@ Historické centrum Prahy je od roku 1992 zapsáno na Seznam světového dědict
 
 ## Plan (125 words)
 
-### 11:00 Odjezd z Karlových Varů
+### Odjezd z Karlových Varů
 
 Vaše exkurze do Prahy začíná vyzvednutím u vašeho hotelu v Karlových Varech.
 
-### 11:00 – 13:00 Cesta autobusem do Prahy
+### Cesta autobusem do Prahy
 
 Do Prahy cestujete autobusem s průvodcem a ostatními účastníky. Cesta trvá asi dvě hodiny.
 
-### 13:00 – 18:00 Prohlídka Prahy s průvodcem
+### Prohlídka Prahy s průvodcem
 
 Asi pět hodin vám průvodce ukazuje Prahu pěšky: Pražský hrad s katedrálou svatého Víta, Starým královským palácem a bazilikou svatého Jiří, potom Karlův most se třiceti sochami a sousošími světců a nakonec Staroměstské náměstí s orlojem a Týnským chrámem.
 
-### 18:30 – 19:00 Odjezd do Karlových Varů
+### Odjezd do Karlových Varů
 
 Autobus odjíždí z Prahy do Karlových Varů mezi 18:30 a 19:00. Cesta trvá asi dvě hodiny.
 
-### 21:00 Příjezd do Karlových Varů
+### Příjezd do Karlových Varů
 
 Do Karlových Varů přijedete přibližně ve 21:00. Celý den trvá asi 10 hodin.
 

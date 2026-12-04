@@ -1,0 +1,21 @@
+{
+  "id": "01a240cc-056b-7e5f-bdca-4ae381358204",
+  "name": {
+    "en": "Minivan",
+    "cs": "Minivan",
+    "ru": "Минивэн"
+  },
+  "description": {
+    "en": "A spacious passenger van such as a Renault Trafic, Volkswagen Transporter or Mercedes-Benz Vito, or a similar model. A good choice for families and small groups travelling with luggage. The exact model depends on availability.",
+    "cs": "Prostorná osobní dodávka, například Renault Trafic, Volkswagen Transporter nebo Mercedes-Benz Vito, případně podobný model. Ideální volba pro rodiny a malé skupiny cestující se zavazadly. Konkrétní model závisí na dostupnosti.",
+    "ru": "Просторный пассажирский микроавтобус, например Renault Trafic, Volkswagen Transporter или Mercedes-Benz Vito, либо аналогичная модель. Хороший выбор для семей и небольших групп с багажом. Конкретная модель зависит от наличия."
+  },
+  "passengerCapacity": 8,
+  "largeSuitcases": 6,
+  "smallSuitcases": 4,
+  "images": [],
+  "verify": [
+    "Capacity is a proposal (2026-12-04), not a confirmed fact: 8 passengers, 6 large and 4 small suitcases. With all 8 seats taken, the long-wheelbase version is needed to fit that luggage. Change the numbers here if your vans differ.",
+    "No photo yet. Use a photo of your own van, or a free stock photo of a similar van without a visible number plate or brand advertising."
+  ]
+}

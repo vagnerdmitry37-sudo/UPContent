@@ -1,0 +1,21 @@
+{
+  "id": "01a240cc-0486-7d84-853c-252b575171ae",
+  "name": {
+    "en": "Standard Car",
+    "cs": "Osobní vůz",
+    "ru": "Легковой автомобиль"
+  },
+  "description": {
+    "en": "A comfortable four-door car such as a Skoda Octavia, Volkswagen Passat or Skoda Superb, or a similar model. A good choice for solo travellers, couples and small families. The exact model depends on availability.",
+    "cs": "Pohodlný čtyřdveřový vůz, například Škoda Octavia, Volkswagen Passat nebo Škoda Superb, případně podobný model. Ideální volba pro cestující jednotlivce, páry a malé rodiny. Konkrétní model závisí na dostupnosti.",
+    "ru": "Комфортный четырёхдверный автомобиль, например Škoda Octavia, Volkswagen Passat или Škoda Superb, либо аналогичная модель. Хороший выбор для путешествующих в одиночку, пар и небольших семей. Конкретная модель зависит от наличия."
+  },
+  "passengerCapacity": 3,
+  "largeSuitcases": 2,
+  "smallSuitcases": 2,
+  "images": [],
+  "verify": [
+    "Capacity is a proposal (2026-12-04), not a confirmed fact: 3 passengers, 2 large and 2 small suitcases. The car has 4 passenger seats, but 3 is the usual comfortable limit with luggage. Change the numbers here if your fleet differs.",
+    "No photo yet. Use a photo of your own car, or a free stock photo of a similar car without a visible number plate or brand advertising."
+  ]
+}

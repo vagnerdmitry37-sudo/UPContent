@@ -1,0 +1,21 @@
+{
+  "id": "01a240cc-062c-74f8-abf6-7dd294896171",
+  "name": {
+    "en": "Coach",
+    "cs": "Zájezdový autobus",
+    "ru": "Туристический автобус"
+  },
+  "description": {
+    "en": "A full-size coach for large groups, such as tour groups, school trips and company events, with a separate luggage compartment. The exact model depends on availability.",
+    "cs": "Velký zájezdový autobus pro početné skupiny, například turistické zájezdy, školní výlety a firemní akce, se samostatným zavazadlovým prostorem. Konkrétní model závisí na dostupnosti.",
+    "ru": "Большой туристический автобус для крупных групп — туристических, школьных и корпоративных поездок — с отдельным багажным отсеком. Конкретная модель зависит от наличия."
+  },
+  "passengerCapacity": 49,
+  "largeSuitcases": 49,
+  "smallSuitcases": 49,
+  "images": [],
+  "verify": [
+    "Capacity is a proposal (2026-12-04), not a confirmed fact: 49 passengers (a common full-size coach), one large and one small suitcase per passenger. Change it to the coach you actually hire.",
+    "No model is named on purpose: the coach is hired as needed. A photo, if added, must be a generic coach with no visible brand, company livery or number plate."
+  ]
+}

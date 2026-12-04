@@ -42,31 +42,27 @@ Procházka končí na Staroměstském náměstí, v srdci Starého Města. Na v�
 
 Historické centrum Prahy je od roku 1992 zapsáno na Seznam světového dědictví UNESCO. Den v hlavním městě s průvodcem je nejjednodušší způsob, jak k pobytu v Karlových Varech přidat Prahu: autobus, trasa i průvodce jsou zajištěni, stačí být připraveni u hotelu.
 
-## Plan (112 words)
+## Plan (125 words)
 
-### Vyzvednutí u hotelu v Karlových Varech
+### 11:00 Odjezd z Karlových Varů
 
 Vaše exkurze do Prahy začíná vyzvednutím u vašeho hotelu v Karlových Varech.
 
-### Cesta autobusem do Prahy
+### 11:00 – 13:00 Cesta autobusem do Prahy
 
 Do Prahy cestujete autobusem s průvodcem a ostatními účastníky. Cesta trvá asi dvě hodiny.
 
-### Pražský hrad
+### 13:00 – 18:00 Prohlídka Prahy s průvodcem
 
-V Praze vás průvodce provede Pražským hradem s katedrálou svatého Víta, Starým královským palácem a bazilikou svatého Jiří.
+Asi pět hodin vám průvodce ukazuje Prahu pěšky: Pražský hrad s katedrálou svatého Víta, Starým královským palácem a bazilikou svatého Jiří, potom Karlův most se třiceti sochami a sousošími světců a nakonec Staroměstské náměstí s orlojem a Týnským chrámem.
 
-### Karlův most
+### 18:30 – 19:00 Odjezd do Karlových Varů
 
-Sejdete dolů k Vltavě a přejdete Karlův most, lemovaný třiceti sochami a sousošími světců.
+Autobus odjíždí z Prahy do Karlových Varů mezi 18:30 a 19:00. Cesta trvá asi dvě hodiny.
 
-### Staroměstské náměstí
+### 21:00 Příjezd do Karlových Varů
 
-Procházka s průvodcem končí na Staroměstském náměstí s orlojem na Staroměstské radnici a Týnským chrámem.
-
-### Návrat do Karlových Varů
-
-Po zhruba pěti hodinách v Praze vás autobus odveze zpět do Karlových Varů. Celý den trvá přibližně 10 hodin.
+Do Karlových Varů přijedete přibližně ve 21:00. Celý den trvá asi 10 hodin.
 
 ## Included (3 items)
 

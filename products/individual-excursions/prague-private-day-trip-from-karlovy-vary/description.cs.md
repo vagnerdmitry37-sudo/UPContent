@@ -1,4 +1,4 @@
-# Výlet do Prahy z Karlových Varů: soukromá prohlídka s průvodcem
+# Výlet do Prahy z Karlových Varů: soukromý vůz s řidičem
 
 Czech translation of [description.md](description.md). Facts, price, photos and licenses are in the English file.
 
@@ -7,24 +7,24 @@ Czech translation of [description.md](description.md). Facts, price, photos and 
 | Language | Czech (cs) |
 | Start | Karlovy Vary, Česká republika |
 | Destination | Praha, Česká republika |
-| Product name | Výlet do Prahy z Karlových Varů: soukromá prohlídka s průvodcem (63 chars) |
+| Product name | Výlet do Prahy z Karlových Varů: soukromý vůz s řidičem (55 chars) |
 | Main keyword | výlet do Prahy z Karlových Varů |
 
 ## Short description (165 chars)
 
-Soukromý výlet z Karlových Varů do Prahy s vyzvednutím v hotelu. Váš průvodce vám ukáže Pražský hrad, Karlův most a Staroměstské náměstí a řidič vás pak odveze zpět.
+Soukromý výlet z Karlových Varů do Prahy s vyzvednutím v hotelu. Pražský hrad, Karlův most a Staroměstské náměstí si prohlédnete sami, nebo s průvodcem za příplatek.
 
-## SEO meta description (152 chars)
+## SEO meta description (154 chars)
 
-Výlet do Prahy z Karlových Varů soukromým vozem s vlastním průvodcem: Pražský hrad, Karlův most a Staroměstské náměstí, vyzvednutí v hotelu. Rezervujte.
+Výlet do Prahy z Karlových Varů soukromým vozem: Pražský hrad, Karlův most a Staroměstské náměstí, vyzvednutí v hotelu, průvodce za příplatek. Rezervujte.
 
 ```html
-<meta name="description" content="Výlet do Prahy z Karlových Varů soukromým vozem s vlastním průvodcem: Pražský hrad, Karlův most a Staroměstské náměstí, vyzvednutí v hotelu. Rezervujte.">
+<meta name="description" content="Výlet do Prahy z Karlových Varů soukromým vozem: Pražský hrad, Karlův most a Staroměstské náměstí, vyzvednutí v hotelu, průvodce za příplatek. Rezervujte.">
 ```
 
-## Description (268 words)
+## Description (285 words)
 
-Soukromý výlet do Prahy z Karlových Varů vás z lázeňského města doveze do hlavního města vozem, který je rezervován jen pro vás a vaše spolucestující. Řidič vás vyzvedne v hotelu a v Praze vám vlastní průvodce ukáže tři nejznámější památky: Pražský hrad, Karlův most a Staroměstské náměstí. Na konci dne vás odveze zpět do hotelu, přibližně 10 hodin po odjezdu.
+Soukromý výlet do Prahy z Karlových Varů vás z lázeňského města doveze do hlavního města vozem, který je rezervován jen pro vás a vaše spolucestující. Řidič vás vyzvedne v hotelu a v Praze máte asi šest hodin na prohlídku města a jeho tří nejznámějších památek: Pražského hradu, Karlova mostu a Staroměstského náměstí. Můžete se vydat sami, nebo si za příplatek přibrat soukromého průvodce na tříhodinovou procházku. Na konci dne vás řidič odveze zpět do hotelu, přibližně 9 hodin po odjezdu.
 
 ### Pražský hrad
 
@@ -40,11 +40,11 @@ Staroměstské náměstí je srdcem Starého Města, lemované barevnými fasád
 
 ### Proč navštívit Prahu z Karlových Varů
 
-Historické centrum Prahy je od roku 1992 zapsáno na Seznam světového dědictví UNESCO. Po kolonádách a horkých pramenech Karlových Varů vám Praha ukáže jinou tvář Čech: hlavní město s deseti stoletími kostelů, paláců a mostů podél řeky. Se soukromým vozem a vlastním průvodcem trávíte den jen s lidmi, se kterými cestujete, a tempo nikdo jiný neurčuje.
+Historické centrum Prahy je od roku 1992 zapsáno na Seznam světového dědictví UNESCO. Po kolonádách a horkých pramenech Karlových Varů vám Praha ukáže jinou tvář Čech: hlavní město s deseti stoletími kostelů, paláců a mostů podél řeky. Se soukromým vozem trávíte den jen s lidmi, se kterými cestujete, a tempo nikdo jiný neurčuje.
 
 Opusťte na jeden den lázeňské město a podívejte se na hrad, most a orloj, které proslavily Prahu.
 
-## Plan (173 words)
+## Plan (142 words)
 
 ### Vyzvednutí v hotelu v Karlových Varech
 
@@ -52,29 +52,17 @@ Váš soukromý výlet do Prahy začíná u vašeho hotelu nebo na jiné adrese 
 
 ### Soukromá cesta do Prahy
 
-Vůz s řidičem je rezervován pouze pro vás a vaše spolucestující. Cesta z Karlových Varů do Prahy vede převážně po dálnici D6, měří přibližně 125 km a obvykle trvá 1,5 až 2 hodiny podle provozu.
+Vůz s řidičem je rezervován pouze pro vás a vaše spolucestující. Cesta z Karlových Varů do Prahy vede převážně po dálnici D6, měří přibližně 125 km a trvá asi hodinu a půl podle provozu.
 
-### Setkání s vaším průvodcem
+### Prohlídka se soukromým průvodcem nebo volný čas
 
-V Praze se k vám připojí váš soukromý průvodce a provede vás historickým centrem, jen vás a vaše spolucestující.
-
-### Pražský hrad
-
-Průvodce vám ukáže Pražský hrad nad Vltavou, největší souvislý hradní komplex na světě, a katedrálu svatého Víta v jeho středu.
-
-### Karlův most
-
-Projdete se po kamenném mostě ze 14. století, lemovaném barokními sochami, s výhledem na řeku a hrad za vámi.
-
-### Staroměstské náměstí
-
-Procházka vás dovede na Staroměstské náměstí s dvěma věžemi Týnského chrámu a orlojem na Staroměstské radnici.
+Pokud si za příplatek zvolíte soukromého průvodce, čeká vás tříhodinová procházka jen pro vás a vaše spolucestující (Pražský hrad s katedrálou svatého Víta, Karlův most a Staroměstské náměstí) a potom tři hodiny volného času. Bez průvodce máte šest hodin volného času a Prahu si projdete vlastním tempem.
 
 ### Návrat do Karlových Varů
 
-Řidič vás odveze zpět do vašeho hotelu v Karlových Varech. Celý výlet trvá přibližně 10 hodin, od dveří ke dveřím.
+Řidič vás odveze zpět do vašeho hotelu v Karlových Varech. Celý výlet trvá přibližně 9 hodin, od dveří ke dveřím.
 
-## Included (4 items)
+## Included (3 items)
 
 ### Soukromý vůz
 
@@ -84,10 +72,12 @@ Vůz s řidičem jen pro vás a vaše spolucestující, po celý den
 
 U vašeho hotelu nebo na jiné adrese v Karlových Varech
 
-### Soukromý průvodce
-
-Prohlídka Prahy pěšky jen pro vaši skupinu
-
 ### Návrat do hotelu
 
 Zpět k vašemu hotelu v Karlových Varech na konci dne
+
+## Not included (1 item)
+
+### Soukromý průvodce
+
+Tříhodinová prohlídka Prahy pěšky jen pro vaši skupinu, za příplatek

@@ -1,33 +1,33 @@
-# Prague Day Trip from Karlovy Vary: Private Guided Tour
+# Prague Day Trip from Karlovy Vary: Private Car & Driver
 
 | Field | Value |
 |---|---|
-| Product name | Prague Day Trip from Karlovy Vary: Private Guided Tour (54 chars) |
+| Product name | Prague Day Trip from Karlovy Vary: Private Car & Driver (55 chars) |
 | Product type | Individual excursion |
 | Start | Karlovy Vary, Czech Republic |
 | Destination | Prague, Czech Republic |
 | Main keyword | Prague day trip from Karlovy Vary |
-| Duration | About 10 hours (600 min) |
+| Duration | About 9 hours (540 min) |
 | Price | 0 (placeholder, set the real price per group in UPAdmin) |
 | Meeting point | Karlovy Vary – Pickup at Your Hotel (01a2405f-11af-7374-8f90-f02a4f914f81, link it in UPAdmin) |
 | Status | Draft |
 | Database ID | 01a2404d-6607-7567-b35f-6b1fd2030ad0 |
 
-## Short description (173 chars)
+## Short description (168 chars)
 
-Private day trip from Karlovy Vary to Prague with hotel pickup. Your own guide shows you Prague Castle, Charles Bridge and Old Town Square, then your driver brings you back.
+Private day trip from Karlovy Vary to Prague with hotel pickup. See Prague Castle, Charles Bridge and Old Town Square on your own, or add a private guide at extra cost.
 
-## SEO meta description (156 chars)
+## SEO meta description (154 chars)
 
-Prague day trip from Karlovy Vary in a private car with your own guide: Prague Castle, Charles Bridge and Old Town Square, with hotel pickup. Book your day.
+Prague day trip from Karlovy Vary in a private car with hotel pickup: Prague Castle, Charles Bridge, Old Town Square and an optional guide. Book your day.
 
 ```html
-<meta name="description" content="Prague day trip from Karlovy Vary in a private car with your own guide: Prague Castle, Charles Bridge and Old Town Square, with hotel pickup. Book your day.">
+<meta name="description" content="Prague day trip from Karlovy Vary in a private car with hotel pickup: Prague Castle, Charles Bridge, Old Town Square and an optional guide. Book your day.">
 ```
 
-## Description (342 words)
+## Description (360 words)
 
-This private Prague day trip from Karlovy Vary takes you from the spa town to the Czech capital in a car reserved only for you and your travel companions. Your driver picks you up at your hotel, and in Prague your own guide shows you the city's three best-known sights: Prague Castle, Charles Bridge and Old Town Square. At the end of the day you are driven back to your hotel, about 10 hours after you set off.
+This private Prague day trip from Karlovy Vary takes you from the spa town to the Czech capital in a car reserved only for you and your travel companions. Your driver picks you up at your hotel, and in Prague you have about six hours to see the city and its three best-known sights: Prague Castle, Charles Bridge and Old Town Square. You can explore on your own or, at extra cost, add a private guide for a three-hour walk. At the end of the day you are driven back to your hotel, about 9 hours after you set off.
 
 ### Prague Castle
 
@@ -43,41 +43,29 @@ Old Town Square is the heart of the Old Town, framed by colourful facades and th
 
 ### Why Visit Prague from Karlovy Vary
 
-The Historic Centre of Prague has been a UNESCO World Heritage Site since 1992. After the colonnades and hot springs of Karlovy Vary, Prague shows you the other side of Bohemia: a capital city with ten centuries of churches, palaces and bridges along its river. With a private car and your own guide, you share the day only with the people you travel with, and nobody else sets the pace.
+The Historic Centre of Prague has been a UNESCO World Heritage Site since 1992. After the colonnades and hot springs of Karlovy Vary, Prague shows you the other side of Bohemia: a capital city with ten centuries of churches, palaces and bridges along its river. With a private car, you share the day only with the people you travel with, and nobody else sets the pace.
 
 Leave the spa town behind for a day and see the castle, the bridge and the clock that made Prague famous.
 
-## Plan (195 words)
+## Plan (161 words)
 
-### Pickup at your hotel in Karlovy Vary {building}
+### Pickup at your hotel in Karlovy Vary (0 min) {building}
 
 Your private day trip to Prague starts at your hotel or another address in Karlovy Vary, where your driver picks you up.
 
-### Private drive to Prague {car}
+### Private drive to Prague (90 min) {car}
 
-The car and driver are reserved only for you and your travel companions. The drive from Karlovy Vary to Prague runs mainly on the D6 motorway, covers about 125 km and usually takes 1.5 to 2 hours, depending on traffic.
+The car and driver are reserved only for you and your travel companions. The drive from Karlovy Vary to Prague runs mainly on the D6 motorway, covers about 125 km and takes about an hour and a half, depending on traffic.
 
-### Meeting your private guide {users}
+### Excursion with a private guide or free time (360 min) {camera}
 
-In Prague your private guide joins you and leads a walk through the historic centre, just for your party.
+If you add a private guide at extra cost, you get a three-hour walk just for your party (Prague Castle with St Vitus Cathedral, Charles Bridge and Old Town Square), followed by three hours of free time. Without a guide, you have six hours of free time to explore Prague at your own pace.
 
-### Prague Castle {map-marker}
+### Return to Karlovy Vary (90 min) {car}
 
-Your guide shows you Prague Castle above the Vltava, the largest coherent castle complex in the world, and St Vitus Cathedral at its heart.
+Your driver takes you back to your hotel in Karlovy Vary. The whole trip takes about 9 hours, door to door.
 
-### Charles Bridge {compass}
-
-Walk across the 14th-century stone bridge lined with Baroque statues, with views of the river and the castle behind you.
-
-### Old Town Square {camera}
-
-Your walk reaches Old Town Square, with the twin spires of the Tyn Church and the Astronomical Clock on the Old Town Hall.
-
-### Return to Karlovy Vary {car}
-
-Your driver takes you back to your hotel in Karlovy Vary. The whole trip takes about 10 hours, door to door.
-
-## Included (4 items)
+## Included (3 items)
 
 ### Private car
 
@@ -87,13 +75,15 @@ Car and driver only for you and your travel companions, all day
 
 At your hotel or another address in Karlovy Vary
 
-### Private guide
-
-A guided walk in Prague just for your party
-
 ### Return drop-off
 
 Back at your hotel in Karlovy Vary at the end of the day
+
+## Not included (1 item)
+
+### Private guide
+
+A three-hour walk in Prague just for your party, at extra cost
 
 ## Images (6)
 
@@ -122,9 +112,10 @@ Note on photo 2: the cathedral spire sits close to the top edge, so it has less 
 
 ## Notes / to verify (not for publication)
 
+- Changed by you on 2026-12-11 (replaces the 2026-12-04 facts below where they differ): the private guide is a paid extra, not included; the plan is a 1.5-hour drive, 6 hours in Prague (3 with a guide and 3 free, or all 6 free), a 1.5-hour drive back, about 9 hours in all.
 - Confirmed by you on 2026-12-04: private car and driver, a private guide who walks you around Prague, pickup and drop-off at the hotel in Karlovy Vary, about 10 hours door to door, the classic route (Prague Castle, Charles Bridge, Old Town Square). Price later (0 placeholder; the API needs a base-currency price, and this type is priced per group).
 - Plan order (Castle, then Charles Bridge, then Old Town Square) is the usual downhill walk, but the order was not confirmed. Where the guide meets you in Prague and how long you spend there are not stated because they are not confirmed.
-- Not included: left out, nothing confirmed yet. Candidates to confirm: entry tickets (Prague Castle interiors and St Vitus need tickets), meals and drinks, tips. Also open: guide's languages, child seats, vehicle size, stops on the way, free time.
+- Not included: the private guide (a paid extra). Candidates to confirm: entry tickets (Prague Castle interiors and St Vitus need tickets), meals and drinks, tips. Also open: guide's languages, child seats, vehicle size, stops on the way, free time.
 - Description is in `## Description` (sent to the database's Description field), not in `## Full description` like the Bamberg excursion. No hotel, food or interior visit is promised.
 - Route facts: about 125 km, mainly via the D6 and road 6, 1.5 to 2 hours depending on traffic ([Rome2rio](https://www.rome2rio.com/s/Karlovy-Vary/Prague), [ADAC](https://maps.adac.de/routenplaner/route-von-prag-nach-karlsbad), [VIP Transfers](https://viptransfers.pl/en/route/karlovy-vary-to-prague-airport-transfer/)).
 - Sights: [Prague Castle (official, Guinness record)](https://www.hrad.cz/en/prague-castle-for-visitors), [UNESCO Historic Centre of Prague](https://whc.unesco.org/en/list/616), [Wikipedia: Prague](https://wikipedia.com/wiki/Praha).

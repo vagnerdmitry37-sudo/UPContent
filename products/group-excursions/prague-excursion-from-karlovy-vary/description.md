@@ -45,27 +45,31 @@ The walk ends on Old Town Square, the heart of the Old Town. On the tower of the
 
 The Historic Centre of Prague has been a UNESCO World Heritage Site since 1992. A guided day in the capital is the easiest way to add Prague to a stay in Karlovy Vary: the bus, the route and the guide are arranged, so you only need to be ready at your hotel.
 
-## Plan (151 words)
+## Plan (172 words)
 
-### 11:00 Departure from Karlovy Vary {home}
+### Departure from Karlovy Vary (0 min) {home}
 
 Your Prague excursion starts with a pickup at your hotel in Karlovy Vary.
 
-### 11:00 – 13:00 Bus journey to Prague {car}
+### Bus journey to Prague (90 min) {car}
 
-You travel to Prague by bus with your guide and the rest of the group. The drive takes about two hours.
+You travel to Prague by bus with your guide and the rest of the group. The drive takes about an hour and a half.
 
-### 13:00 – 18:00 Guided sightseeing tour of Prague {camera}
+### Free time (120 min) {compass}
+
+You have about two hours to explore Prague on your own: take a walk, have a bite to eat or browse the shops. The guided tour starts afterwards.
+
+### Guided sightseeing tour of Prague (300 min) {camera}
 
 For about five hours your guide shows you Prague on foot: Prague Castle with St Vitus Cathedral, the Old Royal Palace and the Basilica of St George, then Charles Bridge with its thirty statues and sculptural groups of saints, and finally Old Town Square with the Astronomical Clock and the Tyn Church.
 
-### 18:30 – 19:00 Departure for Karlovy Vary {car}
+### Departure for Karlovy Vary (90 min) {car}
 
-The bus leaves Prague for Karlovy Vary between 18:30 and 19:00. The drive takes about two hours.
+The bus takes you from Prague back to Karlovy Vary. The drive takes about an hour and a half.
 
-### 21:00 Arrival in Karlovy Vary {home}
+### Arrival in Karlovy Vary {home}
 
-You arrive back in Karlovy Vary at about 21:00. The whole day takes about 10 hours.
+You arrive back in Karlovy Vary. The whole day takes about 10 hours.
 
 ## Included (3 items)
 

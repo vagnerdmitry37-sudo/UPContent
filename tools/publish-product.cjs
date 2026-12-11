@@ -62,14 +62,13 @@ const richTextHtmlIn = (text, heading) => {
 };
 const DEFAULT_PLAN_ICON = "circle";
 const PLAN_ICON_PATTERN = /^[a-z0-9-]+$/;
-const PLAN_TIME_PATTERN = /^(\d{1,2}:\d{2})(?:\s*[–-]\s*(\d{1,2}:\d{2}))?\s+(.+)$/;
-const timeOfDay = (time) => (time ? time.padStart(5, "0") : null);
+const PLAN_DURATION_PATTERN = /^(.+?)\s+\((\d+) min\)$/;
+const MAX_PLAN_DURATION_MINUTES = 10080;
 const planStepTitleParts = (heading) => {
-  const timed = heading.match(PLAN_TIME_PATTERN);
-  if (!timed) return { title: heading, startTime: null, endTime: null };
-  return { title: timed[3].trim(), startTime: timeOfDay(timed[1]), endTime: timeOfDay(timed[2]) };
+  const timed = heading.match(PLAN_DURATION_PATTERN);
+  if (!timed) return { title: heading, durationMinutes: null };
+  return { title: timed[1], durationMinutes: Number(timed[2]) };
 };
-const planStepTimeText = (step) => [step.startTime, step.endTime].filter(Boolean).join(" – ");
 const planStepsIn = (text) => {
   const section = sectionIn(text, "Plan");
   if (section === null) return null;
@@ -131,8 +130,8 @@ for (const t of allTexts) {
   }
   if (hasPlan && (t.planSteps || []).length !== (defaultTexts.planSteps || []).length) problems.push(`${t.code}: the Plan needs as many ### steps as description.md`);
   if (t !== defaultTexts && (t.planSteps || []).some((step) => step.icon)) problems.push(`${t.code}: plan step icons belong in description.md only`);
-  if (t !== defaultTexts && (t.planSteps || []).some((step) => step.startTime)) problems.push(`${t.code}: plan step times belong in description.md only`);
-  for (const [index, step] of (t.planSteps || []).entries()) if (step.endTime && step.endTime <= step.startTime) problems.push(`${t.code}: plan step ${index + 1} ends before it starts`);
+  if (t !== defaultTexts && (t.planSteps || []).some((step) => step.durationMinutes !== null)) problems.push(`${t.code}: plan step durations belong in description.md only`);
+  for (const [index, step] of (t.planSteps || []).entries()) if (step.durationMinutes !== null && (step.durationMinutes < 0 || step.durationMinutes > MAX_PLAN_DURATION_MINUTES)) problems.push(`${t.code}: plan step ${index + 1} duration must be 0 to ${MAX_PLAN_DURATION_MINUTES} minutes`);
   for (const step of t.planSteps || []) if (step.icon && (step.icon.length > 50 || !PLAN_ICON_PATTERN.test(step.icon))) problems.push(`${t.code}: plan step icon "${step.icon}" must be an Optimus icon name (lowercase letters, digits, hyphens)`);
   for (const field of RICH_TEXT_FIELDS) {
     if (t[field] && t[field].length > 20000) problems.push(`${t.code}: ${field} HTML longer than 20000`);
@@ -161,8 +160,8 @@ for (const t of allTexts) {
   console.log(`  ${t.code}: ${t.name} (short ${t.shortDescription.length}, seo ${t.seoDescription.length}${t.planSteps ? `, plan ${t.planSteps.length} steps` : ""})`);
   for (const [index, step] of (t.planSteps || []).entries()) {
     const icon = defaultTexts.planSteps[index]?.icon || DEFAULT_PLAN_ICON;
-    const time = planStepTimeText(defaultTexts.planSteps[index] || {});
-    console.log(`    plan step ${index + 1} [${icon}]${time ? ` ${time}` : ""}: ${step.title} | ${step.description}`);
+    const durationMinutes = defaultTexts.planSteps[index]?.durationMinutes;
+    console.log(`    plan step ${index + 1} [${icon}]${durationMinutes ? ` ${durationMinutes} min` : ""}: ${step.title} | ${step.description}`);
   }
   for (const field of RICH_TEXT_FIELDS) {
     if (t[field] !== null) console.log(`    ${field}: ${t[field] || "(empty, clears the field)"}`);
@@ -210,8 +209,7 @@ const productFields = (texts, current) => {
 const planStepRequests = (texts) => (defaultTexts.planSteps || []).map((defaultStep, index) => ({
   sortOrder: index + 1,
   icon: defaultStep.icon || DEFAULT_PLAN_ICON,
-  startTime: defaultStep.startTime,
-  endTime: defaultStep.endTime,
+  durationMinutes: defaultStep.durationMinutes,
   title: localized(texts, (t) => t.planSteps[index].title),
   description: localized(texts, (t) => t.planSteps[index].description),
 }));

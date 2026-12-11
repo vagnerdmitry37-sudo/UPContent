@@ -256,7 +256,7 @@ const saveDatabaseId = (id) => {
   const { accessToken } = await call("POST", "/api/auth/login", { json: { email, password } });
   console.log("Logged in.");
 
-  const languages = (await call("GET", "/api/languages?rows=200", { token: accessToken })).items || [];
+  const languages = (await call("GET", "/api/content-languages?rows=200", { token: accessToken })).items || [];
   const defaultLanguage = languages.find((l) => l.isDefault);
   if (!defaultLanguage) throw new Error("No default language is set in the database. Nothing was sent.");
   for (const t of translationTexts) {

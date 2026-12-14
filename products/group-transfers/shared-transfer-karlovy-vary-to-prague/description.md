@@ -6,6 +6,8 @@
 | Product type | Group transfer |
 | Start | Karlovy Vary, Czech Republic |
 | Destination | Prague, Czech Republic |
+| From places | karlovy-vary |
+| To places | prague |
 | Main keyword | shared transfer from Karlovy Vary to Prague |
 | Price | 0 (placeholder, set the real price per person in UPAdmin) |
 | Meeting point | Karlovy Vary – Pickup at Your Hotel (01a2405f-11af-7374-8f90-f02a4f914f81, link it in UPAdmin) |
@@ -81,7 +83,6 @@ The photo in [images/](images/) is **4:3** JPEG (3:2 original cropped at the sid
 ## Notes / to verify (not for publication)
 
 - Confirmed by you on 2026-12-04: shared shuttle, pickup at hotels in Karlovy Vary, drop-off at any address in Prague. Price is a 0 placeholder; group products are priced per person.
-- The API has no route fields for group transfers (only individual transfers have From/To), so Start and Destination stay in this file only.
 - `service-standards.md` covers private transfers only, so none of its promises (luggage help, child seats, flight monitoring) are used here. Not stated because not confirmed: vehicle type and size, departure times or days, luggage allowance, waiting time at the hotel, maximum detour time, tips. Not included: left out until something is confirmed.
 - Duration: not set (it depends on the other passengers' stops).
 - Route facts: about 125 km, mainly via the D6, 1.5 to 2 hours depending on traffic ([Rome2rio](https://www.rome2rio.com/s/Karlovy-Vary/Prague), [ADAC](https://maps.adac.de/routenplaner/route-von-prag-nach-karlsbad)). Scheduled buses run on the route ([FlixBus](https://global.flixbus.com/bus-routes/bus-karlovy-vary-prague)), so the Description compares, never says there is no bus.

@@ -6,6 +6,8 @@
 | Product type | Individual excursion |
 | Start | Karlovy Vary, Czech Republic |
 | Destination | Prague, Czech Republic |
+| From places | karlovy-vary |
+| To places | prague |
 | Main keyword | Prague day trip from Karlovy Vary |
 | Duration | About 9 hours (540 min) |
 | Price | 0 (placeholder, set the real price per group in UPAdmin) |

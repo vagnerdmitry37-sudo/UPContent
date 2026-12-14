@@ -6,6 +6,8 @@
 | Product type | Group excursion |
 | Start | Karlovy Vary, Czech Republic |
 | Destination | Prague, Czech Republic |
+| From places | karlovy-vary |
+| To places | prague |
 | Main keyword | Prague excursion from Karlovy Vary |
 | Duration | About 10 hours (600 min) |
 | Price | 57 (per person, base currency EUR; from the reference page, check it in UPAdmin) |

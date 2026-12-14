@@ -84,11 +84,16 @@ const planStepsIn = (text) => {
   return steps.map(({ paragraphs, ...step }) => ({ ...step, description: paragraphs.join("\n\n") }));
 };
 const titleIn = (text) => (text.match(/^# (.+)$/m) || [])[1]?.trim();
-const routeIn = (text) => {
-  const from = fieldIn(text, "Start");
-  const to = fieldIn(text, "Destination");
-  return from && to ? { from, to } : null;
+const PLACES_DIR = path.join(__dirname, "..", "places");
+const placeSlugsIn = (label) => (fieldIn(md, label) || "").split(",").map((slug) => slug.trim()).filter(Boolean);
+const placeIdOf = (slug) => {
+  const placeFile = path.join(PLACES_DIR, slug, "place.json");
+  if (!fs.existsSync(placeFile)) return { slug, problem: `place "${slug}" has no folder places/${slug}/` };
+  const id = JSON.parse(fs.readFileSync(placeFile, "utf8")).id;
+  return id ? { slug, id } : { slug, problem: `place "${slug}" is not published yet (no id in places/${slug}/place.json)` };
 };
+const fromPlaces = placeSlugsIn("From places").map(placeIdOf);
+const toPlaces = placeSlugsIn("To places").map(placeIdOf);
 const textsIn = (text, code) => ({
   code,
   name: titleIn(text),
@@ -98,7 +103,6 @@ const textsIn = (text, code) => ({
   planSteps: planStepsIn(text),
   included: richTextHtmlIn(text, "Included"),
   notIncluded: richTextHtmlIn(text, "Not included"),
-  route: routeIn(text),
 });
 
 const typeLabel = (fieldIn(md, "Product type") || "").toLowerCase();
@@ -119,7 +123,9 @@ const price = priceArg !== null ? Number(priceArg) : priceFromFile;
 
 const problems = [];
 if (!type) problems.push(`unknown product type "${typeLabel}"`);
-for (const t of allTexts) if (!t.route) problems.push(`${t.code}: product needs both Start and Destination rows`);
+if (!fromPlaces.length) problems.push("description.md needs a From places row (place slugs, comma-separated)");
+if (!toPlaces.length) problems.push("description.md needs a To places row (place slugs, comma-separated)");
+for (const place of [...fromPlaces, ...toPlaces]) if (place.problem) problems.push(place.problem);
 for (const t of allTexts) {
   if (!t.name || t.name.length > 200) problems.push(`${t.code}: name missing or longer than 200`);
   if (!t.shortDescription || t.shortDescription.length > 200) problems.push(`${t.code}: short description missing or longer than 200`);
@@ -136,7 +142,6 @@ for (const t of allTexts) {
   for (const field of RICH_TEXT_FIELDS) {
     if (t[field] && t[field].length > 20000) problems.push(`${t.code}: ${field} HTML longer than 20000`);
   }
-  if (t.route && (t.route.from.length > 200 || t.route.to.length > 200)) problems.push(`${t.code}: route location longer than 200`);
 }
 if (!databaseId && (price === null || !(price >= 0))) problems.push("price unknown: pass --price <number>");
 const imagesDir = path.join(productDir, "images");
@@ -156,6 +161,7 @@ for (const field of RICH_TEXT_FIELDS) {
 }
 if (!hasPlan) console.log(`  plan: no section in the files, ${databaseId ? "keeps the database steps" : "no steps"}`);
 console.log(`  type:  ${type}\n  price: ${price ?? "keep current"}`);
+console.log(`  from:  ${fromPlaces.map((p) => p.slug).join(", ")}\n  to:    ${toPlaces.map((p) => p.slug).join(", ")}`);
 for (const t of allTexts) {
   console.log(`  ${t.code}: ${t.name} (short ${t.shortDescription.length}, seo ${t.seoDescription.length}${t.planSteps ? `, plan ${t.planSteps.length} steps` : ""})`);
   for (const [index, step] of (t.planSteps || []).entries()) {
@@ -201,8 +207,8 @@ const productFields = (texts, current) => {
     name: localized(texts, (t) => t.name),
     shortDescription: localized(texts, (t) => t.shortDescription),
     seoDescription: localized(texts, (t) => t.seoDescription),
-    from: localized(texts, (t) => t.route.from),
-    to: localized(texts, (t) => t.route.to),
+    fromPlaceIds: fromPlaces.map((p) => p.id),
+    toPlaceIds: toPlaces.map((p) => p.id),
   };
 };
 

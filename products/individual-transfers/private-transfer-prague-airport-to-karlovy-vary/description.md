@@ -6,6 +6,8 @@
 | Product type | Individual transfer |
 | Start | Prague Vaclav Havel Airport (PRG), Czech Republic |
 | Destination | Karlovy Vary, Czech Republic |
+| From places | prague-airport |
+| To places | karlovy-vary |
 | Main keyword | private transfer from Prague Airport to Karlovy Vary |
 | Price | 0 (placeholder, set the real price in UPAdmin) |
 | Status | Draft |

@@ -6,6 +6,8 @@
 | Product type | Group excursion |
 | Start | Karlovy Vary, Czech Republic |
 | Destination | Bamberg, Germany |
+| From places | karlovy-vary |
+| To places | bamberg |
 | Main keyword | Bamberg day trip from Karlovy Vary |
 | Duration | TBD (1 day) |
 | Price | 90 |

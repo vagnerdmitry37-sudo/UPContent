@@ -33,3 +33,6 @@ It logs in with `%USERPROFILE%\.up-admin.json` (never print or commit it). The `
 - `vehicle`: creates, checks and translates a vehicle class (name, description, passenger and luggage capacity, photo) in EN, CS and RU. Each one lives in `vehicles/<slug>/vehicle.json` and is saved with `node tools/publish-vehicle.cjs`. Current classes: Standard Car, Minivan, Coach.
 
 More skills (full product builder, other product types) will be added step by step.
+
+## Places
+A place is a town or sight that products start from (From) or visit (To). Each one lives in `places/<slug>/place.json` (name and description in EN, CS, RU, plus the photo's license record) with one 4:3 photo in `images/`, and is saved with `node tools/publish-place.cjs <placeDir> [--images] [--dry-run]` (built like `publish-vehicle.cjs`). Current places: Karlovy Vary, Prague, Prague Airport.

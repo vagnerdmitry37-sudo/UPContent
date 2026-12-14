@@ -1,0 +1,23 @@
+{
+  "id": "01a273c9-bdd7-7bb5-b76a-9828aa082803",
+  "name": {
+    "en": "Karlovy Vary",
+    "cs": "Karlovy Vary",
+    "ru": "Карловы Вары"
+  },
+  "description": {
+    "en": "A spa town in West Bohemia, known for its hot springs, colonnades and the Teplá river.",
+    "cs": "Lázeňské město v západních Čechách, známé horkými prameny, kolonádami a řekou Teplou.",
+    "ru": "Курортный город в Западной Чехии, известный горячими источниками, колоннадами и рекой Теплой."
+  },
+  "images": [
+    {
+      "file": "01-karlovy-vary-tepla-river-spa-town.jpg",
+      "source": "https://www.pexels.com/photo/picturesque-karlovy-vary-riverside-with-architecture-34169092/",
+      "photographer": "Viktor Farber",
+      "license": "Pexels License (Free), checked for the Karlovy Vary to Prague shared transfer (same photo)",
+      "alt": "The Teplá river in Karlovy Vary with colourful spa houses, autumn trees and steam from the hot spring"
+    }
+  ],
+  "verify": []
+}

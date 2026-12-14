@@ -1,0 +1,23 @@
+{
+  "id": "01a273c9-c342-70a8-bdbf-b643c5d3492b",
+  "name": {
+    "en": "Prague",
+    "cs": "Praha",
+    "ru": "Прага"
+  },
+  "description": {
+    "en": "The capital of the Czech Republic on the Vltava River, known for Prague Castle, Charles Bridge and its historic Old Town.",
+    "cs": "Hlavní město České republiky na řece Vltavě, známé Pražským hradem, Karlovým mostem a historickým Starým Městem.",
+    "ru": "Столица Чехии на реке Влтаве, известная Пражским Градом, Карловым мостом и историческим Старым городом."
+  },
+  "images": [
+    {
+      "file": "01-prague-charles-bridge-castle-golden-hour.jpg",
+      "source": "https://unsplash.com/photos/6En4WYsNYXM",
+      "photographer": "William Zhang",
+      "license": "Unsplash License, checked for the Prague private day trip (same photo)",
+      "alt": "Charles Bridge over the Vltava leading to Prague Castle and the Lesser Town at golden hour"
+    }
+  ],
+  "verify": []
+}

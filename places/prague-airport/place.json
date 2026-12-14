@@ -1,0 +1,23 @@
+{
+  "id": "01a273c9-c693-7e73-a394-52bc3ed13be4",
+  "name": {
+    "en": "Prague Airport",
+    "cs": "Letiště Praha",
+    "ru": "Аэропорт Праги"
+  },
+  "description": {
+    "en": "Václav Havel Airport Prague, the main international airport of the Czech Republic, on the western edge of Prague.",
+    "cs": "Letiště Václava Havla Praha, hlavní mezinárodní letiště České republiky, na západním okraji Prahy.",
+    "ru": "Аэропорт имени Вацлава Гавела, главный международный аэропорт Чехии, на западной окраине Праги."
+  },
+  "images": [
+    {
+      "file": "01-prague-airport-terminal-1.jpg",
+      "source": "https://www.pexels.com/photo/praha-airport-terminal-1-with-yellow-taxis-36046866/",
+      "photographer": "YL Lew",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-01 (same photo as the Prague Airport transfer)",
+      "alt": "Prague Vaclav Havel Airport Terminal 1 with the large PRAHA sign on a sunny day"
+    }
+  ],
+  "verify": []
+}

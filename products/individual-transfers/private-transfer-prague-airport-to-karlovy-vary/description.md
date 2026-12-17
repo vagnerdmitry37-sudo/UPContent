@@ -8,10 +8,12 @@
 | Destination | Karlovy Vary, Czech Republic |
 | From places | prague-airport |
 | To places | karlovy-vary |
+| Meeting points | prague-airport-terminal-1-arrivals-mattoni-bar |
+| Vehicles | minivan, standard-car |
+| Attributes | flight-number (required) |
 | Main keyword | private transfer from Prague Airport to Karlovy Vary |
 | Price | 0 (placeholder, set the real price in UPAdmin) |
 | Status | Draft |
-| Database ID | 01a230d7-5414-7688-9d0a-70072a5090ad |
 
 ## Short description (190 chars)
 

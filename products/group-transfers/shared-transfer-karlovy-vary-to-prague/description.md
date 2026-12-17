@@ -8,11 +8,12 @@
 | Destination | Prague, Czech Republic |
 | From places | karlovy-vary |
 | To places | prague |
+| Meeting points | none |
+| Vehicles | minivan, standard-car |
+| Attributes | none |
 | Main keyword | shared transfer from Karlovy Vary to Prague |
 | Price | 0 (placeholder, set the real price per person in UPAdmin) |
-| Meeting point | Karlovy Vary – Pickup at Your Hotel (01a2405f-11af-7374-8f90-f02a4f914f81, link it in UPAdmin) |
 | Status | Draft |
-| Database ID | 01a24084-3c63-794c-8ea5-b13a140bf9f6 |
 
 ## Short description (162 chars)
 

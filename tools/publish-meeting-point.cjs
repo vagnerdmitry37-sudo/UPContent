@@ -1,30 +1,24 @@
 const fs = require("fs");
-const os = require("os");
 const path = require("path");
+const { readConnection, databaseIdOf, saveDatabaseId } = require("./environment.cjs");
 
 const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
 const imageType = (fileName) => IMAGE_TYPES[path.extname(fileName).toLowerCase()];
 
 const args = process.argv.slice(2);
-const opt = (name, fallback) => {
-  const index = args.indexOf(`--${name}`);
-  return index >= 0 ? args[index + 1] : fallback;
-};
-const API = opt("api", "https://localhost:7215").replace(/\/$/, "");
 const DRY_RUN = args.includes("--dry-run");
 const UPLOAD_IMAGES = args.includes("--images");
-const CREDENTIALS = path.join(os.homedir(), ".up-admin.json");
 const LANGUAGES = ["en", "cs", "ru"];
 
-const meetingPointDir = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--api");
+const meetingPointDir = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--env");
 if (!meetingPointDir) {
-  console.error("Usage: node tools/publish-meeting-point.cjs <meetingPointDir> [--images] [--api https://localhost:7215] [--dry-run]");
+  console.error("Usage: node tools/publish-meeting-point.cjs <meetingPointDir> [--images] [--env local|stage|production] [--dry-run]");
   process.exit(1);
 }
-if (/^https:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(API)) process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
 
 const dataFile = path.join(meetingPointDir, "meeting-point.json");
 const data = JSON.parse(fs.readFileSync(dataFile, "utf8"));
+const databaseId = databaseIdOf(meetingPointDir);
 const imagesDir = path.join(meetingPointDir, "images");
 const images = fs.existsSync(imagesDir)
   ? fs.readdirSync(imagesDir).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).sort()
@@ -46,8 +40,8 @@ if (problems.length) {
 }
 
 const body = { name: data.name, description: data.description, mapUrl: data.mapUrl };
-const sendsImages = images.length > 0 && (!data.id || UPLOAD_IMAGES);
-console.log(data.id ? `Update meeting point ${data.id}` : "Create meeting point");
+const sendsImages = images.length > 0 && (!databaseId || UPLOAD_IMAGES);
+console.log(databaseId ? `Update meeting point ${databaseId}` : "Create meeting point");
 console.log(`  name: ${data.name.en}`);
 console.log(`  images to upload: ${sendsImages ? images.join(", ") : "none"}`);
 if (DRY_RUN) {
@@ -55,11 +49,12 @@ if (DRY_RUN) {
   process.exit(0);
 }
 
+let api;
 const call = async (method, url, { token, json, form } = {}) => {
   const headers = {};
   if (token) headers.Authorization = `Bearer ${token}`;
   if (json) headers["Content-Type"] = "application/json";
-  const res = await fetch(`${API}${url}`, { method, headers, body: json ? JSON.stringify(json) : form });
+  const res = await fetch(`${api}${url}`, { method, headers, body: json ? JSON.stringify(json) : form });
   const text = await res.text();
   if (!res.ok) throw new Error(`${method} ${url} -> ${res.status} ${text.slice(0, 500)}`);
   return text ? JSON.parse(text) : null;
@@ -74,26 +69,21 @@ const uploadImages = async (token, meetingPointId) => {
   console.log(`Uploaded ${uploaded.length} images.`);
 };
 
-const saveId = (id) => {
-  fs.writeFileSync(dataFile, `${JSON.stringify({ id, ...data }, null, 2)}\n`);
-  console.log(`Saved the id in ${dataFile}`);
-};
-
 (async () => {
-  if (!fs.existsSync(CREDENTIALS)) throw new Error(`Credentials file not found: ${CREDENTIALS}`);
-  const { email, password } = JSON.parse(fs.readFileSync(CREDENTIALS, "utf8"));
+  const { email, password, ...connection } = readConnection();
+  api = connection.api;
   const { accessToken } = await call("POST", "/api/auth/login", { json: { email, password } });
 
-  if (data.id) {
-    const [updated] = await call("PUT", "/api/meeting-points", { token: accessToken, json: [{ id: data.id, ...body }] });
+  if (databaseId) {
+    const [updated] = await call("PUT", "/api/meeting-points", { token: accessToken, json: [{ id: databaseId, ...body }] });
     console.log(`Updated meeting point ${updated.id} (languages: ${Object.keys(updated.name).join(", ")}).`);
-    if (sendsImages) await uploadImages(accessToken, data.id);
+    if (sendsImages) await uploadImages(accessToken, databaseId);
     return;
   }
 
   const [created] = await call("POST", "/api/meeting-points", { token: accessToken, json: [body] });
   console.log(`Created meeting point ${created.id}.`);
-  saveId(created.id);
+  saveDatabaseId(meetingPointDir, created.id);
   if (sendsImages) await uploadImages(accessToken, created.id);
 })().catch((error) => {
   console.error(error.message);

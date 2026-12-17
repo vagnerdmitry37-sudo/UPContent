@@ -1,0 +1,14 @@
+{
+  "type": "Booking",
+  "inputType": "Text",
+  "label": {
+    "en": "Flight number",
+    "cs": "Číslo letu",
+    "ru": "Номер рейса"
+  },
+  "description": {
+    "en": "For example, OK 123. You can find it on your ticket or booking confirmation.",
+    "cs": "Například OK 123. Najdete ho na letence nebo v potvrzení rezervace.",
+    "ru": "Например, OK 123. Он указан в билете или в подтверждении бронирования."
+  }
+}

@@ -8,12 +8,13 @@
 | Destination | Prague, Czech Republic |
 | From places | karlovy-vary |
 | To places | prague |
+| Meeting points | karlovy-vary-hotel-pavlov-main-entrance |
+| Vehicles | coach |
+| Attributes | none |
 | Main keyword | Prague excursion from Karlovy Vary |
 | Duration | About 10 hours (600 min) |
 | Price | 57 (per person, base currency EUR; from the reference page, check it in UPAdmin) |
-| Meeting point | Karlovy Vary – Pickup at Your Hotel (01a2405f-11af-7374-8f90-f02a4f914f81, link it in UPAdmin) |
 | Status | Draft |
-| Database ID | 01a24083-8c21-780d-9d35-9568faf5482b |
 
 ## Short description (166 chars)
 

@@ -79,7 +79,6 @@ Each meeting point is one folder: `meeting-points/<slug>/` with `meeting-point.j
 
 ```json
 {
-  "id": "<filled in by the script after the first save>",
   "name": { "en": "...", "cs": "...", "ru": "..." },
   "description": { "en": "...", "cs": "...", "ru": "..." },
   "mapUrl": "https://www.google.com/maps/place/...",
@@ -90,9 +89,9 @@ Each meeting point is one folder: `meeting-points/<slug>/` with `meeting-point.j
 }
 ```
 
-Save with `node tools/publish-meeting-point.cjs meeting-points/<slug> [--images] [--dry-run]` (the UP API must be running at `https://localhost:7215`; it logs in with `%USERPROFILE%\.up-admin.json`):
-- **No `id`:** creates the meeting point, uploads `images/` in file order, and writes the new `id` into `meeting-point.json`.
-- **`id` present:** updates name, description and map URL. Photos are uploaded only with `--images`, and they are **added** to the existing ones, so remove old photos in UPAdmin first when replacing them.
+Save with `node tools/publish-meeting-point.cjs meeting-points/<slug> [--images] [--env local|stage|production] [--dry-run]` (local by default: the UP API must be running at `https://localhost:7215`; see "Environments" in `CLAUDE.md`):
+- **No ID for the environment yet:** creates the meeting point, uploads `images/` in file order, and saves the new ID in `database-ids/<environment>.json`.
+- **ID present:** updates name, description and map URL. Photos are uploaded only with `--images`, and they are **added** to the existing ones, so remove old photos in UPAdmin first when replacing them.
 
 ## 9. Checklist before saving
 

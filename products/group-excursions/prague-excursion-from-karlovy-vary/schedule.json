@@ -1,0 +1,13 @@
+{
+  "availability": "Weekdays",
+  "weekdayDepartures": [
+    {
+      "day": "Thursday",
+      "departureTime": "11:00"
+    },
+    {
+      "day": "Sunday",
+      "departureTime": "09:00"
+    }
+  ]
+}

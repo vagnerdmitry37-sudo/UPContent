@@ -1,30 +1,24 @@
 const fs = require("fs");
-const os = require("os");
 const path = require("path");
+const { idsFile, readConnection, databaseIdOf, saveDatabaseId } = require("./environment.cjs");
 
 const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
 const imageType = (fileName) => IMAGE_TYPES[path.extname(fileName).toLowerCase()];
 
 const args = process.argv.slice(2);
-const opt = (name, fallback) => {
-  const index = args.indexOf(`--${name}`);
-  return index >= 0 ? args[index + 1] : fallback;
-};
-const API = opt("api", "https://localhost:7215").replace(/\/$/, "");
 const DRY_RUN = args.includes("--dry-run");
 const UPLOAD_IMAGES = args.includes("--images");
-const CREDENTIALS = path.join(os.homedir(), ".up-admin.json");
 const LANGUAGES = ["en", "cs", "ru"];
 
-const vehicleDir = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--api");
+const vehicleDir = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--env");
 if (!vehicleDir) {
-  console.error("Usage: node tools/publish-vehicle.cjs <vehicleDir> [--images] [--api https://localhost:7215] [--dry-run]");
+  console.error("Usage: node tools/publish-vehicle.cjs <vehicleDir> [--images] [--env local|stage|production] [--dry-run]");
   process.exit(1);
 }
-if (/^https:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(API)) process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
 
 const dataFile = path.join(vehicleDir, "vehicle.json");
 const data = JSON.parse(fs.readFileSync(dataFile, "utf8"));
+const databaseId = databaseIdOf(vehicleDir);
 const imagesDir = path.join(vehicleDir, "images");
 const images = fs.existsSync(imagesDir)
   ? fs.readdirSync(imagesDir).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).sort()
@@ -55,8 +49,8 @@ const body = {
   largeSuitcases: data.largeSuitcases,
   smallSuitcases: data.smallSuitcases,
 };
-const sendsImages = images.length > 0 && (!data.id || UPLOAD_IMAGES);
-console.log(data.id ? `Update vehicle ${data.id}` : "Create vehicle");
+const sendsImages = images.length > 0 && (!databaseId || UPLOAD_IMAGES);
+console.log(databaseId ? `Update vehicle ${databaseId}` : "Create vehicle");
 console.log(`  name: ${data.name.en}`);
 console.log(`  capacity: ${data.passengerCapacity} passengers, ${data.largeSuitcases} large and ${data.smallSuitcases} small suitcases`);
 console.log(`  images to upload: ${sendsImages ? images.join(", ") : "none"}`);
@@ -65,11 +59,12 @@ if (DRY_RUN) {
   process.exit(0);
 }
 
+let api;
 const call = async (method, url, { token, json, form } = {}) => {
   const headers = {};
   if (token) headers.Authorization = `Bearer ${token}`;
   if (json) headers["Content-Type"] = "application/json";
-  const res = await fetch(`${API}${url}`, { method, headers, body: json ? JSON.stringify(json) : form });
+  const res = await fetch(`${api}${url}`, { method, headers, body: json ? JSON.stringify(json) : form });
   const text = await res.text();
   if (!res.ok) throw new Error(`${method} ${url} -> ${res.status} ${text.slice(0, 500)}`);
   return text ? JSON.parse(text) : null;
@@ -84,30 +79,25 @@ const uploadImages = async (token, vehicleId) => {
   console.log(`Uploaded ${uploaded.length} images.`);
 };
 
-const saveId = (id) => {
-  fs.writeFileSync(dataFile, `${JSON.stringify({ id, ...data }, null, 2)}\n`);
-  console.log(`Saved the id in ${dataFile}`);
-};
-
 (async () => {
-  if (!fs.existsSync(CREDENTIALS)) throw new Error(`Credentials file not found: ${CREDENTIALS}`);
-  const { email, password } = JSON.parse(fs.readFileSync(CREDENTIALS, "utf8"));
+  const { email, password, ...connection } = readConnection();
+  api = connection.api;
   const { accessToken } = await call("POST", "/api/auth/login", { json: { email, password } });
 
-  if (data.id) {
-    const [updated] = await call("PUT", "/api/vehicles", { token: accessToken, json: [{ id: data.id, ...body }] });
+  if (databaseId) {
+    const [updated] = await call("PUT", "/api/vehicles", { token: accessToken, json: [{ id: databaseId, ...body }] });
     console.log(`Updated vehicle ${updated.id} (languages: ${Object.keys(updated.name).join(", ")}).`);
-    if (sendsImages) await uploadImages(accessToken, data.id);
+    if (sendsImages) await uploadImages(accessToken, databaseId);
     return;
   }
 
   const existing = await call("GET", `/api/vehicles?first=0&rows=100&globalFilter=${encodeURIComponent(data.name.en)}`, { token: accessToken });
   const duplicate = existing.items.find((vehicle) => vehicle.name === data.name.en);
-  if (duplicate) throw new Error(`A vehicle named "${data.name.en}" already exists (${duplicate.id}). Put its id in ${dataFile} to update it.`);
+  if (duplicate) throw new Error(`A vehicle named "${data.name.en}" already exists (${duplicate.id}). Put its id in ${idsFile} to update it.`);
 
   const [created] = await call("POST", "/api/vehicles", { token: accessToken, json: [body] });
   console.log(`Created vehicle ${created.id}.`);
-  saveId(created.id);
+  saveDatabaseId(vehicleDir, created.id);
   if (sendsImages) await uploadImages(accessToken, created.id);
 })().catch((error) => {
   console.error(error.message);

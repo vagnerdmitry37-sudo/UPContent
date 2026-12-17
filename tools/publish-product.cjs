@@ -1,6 +1,7 @@
 const fs = require("fs");
-const os = require("os");
 const path = require("path");
+const { CONTENT_DIR, environment, idsFile, readConnection, databaseIdOf, saveDatabaseId } = require("./environment.cjs");
+const { readSchedule, scheduleProblems, scheduleRequest, scheduleSummary } = require("./schedule.cjs");
 
 const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
 const imageType = (fileName) => IMAGE_TYPES[path.extname(fileName).toLowerCase()];
@@ -11,16 +12,13 @@ const opt = (name, def) => {
   const i = args.indexOf(`--${name}`);
   return i === -1 ? def : args[i + 1];
 };
-const API = opt("api", "https://localhost:7215").replace(/\/$/, "");
 const DRY_RUN = args.includes("--dry-run");
-const CREDENTIALS = path.join(os.homedir(), ".up-admin.json");
 const DEFAULT_KEY = "default";
 
 if (!productDir || !fs.existsSync(path.join(productDir, "description.md"))) {
-  console.error("Usage: node tools/publish-product.cjs <productDir> [--price 0] [--api https://localhost:7215] [--dry-run]");
+  console.error("Usage: node tools/publish-product.cjs <productDir> [--price 0] [--env local|stage|production] [--dry-run]");
   process.exit(1);
 }
-if (/^https:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(API)) process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
 
 const RICH_TEXT_FIELDS = ["description", "included", "notIncluded"];
 const TYPES = {
@@ -84,16 +82,31 @@ const planStepsIn = (text) => {
   return steps.map(({ paragraphs, ...step }) => ({ ...step, description: paragraphs.join("\n\n") }));
 };
 const titleIn = (text) => (text.match(/^# (.+)$/m) || [])[1]?.trim();
-const PLACES_DIR = path.join(__dirname, "..", "places");
-const placeSlugsIn = (label) => (fieldIn(md, label) || "").split(",").map((slug) => slug.trim()).filter(Boolean);
-const placeIdOf = (slug) => {
-  const placeFile = path.join(PLACES_DIR, slug, "place.json");
-  if (!fs.existsSync(placeFile)) return { slug, problem: `place "${slug}" has no folder places/${slug}/` };
-  const id = JSON.parse(fs.readFileSync(placeFile, "utf8")).id;
-  return id ? { slug, id } : { slug, problem: `place "${slug}" is not published yet (no id in places/${slug}/place.json)` };
+const NO_LINKS = "none";
+const linkIn = (folder, entry) => {
+  const [, slug, required] = entry.match(/^(.+?)(\s+\(required\))?$/);
+  const link = { slug, isRequired: Boolean(required) };
+  const dir = path.join(CONTENT_DIR, folder, slug);
+  if (!fs.existsSync(dir)) return { ...link, problem: `"${slug}" has no folder ${folder}/${slug}/` };
+  const id = databaseIdOf(dir);
+  if (id || DRY_RUN) return { ...link, id };
+  return { ...link, problem: `${folder}/${slug} is not published to ${environment} yet (no id in ${idsFile})` };
 };
-const fromPlaces = placeSlugsIn("From places").map(placeIdOf);
-const toPlaces = placeSlugsIn("To places").map(placeIdOf);
+const linksIn = (label, folder) => {
+  const row = fieldIn(md, label);
+  if (row === null) return null;
+  if (row === NO_LINKS) return [];
+  return row.split(",").map((entry) => entry.trim()).filter(Boolean).map((entry) => linkIn(folder, entry));
+};
+const fromPlaces = linksIn("From places", "places") ?? [];
+const toPlaces = linksIn("To places", "places") ?? [];
+const meetingPoints = linksIn("Meeting points", "meeting-points");
+const vehicles = linksIn("Vehicles", "vehicles");
+const attributes = linksIn("Attributes", "attributes");
+const linkSummary = (links) => {
+  if (!links) return `no row in description.md, ${databaseId ? "keeps the database value" : "none"}`;
+  return links.map((link) => `${link.slug}${link.isRequired ? " (required)" : ""}`).join(", ") || NO_LINKS;
+};
 const textsIn = (text, code) => ({
   code,
   name: titleIn(text),
@@ -107,7 +120,7 @@ const textsIn = (text, code) => ({
 
 const typeLabel = (fieldIn(md, "Product type") || "").toLowerCase();
 const type = TYPES[typeLabel];
-const databaseId = fieldIn(md, "Database ID");
+const databaseId = databaseIdOf(productDir);
 const defaultTexts = textsIn(md, DEFAULT_KEY);
 const translationTexts = fs.readdirSync(productDir)
   .map((file) => file.match(/^description\.([a-z]{2,3})\.md$/))
@@ -115,6 +128,7 @@ const translationTexts = fs.readdirSync(productDir)
   .map(([file, code]) => textsIn(readMarkdown(path.join(productDir, file)), code));
 const allTexts = [defaultTexts, ...translationTexts];
 const hasPlan = allTexts.some((t) => t.planSteps !== null);
+const schedule = readSchedule(productDir);
 
 const priceArg = opt("price", null);
 const priceField = (fieldIn(md, "Price") || "").replace(/[^\d.]/g, "");
@@ -122,10 +136,14 @@ const priceFromFile = databaseId ? null : priceField ? Number(priceField) : null
 const price = priceArg !== null ? Number(priceArg) : priceFromFile;
 
 const problems = [];
+if (schedule) problems.push(...scheduleProblems(schedule));
 if (!type) problems.push(`unknown product type "${typeLabel}"`);
 if (!fromPlaces.length) problems.push("description.md needs a From places row (place slugs, comma-separated)");
 if (!toPlaces.length) problems.push("description.md needs a To places row (place slugs, comma-separated)");
-for (const place of [...fromPlaces, ...toPlaces]) if (place.problem) problems.push(place.problem);
+for (const links of [fromPlaces, toPlaces, meetingPoints, vehicles, attributes]) {
+  for (const link of links ?? []) if (link.problem) problems.push(link.problem);
+}
+for (const link of [...fromPlaces, ...toPlaces, ...(meetingPoints ?? []), ...(vehicles ?? [])]) if (link.isRequired) problems.push(`${link.slug}: only attributes can be (required)`);
 for (const t of allTexts) {
   if (!t.name || t.name.length > 200) problems.push(`${t.code}: name missing or longer than 200`);
   if (!t.shortDescription || t.shortDescription.length > 200) problems.push(`${t.code}: short description missing or longer than 200`);
@@ -161,7 +179,9 @@ for (const field of RICH_TEXT_FIELDS) {
 }
 if (!hasPlan) console.log(`  plan: no section in the files, ${databaseId ? "keeps the database steps" : "no steps"}`);
 console.log(`  type:  ${type}\n  price: ${price ?? "keep current"}`);
+console.log(`  schedule: ${schedule ? scheduleSummary(schedule) : `no schedule.json, ${databaseId ? "keeps the database value" : "none"}`}`);
 console.log(`  from:  ${fromPlaces.map((p) => p.slug).join(", ")}\n  to:    ${toPlaces.map((p) => p.slug).join(", ")}`);
+console.log(`  meeting points: ${linkSummary(meetingPoints)}\n  vehicles: ${linkSummary(vehicles)}\n  attributes: ${linkSummary(attributes)}`);
 for (const t of allTexts) {
   console.log(`  ${t.code}: ${t.name} (short ${t.shortDescription.length}, seo ${t.seoDescription.length}${t.planSteps ? `, plan ${t.planSteps.length} steps` : ""})`);
   for (const [index, step] of (t.planSteps || []).entries()) {
@@ -179,11 +199,12 @@ if (DRY_RUN) {
   process.exit(0);
 }
 
+let api;
 const call = async (method, url, { token, json, form } = {}) => {
   const headers = {};
   if (token) headers.Authorization = `Bearer ${token}`;
   if (json) headers["Content-Type"] = "application/json";
-  const res = await fetch(`${API}${url}`, { method, headers, body: json ? JSON.stringify(json) : form });
+  const res = await fetch(`${api}${url}`, { method, headers, body: json ? JSON.stringify(json) : form });
   const text = await res.text();
   if (!res.ok) throw new Error(`${method} ${url} -> ${res.status} ${text.slice(0, 500)}`);
   return text ? JSON.parse(text) : null;
@@ -209,6 +230,9 @@ const productFields = (texts, current) => {
     seoDescription: localized(texts, (t) => t.seoDescription),
     fromPlaceIds: fromPlaces.map((p) => p.id),
     toPlaceIds: toPlaces.map((p) => p.id),
+    meetingPointIds: (meetingPoints ?? current?.meetingPoints ?? []).map((m) => m.id),
+    vehicleIds: (vehicles ?? current?.vehicles ?? []).map((v) => v.id),
+    attributes: (attributes ?? current?.attributes ?? []).map(({ id, isRequired }) => ({ id, isRequired })),
   };
 };
 
@@ -231,6 +255,14 @@ const replacePlanSteps = async (token, productId, texts) => {
   console.log(`Plan: replaced ${currentIds.length} steps with ${requests.length}.`);
 };
 
+const saveSchedule = async (token, productId) => {
+  if (!schedule) return;
+  const url = `/api/products/${productId}/schedule`;
+  const current = await call("GET", url, { token });
+  await call("PUT", url, { token, json: scheduleRequest(schedule, current) });
+  console.log(`Schedule: ${scheduleSummary(schedule)}.`);
+};
+
 const uploadImages = async (token, productId) => {
   if (!images.length) return;
   const form = new FormData();
@@ -245,18 +277,9 @@ const uploadImages = async (token, productId) => {
   for (const img of [...uploaded].sort((a, b) => a.sortOrder - b.sortOrder)) console.log(`  ${img.sortOrder}  ${img.fileName}`);
 };
 
-const saveDatabaseId = (id) => {
-  const idRow = `| Database ID | ${id} |`;
-  const updated = /^\| Database ID \| .+ \|$/m.test(md)
-    ? md.replace(/^\| Database ID \| .+ \|$/m, idRow)
-    : md.replace(/^(\| Status \| .+ \|)$/m, `$1\n${idRow}`);
-  fs.writeFileSync(descriptionFile, updated);
-  console.log(`Saved the database ID in ${descriptionFile}`);
-};
-
 (async () => {
-  if (!fs.existsSync(CREDENTIALS)) throw new Error(`Credentials file not found: ${CREDENTIALS}`);
-  const { email, password } = JSON.parse(fs.readFileSync(CREDENTIALS, "utf8"));
+  const { email, password, ...connection } = readConnection();
+  api = connection.api;
   const { accessToken } = await call("POST", "/api/auth/login", { json: { email, password } });
   console.log("Logged in.");
 
@@ -280,27 +303,26 @@ const saveDatabaseId = (id) => {
     const prices = price === null
       ? keptPrices
       : [{ currencyId: baseCurrency.id, amount: price }, ...keptPrices.filter((p) => p.currencyId !== baseCurrency.id)];
-    const meetingPointIds = current.meetingPoints.map((m) => m.id);
-    const vehicleIds = current.vehicles.map((v) => v.id);
-    const attributes = current.attributes.map((a) => ({ id: a.id, isRequired: a.isRequired }));
-    const request = { id: databaseId, prices, meetingPointIds, vehicleIds, attributes, ...productFields(texts, current) };
+    const request = { id: databaseId, prices, ...productFields(texts, current) };
     const [updated] = await call("PUT", "/api/products", { token: accessToken, json: [request] });
     console.log(`Updated product ${updated.id} (status ${updated.status}, languages: ${Object.keys(updated.name).join(", ")}). Images were not changed.`);
     await replacePlanSteps(accessToken, updated.id, texts);
+    await saveSchedule(accessToken, updated.id);
     return;
   }
 
   const defaultName = defaultTexts.name;
   const existing = await call("GET", `/api/products?rows=200&globalFilter=${encodeURIComponent(defaultName)}`, { token: accessToken });
   const duplicate = (existing.items || []).find((p) => p.name.trim().toLowerCase() === defaultName.toLowerCase());
-  if (duplicate) throw new Error(`A product with this name already exists (id ${duplicate.id}). Nothing was created.`);
+  if (duplicate) throw new Error(`A product with this name already exists (id ${duplicate.id}). Nothing was created. Put its id in ${idsFile} to update it.`);
 
-  const request = { prices: [{ currencyId: baseCurrency.id, amount: price }], meetingPointIds: [], vehicleIds: [], attributes: [], ...productFields(texts, null) };
+  const request = { prices: [{ currencyId: baseCurrency.id, amount: price }], ...productFields(texts, null) };
   const [created] = await call("POST", "/api/products", { token: accessToken, json: [request] });
   console.log(`Created product ${created.id} (price ${price} ${baseCurrency.code}, languages: ${Object.keys(created.name).join(", ")})`);
   await replacePlanSteps(accessToken, created.id, texts);
   await uploadImages(accessToken, created.id);
-  saveDatabaseId(created.id);
+  saveDatabaseId(productDir, created.id);
+  await saveSchedule(accessToken, created.id);
 })().catch((e) => {
   console.error(`FAILED: ${e.message}`);
   process.exit(1);

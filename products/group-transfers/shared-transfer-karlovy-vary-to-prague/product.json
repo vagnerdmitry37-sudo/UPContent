@@ -1,0 +1,191 @@
+{
+  "type": "GroupTransfer",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "prague"
+  ],
+  "meetingPoints": [],
+  "vehicles": [
+    "minivan",
+    "standard-car"
+  ],
+  "attributes": [],
+  "price": 0,
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": []
+  },
+  "mainKeyword": {
+    "en": "shared transfer from Karlovy Vary to Prague",
+    "cs": "transfer z Karlových Varů do Prahy",
+    "ru": "трансфер из Карловых Вар в Прагу"
+  },
+  "name": {
+    "en": "Shared Transfer from Karlovy Vary to Prague",
+    "cs": "Sdílený transfer z Karlových Varů do Prahy",
+    "ru": "Групповой трансфер из Карловых Вар в Прагу"
+  },
+  "shortDescription": {
+    "en": "Shared shuttle from Karlovy Vary to Prague, with pickup at your hotel and drop-off at your hotel or any other address in Prague. You travel with other passengers.",
+    "cs": "Sdílený transfer z Karlových Varů do Prahy s vyzvednutím u vašeho hotelu a vysazením u hotelu nebo na jiné adrese v Praze. Cestujete spolu s dalšími cestujícími.",
+    "ru": "Групповой трансфер из Карловых Вар в Прагу: мы заберём вас от отеля и довезём до отеля или любого другого адреса в Праге. Вы едете вместе с другими пассажирами."
+  },
+  "seoDescription": {
+    "en": "Shared transfer from Karlovy Vary to Prague: hotel pickup in the spa town and drop-off at any address in Prague, in a shuttle shared with other travellers.",
+    "cs": "Sdílený transfer z Karlových Varů do Prahy: vyzvednutí u hotelu v lázeňském městě a vysazení na jakékoli adrese v Praze, ve voze s dalšími cestujícími.",
+    "ru": "Групповой трансфер из Карловых Вар в Прагу: встреча у отеля в курортном городе и высадка по любому адресу в Праге, в машине с другими пассажирами."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Our Karlovy Vary to Prague transfer is a shared shuttle: you book a seat, and the vehicle carries other travellers on the same route. We pick you up at your hotel in Karlovy Vary and take you to your hotel or any other address in Prague.",
+          "The route runs mainly on the D6 motorway and covers about 125 km. The drive usually takes 1.5 to 2 hours, depending on traffic, plus the time needed to collect and drop off the other passengers.",
+          "A shared transfer suits solo travellers, couples and anyone who wants door-to-door transport at the price of a seat. Unlike a scheduled bus, it saves you the trip to the bus station with your luggage and the search for a taxi when you arrive in Prague.",
+          "Book your shared transfer to Prague in advance and travel from your hotel door."
+        ],
+        "cs": [
+          "Náš transfer z Karlových Varů do Prahy je sdílený: rezervujete si místo a vozem cestují i další lidé na stejné trase. Vyzvedneme vás u vašeho hotelu v Karlových Varech a odvezeme k vašemu hotelu nebo na jinou adresu v Praze.",
+          "Trasa vede převážně po dálnici D6 a měří přibližně 125 km. Jízda obvykle trvá 1,5 až 2 hodiny podle provozu, k tomu čas na vyzvednutí a vysazení ostatních cestujících.",
+          "Sdílený transfer se hodí pro cestovatele na vlastní pěst, páry a všechny, kdo chtějí dopravu ode dveří ke dveřím za cenu jednoho místa. Na rozdíl od linkového autobusu nemusíte se zavazadly na autobusové nádraží ani po příjezdu do Prahy hledat taxi.",
+          "Rezervujte si sdílený transfer do Prahy předem a vyrazte přímo od dveří hotelu."
+        ],
+        "ru": [
+          "Наш трансфер из Карловых Вар в Прагу — групповой: вы бронируете место, а в машине едут и другие пассажиры по тому же маршруту. Мы заберём вас от вашего отеля в Карловых Варах и довезём до вашего отеля или другого адреса в Праге.",
+          "Маршрут идёт в основном по автомагистрали D6 и составляет около 125 км. Дорога обычно занимает от 1,5 до 2 часов в зависимости от движения, плюс время на посадку и высадку других пассажиров.",
+          "Групповой трансфер подойдёт тем, кто путешествует один или вдвоём, и всем, кому нужна доставка от двери до двери по цене одного места. В отличие от рейсового автобуса, вам не нужно добираться с багажом до автовокзала, а по приезде в Прагу искать такси.",
+          "Забронируйте групповой трансфер в Прагу заранее и отправляйтесь прямо от дверей отеля."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "title": {
+        "en": "Pickup at your hotel in Karlovy Vary",
+        "cs": "Vyzvednutí u hotelu v Karlových Varech",
+        "ru": "Встреча у отеля в Карловых Варах"
+      },
+      "description": {
+        "en": [
+          "Your shared transfer from Karlovy Vary to Prague starts at your hotel in the spa town, where your driver picks you up."
+        ],
+        "cs": [
+          "Váš sdílený transfer z Karlových Varů do Prahy začíná u vašeho hotelu v lázeňském městě, kde vás vyzvedne řidič."
+        ],
+        "ru": [
+          "Ваш групповой трансфер из Карловых Вар в Прагу начинается у вашего отеля в курортном городе, где вас заберёт водитель."
+        ]
+      }
+    },
+    {
+      "icon": "users",
+      "title": {
+        "en": "Shared ride",
+        "cs": "Sdílená jízda",
+        "ru": "Совместная поездка"
+      },
+      "description": {
+        "en": [
+          "You share the vehicle with other travellers going to Prague, so your driver may also pick up or drop off other passengers on the way."
+        ],
+        "cs": [
+          "Vůz sdílíte s dalšími cestujícími do Prahy, proto řidič může cestou vyzvednout nebo vysadit i další cestující."
+        ],
+        "ru": [
+          "Вы едете в одной машине с другими путешественниками в Прагу, поэтому по пути водитель может забирать или высаживать других пассажиров."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "title": {
+        "en": "Journey to Prague",
+        "cs": "Cesta do Prahy",
+        "ru": "Дорога в Прагу"
+      },
+      "description": {
+        "en": [
+          "The route runs mainly on the D6 motorway and covers about 125 km. The drive itself usually takes 1.5 to 2 hours, depending on traffic, plus the time for the other passengers' stops."
+        ],
+        "cs": [
+          "Trasa vede převážně po dálnici D6 a měří přibližně 125 km. Samotná jízda obvykle trvá 1,5 až 2 hodiny podle provozu, k tomu čas na zastávky ostatních cestujících."
+        ],
+        "ru": [
+          "Маршрут идёт в основном по автомагистрали D6 и составляет около 125 км. Сама дорога обычно занимает от 1,5 до 2 часов в зависимости от движения, плюс время на остановки других пассажиров."
+        ]
+      }
+    },
+    {
+      "icon": "map-marker",
+      "title": {
+        "en": "Drop-off in Prague",
+        "cs": "Vysazení v Praze",
+        "ru": "Высадка в Праге"
+      },
+      "description": {
+        "en": [
+          "Your transfer ends at your hotel or any other address in Prague that you give us."
+        ],
+        "cs": [
+          "Transfer končí u vašeho hotelu nebo na jiné adrese v Praze, kterou nám sdělíte."
+        ],
+        "ru": [
+          "Трансфер заканчивается у вашего отеля или по любому другому адресу в Праге, который вы нам укажете."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Seat in a shared vehicle",
+        "cs": "Místo ve sdíleném voze",
+        "ru": "Место в общей машине"
+      },
+      "text": {
+        "en": "Transport from Karlovy Vary to Prague with other travellers",
+        "cs": "Doprava z Karlových Varů do Prahy s dalšími cestujícími",
+        "ru": "Поездка из Карловых Вар в Прагу вместе с другими пассажирами"
+      }
+    },
+    {
+      "title": {
+        "en": "Hotel pickup",
+        "cs": "Vyzvednutí u hotelu",
+        "ru": "Встреча у отеля"
+      },
+      "text": {
+        "en": "At your hotel in Karlovy Vary",
+        "cs": "U vašeho hotelu v Karlových Varech",
+        "ru": "У вашего отеля в Карловых Варах"
+      }
+    },
+    {
+      "title": {
+        "en": "Door-to-door drop-off",
+        "cs": "Vysazení u dveří",
+        "ru": "Высадка у двери"
+      },
+      "text": {
+        "en": "At your hotel or any other address in Prague",
+        "cs": "U vašeho hotelu nebo na jiné adrese v Praze",
+        "ru": "У вашего отеля или по другому адресу в Праге"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-karlovy-vary-tepla-river-spa-town.jpg",
+      "shows": "Tepla river through the spa town, steam from the Hot Spring Colonnade, St Mary Magdalene Church, autumn trees, blue sky",
+      "alt": "The Tepla river in Karlovy Vary with colourful spa houses, autumn trees and steam from the hot spring",
+      "source": "https://www.pexels.com/photo/picturesque-karlovy-vary-riverside-with-architecture-34169092/",
+      "photographer": "Viktor Farber",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    }
+  ]
+}

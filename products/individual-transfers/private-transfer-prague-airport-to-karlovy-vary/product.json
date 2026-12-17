@@ -1,0 +1,279 @@
+{
+  "type": "IndividualTransfer",
+  "fromPlaces": [
+    "prague-airport"
+  ],
+  "toPlaces": [
+    "karlovy-vary"
+  ],
+  "meetingPoints": [
+    "prague-airport-terminal-1-arrivals-mattoni-bar"
+  ],
+  "vehicles": [
+    "minivan",
+    "standard-car"
+  ],
+  "attributes": [
+    {
+      "slug": "flight-number",
+      "isRequired": true
+    }
+  ],
+  "price": 0,
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": []
+  },
+  "mainKeyword": {
+    "en": "private transfer from Prague Airport to Karlovy Vary",
+    "cs": "transfer z letiště Praha do Karlových Varů",
+    "ru": "трансфер из аэропорта Праги в Карловы Вары"
+  },
+  "name": {
+    "en": "Private Transfer from Prague Airport to Karlovy Vary",
+    "cs": "Soukromý transfer z letiště Praha do Karlových Varů",
+    "ru": "Индивидуальный трансфер из аэропорта Праги в Карловы Вары"
+  },
+  "shortDescription": {
+    "en": "Private transfer from Prague Airport to Karlovy Vary in a car just for you and your travel companions. Go straight from Vaclav Havel Airport to the spa town, with no shared rides on the way.",
+    "cs": "Soukromý transfer z pražského letiště Václava Havla do Karlových Varů. Vůz jen pro vás a vaše spolucestující, bez sdílení s dalšími cestujícími a přímo do lázeňského města.",
+    "ru": "Индивидуальный трансфер из пражского аэропорта имени Вацлава Гавела в Карловы Вары. Автомобиль только для вас и ваших спутников, без попутчиков, прямо в курортный город."
+  },
+  "seoDescription": {
+    "en": "Private transfer from Prague Airport to Karlovy Vary: a car only for your party, straight from Vaclav Havel Airport to the famous spa town. Book your ride.",
+    "cs": "Soukromý transfer z letiště Praha do Karlových Varů: vůz jen pro vás, přímo z letiště Václava Havla do slavného lázeňského města. Rezervujte si transfer.",
+    "ru": "Трансфер из аэропорта Праги в Карловы Вары: отдельный автомобиль только для вас, напрямую из аэропорта Вацлава Гавела в знаменитый курорт. Забронируйте поездку."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Our Prague Airport to Karlovy Vary transfer takes you by private car from Vaclav Havel Airport (PRG) straight to your hotel or any other address in the spa town, with no shared rides or stops for other passengers.",
+          "Your driver meets you in the arrivals hall with a sign showing your name. We monitor your flight, so the pickup follows your actual arrival time if you land early or late. The car is reserved only for you and your travel companions, which suits families, couples and business travelers.",
+          "The drive runs mainly on the D6 motorway and usually takes about 1.5 hours, depending on traffic. It is a calmer alternative to queuing for an airport taxi or waiting for a scheduled bus with your luggage. Child seats are free on request.",
+          "Book your private airport transfer to Karlovy Vary in advance, and your driver will be waiting when you arrive."
+        ],
+        "cs": [
+          "Náš transfer z letiště Praha do Karlových Varů vás soukromým vozem doveze z Letiště Václava Havla Praha (PRG) přímo k vašemu hotelu nebo na jinou adresu v lázeňském městě, bez sdílené jízdy a bez zastávek pro další cestující.",
+          "Řidič na vás čeká v příletové hale s cedulkou s vaším jménem. Sledujeme váš let, takže se čas vyzvednutí řídí skutečným příletem, i když přiletíte dříve nebo později. Vůz je rezervován pouze pro vás a vaše spolucestující, což ocení rodiny, páry i lidé na služební cestě.",
+          "Cesta vede převážně po dálnici D6 a obvykle trvá přibližně 1,5 hodiny podle provozu. Je to klidnější alternativa ke frontě na letištní taxi nebo k čekání na linkový autobus se zavazadly. Dětské sedačky jsou na vyžádání zdarma.",
+          "Rezervujte si soukromý letištní transfer do Karlových Varů předem a řidič na vás bude čekat, až dorazíte."
+        ],
+        "ru": [
+          "Наш трансфер из аэропорта Праги в Карловы Вары доставит вас на индивидуальном автомобиле из аэропорта имени Вацлава Гавела (PRG) прямо к вашему отелю или по другому адресу в курортном городе, без попутчиков и остановок для других пассажиров.",
+          "Водитель встретит вас в зале прилета с табличкой с вашим именем. Мы следим за вашим рейсом, поэтому время встречи подстраивается под фактический прилет, даже если вы прилетите раньше или позже. Автомобиль забронирован только для вас и ваших спутников, что удобно и для семей, и для пар, и для деловых поездок.",
+          "Дорога проходит в основном по автомагистрали D6 и обычно занимает около 1,5 часа в зависимости от дорожной ситуации. Это более спокойная альтернатива очереди на такси в аэропорту или ожиданию рейсового автобуса с багажом. Детские кресла предоставляются бесплатно по запросу.",
+          "Забронируйте индивидуальный трансфер из аэропорта в Карловы Вары заранее, и водитель будет ждать вас к вашему прибытию."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting your driver at Prague Airport",
+        "cs": "Setkání s řidičem na letišti Praha",
+        "ru": "Встреча с водителем в аэропорту Праги"
+      },
+      "description": {
+        "en": [
+          "Your private transfer from Prague Airport (PRG) to Karlovy Vary starts with a personal airport pickup. After you collect your luggage, your driver will be waiting in the arrivals hall at Vaclav Havel Airport, just outside the arrival exit, holding a sign with your name."
+        ],
+        "cs": [
+          "Váš soukromý transfer z letiště Praha (PRG) do Karlových Varů začíná setkáním s řidičem přímo na letišti. Po vyzvednutí zavazadel na vás řidič bude čekat v příletové hale Letiště Václava Havla Praha, hned u východu z příletového prostoru, s cedulkou s vaším jménem."
+        ],
+        "ru": [
+          "Ваш индивидуальный трансфер из аэропорта Праги (PRG) в Карловы Вары начинается со встречи прямо в аэропорту. Когда вы получите багаж, водитель будет ждать вас в зале прилета аэропорта имени Вацлава Гавела, сразу у выхода из зоны прибытия, с табличкой с вашим именем."
+        ]
+      }
+    },
+    {
+      "icon": "send",
+      "title": {
+        "en": "Flight monitoring",
+        "cs": "Sledování letu",
+        "ru": "Отслеживание рейса"
+      },
+      "description": {
+        "en": [
+          "We monitor the arrival time of your flight to Prague and adjust the pickup if you land early or your flight is delayed, so the pickup follows your actual arrival time."
+        ],
+        "cs": [
+          "Sledujeme čas příletu vašeho letu do Prahy, a pokud přiletíte dříve nebo se let zpozdí, upravíme čas vyzvednutí podle skutečného příletu."
+        ],
+        "ru": [
+          "Мы следим за временем прибытия вашего рейса в Прагу и при раннем прилете или задержке корректируем время встречи по фактическому прилету."
+        ]
+      }
+    },
+    {
+      "icon": "briefcase",
+      "title": {
+        "en": "Personal assistance",
+        "cs": "Osobní asistence",
+        "ru": "Персональная помощь"
+      },
+      "description": {
+        "en": [
+          "Your driver will greet you, help with your luggage and walk you to the car. There is no need to queue for a taxi or look for a bus to Karlovy Vary."
+        ],
+        "cs": [
+          "Řidič vás přivítá, pomůže vám se zavazadly a doprovodí vás k vozu. Nemusíte stát ve frontě na taxi ani hledat autobus do Karlových Varů."
+        ],
+        "ru": [
+          "Водитель поприветствует вас, поможет с багажом и проводит к автомобилю. Вам не придется стоять в очереди на такси или искать автобус до Карловых Вар."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "title": {
+        "en": "Private and comfortable journey",
+        "cs": "Soukromá a pohodlná cesta",
+        "ru": "Индивидуальная и комфортная поездка"
+      },
+      "description": {
+        "en": [
+          "The car and driver are reserved only for you and your travel companions, with no other passengers and no shared stops. The drive from Prague Airport to Karlovy Vary runs mainly on the D6 motorway and usually takes about 1.5 hours, depending on traffic."
+        ],
+        "cs": [
+          "Vůz i řidič jsou rezervováni pouze pro vás a vaše spolucestující, bez dalších pasažérů a bez společných zastávek. Cesta z letiště Praha do Karlových Varů vede převážně po dálnici D6 a obvykle trvá přibližně 1,5 hodiny podle provozu."
+        ],
+        "ru": [
+          "Автомобиль с водителем забронирован только для вас и ваших спутников: без других пассажиров и попутных остановок. Дорога из аэропорта Праги в Карловы Вары проходит в основном по автомагистрали D6 и обычно занимает около 1,5 часа в зависимости от дорожной ситуации."
+        ]
+      }
+    },
+    {
+      "icon": "building",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": [
+          "Your door-to-door transfer ends at your hotel, spa hotel or any other address in Karlovy Vary that you give us. Your driver will help with your luggage when you arrive."
+        ],
+        "cs": [
+          "Transfer ode dveří ke dveřím končí u vašeho hotelu, lázeňského hotelu nebo na jiné adrese v Karlových Varech, kterou nám sdělíte. Při příjezdu vám řidič pomůže se zavazadly."
+        ],
+        "ru": [
+          "Трансфер «от двери до двери» заканчивается у вашего отеля, санатория или по другому адресу в Карловых Варах, который вы укажете. По прибытии водитель поможет с багажом."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car",
+        "cs": "Soukromý vůz",
+        "ru": "Индивидуальный автомобиль"
+      },
+      "text": {
+        "en": "Car and driver only for you and your travel companions",
+        "cs": "Vůz s řidičem pouze pro vás a vaše spolucestující",
+        "ru": "Автомобиль с водителем только для вас и ваших спутников"
+      }
+    },
+    {
+      "title": {
+        "en": "Meet and greet",
+        "cs": "Setkání s cedulkou",
+        "ru": "Встреча с табличкой"
+      },
+      "text": {
+        "en": "In the arrivals hall at Prague Airport (PRG), with a sign showing your name",
+        "cs": "V příletové hale letiště Praha (PRG), s cedulkou s vaším jménem",
+        "ru": "В зале прилета аэропорта Праги (PRG), с табличкой с вашим именем"
+      }
+    },
+    {
+      "title": {
+        "en": "Flight monitoring",
+        "cs": "Sledování letu",
+        "ru": "Отслеживание рейса"
+      },
+      "text": {
+        "en": "Pickup time adjusted if your flight lands early or late",
+        "cs": "Čas vyzvednutí upravíme, pokud přiletíte dříve nebo později",
+        "ru": "Время встречи корректируется при раннем или позднем прилете"
+      }
+    },
+    {
+      "title": {
+        "en": "Luggage help",
+        "cs": "Pomoc se zavazadly",
+        "ru": "Помощь с багажом"
+      },
+      "text": {
+        "en": "At Prague Airport and on arrival in Karlovy Vary",
+        "cs": "Na letišti Praha i po příjezdu do Karlových Varů",
+        "ru": "В аэропорту Праги и по прибытии в Карловы Вары"
+      }
+    },
+    {
+      "title": {
+        "en": "Door-to-door drop-off",
+        "cs": "Ode dveří ke dveřím",
+        "ru": "От двери до двери"
+      },
+      "text": {
+        "en": "At your hotel or any other address in Karlovy Vary",
+        "cs": "Až k vašemu hotelu nebo na jinou adresu v Karlových Varech",
+        "ru": "До вашего отеля или другого адреса в Карловых Варах"
+      }
+    },
+    {
+      "title": {
+        "en": "Child seats",
+        "cs": "Dětské sedačky",
+        "ru": "Детские кресла"
+      },
+      "text": {
+        "en": "Free of charge, on request",
+        "cs": "Zdarma, na vyžádání",
+        "ru": "Бесплатно, по запросу"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Route changes",
+        "cs": "Změny trasy",
+        "ru": "Изменение маршрута"
+      },
+      "text": {
+        "en": "Contact us first to agree a detour or new destination and its extra cost",
+        "cs": "Zajížďku nebo jiný cíl během cesty nejprve domluvte s námi, včetně příplatku",
+        "ru": "Заезд по пути или новый пункт назначения сначала согласуйте с нами, включая доплату"
+      }
+    },
+    {
+      "title": {
+        "en": "Tips",
+        "cs": "Spropitné",
+        "ru": "Чаевые"
+      },
+      "text": {
+        "en": "For your driver, optional and up to you",
+        "cs": "Pro řidiče, dobrovolné a podle vašeho uvážení",
+        "ru": "Для водителя, по вашему желанию"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-prague-airport-terminal-1.jpg",
+      "shows": "Terminal 1 facade with the PRAHA sign, taxis in front, blue sky",
+      "alt": "Prague Vaclav Havel Airport Terminal 1 with the large PRAHA sign on a sunny day",
+      "source": "https://www.pexels.com/photo/praha-airport-terminal-1-with-yellow-taxis-36046866/",
+      "photographer": "YL Lew",
+      "license": "Pexels License (Free)",
+      "size": "2128x1596"
+    }
+  ]
+}

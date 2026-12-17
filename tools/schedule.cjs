@@ -1,7 +1,3 @@
-const fs = require("fs");
-const path = require("path");
-
-const SCHEDULE_FILE = "schedule.json";
 const AVAILABILITIES = ["EveryDay", "Weekdays", "Dates"];
 const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const FIELDS = ["availability", "activeFrom", "activeTo", "dailyDepartureTimes", "weekdayDepartures", "overrides"];
@@ -15,15 +11,10 @@ const isDate = (value) => {
 const isTimeList = (times) => Array.isArray(times) && times.every((time) => TIME_PATTERN.test(time)) && new Set(times).size === times.length;
 const withSeconds = (time) => (time ? `${time}:00` : null);
 
-const readSchedule = (productDir) => {
-  const file = path.join(productDir, SCHEDULE_FILE);
-  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
-};
-
 const scheduleProblems = (schedule) => {
   const { availability, activeFrom, activeTo, dailyDepartureTimes = [], weekdayDepartures = [], overrides = [] } = schedule;
   const problems = [];
-  const report = (problem) => problems.push(`${SCHEDULE_FILE}: ${problem}`);
+  const report = (problem) => problems.push(`schedule: ${problem}`);
 
   for (const field of Object.keys(schedule)) if (!FIELDS.includes(field)) report(`unknown field "${field}"`);
   if (!AVAILABILITIES.includes(availability)) report(`availability must be ${AVAILABILITIES.join(", ")}`);
@@ -84,4 +75,4 @@ const scheduleSummary = ({ availability, dailyDepartureTimes = [], weekdayDepart
   return `${availability}, ${departures}${overrides ? `, ${overrides.length} overrides` : ""}`;
 };
 
-module.exports = { readSchedule, scheduleProblems, scheduleRequest, scheduleSummary };
+module.exports = { scheduleProblems, scheduleRequest, scheduleSummary };

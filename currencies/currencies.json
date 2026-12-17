@@ -1,0 +1,5 @@
+[
+  { "code": "EUR", "name": "Euro", "symbol": "€", "rate": 1 },
+  { "code": "USD", "name": "US dollar", "symbol": "$", "rate": 1.111119 },
+  { "code": "CZK", "name": "Czech koruna", "symbol": "Kč", "rate": 24.858926 }
+]

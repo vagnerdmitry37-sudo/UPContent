@@ -9,7 +9,7 @@ The Plan field holds a series of blocks. Each block is a header plus paragraphs.
 
 ## 1. Input
 
-- The product folder `products/individual-transfers/<slug>/`. Read `Start` and `Destination` from the field table in `description.md`.
+- The product folder `products/individual-transfers/<slug>/`. Read `fromPlaces` and `toPlaces` in `product.json`.
 - [service-standards.md](service-standards.md): the company-wide service facts.
 - Any extra facts the user gives for this product (vehicle, terminal, special arrangements).
 
@@ -30,7 +30,7 @@ Only two kinds of facts may appear in the Plan:
 
 ## 3. Structure
 
-Decide the variant from `Start`:
+Decide the variant from `fromPlaces`:
 
 **A. From an airport** (e.g. Prague Airport to a city). The approved block order and headers, taken from [examples.md](examples.md):
 1. `Meeting your driver`: the arrivals hall, by the arrival exit, a sign with your name. Add free waiting time and what to do if you can't find the driver, once confirmed.
@@ -80,24 +80,26 @@ If research isn't possible, leave the route facts out and say "no web research p
 
 ## 6. Storage format
 
-Write the Plan into each language file (`description.md`, `description.cs.md`, `description.ru.md`) as a `## Plan (<N> words)` section, placed after `## SEO meta description` (after its html block):
+Write the Plan into the `plan` list of `product.json`, all languages side by side:
 
+```json
+"plan": [
+  {
+    "icon": "users",
+    "title": { "en": "Meeting your driver", "cs": "...", "ru": "..." },
+    "description": {
+      "en": ["Paragraph text.", "Second paragraph."],
+      "cs": ["..."],
+      "ru": ["..."]
+    }
+  }
+]
 ```
-## Plan (142 words)
 
-### Meeting your driver {users}
-
-Paragraph text.
-
-Second paragraph.
-
-### Flight monitoring {send}
-
-Paragraph text.
-```
-
-- Each `###` header is one plan step: the header is the step title, the paragraphs below it are its plain-text description. Don't use lists, bold, links or other markdown inside the Plan.
-- **Icons:** in `description.md` only, end each header with the step's icon in braces: an Optimus icon name. Pick the closest meaning: `users` (meeting the driver), `send` (flight monitoring), `briefcase` (luggage help, escort), `car` (the journey), `building` (arrival at the accommodation), `map-marker` (a drop-off or meeting place), `clock` (waiting time, timing), `ticket`, `camera`, `shop` (food), `compass` (walk), or `circle` when none fits. The `cs` and `ru` files have the same steps in the same order, without icons.
+- Each entry is one plan step; `description` is a list of plain-text paragraphs. No lists, bold, links or other markdown.
+- `durationMinutes` (optional) is the step's length; leave it out when it isn't known.
+- **Icons:** an Optimus icon name. Pick the closest meaning: `users` (meeting the driver), `send` (flight monitoring), `briefcase` (luggage help, escort), `car` (the journey), `building` (arrival at the accommodation), `map-marker` (a drop-off or meeting place), `clock` (waiting time, timing), `ticket`, `camera`, `shop` (food), `compass` (walk), or `circle` when none fits.
+- The reference texts in [examples.md](examples.md) show a step as `### Title {icon}` followed by its paragraphs.
 - `tools/publish-product.cjs` sends the steps to the product's plan steps, replacing the old ones.
 
 ## 7. Workflow
@@ -108,7 +110,7 @@ Paragraph text.
    `(Get-Content -Raw '<file>' -Encoding UTF8 | Measure-Object -Word).Words`
 4. Self-check: is every promise backed by a `confirmed` row or by the user? Is every route fact sourced? No price or cancellation terms? Only ASCII in the English text?
 5. Write the Czech and Russian versions and measure them the same way.
-6. Save the sections, add the notes to the `Notes / to verify` section of `description.md`, and show the user the English Plan plus the notes:
+6. Save the steps in `product.json`, add the notes to `To verify` in `notes.md`, and show the user the English Plan plus the notes:
    - Words: EN / CS / RU (measured)
    - Variant used
    - Left out because TBD: <rows from service-standards.md>

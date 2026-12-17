@@ -38,7 +38,7 @@ description: Find, verify and download the best free, commercial-use photos for 
 Transfers don't get a destination gallery. They get **exactly one photo, showing where the transfer starts**, so the traveller recognises the pickup place.
 - From an airport: the airport itself, ideally the terminal exterior with readable signage (e.g. Prague: Terminal 1 with the "PRAHA" sign). From a station or city: that station or the city's most recognisable spot.
 - Search `<airport/city> airport`, `<airport name>`, `<city> terminal` on the approved sites. Confirm the place from the location tag, title and the visible signage.
-- Same license, 4:3 and quality rules as above. File name: `01-<start-place>-<subject>.jpg`. The image table has one row.
+- Same license, 4:3 and quality rules as above. File name: `01-<start-place>-<subject>.jpg`. `images` has one record.
 - Rule 3 (6-8 photos) does not apply to transfers.
 
 ## Art direction (quality bar for every photo)
@@ -57,7 +57,8 @@ Don't edit the pixels (no AI retouching, no heavy filters). The photo must show 
 ## Folder layout
 ```
 products/<type>/<product-slug>/
-├── description.md        # product texts; its "## Images" section lists the photos
+├── product.json          # product data and texts; its "images" list records the photos
+├── notes.md              # reserve photos and photo notes ("## Photos")
 └── images/               # ONLY the final photos (6-8 JPEGs, all 4:3), nothing else
     ├── 01-<seo-name>.jpg   # 01 = hero
     ├── 02-<seo-name>.jpg
@@ -68,7 +69,7 @@ products/<type>/<product-slug>/
 - Web optimization (WebP, responsive sizes) is done later in the app, not here.
 
 ## Workflow
-1. Read `description.md`: the destination and highlights make the shot list (hero, main landmarks, river or panorama, street or atmosphere, food if relevant).
+1. Read `product.json`: the destination and highlights make the shot list (hero, main landmarks, river or panorama, street or atmosphere, food if relevant).
 2. **Search the approved sites.** WebSearch indexes them poorly, so open their search pages with the **web-fetch agent**, e.g. `https://unsplash.com/s/photos/<place>`, `https://www.pexels.com/search/<place>/`, `https://pixabay.com/images/search/<place>/`. Run several agents in parallel, one per site group.
 3. For each candidate, the agent opens the **photo page** and records: the license text, any premium/sponsored marker, photographer, location tag and direct image URL.
 4. **Download small previews** (`?w=800`) to the scratchpad and look at every one. Pick the best 6-8 using rules 3-7.
@@ -86,15 +87,28 @@ products/<type>/<product-slug>/
    - Photos that are already 4:3 with a good composition need no crop.
    - For the others, choose a 4:3 crop box (`width / height = 1.333`) that keeps the whole subject and leaves **20-30% background above and below it** (rule 6). Usually: keep the full height and trim the sides, centred on the subject. Write the boxes to a `crops.json` **in the scratchpad**.
    - Run `node .claude/skills/product-images/scripts/crop-4x3.cjs <imagesDir> <scratchpad>/crops.json C:/Users/DmitryVagner/Projects/my-projects/UPWeb`. It overwrites the photos in place as high-quality JPEGs and prints the sizes and total MB. For very large originals, add `--width 2400` to scale the cropped photo down to 2400x1800.
-   - **Photos the user adds by hand** (e.g. a file named like `pexels-<author>-<id>.jpg`) are handled the same way: rename the file to `NN-<destination>-<subject>.jpg`, choose its crop box, run the script, then add a row to the image table.
+   - **Photos the user adds by hand** (e.g. a file named like `pexels-<author>-<id>.jpg`) are handled the same way: rename the file to `NN-<destination>-<subject>.jpg`, choose its crop box, run the script, then add its record to `images`.
    - **Look at every result** (Read the jpg) and check the composition. If the subject touches an edge or there is no background below it, re-download that original and fix the box, or replace the photo with a better-composed one.
    - Check the total is at most 10 MB and that `images/` holds only the 6-8 photos.
-8. Fill `## Images` in `description.md` with the table below, plus a "Reserve" list of good extras.
+8. Fill `images` in `product.json` with the records below, and list good extras as "Reserve" under `## Photos` in `notes.md`, with the date the licenses were checked.
 
-## Image table format
-| # | File | Shows | Alt text (max 125 chars) | Source | Photographer | License (checked on photo page, date) | Size |
-|---|---|---|---|---|---|---|---|
+## Image record format
+```json
+"images": [
+  {
+    "file": "01-prague-airport-terminal-1.jpg",
+    "shows": "Terminal 1 facade with the PRAHA sign",
+    "alt": "Prague Vaclav Havel Airport Terminal 1 with the large PRAHA sign on a sunny day",
+    "source": "https://www.pexels.com/photo/...",
+    "photographer": "YL Lew",
+    "license": "Pexels License (Free)",
+    "size": "2128x1596"
+  }
+]
+```
+
+The first record is the hero. The license is the one read on the photo's own page.
 
 **Alt text:** plain ASCII, at most 125 characters (measured), describes what is visible, includes the destination naturally, no "image of", no keyword stuffing.
 
-Crediting the photographer isn't required on these sites, but keep the photographer's name in the table. It's polite, and it gives proof of where each photo came from.
+Crediting the photographer isn't required on these sites, but keep the photographer's name in the record. It's polite, and it gives proof of where each photo came from.

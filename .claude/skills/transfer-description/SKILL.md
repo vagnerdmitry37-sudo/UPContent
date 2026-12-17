@@ -11,9 +11,9 @@ The page also shows the short description, the Plan (step by step), and the Incl
 
 ## 1. Input
 
-- The product folder `products/individual-transfers/<slug>/`: `Start`, `Destination`, the short description, the Plan, and the Included and Not included sections.
+- The product folder `products/individual-transfers/<slug>/`: `product.json` (`fromPlaces`, `toPlaces`, `shortDescription`, `plan`, `included`, `notIncluded`) and `notes.md`.
 - [service-standards.md](../individual-transfer-plan/service-standards.md), the only source of service facts.
-- Route facts already sourced in the product's notes (main road, drive time). If there are none, research them as in `individual-transfer-plan` section 4.
+- Route facts already sourced in the product's `notes.md` (main road, drive time). If there are none, research them as in `individual-transfer-plan` section 4.
 
 ## 2. Facts rule
 
@@ -22,7 +22,7 @@ The page also shows the short description, the Plan (step by step), and the Incl
 - A missing detail is never written as a placeholder in the published text. Leave it out and list it under "Please verify" in the notes.
 - No information about the destination itself (spa history, sights). It doesn't help someone booking a transfer, and the brief forbids it.
 
-## 3. Structure (in the `## Description` section)
+## 3. Structure
 
 The Description is only the **overview**: 3-4 short paragraphs, **100-150 words** in English.
 - The first sentence names the service and the route with the primary keyword, where from and where to, and that it's private.
@@ -49,17 +49,21 @@ The Description is only the **overview**: 3-4 short paragraphs, **100-150 words*
 
 ## 6. Storage format
 
-Write a `## Description (<N> words)` section into each language file, placed after the SEO meta description html block and before `## Plan`:
+Write the overview into `description` in `product.json` as one section without a `title`, all languages side by side:
 
+```json
+"description": [
+  {
+    "paragraphs": {
+      "en": ["Paragraph.", "Paragraph."],
+      "cs": ["...", "..."],
+      "ru": ["...", "..."]
+    }
+  }
+]
 ```
-## Description (150 words)
 
-Paragraph.
-
-Paragraph.
-```
-
-`tools/publish-product.cjs` converts it like the Plan: each paragraph becomes `<p>`. If no language file has the section, the database's description is kept.
+`tools/publish-product.cjs` turns each paragraph into `<p>`. If the field is left out, the database's description is kept.
 
 ## 7. Workflow
 
@@ -72,7 +76,7 @@ Paragraph.
    - Is anything copied from the Plan?
    - Is the English text ASCII only?
 4. Write the Czech and Russian versions and measure them.
-5. Save the sections and add notes to `Notes / to verify`:
+5. Save the text and add notes to `To verify` in `notes.md`:
    - the keywords used
    - the SEO title (50-60 characters) and slug suggestions
    - an image alt text check

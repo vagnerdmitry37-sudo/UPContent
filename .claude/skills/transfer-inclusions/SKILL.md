@@ -14,7 +14,7 @@ Optional extras the customer can buy at booking (vehicle upgrade, child seat, ex
 
 ## 1. Input
 
-- The product folder `products/individual-transfers/<slug>/`: `Start` and `Destination` in `description.md`, plus the Plan, so the lists match it.
+- The product folder `products/individual-transfers/<slug>/`: `fromPlaces`, `toPlaces` and `plan` in `product.json`, so the lists match it.
 - [service-standards.md](../individual-transfer-plan/service-standards.md), the only source of service facts. It is shared with `individual-transfer-plan`.
 - Facts the user states for this product.
 
@@ -40,38 +40,31 @@ Optional extras the customer can buy at booking (vehicle upgrade, child seat, ex
 
 ## 4. Storage format
 
-In each language file (`description.md`, `description.cs.md`, `description.ru.md`), add the sections right after `## Plan`, with the item count in the header:
+Write the lists into `included` and `notIncluded` in `product.json`, all languages side by side:
 
-```
-## Included (5 items)
-
-### Private car
-
-Car and driver only for you and your travel companions
-
-### Meet and greet
-
-In the arrivals hall at Prague Airport (PRG), with a sign showing your name
-
-## Not included (2 items)
-
-### Extra stops
-
-Stops on the way, on request
-
-### Extra waiting
-
-Waiting beyond the free waiting time
+```json
+"included": [
+  {
+    "title": { "en": "Private car", "cs": "...", "ru": "..." },
+    "text": { "en": "Car and driver only for you and your travel companions", "cs": "...", "ru": "..." }
+  }
+],
+"notIncluded": [
+  {
+    "title": { "en": "Extra stops", "cs": "...", "ru": "..." },
+    "text": { "en": "Stops on the way, on request", "cs": "...", "ru": "..." }
+  }
+]
 ```
 
-- Leave a section out when it has no confirmed items. The publish script then keeps whatever the database already holds for that field.
-- An empty section (the header with no lines) clears the field in the database on the next publish.
-- `tools/publish-product.cjs` converts each section the same way as the Plan: each `###` title becomes `<h3>` and its line becomes `<p>`, because the backend keeps only `h3`, `p` and `br`. The website draws the check and cross icons, one per title, so never type them into the text.
+- Leave a field out when it has no confirmed items. The publish script then keeps whatever the database already holds for it.
+- An empty list (`[]`) clears the field in the database on the next publish.
+- `tools/publish-product.cjs` turns each title into `<h3>` and its text into `<p>`. The website draws the check and cross icons, one per title, so never type them into the text.
 
 ## 5. Workflow
 
 1. Read the product files and `service-standards.md`.
 2. Sort the `confirmed` rows into Included and Not included, and list the TBD rows that block items.
 3. Write the English lists and check them for non-ASCII characters. Then write the Czech and Russian lists.
-4. Save the sections, then add to the `Notes / to verify` section of `description.md`: the rows used, and the TBD rows that would add items.
+4. Save the lists, then add to `To verify` in `notes.md`: the rows used, and the TBD rows that would add items.
 5. Show the user the English lists plus those notes. Publish with `node tools/publish-product.cjs <productDir>`, running `--dry-run` first.

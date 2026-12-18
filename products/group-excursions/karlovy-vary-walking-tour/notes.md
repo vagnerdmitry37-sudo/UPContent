@@ -22,7 +22,7 @@ Reserve: Mill Colonnade under a blue sky, people in front ([Unsplash AlfFQJM0Qg8
 ## To verify
 
 - Duration: 1.5 hours used (header, table and FAQ); the same page also says 2 hours twice.
-- Price: 13 EUR per person (300 CZK). No child price is given.
+- Price: 13 EUR, 15 USD, 300 CZK per person, confirmed by the user on 2026-12-18. No child price is given.
 - Plan: the page gives no time per stop, so the whole walk is one 90-minute step.
 
 ## Facts changed or left out

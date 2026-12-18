@@ -10,8 +10,8 @@
     "ru": "Просторный пассажирский микроавтобус, например Renault Trafic, Volkswagen Transporter или Mercedes-Benz Vito, либо аналогичная модель. Хороший выбор для семей и небольших групп с багажом. Конкретная модель зависит от наличия."
   },
   "passengerCapacity": 8,
-  "largeSuitcases": 6,
-  "smallSuitcases": 4,
+  "largeSuitcases": 8,
+  "smallSuitcases": 8,
   "images": [
     {
       "file": "01-minivan-mercedes-v-class.jpg",
@@ -22,7 +22,7 @@
     }
   ],
   "verify": [
-    "Capacity is a proposal (2026-12-04), not a confirmed fact: 8 passengers, 6 large and 4 small suitcases. With all 8 seats taken, the long-wheelbase version is needed to fit that luggage. Change the numbers here if your vans differ.",
+    "Capacity confirmed by the user on 2026-12-18: 8 passengers, 8 large and 8 small suitcases.",
     "Photo is a stock Mercedes-Benz V-Class (Pexels), front three-quarter close-up, cropped to 4:3; the plate is blurred in the original. No free photo of a modern VW Transporter or Renault Trafic was found on Pexels, Unsplash or Pixabay (2026-12-04). Replace it with a photo of your own van when you have one."
   ]
 }

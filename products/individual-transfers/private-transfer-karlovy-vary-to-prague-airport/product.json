@@ -17,7 +17,6 @@
       "isRequired": true
     }
   ],
-  "price": 0,
   "schedule": {
     "availability": "EveryDay",
     "dailyDepartureTimes": []

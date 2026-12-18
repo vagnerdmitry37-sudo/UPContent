@@ -13,7 +13,11 @@
     "coach"
   ],
   "attributes": [],
-  "price": 57,
+  "prices": {
+    "EUR": 57,
+    "USD": 63,
+    "CZK": 1400
+  },
   "schedule": {
     "availability": "DaysOfWeek",
     "weekdayDepartures": [

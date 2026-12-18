@@ -19,7 +19,11 @@
       "isRequired": true
     }
   ],
-  "price": 0,
+  "prices": {
+    "EUR": 120,
+    "USD": 133,
+    "CZK": 3000
+  },
   "schedule": {
     "availability": "EveryDay",
     "dailyDepartureTimes": []

@@ -30,7 +30,7 @@ Typical values, used only as a proposal:
 | Class | Example models | Passengers | Large | Small |
 |---|---|---|---|---|
 | Standard Car | Skoda Octavia, Volkswagen Passat, Skoda Superb | 3 | 2 | 2 |
-| Minivan | Renault Trafic, Volkswagen Transporter, Mercedes-Benz Vito | 8 | 6 | 4 |
+| Minivan | Renault Trafic, Volkswagen Transporter, Mercedes-Benz Vito | 8 | 8 | 8 |
 | Coach | none named | 49 | 49 | 49 |
 
 ## 3. Name

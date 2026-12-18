@@ -9,22 +9,18 @@ const imageType = (fileName) => IMAGE_TYPES[path.extname(fileName).toLowerCase()
 
 const args = process.argv.slice(2);
 const productDir = args[0];
-const opt = (name, def) => {
-  const i = args.indexOf(`--${name}`);
-  return i === -1 ? def : args[i + 1];
-};
 const DRY_RUN = args.includes("--dry-run");
 const PRODUCT_FILE = "product.json";
 
 if (!productDir || !fs.existsSync(path.join(productDir, PRODUCT_FILE))) {
-  console.error("Usage: node tools/publish-product.cjs <productDir> [--price 0] [--env local|stage|production] [--dry-run]");
+  console.error("Usage: node tools/publish-product.cjs <productDir> [--env local|stage|production] [--dry-run]");
   process.exit(1);
 }
 
 const RICH_TEXT_FIELDS = ["description", "included", "notIncluded"];
 const TYPES = ["GroupExcursion", "IndividualExcursion", "GroupTransfer", "IndividualTransfer"];
 const FIELDS = [
-  "type", "fromPlaces", "toPlaces", "meetingPoints", "vehicles", "attributes", "price", "schedule", "mainKeyword",
+  "type", "fromPlaces", "toPlaces", "meetingPoints", "vehicles", "attributes", "prices", "schedule", "mainKeyword",
   "name", "shortDescription", "seoDescription", "description", "plan", "included", "notIncluded", "images",
 ];
 const LIST_FIELDS = ["fromPlaces", "toPlaces", "meetingPoints", "vehicles", "attributes", "description", "plan", "included", "notIncluded", "images"];
@@ -124,11 +120,28 @@ const allTexts = languageCodes.map(textsIn);
 const planSteps = (product.plan ?? []).map(({ icon = DEFAULT_PLAN_ICON, durationMinutes = null }) => ({ icon, durationMinutes }));
 const hasPlan = product.plan !== undefined;
 
-const priceArg = opt("price", null);
-const priceFromFile = databaseId ? null : product.price ?? null;
-const price = priceArg !== null ? Number(priceArg) : priceFromFile;
+const { prices } = product;
+const pricesProblems = () => {
+  if (prices === undefined) return [];
+  if (prices === null || typeof prices !== "object" || Array.isArray(prices)) return ['prices must be amounts by currency code, e.g. { "EUR": 120 }'];
+  return Object.entries(prices)
+    .filter(([, amount]) => !Number.isFinite(amount) || amount < 0)
+    .map(([code]) => `prices: "${code}" must be a number, 0 or more`);
+};
+const pricesSummary = () => Object.entries(prices ?? {}).map(([code, amount]) => `${amount} ${code}`).join(", ");
+const priceRequests = (currencies, baseCurrency, current) => {
+  const fromFile = Object.entries(prices ?? {}).map(([code, amount]) => {
+    const currency = currencies.find((c) => c.code === code);
+    if (!currency) throw new Error(`Currency "${code}" is not in the database. Nothing was sent.`);
+    return { currencyId: currency.id, amount };
+  });
+  const kept = (current?.prices ?? [{ currencyId: baseCurrency.id, amount: 0 }])
+    .filter((p) => !p.isCalculated && !fromFile.some((f) => f.currencyId === p.currencyId))
+    .map(({ currencyId, amount }) => ({ currencyId, amount }));
+  return [...fromFile, ...kept];
+};
 
-const problems = [];
+const problems = pricesProblems();
 if (schedule) problems.push(...scheduleProblems(schedule));
 if (!TYPES.includes(type)) problems.push(`type must be ${TYPES.join(", ")}`);
 if (!fromPlaces.length) problems.push("fromPlaces needs at least one place slug");
@@ -148,7 +161,6 @@ for (const t of allTexts) {
     if (t[field] && t[field].length > 20000) problems.push(`${t.code}: ${field} HTML longer than 20000`);
   }
 }
-if (!databaseId && (price === null || !(price >= 0))) problems.push("price unknown: pass --price <number>");
 const imagesDir = path.join(productDir, "images");
 const images = fs.existsSync(imagesDir)
   ? fs.readdirSync(imagesDir).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).sort()
@@ -162,7 +174,7 @@ for (const field of RICH_TEXT_FIELDS) {
   if (!allTexts.some((t) => t[field] !== null)) console.log(`  ${field}: not in ${PRODUCT_FILE}, ${databaseId ? "keeps the database value" : "sent empty"}`);
 }
 if (!hasPlan) console.log(`  plan: not in ${PRODUCT_FILE}, ${databaseId ? "keeps the database steps" : "no steps"}`);
-console.log(`  type:  ${type}\n  price: ${price ?? "keep current"}`);
+console.log(`  type:  ${type}\n  prices: ${pricesSummary() || (databaseId ? "keep current" : "none, created with 0")}`);
 console.log(`  schedule: ${schedule ? scheduleSummary(schedule) : `not in ${PRODUCT_FILE}, ${databaseId ? "keeps the database value" : "none"}`}`);
 console.log(`  from:  ${fromPlaces.map((p) => p.slug).join(", ")}\n  to:    ${toPlaces.map((p) => p.slug).join(", ")}`);
 console.log(`  meeting points: ${linkSummary(meetingPoints)}\n  vehicles: ${linkSummary(vehicles)}\n  attributes: ${linkSummary(attributes)}`);
@@ -276,17 +288,14 @@ const uploadImages = async (token, productId) => {
   if (!languageCodes.includes(defaultCode)) throw new Error(`The texts need the database's default language "${defaultCode}". Nothing was sent.`);
 
   const currencies = await call("GET", "/api/currencies?rows=200", { token: accessToken });
-  const baseCurrency = (currencies.items || []).find((c) => c.isBase);
+  const currencyList = currencies.items || [];
+  const baseCurrency = currencyList.find((c) => c.isBase);
   if (!baseCurrency) throw new Error("No base currency is set in the database. Nothing was sent.");
 
   if (databaseId) {
     const [current] = await call("GET", `/api/products/by-ids?ids=${databaseId}`, { token: accessToken }).catch(notFoundAsNone);
     if (!current) return publishAgainWithoutId(productDir);
-    const keptPrices = current.prices.filter((p) => !p.isCalculated).map((p) => ({ currencyId: p.currencyId, amount: p.amount }));
-    const prices = price === null
-      ? keptPrices
-      : [{ currencyId: baseCurrency.id, amount: price }, ...keptPrices.filter((p) => p.currencyId !== baseCurrency.id)];
-    const request = { id: databaseId, prices, ...productFields(current) };
+    const request = { id: databaseId, prices: priceRequests(currencyList, baseCurrency, current), ...productFields(current) };
     const [updated] = await call("PUT", "/api/products", { token: accessToken, json: [request] });
     console.log(`Updated product ${updated.id} (status ${updated.status}, languages: ${Object.keys(updated.name).join(", ")}). Images were not changed.`);
     await replacePlanSteps(accessToken, updated.id);
@@ -299,9 +308,9 @@ const uploadImages = async (token, productId) => {
   const duplicate = (existing.items || []).find((p) => p.name.trim().toLowerCase() === defaultName.toLowerCase());
   if (duplicate) throw new Error(`A product with this name already exists (id ${duplicate.id}). Nothing was created. Put its id in ${idsFile} to update it.`);
 
-  const request = { prices: [{ currencyId: baseCurrency.id, amount: price }], ...productFields(null) };
+  const request = { prices: priceRequests(currencyList, baseCurrency, null), ...productFields(null) };
   const [created] = await call("POST", "/api/products", { token: accessToken, json: [request] });
-  console.log(`Created product ${created.id} (price ${price} ${baseCurrency.code}, languages: ${Object.keys(created.name).join(", ")})`);
+  console.log(`Created product ${created.id} (prices: ${pricesSummary() || `0 ${baseCurrency.code}`}, languages: ${Object.keys(created.name).join(", ")})`);
   await replacePlanSteps(accessToken, created.id);
   await uploadImages(accessToken, created.id);
   saveDatabaseId(productDir, created.id);

@@ -28,7 +28,7 @@ No Old Town Square photo: the good ones are already in the private excursion's g
 - Free time: where and when the group meets for the bus back. Not in the texts.
 - Drive time: 90 minutes each way in the Plan; the reference timetable suggests about 2 hours.
 - Sunday: departure is 09:00 in the schedule; the reference page says 08:00-09:00 with pickups in Marianske Lazne and Frantiskovy Lazne, and no free time is mentioned.
-- Price: 57 EUR per person, from the reference page.
+- Price: 57 EUR, 63 USD, 1400 CZK per person, confirmed by the user on 2026-12-18.
 
 ## Sources
 

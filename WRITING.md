@@ -1,6 +1,6 @@
 # Writing rules for all product texts
 
-Shared by every text skill: names, descriptions, Plans, lists and meeting points, for excursions and transfers. They come from the user's reviews of the Karlovy Vary walking tour (December 2026). The approved reference is `products/group-excursions/karlovy-vary-walking-tour/product.json`. Follow its style; never copy its sentences into another product.
+Shared by every text skill: names, descriptions, Plans, lists and meeting points, for excursions and transfers. They come from the user's reviews of the Karlovy Vary walking tour and the Prague group day trip (December 2026). The approved references are `products/group-excursions/karlovy-vary-walking-tour/product.json` for a tour within one town and `products/group-excursions/prague-excursion-from-karlovy-vary/product.json` for a day trip. Follow their style; never copy their sentences into another product.
 
 When the user approves or corrects a wording, add the general rule here, not only the fix in the product.
 
@@ -15,20 +15,23 @@ Write English, Czech and Russian from the same facts, not word for word. Read ea
 - **A comparison describes the right thing:** the carvings look like lace, not the building.
 - **No official or bureaucratic verbs** where a simple one works (not "absolvovat prohlídku").
 - **Keep what is already good.** When reviewing a text, change only real problems and give the reason.
+- **No figurative phrases for a view or a route.** Name what the guest sees: "the castle on the hill behind you and the towers of the Old Town ahead", not "both halves of the day".
 
 ## 3. Answer what the customer needs to know
 
 - **Start:** the exact door or spot, inside or outside.
-- **End:** the exact spot. If the tour ends elsewhere than it starts, say that the group does not return.
+- **End:** the exact spot, never only the town ("at the meeting point near Hotel Pavlov", not "in Karlovy Vary"). If the tour ends elsewhere than it starts, say that the group does not return.
 - **Bring:** anything needed but not in the price (a spa cup for the tasting), with what to do about it.
-- **Inside or outside:** say when a sight is only passed or seen from outside.
+- **Inside or outside:** say when a sight is only passed or seen from outside. "You see the cathedral" alone leaves the customer guessing. When a paid sight is seen only from outside, its tickets also go under Not included.
 - **Audience:** language of the tour, group size, age and footwear, when confirmed.
+- **Already on the website:** the product page shows the vehicle with its number of seats, the duration, the price with its currency, the meeting point map and the cancellation terms. Don't repeat them in the texts to fill a gap. Group size goes into the texts only for a tour without a vehicle.
 - **Say each practical fact in one place.** Something the customer must bring or pay for goes under Not included, not under Included as well.
 
 ## 4. Facts
 
 - Never fill a gap with a guess. If the answer changes the text (return to the start, main entrance, type of equipment), ask the user one short question first, and record the answer with its date in `notes.md`.
 - Measurements, opening and reconstruction can change: check them with an official source, or list them under "To verify".
+- A reference page or an outside review is a source of questions, not of facts. Check each point against our texts, the website and the user before changing anything. A correct simplification is not an error.
 - Name equipment by what the guest gets ("Audio receiver and earphones"), not by a vague or misleading term ("Audio guide system" sounds like a recording).
 
 ## 5. Words to use
@@ -44,6 +47,7 @@ Write English, Czech and Russian from the same facts, not word for word. Read ea
 | CS | "minerální prameny" for springs people drink from | "horké prameny" |
 | RU | "экскурсия" for the tour, "пребывание" for the stay | "поездка" for either |
 | RU | "завершается у...", "Возвращение к ... не предусмотрено" | an end point without saying there is no return |
+| RU | "Пражские куранты" for the Prague Astronomical Clock | "часы Орлой" |
 
 The shared labels ("Skupinový výlet", "Group tour") also cover day trips, so don't change them to suit one product.
 
@@ -58,3 +62,4 @@ English uses plain letters only (A-Z) and a normal hyphen. The one exception is 
 - [ ] Is each practical fact said once, and the same in all three languages?
 - [ ] Is every promise confirmed, and every open point in `notes.md`?
 - [ ] Do the Plan, description, lists and meeting point use the same names for the same things?
+- [ ] Do the description and the Plan give the same order of the day, including the free time?

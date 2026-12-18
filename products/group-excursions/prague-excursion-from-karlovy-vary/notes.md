@@ -1,4 +1,4 @@
-# Notes: Prague Excursion from Karlovy Vary: Castle & Old Town
+# Notes: Guided Prague Day Trip from Karlovy Vary: Castle & Old Town
 
 Not for publication. The product itself is in [product.json](product.json).
 
@@ -10,13 +10,29 @@ All 6 photos in [images/](images/) are **4:3** JPEG, 3.9 MB in total (photos 1 a
 
 No Old Town Square photo: the good ones are already in the private excursion's gallery (Pexels 17307596) or fail the composition rules. Note on photo 6: the railway bridge fills the foreground.
 
+## Confirmed
+
+- 2026-12-04: shared bus with a guide; guided walk through Prague Castle, Charles Bridge and Old Town Square, then the return; about 10 hours.
+- 2026-12-18: the meeting point is the small concrete area near Hotel Pavlov. It replaces the hotel pickup of 2026-12-04, which was removed from all texts.
+- Plan times (90 + 300 + 120 + 90 minutes = 10 hours) are kept from the earlier Plan.
+- 2026-12-18: the castle buildings (St Vitus Cathedral, Old Royal Palace, Basilica of St George) are seen from outside only; castle tickets are not included.
+- 2026-12-18: the tour is in Russian.
+- 2026-12-18: group size is the Coach vehicle's capacity, 49 passengers. The website shows it from the vehicle, so it is not in the texts.
+- 2026-12-18: the bus returns to the meeting point near Hotel Pavlov.
+- 2026-12-18: the guided walk comes first, then the free time.
+
 ## To verify
 
-- Price: 57 (per person, base currency EUR; from the reference page, check it in UPAdmin)
-- Confirmed by you on 2026-12-04: shared bus with a guide, guided walk through Prague Castle, Charles Bridge and Old Town Square, then the return; hotel pickup in Karlovy Vary; about 10 hours.
-- Plan based on the reference page you gave on 2026-12-04 ([feelkarlovyvary.cz](https://feelkarlovyvary.cz/ru/excursions/praga-klassicheskaja/)), written in our own words: sights in this order (Castle with St Vitus, the Old Royal Palace and St George's Basilica; Charles Bridge with 30 statues; Old Town Square with the Astronomical Clock and the Town Hall), about 2 hours each way and about 5 hours in Prague, Thursdays and Sundays, 57 EUR per person.
-- Differences from the reference page to check: it gives a meeting point at the main entrance of the Pavlov hotel, not a hotel pickup (I used your answer, hotel pickup); it gives 8-11 hours (I used your 10 hours); on Sundays it also picks up in Marianske Lazne and Frantiskovy Lazne; departure times differ by day (Thursday 11:00, back about 21:00; Sunday 08:00-09:00, back about 19:00). On 2026-12-04 you set the Plan to the Thursday times (11:00 departure, 13:00-18:00 in Prague, 18:30-19:00 departure back, 21:00 arrival) with a `home` icon on the last step; the Sunday times are not in the Plan.
-- Is the return a drop-off at each hotel or one stop in Karlovy Vary? Not confirmed, so the Plan says only "back to Karlovy Vary".
-- Not included: left out. The reference page says nothing about entry tickets (Castle interiors, St Vitus, the Old Royal Palace and St George's need tickets), meals or free time. Confirm and add.
-- The guide's language is not stated (the reference site mentions Russian-speaking guides in general). Not in the texts.
-- Sources for sights: [Prague Castle (official)](https://www.hrad.cz/en/prague-castle-for-visitors), [UNESCO Historic Centre of Prague](https://whc.unesco.org/en/list/616).
+- Not included: the list has only castle tickets, because meals are not confirmed.
+- Walking distance: not known.
+- Free time: where and when the group meets for the bus back. Not in the texts.
+- Drive time: 90 minutes each way in the Plan; the reference timetable suggests about 2 hours.
+- Sunday: departure is 09:00 in the schedule; the reference page says 08:00-09:00 with pickups in Marianske Lazne and Frantiskovy Lazne, and no free time is mentioned.
+- Price: 57 EUR per person, from the reference page.
+
+## Sources
+
+- Reference, facts only: [feelkarlovyvary.cz](https://feelkarlovyvary.cz/ru/excursions/praga-klassicheskaja/), read again on 2026-12-18.
+- Read on 2026-12-18: [Charles Bridge](https://prague.eu/en/objevujte/charles-bridge-karluv-most/), [Old Town Hall and Astronomical Clock](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/).
+- From search results only, pages not opened (hrad.cz and UNESCO block automated reading): [St Vitus Cathedral](https://prague.eu/en/objevujte/prague-castle-cathedral-of-st-vitus-st-wenceslas-and-st-adalbert/), [Old Royal Palace](https://hrad.cz/en/prague-castle-for-visitors/objects-for-visitors/old-royal-palace-10332), [security checks at Prague Castle](https://www.prague.eu/en/objevujte/prague-castle-prazsky-hrad/).
+- General knowledge or kept from the earlier texts: [UNESCO listing in 1992](https://whc.unesco.org/en/list/616), the Basilica of St George, the two governors of 1618.

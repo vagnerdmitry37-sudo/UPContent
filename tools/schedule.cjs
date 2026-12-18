@@ -1,4 +1,4 @@
-const AVAILABILITIES = ["EveryDay", "Weekdays", "Dates"];
+const AVAILABILITIES = ["EveryDay", "DaysOfWeek", "Dates"];
 const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const FIELDS = ["availability", "activeFrom", "activeTo", "dailyDepartureTimes", "weekdayDepartures", "overrides"];
 const TIME_PATTERN = /^([01]\d|2[0-3]):[0-5]\d$/;
@@ -27,8 +27,8 @@ const scheduleProblems = (schedule) => {
 
   if (!Array.isArray(weekdayDepartures)) report("weekdayDepartures must be a list");
   else {
-    if (weekdayDepartures.length && availability !== "Weekdays") report("weekdayDepartures belong to Weekdays only");
-    if (!weekdayDepartures.length && availability === "Weekdays") report("Weekdays needs at least one entry in weekdayDepartures");
+    if (weekdayDepartures.length && availability !== "DaysOfWeek") report("weekdayDepartures belong to DaysOfWeek only");
+    if (!weekdayDepartures.length && availability === "DaysOfWeek") report("DaysOfWeek needs at least one entry in weekdayDepartures");
     for (const { day, departureTime } of weekdayDepartures) {
       if (!DAYS.includes(day)) report(`unknown day "${day}"`);
       if (!TIME_PATTERN.test(departureTime)) report(`${day}: departureTime must be HH:mm`);
@@ -69,7 +69,7 @@ const scheduleRequest = (schedule, current) => {
 const scheduleSummary = ({ availability, dailyDepartureTimes = [], weekdayDepartures = [], overrides }) => {
   const departures = {
     EveryDay: dailyDepartureTimes.join(", ") || "no fixed start",
-    Weekdays: weekdayDepartures.map(({ day, departureTime }) => `${day} ${departureTime}`).join(", "),
+    DaysOfWeek: weekdayDepartures.map(({ day, departureTime }) => `${day} ${departureTime}`).join(", "),
     Dates: "only the override dates",
   }[availability];
   return `${availability}, ${departures}${overrides ? `, ${overrides.length} overrides` : ""}`;

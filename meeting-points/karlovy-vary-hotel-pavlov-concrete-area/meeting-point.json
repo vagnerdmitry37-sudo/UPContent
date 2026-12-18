@@ -1,0 +1,19 @@
+{
+  "name": {
+    "en": "Karlovy Vary, Hotel Pavlov – Concrete Area near the Hotel",
+    "cs": "Karlovy Vary, hotel Pavlov – betonová plocha u hotelu",
+    "ru": "Карловы Вары, отель Pavlov – бетонная площадка рядом с отелем"
+  },
+  "description": {
+    "en": "The meeting point is in Karlovy Vary, a short walk from Hotel Pavlov towards Hotel Thermal, not at the hotel entrance. Please wait outside on the small concrete area by the road at the agreed departure time, where your guide will meet the group.",
+    "cs": "Místo setkání je v Karlových Varech, kousek od hotelu Pavlov směrem k hotelu Thermal, ne přímo u vchodu do hotelu. V dohodnutý čas odjezdu prosím čekejte venku na malé betonové ploše u silnice, kde se s vámi setká průvodce skupiny.",
+    "ru": "Место встречи находится в Карловых Варах, недалеко от отеля Pavlov в сторону отеля Thermal, а не у входа в отель. В согласованное время отправления, пожалуйста, ожидайте на улице, на небольшой бетонной площадке у дороги, где вас встретит гид группы."
+  },
+  "latitude": 50.228526,
+  "longitude": 12.878347,
+  "images": [],
+  "verify": [
+    "No photo of the exact spot yet. Take one on site: the small concrete area near Hotel Pavlov, seen from the street.",
+    "Who waits at the concrete area (the guide, the driver or both) and how travellers recognise them (sign, bus) are not confirmed. The text says 'your guide', because this point is used by the group excursion to Prague."
+  ]
+}

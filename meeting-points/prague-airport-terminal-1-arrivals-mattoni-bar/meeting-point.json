@@ -9,7 +9,8 @@
     "cs": "Po vyzvednutí zavazadel a průchodu celní kontrolou pokračujte podle značení ARRIVALS / EXIT do veřejné příletové haly. Řidič na vás bude čekat u Mattoni Baru s cedulkou s vaším jménem.",
     "ru": "Получив багаж и пройдя таможенный контроль, следуйте указателям ARRIVALS / EXIT в общий зал прилёта. Водитель будет ждать вас у Mattoni Bar с табличкой с вашим именем."
   },
-  "mapUrl": "https://www.google.com/maps/place/Mattoni+Bar/@50.1079918,14.2672937,151m/data=!3m2!1e3!5s0x470bbf150e0319e7:0xfd89392be7cbac06!4m6!3m5!1s0x470bbf9ab34fa69b:0x99eda80554f7a831!8m2!3d50.1079882!4d14.2681658!16s%2Fg%2F11c475xw7q?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+  "latitude": 50.1079882,
+  "longitude": 14.2681658,
   "images": [
     {
       "file": "01-prague-airport-terminal-1.jpg",

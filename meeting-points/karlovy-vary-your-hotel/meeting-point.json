@@ -9,7 +9,8 @@
     "cs": "Vyzvedneme vás u vašeho hotelu nebo na jakékoli jiné adrese v Karlových Varech, kterou nám sdělíte. V dohodnutý čas vyzvednutí prosím počkejte u hlavního vchodu do hotelu, kde se s vámi setká řidič.",
     "ru": "Мы заберём вас из вашего отеля или по любому другому адресу в Карловых Варах, который вы нам укажете. В согласованное время, пожалуйста, ожидайте у главного входа в отель, где вас встретит водитель."
   },
-  "mapUrl": "https://www.google.com/maps/place/Karlovy+Vary",
+  "latitude": null,
+  "longitude": null,
   "images": [
     {
       "file": "01-karlovy-vary-spa-hotel.jpg",
@@ -20,7 +21,7 @@
     }
   ],
   "verify": [
-    "Map link is the city of Karlovy Vary, not a fixed spot, because the pickup address is the client's own hotel. The API requires a map URL.",
+    "No coordinates on purpose: the pickup address is the client's own hotel, so the website shows no map.",
     "Photo is an illustration (Grand Hotel Imperial), not the client's hotel. The skill normally allows only a photo of the exact spot; used here on request on 2026-12-04.",
     "Whether the driver holds a name sign at hotel pickups, and the free waiting time at the hotel (service-standards.md row 6), are not confirmed, so they are left out."
   ]

@@ -9,10 +9,11 @@
     "cs": "Místo setkání je v lázeňském centru Karlových Varů, na Divadelním náměstí 21. Čekejte prosím venku před hlavním vchodem do Městského divadla, kde se s vámi setká průvodce skupiny.",
     "ru": "Место встречи — в курортном центре Карловых Вар, на Театральной площади (Divadelní náměstí 21). Пожалуйста, ожидайте снаружи у главного входа в Городской театр, где вас встретит гид группы."
   },
-  "mapUrl": "https://www.google.com/maps/place/Divadeln%C3%AD+n%C3%A1m%C4%9Bst%C3%AD+21,+360+01+Karlovy+Vary",
+  "latitude": 50.2209691,
+  "longitude": 12.8816886,
   "images": [],
   "verify": [
-    "The map link is built from the theatre's address on the city website, not pasted from Google Maps. Open it once and replace it with the embed link of the main entrance.",
+    "Coordinates are the theatre's address point in OpenStreetMap (2026-12-18), not checked on site. Check that the pin is at the main entrance.",
     "How travellers recognise the guide (sign, umbrella) is not confirmed.",
     "No photo of the main entrance yet. Take one on site."
   ]

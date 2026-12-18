@@ -56,7 +56,7 @@ The login is in the home folder (never print or commit it): `.up-admin.json` for
 - `transfer-description`: the SEO Description for a transfer (EN, CS, RU): a 100-150-word overview with the route keyword first, with no "Important information" block. Only confirmed facts, nothing about the destination's sights, and no repeating of the Plan or lists.
 - `transfer-inclusions`: the Included and Not included lists for a transfer (EN, CS, RU), each item a short title plus one line, only from `confirmed` rows of the same `service-standards.md`. Optional paid extras are a separate category with no field yet.
 - `product-images`: finds, checks and downloads 6-8 of the best free commercial-use photos, crops them to 4:3, and writes alt texts and the license record.
-- `meeting-point`: creates, checks and translates a meeting point (name, description, map link, photo of the exact spot) in EN, CS and RU. Each one lives in `meeting-points/<slug>/meeting-point.json` and is saved with `node tools/publish-meeting-point.cjs`.
+- `meeting-point`: creates, checks and translates a meeting point (name, description, coordinates, photo of the exact spot) in EN, CS and RU. Each one lives in `meeting-points/<slug>/meeting-point.json` and is saved with `node tools/publish-meeting-point.cjs`.
 - `vehicle`: creates, checks and translates a vehicle class (name, description, passenger and luggage capacity, photo) in EN, CS and RU. Each one lives in `vehicles/<slug>/vehicle.json` and is saved with `node tools/publish-vehicle.cjs`. Current classes: Standard Car, Minivan, Coach.
 
 More skills (full product builder, other product types) will be added step by step.

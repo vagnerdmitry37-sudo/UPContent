@@ -31,7 +31,10 @@ for (const code of LANGUAGES) {
 }
 for (const [code, name] of Object.entries(data.name || {})) if (name.length > 200) problems.push(`name.${code} is longer than 200 characters`);
 for (const [code, text] of Object.entries(data.description || {})) if (text.length > 2000) problems.push(`description.${code} is longer than 2000 characters`);
-if (!/^https:\/\/(www\.)?google\.[a-z.]+\/maps\/(place|embed)\b/.test(data.mapUrl || "")) problems.push("mapUrl is not a Google Maps place or embed link");
+if (data.mapUrl !== undefined) problems.push("mapUrl is replaced by latitude and longitude");
+const hasNoSpot = data.latitude === null && data.longitude === null;
+const isWithin = (value, max) => typeof value === "number" && Math.abs(value) <= max;
+if (!hasNoSpot && !(isWithin(data.latitude, 90) && isWithin(data.longitude, 180))) problems.push("latitude and longitude must both be numbers, or both null for a point without a fixed spot");
 if (images.length > 10) problems.push("more than 10 images (API limit per upload)");
 for (const f of images) if (fs.statSync(path.join(imagesDir, f)).size > 10 * 1024 * 1024) problems.push(`${f} is larger than 10 MB`);
 if (problems.length) {
@@ -39,7 +42,7 @@ if (problems.length) {
   process.exit(1);
 }
 
-const body = { name: data.name, description: data.description, mapUrl: data.mapUrl };
+const body = { name: data.name, description: data.description, latitude: data.latitude, longitude: data.longitude };
 const sendsImages = images.length > 0 && (!databaseId || UPLOAD_IMAGES);
 console.log(databaseId ? `Update meeting point ${databaseId}` : "Create meeting point");
 console.log(`  name: ${data.name.en}`);

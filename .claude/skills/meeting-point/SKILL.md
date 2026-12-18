@@ -1,11 +1,11 @@
 ---
 name: meeting-point
-description: Create or improve a meeting point (the reusable place where a driver or guide meets the traveller, e.g. an airport arrivals hall or a hotel lobby) with its name, description, Google Maps link and photo, in English, Czech and Russian, and save it to the database. Use when the user asks to create, check, review, translate or add a photo to a meeting point.
+description: Create or improve a meeting point (the reusable place where a driver or guide meets the traveller, e.g. an airport arrivals hall or a hotel lobby) with its name, description, coordinates and photo, in English, Czech and Russian, and save it to the database. Use when the user asks to create, check, review, translate or add a photo to a meeting point.
 ---
 
 # Meeting point
 
-A meeting point is one place that many products reuse (`api/meeting-points` in the UP API). It has a translatable **Name** and **Description**, one **Map URL** and optional **photos**. Its only job is to get a traveller who has never been there to the exact spot. Every rule below serves that job.
+A meeting point is one place that many products reuse (`api/meeting-points` in the UP API). It has a translatable **Name** and **Description**, **coordinates** and optional **photos**. Its only job is to get a traveller who has never been there to the exact spot. Every rule below serves that job.
 
 ## 1. Input
 
@@ -13,13 +13,13 @@ Ask in **one** short question for whatever is missing:
 - The place (airport and terminal, station, hotel, square).
 - The exact spot inside it (a café, a door, a sign, a column number).
 - Who waits there (driver or guide) and how the traveller recognises them.
-- A Google Maps place link to that exact spot.
+- The coordinates of that exact spot (see section 6).
 
 To check an existing meeting point, read it from the API by its ID. The ID is the `id` in the UPAdmin editor URL (`/meeting-points/editor?id=<id>`). Compare it with the rules below, then report what to fix before changing anything.
 
 ## 2. Facts rule
 
-- Use only facts from the user, the map link, or a `confirmed` row of [service-standards.md](../individual-transfer-plan/service-standards.md). Never promise a `TBD` row, such as waiting time, the driver's phone or what to do if you can't find the driver. List it under "Please verify" instead.
+- Use only facts from the user, the map, or a `confirmed` row of [service-standards.md](../individual-transfer-plan/service-standards.md). Never promise a `TBD` row, such as waiting time, the driver's phone or what to do if you can't find the driver. List it under "Please verify" instead.
 - No times, prices, phone numbers or booking terms. They depend on the product, not the place.
 - A useful fact the user did not give stays out of the text, even if it is true. Example: Terminal 1 in Prague handles flights from outside the Schengen area. Mention it to the user as a suggestion.
 
@@ -57,11 +57,12 @@ Always English (`en`, the default language), Czech (`cs`) and Russian (`ru`). Tr
 - Keep brand and venue names in Latin letters (`Mattoni Bar`). Czech declines them naturally (`u Mattoni Baru`); Russian keeps them undeclined (`у Mattoni Bar`).
 - Sign texts stay as on the sign (usually English) in every language.
 
-## 6. Map URL
+## 6. Coordinates
 
-- A Google Maps **place** link (`https://www.google.com/maps/place/<name>/...`) whose place name is the exact spot from the name. Check the name in the URL.
-- Or a Google Maps **embed** link (`https://www.google.com/maps/embed?pb=...`, the `src` of the iframe from Share → Embed a map). UPWeb then shows the map itself and builds the "Open in Google Maps" link from the coordinates in it. Store only the `src` URL, not the whole iframe.
-- Stored exactly as pasted. Don't shorten it or swap it for coordinates.
+- `latitude` and `longitude` of the exact spot from the name, the only location data. UPAdmin and UPWeb build the map and the "Open in Google Maps" link from them.
+- Get them from Google Maps: right-click the spot and copy the coordinates (`50.0909, 14.4005`). From a place link, take the `!3d<latitude>!4d<longitude>` values, never the `@` ones (the centre of the view).
+- A point without a fixed spot (pickup at the client's hotel) has `null` for both and shows no map.
+- If the coordinates are not from the user or an exact pin, say where they come from in `verify`.
 
 ## 7. Photos
 
@@ -81,7 +82,8 @@ Each meeting point is one folder: `meeting-points/<slug>/` with `meeting-point.j
 {
   "name": { "en": "...", "cs": "...", "ru": "..." },
   "description": { "en": "...", "cs": "...", "ru": "..." },
-  "mapUrl": "https://www.google.com/maps/place/...",
+  "latitude": 50.1079882,
+  "longitude": 14.2681658,
   "images": [
     { "file": "01-<slug>.jpg", "source": "<photo page URL or 'own photo'>", "photographer": "...", "license": "<checked on photo page, date>" }
   ],
@@ -91,7 +93,7 @@ Each meeting point is one folder: `meeting-points/<slug>/` with `meeting-point.j
 
 Save with `node tools/publish-meeting-point.cjs meeting-points/<slug> [--images] [--env local|stage|production] [--dry-run]` (local by default: the UP API must be running at `https://localhost:7215`; see "Environments" in `CLAUDE.md`):
 - **No ID for the environment yet:** creates the meeting point, uploads `images/` in file order, and saves the new ID in `database-ids/<environment>.json`.
-- **ID present:** updates name, description and map URL. Photos are uploaded only with `--images`, and they are **added** to the existing ones, so remove old photos in UPAdmin first when replacing them.
+- **ID present:** updates name, description and coordinates. Photos are uploaded only with `--images`, and they are **added** to the existing ones, so remove old photos in UPAdmin first when replacing them.
 
 ## 9. Checklist before saving
 

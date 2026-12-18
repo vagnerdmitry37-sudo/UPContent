@@ -9,10 +9,11 @@
     "cs": "Místo setkání je v Karlových Varech před hotelem Pavlov. V dohodnutý čas odjezdu prosím čekejte u hlavního vchodu do hotelu, kde se s vámi setká průvodce skupiny.",
     "ru": "Место встречи — в Карловых Варах, перед отелем Pavlov. В согласованное время отправления, пожалуйста, ожидайте у главного входа в отель, где вас встретит гид группы."
   },
-  "mapUrl": "https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d328.1898310700368!2d12.878579289248417!3d50.22837681706884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sru!2scz!4v1796379163192!5m2!1sru!2scz",
+  "latitude": 50.2281065,
+  "longitude": 12.8791474,
   "images": [],
   "verify": [
-    "Map link is the Google Maps embed you gave on 2026-12-04 (satellite view at 50.22838, 12.87858). UPWeb shows it as a map and builds the Open in Google Maps link from its coordinates.",
+    "Coordinates are the middle of the Hotel Pavlov building in OpenStreetMap (2026-12-18), about 50 m from the centre of the map you gave on 2026-12-04. Move the pin to the main entrance.",
     "No free photo of Hotel Pavlov exists on the approved sites (checked 2026-12-04). Take one on site: the hotel's main entrance seen from the street.",
     "Who waits at the entrance (the guide, the driver or both) and how travellers recognise them (sign, bus) are not confirmed. The text says 'your guide', because this point is used by the group excursion to Prague."
   ]

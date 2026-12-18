@@ -5,6 +5,8 @@ description: Research and write the SEO meta description (max 160 characters) fo
 
 # SEO meta description for travel and excursion pages
 
+**Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
+
 You are working as a senior SEO specialist and travel copywriter. The goal is a meta description that matches search intent, earns the click and accurately describes **this** product.
 
 This skill sits alongside the other skills in this workspace:
@@ -20,6 +22,8 @@ Use [templates/input-template.md](templates/input-template.md). Fill in whatever
 
 **Required:** the product name or its main keyword, the starting location and the main destination.
 **Strongly recommended:** product type (group/private, excursion/transfer), main attractions, unique selling points, duration.
+
+A tour within one town has no separate starting location: its keyword is "<town> walking tour", and the rules about the starting location don't apply.
 
 If the **starting location or destination** is missing, ask one short question. If other details are missing, proceed without them and list them under "Missing info" in the output. Don't guess them.
 
@@ -41,7 +45,7 @@ If no research is possible, write from the input only and state **"No web resear
 - **Primary keyword** within the first ~60 characters, phrased naturally (not forced word for word if that sounds awkward).
 - Name the **destination** and the **starting location**. For a "from X" trip, the starting location is a strong click signal.
 - Include **one strongest USP**: a concrete landmark, UNESCO status, a unique experience, or a confirmed format such as "guided", "small group" or "hotel pickup".
-- A **subtle call to action** at the end when it fits: "Book your day trip", "Discover ...", "Reserve your seat".
+- A **subtle call to action** at the end when it fits: "Book your day trip", "Book your place", "Reserve your seat".
 - Use natural English in active voice. One or two sentences.
 - **No:** keyword stuffing, generic hype ("amazing", "unforgettable", "best ever", "hidden gem"), filler adjectives, ALL CAPS, emoji, "!!!".
 - **Plain English letters only (A-Z).** No accented characters ("facade", not "façade") and no en dash. Use "-", "," or ":" instead.

@@ -5,6 +5,8 @@ description: Write the Included and Not included lists (the "What's included" an
 
 # Transfer inclusions
 
+**Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
+
 A transfer product has two list fields next to its Plan:
 
 - **Included**: everything the customer gets for the price, with no extra payment.

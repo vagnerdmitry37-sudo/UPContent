@@ -5,6 +5,8 @@ description: Turn a short excursion description (max 200 characters, e.g. from t
 
 # Detailed excursion description
 
+**Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
+
 This skill complements `short-description`; it does not replace it. The short description is the starting point, and this skill expands it into full page content.
 
 ## 1. Input
@@ -67,6 +69,7 @@ If no research tool is available or research fails, write from the input and wel
 - Length: **about 350–450 words** (user preference: the first 830-word version was "too long", half of that is right). Pick the 4–5 strongest highlights, one short paragraph each. Go shorter if material is thin; never pad.
 - Don't repeat the short description word for word. Expand on it, keeping its main keyword.
 - **SEO**: use the main keyword ("<destination> excursion/day trip from <departure>") naturally in the first paragraph and once or twice more. Mention related terms (landmark names, region, UNESCO) where they fit naturally. No keyword stuffing.
+- For a tour within one town, the keyword is "<town> walking tour", with no "from <departure>".
 - No price, meeting point, or booking or cancellation terms. Those belong in other product fields.
 - **Plain English letters only (A-Z).** No accented or foreign characters: "facade" not "façade", "cafe" not "café", "Gartnerstadt" or better the English name ("Market Gardeners' District"). Use a normal hyphen "-" instead of the en dash. Before showing the result, search the text for any non-ASCII character and replace it.
 
@@ -78,14 +81,14 @@ Use H2 subheadings (`##`) written for the reader, not the generic labels below.
 - **B. Destination highlights**: the key landmarks and cultural sights and why they matter. This is usually the longest section, and a few H3 subheadings for major sights are fine.
 - **C. Experience and atmosphere**: the character of the place and what visitors can enjoy there, without inventing activities.
 - **D. What makes this excursion special**: the value of this trip from this departure point (contrast, convenience, crossing a border, a different culture or cuisine).
-- **E. Closing**: a short, inviting conclusion.
+- **E. Good to Know**: the closing section. Confirmed practical facts (tour language, group size, age, footwear), then one useful reason to come, such as taking the walk early in the stay. No sales talk.
 
 Skip or merge sections when the material is thin. Not every excursion needs all five.
 
 ## 6. Language
 
-- By default, write in the **language of the short description**. In this workspace that is normally English.
-- If the user asks for another language, write the whole description in it, using native phrasing and place names in their established local forms rather than translating word for word.
+- Write the English text first. A text saved to `product.json` needs English, Czech and Russian.
+- Write each language in full, using native phrasing and place names in their established local forms rather than translating word for word.
 
 ## 7. Workflow
 

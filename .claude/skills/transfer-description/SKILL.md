@@ -5,6 +5,8 @@ description: Write the SEO-optimized Description (the product page overview) for
 
 # Transfer description
 
+**Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
+
 The Description is the product page's main text. It tells a traveler, in about a minute, what this transfer is, why a private car suits them, and the practical facts they need before booking. It has to rank for the route's searches while reading as written for people, not for search engines.
 
 The page also shows the short description, the Plan (step by step), and the Included and Not included lists. The Description doesn't repeat them: no step-by-step and no inclusion checklist. It's the overview that leads into them.

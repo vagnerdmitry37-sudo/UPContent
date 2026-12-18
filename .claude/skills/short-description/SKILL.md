@@ -5,6 +5,8 @@ description: Write a short, user-friendly, SEO-optimized description (max 200 ch
 
 # Short description for an excursion card
 
+**Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
+
 ## Input
 Any free text about the excursion: notes, supplier copy, an itinerary, a website extract.
 

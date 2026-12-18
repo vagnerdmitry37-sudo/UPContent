@@ -1,0 +1,60 @@
+# Writing rules for all product texts
+
+Shared by every text skill: names, descriptions, Plans, lists and meeting points, for excursions and transfers. They come from the user's reviews of the Karlovy Vary walking tour (December 2026). The approved reference is `products/group-excursions/karlovy-vary-walking-tour/product.json`. Follow its style; never copy its sentences into another product.
+
+When the user approves or corrects a wording, add the general rule here, not only the fix in the product.
+
+## 1. Write each language natively
+
+Write English, Czech and Russian from the same facts, not word for word. Read each version as a local editor would: if a phrase only makes sense when you know the original, rewrite it. A correction in one language changes the others only when the facts change or they have the same fault.
+
+## 2. Say it plainly
+
+- **Name the place or thing at once.** No teaser sentence about it first.
+- **One idea, one wording.** No doubled words ("the filming of the film", "zdobená výzdobou").
+- **A comparison describes the right thing:** the carvings look like lace, not the building.
+- **No official or bureaucratic verbs** where a simple one works (not "absolvovat prohlídku").
+- **Keep what is already good.** When reviewing a text, change only real problems and give the reason.
+
+## 3. Answer what the customer needs to know
+
+- **Start:** the exact door or spot, inside or outside.
+- **End:** the exact spot. If the tour ends elsewhere than it starts, say that the group does not return.
+- **Bring:** anything needed but not in the price (a spa cup for the tasting), with what to do about it.
+- **Inside or outside:** say when a sight is only passed or seen from outside.
+- **Audience:** language of the tour, group size, age and footwear, when confirmed.
+- **Say each practical fact in one place.** Something the customer must bring or pay for goes under Not included, not under Included as well.
+
+## 4. Facts
+
+- Never fill a gap with a guess. If the answer changes the text (return to the start, main entrance, type of equipment), ask the user one short question first, and record the answer with its date in `notes.md`.
+- Measurements, opening and reconstruction can change: check them with an official source, or list them under "To verify".
+- Name equipment by what the guest gets ("Audio receiver and earphones"), not by a vague or misleading term ("Audio guide system" sounds like a recording).
+
+## 5. Words to use
+
+| Language | Use | Not |
+|---|---|---|
+| EN | "tour" for a guided walk, "day trip" for another town; the site's labels are "Group tour" and "Private tour" | "excursion" for a city walk |
+| EN | "along the way", "dates back to", "suitable for children aged 6 and over" | "on the way" for stops, "children from 6 years" |
+| EN | "Book your tour", "Book your transfer", "Book your place" | "Book a place", "Book your trip" |
+| EN | the English name with the local one in brackets once: "Hot Spring (Vridlo)" | "Hot Spring geyser" |
+| CS | "prohlídka" for a walk in one town, "výlet" for a day trip | "výlet" for a city walk, "cesta" for either |
+| CS | "Konec prohlídky u...", "je vhodná také pro děti od 6 let", "Doporučujeme ji hned na první den pobytu" | "Závěr u...", "hodí se i pro děti", "Ideální je..." |
+| CS | "minerální prameny" for springs people drink from | "horké prameny" |
+| RU | "экскурсия" for the tour, "пребывание" for the stay | "поездка" for either |
+| RU | "завершается у...", "Возвращение к ... не предусмотрено" | an end point without saying there is no return |
+
+The shared labels ("Skupinový výlet", "Group tour") also cover day trips, so don't change them to suit one product.
+
+## 6. Letters
+
+English uses plain letters only (A-Z) and a normal hyphen. The one exception is meeting points: the official local name and the street address keep their accents, so travellers can match them to signs and maps. Czech and Russian use their full spelling.
+
+## 7. Check before saving
+
+- [ ] Read each language aloud: does anything sound translated?
+- [ ] Can a first-time visitor tell where it starts, where it ends and what to bring?
+- [ ] Is each practical fact said once, and the same in all three languages?
+- [ ] Is every promise confirmed, and every open point in `notes.md`?
+- [ ] Do the Plan, description, lists and meeting point use the same names for the same things?

@@ -5,6 +5,8 @@ description: Create or improve a meeting point (the reusable place where a drive
 
 # Meeting point
 
+**Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
+
 A meeting point is one place that many products reuse (`api/meeting-points` in the UP API). It has a translatable **Name** and **Description**, **coordinates** and optional **photos**. Its only job is to get a traveller who has never been there to the exact spot. Every rule below serves that job.
 
 ## 1. Input
@@ -39,6 +41,12 @@ One short paragraph, 1–3 sentences, about 150–400 characters (the API allows
 - Name the final spot **once**, at the end, together with who waits there and how to recognise them.
 - Write sign texts exactly as they appear on the signs, in capitals (`ARRIVALS / EXIT`), in every language, so the traveller can match them.
 - Address the traveller as "you". Use "your driver" or "your guide", never a name.
+
+- For a building, give its name in the traveller's language, the official local name in brackets, the street address, and whether to wait inside or outside.
+- Use one term for the entrance. "Main entrance" and then "central entrance" sounds like two doors.
+
+Example (building):
+> The meeting point is in front of the main entrance of the Karlovy Vary City Theatre (Karlovarské městské divadlo), Divadelní náměstí 21. Please wait for your guide outside the building, by the entrance.
 
 Example (airport):
 > After you collect your luggage and pass through customs, follow the ARRIVALS / EXIT signs into the public arrivals hall. Your driver will be waiting in front of Mattoni Bar, holding a sign with your name.

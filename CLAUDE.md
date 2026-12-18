@@ -3,12 +3,15 @@
 This workspace helps create travel products (texts and data for product cards and pages).
 
 - Product types: group excursions now; later individual excursions, group transfers, individual transfers.
-- Language: product content is written in **English** by default. Other languages only on request.
+- Language: every saved product has its texts in **English, Czech and Russian**. English is written first.
 - Hard length limits (measured, never estimated): short description max **200** characters, SEO meta description max **160** characters.
 - Never invent facts (prices, times, places, inclusions) that are not in the provided input.
 
+## Writing rules
+[WRITING.md](WRITING.md) holds the rules and approved wording for all product texts in EN, CS and RU. Read it before writing or reviewing any text, for every product type. Add to it whenever the user approves or corrects a wording that applies to more than one product.
+
 ## Saved products
-Each product is one folder: `products/<type>/<slug>/` containing `product.json` (all data and texts), `notes.md` (sources, photo notes and open questions, not published) and `images/`. The `images/` folder holds only the final 6-8 photos, all cropped to 4:3 to fit the website gallery, at most 10 MB in total. The type folders are `group-excursions`, `individual-excursions`, `group-transfers` and `individual-transfers`. Follow `products/group-excursions/prague-excursion-from-karlovy-vary/` for an excursion.
+Each product is one folder: `products/<type>/<slug>/` containing `product.json` (all data and texts), `notes.md` (sources, photo notes and open questions, not published) and `images/`. The `images/` folder holds only the final 6-8 photos, all cropped to 4:3 to fit the website gallery, at most 10 MB in total. The type folders are `group-excursions`, `individual-excursions`, `group-transfers` and `individual-transfers`. Follow `products/group-excursions/karlovy-vary-walking-tour/` for a tour within one town and `products/group-excursions/prague-excursion-from-karlovy-vary/` for a day trip.
 
 **`product.json` fields.** Every text is an object with the languages side by side (`{ "en": "...", "cs": "...", "ru": "..." }`); the languages of `name` are the product's languages, and every other text must have the same ones. Texts are plain, with no markdown or HTML.
 
@@ -50,6 +53,7 @@ The login is in the home folder (never print or commit it): `.up-admin.json` for
 ## Skills
 - `short-description`: card description of at most 200 characters for an excursion.
 - `excursion-description-writer`: expands a short description into a researched 350-450-word page description. It keeps confirmed itinerary facts separate from destination highlights.
+- `excursion-plan`: the Plan (programme) and the Included / Not included lists for an excursion or tour (EN, CS, RU), only from confirmed facts: exact start and end, what is seen from outside, what guests must bring.
 - `product-name`: product name/title, 30-60 characters, keyword first ("<Destination> Day Trip from <Departure>").
 - `seo-meta-description`: researched SEO meta description (max 160 characters) plus a ready HTML meta tag. Approved texts are logged in its `published.md`.
 - `individual-transfer-plan`: the Plan for an individual transfer (EN, CS, RU). The client's steps (meeting the driver, journey, arrival). Service promises come only from the `confirmed` rows of its `service-standards.md`.

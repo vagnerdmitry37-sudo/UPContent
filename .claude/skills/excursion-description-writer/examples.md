@@ -23,4 +23,15 @@ Why: it invents lunch, a tasting and free time.
 
 **Good:** "Just over two hours' drive west of Karlovy Vary, across the Czech-German border, Bamberg swaps Bohemian spa colonnades for Franconian half-timbered houses and brewery taverns."
 
+## From the Karlovy Vary walking tour (December 2026)
+
+| Before | After | Why |
+|---|---|---|
+| The walk starts at a fitting place. The theatre opened in 1886... | The tour begins at the City Theatre, which opened in 1886... | Names the place at once |
+| Its water is hotter than 70 degrees Celsius and shoots up to 12 metres high. | Its water comes out at more than 70 degrees Celsius and shoots up to 12 metres into the air. | The natural way to describe a spring |
+| the hotel and the filming of Casino Royale | the hotel and its role in the James Bond film Casino Royale | Clear to people who don't know the film |
+| Začátek je symbolický. | Už samotné místo setkání stojí za pozornost. | The original sounds translated |
+| vyřezávaná jemně jako krajka | s jemnou řezbářskou výzdobou připomínající krajku | The carvings look like lace, not the building |
+| Лучше всего прийти в начале поездки | Рекомендуем посетить экскурсию в начале вашего пребывания в Карловых Варах | It is a tour, not a journey |
+
 <!-- Add the user's approved and rejected passages here to refine the style. -->

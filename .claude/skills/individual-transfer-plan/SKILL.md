@@ -5,7 +5,9 @@ description: Write the Plan text (the step-by-step "how your transfer works" sec
 
 # Individual transfer Plan
 
-The Plan field holds a series of blocks. Each block is a header plus paragraphs. For an individual transfer, the Plan explains **how the service works, step by step**, from the client's point of view. What is and isn't included are separate product fields, written with the `transfer-inclusions` skill, so the Plan never lists them. Excursions have a different Plan (an itinerary), so this skill is only for individual transfers.
+**Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
+
+The Plan field holds a series of blocks. Each block is a header plus paragraphs. For an individual transfer, the Plan explains **how the service works, step by step**, from the client's point of view. What is and isn't included are separate product fields, written with the `transfer-inclusions` skill, so the Plan never lists them. Excursions have a different Plan (an itinerary, see `excursion-plan`), so this skill is only for individual transfers.
 
 ## 1. Input
 

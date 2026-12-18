@@ -5,12 +5,16 @@ description: Create the product name (title) for a tour product - excursion, day
 
 # Product name
 
+**Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
+
 ## Input
 - Destination and departure location (required)
 - Product type, if known: group excursion, individual/private excursion, group transfer, individual transfer
 - Optional: short description, long description, highlights, confirmed facts (guided, private, duration)
 
-If the destination or departure is missing, ask **one** short question.
+A tour within one town has no departure: use "<Town> Walking Tour", e.g. "Karlovy Vary Walking Tour: Colonnades & Hot Springs".
+
+If the destination is missing, or the departure of a trip to another town, ask **one** short question.
 
 ## Rules
 1. **Length:** aim for 30-60 characters so the name isn't cut off on product cards or in Google titles. Hard max 70.
@@ -26,6 +30,7 @@ If the destination or departure is missing, ask **one** short question.
 6. **No** price, no hype words ("Amazing", "Best", "Unforgettable"), no ALL CAPS, no emoji.
 7. **Never invent facts.** A highlight in the name must be something the destination really has. It must not imply something included in the tour (e.g. "Beer Tasting") unless that is confirmed.
 8. Use the **same main keyword** as the short and long descriptions when they exist.
+9. **Czech and Russian names** are written natively, not translated word for word, with their full spelling: "Pěší prohlídka Karlových Varů: kolonády a minerální prameny".
 
 ## Workflow
 1. Work out the main keyword: `<Destination> <Day Trip/Excursion/Transfer> from <Departure>`.

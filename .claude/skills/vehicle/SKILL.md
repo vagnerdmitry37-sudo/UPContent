@@ -7,6 +7,8 @@ description: Create or improve a vehicle class (the kind of car, van or coach a 
 
 A vehicle is one **class** of transport that many products reuse (`api/vehicles` in the UP API), not one physical car. It has a translatable **Name** and **Description**, three numbers (**passenger capacity**, **large suitcases**, **small suitcases**) and optional **photos**. Its job is to let a traveller pick the class that fits their group and luggage. Every rule below serves that job.
 
+**Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
+
 ## 1. Input
 
 Ask in **one** short question for whatever is missing:

@@ -59,4 +59,4 @@ const publishAgainWithoutId = (dir) => {
   process.exit(status ?? 1);
 };
 
-module.exports = { CONTENT_DIR, environment, idsFile, readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone };
+module.exports = { CONTENT_DIR, environment, idsFile, idKey, readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone };

@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Prague Airport Terminal 2 – Arrivals Hall, Arrivals Exit",
+    "cs": "Letiště Praha, Terminál 2 – příletová hala, východ z příletů",
+    "ru": "Аэропорт Праги, Терминал 2 – зал прилёта, выход из зоны прибытия"
+  },
+  "description": {
+    "en": "After you collect your luggage, follow the ARRIVALS / EXIT signs into the public arrivals hall. Your driver will be waiting right by the arrivals exit, holding a sign with your name.",
+    "cs": "Po vyzvednutí zavazadel pokračujte podle značení ARRIVALS / EXIT do veřejné příletové haly. Řidič na vás bude čekat hned u východu z příletů s cedulkou s vaším jménem.",
+    "ru": "Получив багаж, следуйте указателям ARRIVALS / EXIT в общий зал прилёта. Водитель будет ждать вас сразу у выхода из зоны прибытия с табличкой с вашим именем."
+  },
+  "latitude": 50.1055556,
+  "longitude": 14.2671667,
+  "images": [],
+  "verify": [
+    "The spot 'by the arrivals exit' was confirmed by the user on 2026-12-18. A precise landmark, like Mattoni Bar in Terminal 1, would be clearer.",
+    "The sign wording ARRIVALS / EXIT is taken from the Terminal 1 meeting point; check it in Terminal 2.",
+    "No photo: the approved sites have none of this spot. Take one on site, seen from the arrivals exit.",
+    "What the traveller does if they can't find the driver (service-standards.md row 8 is TBD)."
+  ]
+}

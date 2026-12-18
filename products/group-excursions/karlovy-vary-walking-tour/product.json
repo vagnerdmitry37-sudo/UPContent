@@ -17,16 +17,16 @@
   },
   "name": {
     "en": "Karlovy Vary Walking Tour: Colonnades & Hot Springs",
-    "cs": "Pěší prohlídka Karlových Varů: kolonády a horké prameny",
+    "cs": "Pěší prohlídka Karlových Varů: kolonády a minerální prameny",
     "ru": "Пешеходная экскурсия по Карловым Варам: колоннады и источники"
   },
   "shortDescription": {
-    "en": "Karlovy Vary walking tour with a Russian-speaking guide: taste the mineral springs, see the Market and Mill Colonnades and the Hot Spring geyser, and finish at Grandhotel Pupp.",
+    "en": "Karlovy Vary walking tour with a Russian-speaking guide: taste the mineral springs, see the Market and Mill Colonnades and the Hot Spring (Vridlo), and finish at Grandhotel Pupp.",
     "cs": "Pěší prohlídka Karlových Varů s rusky mluvícím průvodcem: ochutnávka minerálních pramenů, Tržní a Mlýnská kolonáda, gejzír Vřídlo a závěr u Grandhotelu Pupp.",
     "ru": "Прогулка по курортному центру Карловых Вар с русскоязычным гидом: дегустация минеральной воды, Рыночная и Мельничная колоннады, гейзер Вржидло и Гранд-отель Пупп."
   },
   "seoDescription": {
-    "en": "Karlovy Vary walking tour in Russian: 1.5 hours among the spa colonnades, with mineral water tasting, the Hot Spring geyser and Grandhotel Pupp. Book a place.",
+    "en": "Karlovy Vary walking tour in Russian: 1.5 hours among the spa colonnades, with mineral water tasting, the Hot Spring (Vridlo) and Grandhotel Pupp. Book a place.",
     "cs": "Pěší prohlídka Karlových Varů v ruštině: 1,5 hodiny mezi kolonádami, ochutnávka minerální vody, gejzír Vřídlo a Grandhotel Pupp. Rezervujte si místo.",
     "ru": "Пешеходная экскурсия по Карловым Варам на русском языке: 1,5 часа, главные колоннады, дегустация воды, гейзер и Гранд-отель Пупп. Забронируйте место."
   },
@@ -35,11 +35,11 @@
       "paragraphs": {
         "en": [
           "This Karlovy Vary walking tour is a 1.5-hour introduction to the spa town, led by a Russian-speaking guide who lives here. You walk from the City Theatre to Grandhotel Pupp, past the main colonnades, and taste the mineral water at several springs on the way.",
-          "The walk starts at a fitting place. The theatre opened in 1886 and was designed by the Viennese architects Fellner and Helmer, who also gave the town its Market Colonnade."
+          "The tour begins at the City Theatre, which opened in 1886 and was designed by the Viennese architects Fellner and Helmer, who also gave the town its Market Colonnade."
         ],
         "cs": [
           "Pěší prohlídka Karlových Varů vás za hodinu a půl seznámí s lázeňským městem. Vede ji rusky mluvící průvodce, který tu žije. Projdete se od Městského divadla ke Grandhotelu Pupp kolem hlavních kolonád a cestou ochutnáte minerální vodu z několika pramenů.",
-          "Začátek je symbolický. Divadlo bylo otevřeno v roce 1886 a navrhli ho vídeňští architekti Fellner a Helmer, autoři karlovarské Tržní kolonády."
+          "Už samotné místo setkání stojí za pozornost. Divadlo bylo otevřeno v roce 1886 a navrhli ho vídeňští architekti Fellner a Helmer, autoři karlovarské Tržní kolonády."
         ],
         "ru": [
           "Пешеходная экскурсия по Карловым Варам за полтора часа познакомит вас с курортом. Её ведёт русскоязычный гид, который живёт в этом городе. Вы пройдёте от Городского театра до Гранд-отеля Пупп мимо главных колоннад и по дороге попробуете минеральную воду из нескольких источников.",
@@ -58,7 +58,7 @@
           "The Market Colonnade is a white wooden building in the Swiss style, finished in 1883 and carved as finely as lace. The Charles IV Spring and the Market Spring rise here, and this is where you take your first sip. Your guide explains what is in the water and why the local cups have a spout."
         ],
         "cs": [
-          "Tržní kolonáda je bílá dřevěná stavba ve švýcarském stylu, dokončená v roce 1883 a vyřezávaná jemně jako krajka. Vyvěrá tu pramen Karla IV. a Tržní pramen a právě zde vodu poprvé ochutnáte. Průvodce vysvětlí, co voda obsahuje a proč mají zdejší pohárky náustek."
+          "Tržní kolonáda je bílá dřevěná stavba ve švýcarském stylu, dokončená v roce 1883, s jemnou řezbářskou výzdobou připomínající krajku. Vyvěrá tu pramen Karla IV. a Tržní pramen a právě zde vodu poprvé ochutnáte. Průvodce vysvětlí, co voda obsahuje a proč mají zdejší pohárky náustek."
         ],
         "ru": [
           "Рыночная колоннада — белая деревянная постройка в швейцарском стиле, законченная в 1883 году, с резьбой, похожей на кружево. Здесь находятся источник Карла IV и Рыночный источник, и с них начинается дегустация. Гид расскажет, что содержится в воде и зачем местным кружкам носик."
@@ -85,13 +85,13 @@
     },
     {
       "title": {
-        "en": "Hot Spring Geyser",
+        "en": "Hot Spring (Vridlo)",
         "cs": "Gejzír Vřídlo",
         "ru": "Гейзер Вржидло"
       },
       "paragraphs": {
         "en": [
-          "The Hot Spring, Vridlo in Czech, is the best-known spring in town. Its water is hotter than 70 degrees Celsius and shoots up to 12 metres high. The glass and concrete colonnade around it dates from 1975 and looks nothing like its elegant neighbours."
+          "The Hot Spring is a natural geyser and the best-known spring in town. Its water comes out at more than 70 degrees Celsius and shoots up to 12 metres into the air. The glass and concrete colonnade around it dates from 1975 and looks nothing like its elegant neighbours."
         ],
         "cs": [
           "Vřídlo je nejznámější pramen ve městě. Jeho voda má přes 70 °C a tryská až do výšky 12 metrů. Kolonáda ze skla a betonu, která ho obklopuje, pochází z roku 1975 a od svých elegantních sousedek se na první pohled liší."
@@ -130,10 +130,10 @@
           "The tour is in Russian, for groups of up to 18 people, and suits children from 6 years. The whole route is on foot, so wear comfortable shoes. It works well on your first day: afterwards you will know which spring is which when you explore on your own."
         ],
         "cs": [
-          "Prohlídka je v ruštině, pro skupiny do 18 osob, a hodí se i pro děti od 6 let. Celá trasa se jde pěšky, vezměte si proto pohodlné boty. Ideální je hned první den pobytu: při dalších procházkách už budete vědět, který pramen je který."
+          "Prohlídka je v ruštině, pro skupiny do 18 osob, a je vhodná také pro děti od 6 let. Celá trasa se jde pěšky, vezměte si proto pohodlné boty. Doporučujeme ji hned na první den pobytu: při dalších procházkách už budete vědět, který pramen je který."
         ],
         "ru": [
-          "Экскурсия проходит на русском языке, в группе до 18 человек, и подходит детям от 6 лет. Весь маршрут пеший, поэтому наденьте удобную обувь. Лучше всего прийти в начале поездки: после экскурсии вы легко сориентируетесь среди колоннад и источников города."
+          "Экскурсия проходит на русском языке, в группе до 18 человек, и подходит детям от 6 лет. Весь маршрут пеший, поэтому наденьте удобную обувь. Рекомендуем посетить экскурсию в начале вашего пребывания в Карловых Варах: после неё вы будете лучше ориентироваться среди колоннад и источников города."
         ]
       }
     }
@@ -161,7 +161,7 @@
         "ru": "Прогулка с гидом и дегустация воды"
       },
       "description": {
-        "en": ["In about an hour and a half you see the Market Colonnade, the Mill Colonnade, the Hot Spring geyser and the Moser boutique from outside. You taste the mineral water at several springs along the way."],
+        "en": ["In about an hour and a half you see the Market Colonnade, the Mill Colonnade, the Hot Spring (Vridlo) and the Moser boutique from outside. You taste the mineral water at several springs along the way."],
         "cs": ["Asi za hodinu a půl uvidíte Tržní kolonádu, Mlýnskou kolonádu, gejzír Vřídlo a zvenku butik Moser. Cestou ochutnáte minerální vodu z několika pramenů."],
         "ru": ["Примерно за полтора часа вы увидите Рыночную и Мельничную колоннады, гейзер Вржидло и фасад бутика Moser. По дороге вы попробуете минеральную воду из нескольких источников."]
       }
@@ -170,13 +170,13 @@
       "icon": "map-marker",
       "title": {
         "en": "End at Grandhotel Pupp",
-        "cs": "Závěr u Grandhotelu Pupp",
+        "cs": "Konec prohlídky u Grandhotelu Pupp",
         "ru": "Окончание у Гранд-отеля Пупп"
       },
       "description": {
-        "en": ["The tour ends in front of Grandhotel Pupp, where your guide tells you about the hotel and the filming of Casino Royale."],
-        "cs": ["Prohlídka končí před Grandhotelem Pupp, kde vám průvodce poví o hotelu a o natáčení filmu Casino Royale."],
-        "ru": ["Экскурсия заканчивается у Гранд-отеля Пупп, где гид расскажет об отеле и о съёмках фильма «Казино Рояль»."]
+        "en": ["The tour ends at the main entrance of Grandhotel Pupp, where your guide tells you about the hotel and its role in the James Bond film Casino Royale. The group does not return to the City Theatre."],
+        "cs": ["Prohlídka končí u hlavního vchodu do Grandhotelu Pupp, kde vám průvodce poví o hotelu a o natáčení filmu Casino Royale. Skupina se k Městskému divadlu nevrací."],
+        "ru": ["Экскурсия завершается у главного входа в Гранд-отель Пупп, где гид расскажет об отеле и о съёмках фильма «Казино Рояль». Возвращение к Городскому театру не предусмотрено."]
       }
     }
   ],
@@ -192,13 +192,13 @@
     {
       "title": { "en": "Mineral water tasting", "cs": "Ochutnávka minerální vody", "ru": "Дегустация минеральной воды" },
       "text": {
-        "en": "At several springs along the route",
-        "cs": "U několika pramenů na trase",
-        "ru": "Из нескольких источников по маршруту"
+        "en": "You taste the water at several springs along the route.",
+        "cs": "Během prohlídky ochutnáte vodu z několika pramenů.",
+        "ru": "Во время экскурсии вы попробуете воду из нескольких источников."
       }
     },
     {
-      "title": { "en": "Audio equipment", "cs": "Audiozařízení", "ru": "Аудиооборудование" },
+      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "ru": "Аудиооборудование" },
       "text": {
         "en": "So you can hear the guide clearly in the group",
         "cs": "Abyste průvodce ve skupině dobře slyšeli",
@@ -210,9 +210,9 @@
     {
       "title": { "en": "Spa cup", "cs": "Lázeňský pohárek", "ru": "Курортная кружка" },
       "text": {
-        "en": "Bring your own or buy one separately",
-        "cs": "Vezměte si vlastní, nebo si ho kupte zvlášť",
-        "ru": "Возьмите свою или купите отдельно"
+        "en": "You need one for the water tasting. Bring your own or buy one yourself.",
+        "cs": "Budete ho potřebovat k ochutnávce vody. Vezměte si vlastní, nebo si ho kupte.",
+        "ru": "Понадобится для дегустации воды. Рекомендуем взять свою или приобрести её самостоятельно."
       }
     },
     {

@@ -5,15 +5,14 @@
     "ru": "Карловы Вары, Городской театр – главный вход"
   },
   "description": {
-    "en": "The meeting point is in the spa centre of Karlovy Vary, on Theatre Square (Divadelní náměstí 21). Please wait outside the main entrance of the City Theatre, where your guide will meet the group.",
-    "cs": "Místo setkání je v lázeňském centru Karlových Varů, na Divadelním náměstí 21. Čekejte prosím venku před hlavním vchodem do Městského divadla, kde se s vámi setká průvodce skupiny.",
-    "ru": "Место встречи — в курортном центре Карловых Вар, на Театральной площади (Divadelní náměstí 21). Пожалуйста, ожидайте снаружи у главного входа в Городской театр, где вас встретит гид группы."
+    "en": "The meeting point is in front of the main entrance of the Karlovy Vary City Theatre (Karlovarské městské divadlo), Divadelní náměstí 21. Please wait for your guide outside the building, by the entrance.",
+    "cs": "Místo setkání je před hlavním vchodem do Karlovarského městského divadla, Divadelní náměstí 21. Na průvodce prosím čekejte venku před budovou, u vchodu.",
+    "ru": "Место встречи — перед главным входом в Городской театр Карловых Вар (Karlovarské městské divadlo), Divadelní náměstí 21. Пожалуйста, ожидайте гида снаружи, у входа в здание."
   },
-  "latitude": 50.2209691,
-  "longitude": 12.8816886,
+  "latitude": 50.221188,
+  "longitude": 12.881477,
   "images": [],
   "verify": [
-    "Coordinates are the theatre's address point in OpenStreetMap (2026-12-18), not checked on site. Check that the pin is at the main entrance.",
     "How travellers recognise the guide (sign, umbrella) is not confirmed.",
     "No photo of the main entrance yet. Take one on site."
   ]

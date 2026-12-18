@@ -1,0 +1,268 @@
+[
+  {
+    "productTypes": [
+      "IndividualTransfer",
+      "GroupTransfer"
+    ],
+    "shortDescription": {
+      "en": "Free cancellation up to 1 day (24 hours) before departure. After that, the price is not refunded.",
+      "cs": "Zrušení zdarma nejpozději 1 den (24 hodin) před odjezdem. Při pozdějším zrušení se cena nevrací.",
+      "ru": "Бесплатная отмена не позднее чем за 1 день (24 часа) до отправления. При более поздней отмене деньги не возвращаются."
+    },
+    "description": [
+      {
+        "title": {
+          "en": "Free cancellation: 24 hours or more before departure",
+          "cs": "Zrušení zdarma: 24 hodin a více před odjezdem",
+          "ru": "Бесплатная отмена: за 24 часа и раньше"
+        },
+        "paragraphs": {
+          "en": [
+            "You can cancel your transfer free of charge up to 24 hours before the departure time in your booking.",
+            "We will refund everything you have paid."
+          ],
+          "cs": [
+            "Transfer můžete bezplatně zrušit nejpozději 24 hodin před časem odjezdu uvedeným v rezervaci.",
+            "Vrátíme vám vše, co jste zaplatili."
+          ],
+          "ru": [
+            "Трансфер можно бесплатно отменить не позднее чем за 24 часа до времени отправления, указанного в бронировании.",
+            "Мы вернём всё, что вы заплатили."
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "No refund: less than 24 hours before departure",
+          "cs": "Bez vrácení peněz: méně než 24 hodin před odjezdem",
+          "ru": "Без возврата денег: менее чем за 24 часа"
+        },
+        "paragraphs": {
+          "en": [
+            "If you cancel later or do not come to the departure, the price is not refunded."
+          ],
+          "cs": [
+            "Pokud transfer zrušíte později nebo se k odjezdu nedostavíte, cena se nevrací."
+          ],
+          "ru": [
+            "Если вы отмените трансфер позже или не придёте к отправлению, деньги не возвращаются."
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "How to cancel",
+          "cs": "Jak rezervaci zrušit",
+          "ru": "Как отменить бронирование"
+        },
+        "paragraphs": {
+          "en": [
+            "Reply to our email about your booking and include your booking number.",
+            "What counts is the time you send the message (Prague time)."
+          ],
+          "cs": [
+            "Odpovězte na náš e-mail k rezervaci a uveďte číslo rezervace.",
+            "Rozhoduje čas odeslání zprávy (pražského času)."
+          ],
+          "ru": [
+            "Ответьте на наше письмо о бронировании и укажите номер бронирования.",
+            "Учитывается время отправки сообщения (по Праге)."
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "If we cancel the transfer",
+          "cs": "Pokud transfer zrušíme my",
+          "ru": "Если трансфер отменим мы"
+        },
+        "paragraphs": {
+          "en": [
+            "We will refund the full price."
+          ],
+          "cs": [
+            "Vrátíme vám celou cenu."
+          ],
+          "ru": [
+            "Мы вернём полную стоимость."
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "When you get your money back",
+          "cs": "Kdy dostanete peníze zpět",
+          "ru": "Когда вернутся деньги"
+        },
+        "paragraphs": {
+          "en": [
+            "We send refunds without undue delay, within 14 days of the cancellation at the latest.",
+            "We use the same payment method you paid with."
+          ],
+          "cs": [
+            "Peníze vracíme bez zbytečného odkladu, nejpozději do 14 dnů od zrušení.",
+            "Použijeme stejný způsob platby, jakým jste platili."
+          ],
+          "ru": [
+            "Мы возвращаем деньги без неоправданной задержки, не позднее 14 дней после отмены.",
+            "Деньги придут тем же способом, которым вы платили."
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Your legal rights",
+          "cs": "Vaše zákonná práva",
+          "ru": "Ваши права по закону"
+        },
+        "paragraphs": {
+          "en": [
+            "The 14-day right to withdraw from a contract concluded online does not apply to passenger transport (Section 1840(h) of the Czech Civil Code). The cancellation terms above apply instead.",
+            "Your other rights under the law are not affected, including your rights if the service is not provided as agreed."
+          ],
+          "cs": [
+            "Právo odstoupit do 14 dnů od smlouvy uzavřené online se na přepravu osob nevztahuje (§ 1840 písm. h) občanského zákoníku). Místo něj platí výše uvedené storno podmínky.",
+            "Vaše ostatní zákonná práva tím nejsou dotčena, včetně práv v případě, že služba nebude poskytnuta podle dohody."
+          ],
+          "ru": [
+            "Право отказаться в течение 14 дней от договора, заключённого онлайн, не распространяется на перевозку пассажиров (§ 1840, пункт h) Гражданского кодекса Чехии). Вместо него действуют условия отмены, указанные выше.",
+            "Другие ваши права по закону сохраняются, в том числе если услуга не оказана так, как договорились."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "productTypes": [
+      "IndividualExcursion",
+      "GroupExcursion"
+    ],
+    "shortDescription": {
+      "en": "Free cancellation up to 3 days (72 hours) before the start. After that, the price is not refunded.",
+      "cs": "Zrušení zdarma nejpozději 3 dny (72 hodin) před začátkem. Při pozdějším zrušení se cena nevrací.",
+      "ru": "Бесплатная отмена не позднее чем за 3 дня (72 часа) до начала. При более поздней отмене деньги не возвращаются."
+    },
+    "description": [
+      {
+        "title": {
+          "en": "Free cancellation: 72 hours or more before the start",
+          "cs": "Zrušení zdarma: 72 hodin a více před začátkem",
+          "ru": "Бесплатная отмена: за 72 часа и раньше"
+        },
+        "paragraphs": {
+          "en": [
+            "You can cancel your excursion free of charge up to 72 hours (3 days) before the start time in your booking.",
+            "We will refund everything you have paid."
+          ],
+          "cs": [
+            "Výlet můžete bezplatně zrušit nejpozději 72 hodin (3 dny) před časem začátku uvedeným v rezervaci.",
+            "Vrátíme vám vše, co jste zaplatili."
+          ],
+          "ru": [
+            "Экскурсию можно бесплатно отменить не позднее чем за 72 часа (3 дня) до времени начала, указанного в бронировании.",
+            "Мы вернём всё, что вы заплатили."
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "No refund: less than 72 hours before the start",
+          "cs": "Bez vrácení peněz: méně než 72 hodin před začátkem",
+          "ru": "Без возврата денег: менее чем за 72 часа"
+        },
+        "paragraphs": {
+          "en": [
+            "If you cancel later or do not come to the start, the price is not refunded."
+          ],
+          "cs": [
+            "Pokud výlet zrušíte později nebo se na začátek nedostavíte, cena se nevrací."
+          ],
+          "ru": [
+            "Если вы отмените экскурсию позже или не придёте к началу, деньги не возвращаются."
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "How to cancel",
+          "cs": "Jak rezervaci zrušit",
+          "ru": "Как отменить бронирование"
+        },
+        "paragraphs": {
+          "en": [
+            "Reply to our email about your booking and include your booking number.",
+            "What counts is the time you send the message (Prague time)."
+          ],
+          "cs": [
+            "Odpovězte na náš e-mail k rezervaci a uveďte číslo rezervace.",
+            "Rozhoduje čas odeslání zprávy (pražského času)."
+          ],
+          "ru": [
+            "Ответьте на наше письмо о бронировании и укажите номер бронирования.",
+            "Учитывается время отправки сообщения (по Праге)."
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "If we cancel the excursion",
+          "cs": "Pokud výlet zrušíme my",
+          "ru": "Если экскурсию отменим мы"
+        },
+        "paragraphs": {
+          "en": [
+            "We will refund the full price."
+          ],
+          "cs": [
+            "Vrátíme vám celou cenu."
+          ],
+          "ru": [
+            "Мы вернём полную стоимость."
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "When you get your money back",
+          "cs": "Kdy dostanete peníze zpět",
+          "ru": "Когда вернутся деньги"
+        },
+        "paragraphs": {
+          "en": [
+            "We send refunds without undue delay, within 14 days of the cancellation at the latest.",
+            "We use the same payment method you paid with."
+          ],
+          "cs": [
+            "Peníze vracíme bez zbytečného odkladu, nejpozději do 14 dnů od zrušení.",
+            "Použijeme stejný způsob platby, jakým jste platili."
+          ],
+          "ru": [
+            "Мы возвращаем деньги без неоправданной задержки, не позднее 14 дней после отмены.",
+            "Деньги придут тем же способом, которым вы платили."
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Your legal rights",
+          "cs": "Vaše zákonná práva",
+          "ru": "Ваши права по закону"
+        },
+        "paragraphs": {
+          "en": [
+            "The 14-day right to withdraw from a contract concluded online does not apply to leisure services provided on an agreed date (Section 1837(j) of the Czech Civil Code). The cancellation terms above apply instead.",
+            "Your other rights under the law are not affected, including your rights if the service is not provided as agreed."
+          ],
+          "cs": [
+            "Právo odstoupit do 14 dnů od smlouvy uzavřené online se nevztahuje na služby pro volný čas poskytované v dohodnutém termínu (§ 1837 písm. j) občanského zákoníku). Místo něj platí výše uvedené storno podmínky.",
+            "Vaše ostatní zákonná práva tím nejsou dotčena, včetně práv v případě, že služba nebude poskytnuta podle dohody."
+          ],
+          "ru": [
+            "Право отказаться в течение 14 дней от договора, заключённого онлайн, не распространяется на услуги для отдыха, которые оказываются в согласованную дату (§ 1837, пункт j) Гражданского кодекса Чехии). Вместо него действуют условия отмены, указанные выше.",
+            "Другие ваши права по закону сохраняются, в том числе если услуга не оказана так, как договорились."
+          ]
+        }
+      }
+    ]
+  }
+]

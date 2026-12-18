@@ -1,7 +1,8 @@
 const fs = require("fs");
 const path = require("path");
-const { CONTENT_DIR, environment, idsFile, readConnection, databaseIdOf, saveDatabaseId } = require("./environment.cjs");
+const { CONTENT_DIR, environment, idsFile, readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone } = require("./environment.cjs");
 const { scheduleProblems, scheduleRequest, scheduleSummary } = require("./schedule.cjs");
+const { titleHtml, paragraphHtml, sectionsHtml } = require("./rich-text.cjs");
 
 const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
 const imageType = (fileName) => IMAGE_TYPES[path.extname(fileName).toLowerCase()];
@@ -86,12 +87,6 @@ const structureProblems = () => {
 };
 exitWithProblems(structureProblems());
 
-const escapeHtml = (value) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const titleHtml = (title) => `<h3>${escapeHtml(title)}</h3>`;
-const paragraphHtml = (paragraph) => `<p>${paragraph.split("\n").map(escapeHtml).join("<br>")}</p>`;
-const descriptionHtml = (sections, code) => sections
-  .map(({ title, paragraphs }) => `${title ? titleHtml(title[code]) : ""}${paragraphs[code].map(paragraphHtml).join("")}`)
-  .join("");
 const listHtml = (items, code) => items.map(({ title, text }) => `${titleHtml(title[code])}${paragraphHtml(text[code])}`).join("");
 
 const NO_LINKS = "none";
@@ -118,7 +113,7 @@ const textsIn = (code) => ({
   name: product.name[code],
   shortDescription: product.shortDescription[code],
   seoDescription: product.seoDescription[code],
-  description: product.description ? descriptionHtml(product.description, code) : null,
+  description: product.description ? sectionsHtml(product.description, code) : null,
   planSteps: (product.plan ?? []).map(({ title, description }) => ({ title: title[code], description: description[code].join("\n\n") })),
   included: product.included ? listHtml(product.included, code) : null,
   notIncluded: product.notIncluded ? listHtml(product.notIncluded, code) : null,
@@ -194,7 +189,7 @@ const call = async (method, url, { token, json, form } = {}) => {
   if (json) headers["Content-Type"] = "application/json";
   const res = await fetch(`${api}${url}`, { method, headers, body: json ? JSON.stringify(json) : form });
   const text = await res.text();
-  if (!res.ok) throw new Error(`${method} ${url} -> ${res.status} ${text.slice(0, 500)}`);
+  if (!res.ok) throw Object.assign(new Error(`${method} ${url} -> ${res.status} ${text.slice(0, 500)}`), { status: res.status });
   return text ? JSON.parse(text) : null;
 };
 
@@ -285,7 +280,8 @@ const uploadImages = async (token, productId) => {
   if (!baseCurrency) throw new Error("No base currency is set in the database. Nothing was sent.");
 
   if (databaseId) {
-    const [current] = await call("GET", `/api/products/by-ids?ids=${databaseId}`, { token: accessToken });
+    const [current] = await call("GET", `/api/products/by-ids?ids=${databaseId}`, { token: accessToken }).catch(notFoundAsNone);
+    if (!current) return publishAgainWithoutId(productDir);
     const keptPrices = current.prices.filter((p) => !p.isCalculated).map((p) => ({ currencyId: p.currencyId, amount: p.amount }));
     const prices = price === null
       ? keptPrices

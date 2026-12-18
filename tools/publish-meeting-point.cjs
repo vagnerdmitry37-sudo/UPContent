@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const { readConnection, databaseIdOf, saveDatabaseId } = require("./environment.cjs");
+const { readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone } = require("./environment.cjs");
 
 const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
 const imageType = (fileName) => IMAGE_TYPES[path.extname(fileName).toLowerCase()];
@@ -56,7 +56,7 @@ const call = async (method, url, { token, json, form } = {}) => {
   if (json) headers["Content-Type"] = "application/json";
   const res = await fetch(`${api}${url}`, { method, headers, body: json ? JSON.stringify(json) : form });
   const text = await res.text();
-  if (!res.ok) throw new Error(`${method} ${url} -> ${res.status} ${text.slice(0, 500)}`);
+  if (!res.ok) throw Object.assign(new Error(`${method} ${url} -> ${res.status} ${text.slice(0, 500)}`), { status: res.status });
   return text ? JSON.parse(text) : null;
 };
 
@@ -75,6 +75,8 @@ const uploadImages = async (token, meetingPointId) => {
   const { accessToken } = await call("POST", "/api/auth/login", { json: { email, password } });
 
   if (databaseId) {
+    const [found] = await call("GET", `/api/meeting-points/by-ids?ids=${databaseId}`, { token: accessToken }).catch(notFoundAsNone);
+    if (!found) return publishAgainWithoutId(meetingPointDir);
     const [updated] = await call("PUT", "/api/meeting-points", { token: accessToken, json: [{ id: databaseId, ...body }] });
     console.log(`Updated meeting point ${updated.id} (languages: ${Object.keys(updated.name).join(", ")}).`);
     if (sendsImages) await uploadImages(accessToken, databaseId);

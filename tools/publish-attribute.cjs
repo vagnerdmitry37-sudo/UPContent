@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const { idsFile, readConnection, databaseIdOf, saveDatabaseId } = require("./environment.cjs");
+const { idsFile, readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone } = require("./environment.cjs");
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
@@ -46,7 +46,7 @@ const call = async (method, url, { token, json } = {}) => {
   if (json) headers["Content-Type"] = "application/json";
   const res = await fetch(`${api}${url}`, { method, headers, body: json && JSON.stringify(json) });
   const text = await res.text();
-  if (!res.ok) throw new Error(`${method} ${url} -> ${res.status} ${text.slice(0, 500)}`);
+  if (!res.ok) throw Object.assign(new Error(`${method} ${url} -> ${res.status} ${text.slice(0, 500)}`), { status: res.status });
   return text ? JSON.parse(text) : null;
 };
 
@@ -56,6 +56,8 @@ const call = async (method, url, { token, json } = {}) => {
   const { accessToken } = await call("POST", "/api/auth/login", { json: { email, password } });
 
   if (databaseId) {
+    const [found] = await call("GET", `/api/attributes/by-ids?ids=${databaseId}`, { token: accessToken }).catch(notFoundAsNone);
+    if (!found) return publishAgainWithoutId(attributeDir);
     const [updated] = await call("PUT", "/api/attributes", { token: accessToken, json: [{ id: databaseId, ...body }] });
     console.log(`Updated attribute ${updated.id} (languages: ${Object.keys(updated.label).join(", ")}).`);
     return;

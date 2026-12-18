@@ -1,0 +1,283 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["karlovy-vary"],
+  "meetingPoints": ["karlovy-vary-city-theatre-main-entrance"],
+  "vehicles": [],
+  "attributes": [],
+  "price": 13,
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": ["15:00"]
+  },
+  "mainKeyword": {
+    "en": "Karlovy Vary walking tour",
+    "cs": "pěší prohlídka Karlových Varů",
+    "ru": "пешеходная экскурсия по Карловым Варам"
+  },
+  "name": {
+    "en": "Karlovy Vary Walking Tour: Colonnades & Hot Springs",
+    "cs": "Pěší prohlídka Karlových Varů: kolonády a horké prameny",
+    "ru": "Пешеходная экскурсия по Карловым Варам: колоннады и источники"
+  },
+  "shortDescription": {
+    "en": "Karlovy Vary walking tour with a Russian-speaking guide: taste the mineral springs, see the Market and Mill Colonnades and the Hot Spring geyser, and finish at Grandhotel Pupp.",
+    "cs": "Pěší prohlídka Karlových Varů s rusky mluvícím průvodcem: ochutnávka minerálních pramenů, Tržní a Mlýnská kolonáda, gejzír Vřídlo a závěr u Grandhotelu Pupp.",
+    "ru": "Прогулка по курортному центру Карловых Вар с русскоязычным гидом: дегустация минеральной воды, Рыночная и Мельничная колоннады, гейзер Вржидло и Гранд-отель Пупп."
+  },
+  "seoDescription": {
+    "en": "Karlovy Vary walking tour in Russian: 1.5 hours among the spa colonnades, with mineral water tasting, the Hot Spring geyser and Grandhotel Pupp. Book a place.",
+    "cs": "Pěší prohlídka Karlových Varů v ruštině: 1,5 hodiny mezi kolonádami, ochutnávka minerální vody, gejzír Vřídlo a Grandhotel Pupp. Rezervujte si místo.",
+    "ru": "Пешеходная экскурсия по Карловым Варам на русском языке: 1,5 часа, главные колоннады, дегустация воды, гейзер и Гранд-отель Пупп. Забронируйте место."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Karlovy Vary walking tour is a 1.5-hour introduction to the spa town, led by a Russian-speaking guide who lives here. You walk from the City Theatre to Grandhotel Pupp, past the main colonnades, and taste the mineral water at several springs on the way.",
+          "The walk starts at a fitting place. The theatre opened in 1886 and was designed by the Viennese architects Fellner and Helmer, who also gave the town its Market Colonnade."
+        ],
+        "cs": [
+          "Pěší prohlídka Karlových Varů vás za hodinu a půl seznámí s lázeňským městem. Vede ji rusky mluvící průvodce, který tu žije. Projdete se od Městského divadla ke Grandhotelu Pupp kolem hlavních kolonád a cestou ochutnáte minerální vodu z několika pramenů.",
+          "Začátek je symbolický. Divadlo bylo otevřeno v roce 1886 a navrhli ho vídeňští architekti Fellner a Helmer, autoři karlovarské Tržní kolonády."
+        ],
+        "ru": [
+          "Пешеходная экскурсия по Карловым Варам за полтора часа познакомит вас с курортом. Её ведёт русскоязычный гид, который живёт в этом городе. Вы пройдёте от Городского театра до Гранд-отеля Пупп мимо главных колоннад и по дороге попробуете минеральную воду из нескольких источников.",
+          "Начало маршрута выбрано не случайно. Театр открылся в 1886 году, а построили его по проекту венских архитекторов Фельнера и Гельмера — авторов Рыночной колоннады."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Market Colonnade and the First Tasting",
+        "cs": "Tržní kolonáda a první ochutnávka",
+        "ru": "Рыночная колоннада и первая дегустация"
+      },
+      "paragraphs": {
+        "en": [
+          "The Market Colonnade is a white wooden building in the Swiss style, finished in 1883 and carved as finely as lace. The Charles IV Spring and the Market Spring rise here, and this is where you take your first sip. Your guide explains what is in the water and why the local cups have a spout."
+        ],
+        "cs": [
+          "Tržní kolonáda je bílá dřevěná stavba ve švýcarském stylu, dokončená v roce 1883 a vyřezávaná jemně jako krajka. Vyvěrá tu pramen Karla IV. a Tržní pramen a právě zde vodu poprvé ochutnáte. Průvodce vysvětlí, co voda obsahuje a proč mají zdejší pohárky náustek."
+        ],
+        "ru": [
+          "Рыночная колоннада — белая деревянная постройка в швейцарском стиле, законченная в 1883 году, с резьбой, похожей на кружево. Здесь находятся источник Карла IV и Рыночный источник, и с них начинается дегустация. Гид расскажет, что содержится в воде и зачем местным кружкам носик."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Mill Colonnade",
+        "cs": "Mlýnská kolonáda",
+        "ru": "Мельничная колоннада"
+      },
+      "paragraphs": {
+        "en": [
+          "The largest colonnade in Karlovy Vary was built between 1871 and 1881 to a design by Josef Zitek, the architect of the National Theatre in Prague. Five springs flow beneath its stone columns. Among them your guide talks about the town's famous visitors, from Peter the Great to Goethe, Beethoven and Chopin."
+        ],
+        "cs": [
+          "Největší karlovarská kolonáda vznikla v letech 1871 až 1881 podle návrhu Josefa Zítka, architekta Národního divadla v Praze. Pod jejím kamenným sloupořadím vyvěrá pět pramenů. Průvodce tu vypráví o slavných návštěvnících města, od Petra Velikého po Goetha, Beethovena a Chopina."
+        ],
+        "ru": [
+          "Самую большую колоннаду Карловых Вар построили в 1871–1881 годах по проекту Йозефа Зитека, архитектора Национального театра в Праге. Под её каменными сводами бьют пять источников. Здесь гид рассказывает о знаменитых гостях города — от Петра I до Гёте, Бетховена и Шопена."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Hot Spring Geyser",
+        "cs": "Gejzír Vřídlo",
+        "ru": "Гейзер Вржидло"
+      },
+      "paragraphs": {
+        "en": [
+          "The Hot Spring, Vridlo in Czech, is the best-known spring in town. Its water is hotter than 70 degrees Celsius and shoots up to 12 metres high. The glass and concrete colonnade around it dates from 1975 and looks nothing like its elegant neighbours."
+        ],
+        "cs": [
+          "Vřídlo je nejznámější pramen ve městě. Jeho voda má přes 70 °C a tryská až do výšky 12 metrů. Kolonáda ze skla a betonu, která ho obklopuje, pochází z roku 1975 a od svých elegantních sousedek se na první pohled liší."
+        ],
+        "ru": [
+          "Вржидло — самый известный источник Карловых Вар. Его горячая вода (более 70 °C) бьёт фонтаном на высоту до 12 метров. Колоннада из стекла и бетона вокруг него построена в 1975 году и совсем не похожа на своих нарядных соседок."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Moser Glass and Grandhotel Pupp",
+        "cs": "Sklo Moser a Grandhotel Pupp",
+        "ru": "Стекло Moser и Гранд-отель Пупп"
+      },
+      "paragraphs": {
+        "en": [
+          "On the way to the last stop you pass the Moser boutique and hear about the glassmaker founded in Karlovy Vary in 1857. The walk ends in front of Grandhotel Pupp, whose history goes back to 1701. Film fans may recognise it as the Hotel Splendide from the James Bond film Casino Royale."
+        ],
+        "cs": [
+          "Cestou k poslední zastávce minete butik Moser a dozvíte se o sklárně založené v Karlových Varech v roce 1857. Prohlídka končí před Grandhotelem Pupp, jehož historie sahá do roku 1701. Filmoví fanoušci v něm možná poznají hotel Splendide z bondovky Casino Royale."
+        ],
+        "ru": [
+          "По пути к последней остановке вы увидите бутик Moser и узнаете историю этой стекольной компании, основанной в Карловых Варах в 1857 году. Прогулка заканчивается у Гранд-отеля Пупп, история которого началась в 1701 году. Поклонники Джеймса Бонда узнают в нём отель «Сплендид» из фильма «Казино Рояль»."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian, for groups of up to 18 people, and suits children from 6 years. The whole route is on foot, so wear comfortable shoes. It works well on your first day: afterwards you will know which spring is which when you explore on your own."
+        ],
+        "cs": [
+          "Prohlídka je v ruštině, pro skupiny do 18 osob, a hodí se i pro děti od 6 let. Celá trasa se jde pěšky, vezměte si proto pohodlné boty. Ideální je hned první den pobytu: při dalších procházkách už budete vědět, který pramen je který."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке, в группе до 18 человек, и подходит детям от 6 лет. Весь маршрут пеший, поэтому наденьте удобную обувь. Лучше всего прийти в начале поездки: после экскурсии вы легко сориентируетесь среди колоннад и источников города."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting at the City Theatre",
+        "cs": "Setkání u Městského divadla",
+        "ru": "Встреча у Городского театра"
+      },
+      "description": {
+        "en": ["Your guide meets the group outside the main entrance of the City Theatre in the spa centre."],
+        "cs": ["Průvodce se se skupinou setká před hlavním vchodem do Městského divadla v lázeňském centru."],
+        "ru": ["Гид встречает группу у главного входа в Городской театр в курортном центре."]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Guided walk with water tasting",
+        "cs": "Procházka s průvodcem a ochutnávkou vody",
+        "ru": "Прогулка с гидом и дегустация воды"
+      },
+      "description": {
+        "en": ["In about an hour and a half you see the Market Colonnade, the Mill Colonnade, the Hot Spring geyser and the Moser boutique from outside. You taste the mineral water at several springs along the way."],
+        "cs": ["Asi za hodinu a půl uvidíte Tržní kolonádu, Mlýnskou kolonádu, gejzír Vřídlo a zvenku butik Moser. Cestou ochutnáte minerální vodu z několika pramenů."],
+        "ru": ["Примерно за полтора часа вы увидите Рыночную и Мельничную колоннады, гейзер Вржидло и фасад бутика Moser. По дороге вы попробуете минеральную воду из нескольких источников."]
+      }
+    },
+    {
+      "icon": "map-marker",
+      "title": {
+        "en": "End at Grandhotel Pupp",
+        "cs": "Závěr u Grandhotelu Pupp",
+        "ru": "Окончание у Гранд-отеля Пупп"
+      },
+      "description": {
+        "en": ["The tour ends in front of Grandhotel Pupp, where your guide tells you about the hotel and the filming of Casino Royale."],
+        "cs": ["Prohlídka končí před Grandhotelem Pupp, kde vám průvodce poví o hotelu a o natáčení filmu Casino Royale."],
+        "ru": ["Экскурсия заканчивается у Гранд-отеля Пупп, где гид расскажет об отеле и о съёмках фильма «Казино Рояль»."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "text": {
+        "en": "Certified Russian-speaking guide who lives in Karlovy Vary",
+        "cs": "Certifikovaný rusky mluvící průvodce, který žije v Karlových Varech",
+        "ru": "Сертифицированный русскоязычный гид, живущий в Карловых Варах"
+      }
+    },
+    {
+      "title": { "en": "Mineral water tasting", "cs": "Ochutnávka minerální vody", "ru": "Дегустация минеральной воды" },
+      "text": {
+        "en": "At several springs along the route",
+        "cs": "U několika pramenů na trase",
+        "ru": "Из нескольких источников по маршруту"
+      }
+    },
+    {
+      "title": { "en": "Audio equipment", "cs": "Audiozařízení", "ru": "Аудиооборудование" },
+      "text": {
+        "en": "So you can hear the guide clearly in the group",
+        "cs": "Abyste průvodce ve skupině dobře slyšeli",
+        "ru": "Чтобы хорошо слышать гида в группе"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": { "en": "Spa cup", "cs": "Lázeňský pohárek", "ru": "Курортная кружка" },
+      "text": {
+        "en": "Bring your own or buy one separately",
+        "cs": "Vezměte si vlastní, nebo si ho kupte zvlášť",
+        "ru": "Возьмите свою или купите отдельно"
+      }
+    },
+    {
+      "title": { "en": "Personal expenses", "cs": "Osobní výdaje", "ru": "Личные расходы" },
+      "text": {
+        "en": "Other drinks, snacks and souvenirs",
+        "cs": "Ostatní nápoje, občerstvení a suvenýry",
+        "ru": "Другие напитки, закуски и сувениры"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-karlovy-vary-tepla-river-autumn.jpg",
+      "shows": "Tepla river with a footbridge, St Mary Magdalene Church and autumn hills",
+      "alt": "The Tepla river in Karlovy Vary with a footbridge, church towers and wooded hills in autumn colours",
+      "source": "https://www.pexels.com/photo/autumn-view-of-karlovy-vary-with-river-reflection-39391910/",
+      "photographer": "skigh_tv",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "02-karlovy-vary-mill-colonnade-portico.jpg",
+      "shows": "Central portico of the Mill Colonnade with palms",
+      "alt": "Stone portico of the Mill Colonnade in Karlovy Vary with columns, statues and potted palms",
+      "source": "https://www.pexels.com/photo/mill-colonnade-in-karlovy-vary-czech-republic-14658436/",
+      "photographer": "Leon Huang",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "03-karlovy-vary-market-colonnade-castle-tower.jpg",
+      "shows": "Market Colonnade with the Castle Tower above it",
+      "alt": "The white wooden Market Colonnade in Karlovy Vary below the Castle Tower",
+      "source": "https://www.pexels.com/photo/charming-street-view-in-karlovy-vary-35288871/",
+      "photographer": "Raymond Petrik",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "04-karlovy-vary-grandhotel-pupp-night.jpg",
+      "shows": "Grandhotel Pupp lit up at night, name sign on the roof",
+      "alt": "Grandhotel Pupp in Karlovy Vary lit up at night with festive lights on the trees",
+      "source": "https://unsplash.com/photos/OE7iJaikYoM",
+      "photographer": "Raymond Petrik",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "05-karlovy-vary-tepla-river-reflection.jpg",
+      "shows": "Spa houses along the Tepla river with reflections",
+      "alt": "Colourful spa houses along the Tepla river in Karlovy Vary reflected in calm water",
+      "source": "https://unsplash.com/photos/Y5u4rA3dnZ4",
+      "photographer": "Pavol Svantner",
+      "license": "Unsplash License",
+      "size": "1800x1350"
+    },
+    {
+      "file": "06-karlovy-vary-autumn-panorama.jpg",
+      "shows": "Panorama of the spa centre from above, autumn, low clouds",
+      "alt": "Panorama of Karlovy Vary from above with autumn forest and low clouds over the hills",
+      "source": "https://www.pexels.com/photo/scenic-autumn-view-of-karlovy-vary-skyline-39391903/",
+      "photographer": "skigh_tv",
+      "license": "Pexels License (Free)",
+      "size": "2221x1666"
+    }
+  ]
+}

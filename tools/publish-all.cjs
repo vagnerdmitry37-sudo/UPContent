@@ -34,6 +34,7 @@ const productFolders = fs.readdirSync(path.join(CONTENT_DIR, "products"))
 
 const allJobs = [
   { tool: "publish-currencies.cjs", dir: path.join(CONTENT_DIR, "currencies") },
+  { tool: "publish-cancellation-terms.cjs", dir: path.join(CONTENT_DIR, "cancellation-terms") },
   ...foldersWith("places", "place.json").map((dir) => ({ tool: "publish-place.cjs", dir })),
   ...foldersWith("vehicles", "vehicle.json").map((dir) => ({ tool: "publish-vehicle.cjs", dir })),
   ...foldersWith("meeting-points", "meeting-point.json").map((dir) => ({ tool: "publish-meeting-point.cjs", dir })),

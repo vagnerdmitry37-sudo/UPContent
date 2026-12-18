@@ -1,6 +1,7 @@
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
+const { spawnSync } = require("child_process");
 
 const CONTENT_DIR = path.join(__dirname, "..");
 const LOCAL_API = "https://localhost:7215";
@@ -46,4 +47,16 @@ const saveDatabaseId = (dir, id) => {
   console.log(`Saved the database ID in ${idsFile}`);
 };
 
-module.exports = { CONTENT_DIR, environment, idsFile, readConnection, databaseIdOf, saveDatabaseId };
+const forgetDatabaseId = (dir) => {
+  const ids = Object.entries(readIds()).filter(([key]) => key !== idKey(dir));
+  fs.writeFileSync(idsFile, `${JSON.stringify(Object.fromEntries(ids), null, 2)}\n`);
+};
+const notFoundAsNone = (error) => (error.status === 404 ? [] : Promise.reject(error));
+const publishAgainWithoutId = (dir) => {
+  forgetDatabaseId(dir);
+  console.log(`${idKey(dir)} is no longer in the ${environment} database: removed its ID from ${idsFile} and publishing it as new.`);
+  const { status } = spawnSync(process.execPath, process.argv.slice(1), { stdio: "inherit" });
+  process.exit(status ?? 1);
+};
+
+module.exports = { CONTENT_DIR, environment, idsFile, readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone };

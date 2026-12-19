@@ -1,28 +1,21 @@
 const fs = require("fs");
 const path = require("path");
 const { idsFile, readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone } = require("./environment.cjs");
-
-const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
-const imageType = (fileName) => IMAGE_TYPES[path.extname(fileName).toLowerCase()];
+const { imageProblems, imagesSummary, uploadMissingImages } = require("./images.cjs");
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
-const UPLOAD_IMAGES = args.includes("--images");
 const LANGUAGES = ["en", "cs", "ru"];
 
 const vehicleDir = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--env");
 if (!vehicleDir) {
-  console.error("Usage: node tools/publish-vehicle.cjs <vehicleDir> [--images] [--env local|stage|production] [--dry-run]");
+  console.error("Usage: node tools/publish-vehicle.cjs <vehicleDir> [--env local|stage|production] [--dry-run]");
   process.exit(1);
 }
 
 const dataFile = path.join(vehicleDir, "vehicle.json");
 const data = JSON.parse(fs.readFileSync(dataFile, "utf8"));
 const databaseId = databaseIdOf(vehicleDir);
-const imagesDir = path.join(vehicleDir, "images");
-const images = fs.existsSync(imagesDir)
-  ? fs.readdirSync(imagesDir).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).sort()
-  : [];
 
 const isWholeNumber = (value, min, max) => Number.isInteger(value) && value >= min && value <= max;
 const problems = [];
@@ -35,8 +28,7 @@ for (const [code, text] of Object.entries(data.description || {})) if (text.leng
 if (!isWholeNumber(data.passengerCapacity, 1, 100)) problems.push("passengerCapacity must be a whole number from 1 to 100");
 if (!isWholeNumber(data.largeSuitcases, 0, 100)) problems.push("largeSuitcases must be a whole number from 0 to 100");
 if (!isWholeNumber(data.smallSuitcases, 0, 100)) problems.push("smallSuitcases must be a whole number from 0 to 100");
-if (images.length > 10) problems.push("more than 10 images (API limit per upload)");
-for (const f of images) if (fs.statSync(path.join(imagesDir, f)).size > 10 * 1024 * 1024) problems.push(`${f} is larger than 10 MB`);
+problems.push(...imageProblems(vehicleDir));
 if (problems.length) {
   console.error(`Not sent:\n  ${problems.join("\n  ")}`);
   process.exit(1);
@@ -49,11 +41,10 @@ const body = {
   largeSuitcases: data.largeSuitcases,
   smallSuitcases: data.smallSuitcases,
 };
-const sendsImages = images.length > 0 && (!databaseId || UPLOAD_IMAGES);
 console.log(databaseId ? `Update vehicle ${databaseId}` : "Create vehicle");
 console.log(`  name: ${data.name.en}`);
 console.log(`  capacity: ${data.passengerCapacity} passengers, ${data.largeSuitcases} large and ${data.smallSuitcases} small suitcases`);
-console.log(`  images to upload: ${sendsImages ? images.join(", ") : "none"}`);
+console.log(`  images: ${imagesSummary(vehicleDir)}`);
 if (DRY_RUN) {
   console.log("Dry run: nothing sent.");
   process.exit(0);
@@ -70,15 +61,6 @@ const call = async (method, url, { token, json, form } = {}) => {
   return text ? JSON.parse(text) : null;
 };
 
-const uploadImages = async (token, vehicleId) => {
-  const form = new FormData();
-  form.append("entityType", "Vehicle");
-  form.append("entityId", vehicleId);
-  for (const f of images) form.append("files", new Blob([fs.readFileSync(path.join(imagesDir, f))], { type: imageType(f) }), f);
-  const uploaded = await call("POST", "/api/images", { token, form });
-  console.log(`Uploaded ${uploaded.length} images.`);
-};
-
 (async () => {
   const { email, password, ...connection } = readConnection();
   api = connection.api;
@@ -89,7 +71,7 @@ const uploadImages = async (token, vehicleId) => {
     if (!found) return publishAgainWithoutId(vehicleDir);
     const [updated] = await call("PUT", "/api/vehicles", { token: accessToken, json: [{ id: databaseId, ...body }] });
     console.log(`Updated vehicle ${updated.id} (languages: ${Object.keys(updated.name).join(", ")}).`);
-    if (sendsImages) await uploadImages(accessToken, databaseId);
+    await uploadMissingImages(call, accessToken, vehicleDir, databaseId);
     return;
   }
 
@@ -100,7 +82,7 @@ const uploadImages = async (token, vehicleId) => {
   const [created] = await call("POST", "/api/vehicles", { token: accessToken, json: [body] });
   console.log(`Created vehicle ${created.id}.`);
   saveDatabaseId(vehicleDir, created.id);
-  if (sendsImages) await uploadImages(accessToken, created.id);
+  await uploadMissingImages(call, accessToken, vehicleDir, created.id);
 })().catch((error) => {
   console.error(error.message);
   process.exit(1);

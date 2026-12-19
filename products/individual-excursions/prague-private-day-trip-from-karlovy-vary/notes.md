@@ -20,7 +20,7 @@ Note on photo 2: the cathedral spire sits close to the top edge, so it has less 
 
 ## To verify
 
-- Price: 0 (placeholder, set the real price per group in UPAdmin)
+- Price per group: 200 EUR, 222 USD, 5000 CZK, confirmed by the user on 2026-12-19.
 - Changed by you on 2026-12-11 (replaces the 2026-12-04 facts below where they differ): the private guide is a paid extra, not included; the plan is a 1.5-hour drive, 6 hours in Prague (3 with a guide and 3 free, or all 6 free), a 1.5-hour drive back, about 9 hours in all.
 - Confirmed by you on 2026-12-04: private car and driver, a private guide who walks you around Prague, pickup and drop-off at the hotel in Karlovy Vary, about 10 hours door to door, the classic route (Prague Castle, Charles Bridge, Old Town Square). Price later (0 placeholder; the API needs a base-currency price, and this type is priced per group).
 - Plan order (Castle, then Charles Bridge, then Old Town Square) is the usual downhill walk, but the order was not confirmed. Where the guide meets you in Prague and how long you spend there are not stated because they are not confirmed.

@@ -99,9 +99,9 @@ Each meeting point is one folder: `meeting-points/<slug>/` with `meeting-point.j
 }
 ```
 
-Save with `node tools/publish-meeting-point.cjs meeting-points/<slug> [--images] [--env local|stage|production] [--dry-run]` (local by default: the UP API must be running at `https://localhost:7215`; see "Environments" in `CLAUDE.md`):
+Save with `node tools/publish-meeting-point.cjs meeting-points/<slug> [--env local|stage|production] [--dry-run]` (local by default: the UP API must be running at `https://localhost:7215`; see "Environments" in `CLAUDE.md`):
 - **No ID for the environment yet:** creates the meeting point, uploads `images/` in file order, and saves the new ID in `database-ids/<environment>.json`.
-- **ID present:** updates name, description and coordinates. Photos are uploaded only with `--images`, and they are **added** to the existing ones, so remove old photos in UPAdmin first when replacing them.
+- **ID present:** updates name, description and coordinates. Photos missing there (compared by file name) are uploaded and **added** to the existing ones. To replace a photo, give the new file a new name and delete the old one in UPAdmin.
 
 ## 9. Checklist before saving
 

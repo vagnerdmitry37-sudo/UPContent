@@ -1,0 +1,22 @@
+{
+  "attributes/flight-number": "bf9420fa75362066a28da29ae1fd907b983d5ca4c463cb4f6ef9a33ffc5db0f5",
+  "cancellation-terms": "82dea8579d633e9692b760bb33193e551455513e314d1396d69b69055890546e",
+  "currencies": "eb109bee758663ad89133955c71e91c75b7b31bc8f2beecd00364fe823bb3dcd",
+  "meeting-points/karlovy-vary-city-theatre-main-entrance": "f7f3a3a0ffd6a38b5e252c33194d5f35f2c8a674fc69fa57bea0c0a5b6740a38",
+  "meeting-points/karlovy-vary-hotel-pavlov-concrete-area": "661088b3ff550fc58241502f20264f1e04fbb566be650e616fa1ddd2a2a2d0e7",
+  "meeting-points/karlovy-vary-your-hotel": "23440a38f244b3f6cea41223daee84e4dc6a509fbde4d2a51e3ef5f474b515bb",
+  "meeting-points/prague-airport-terminal-1-arrivals-mattoni-bar": "1a5f53fe19c01c4cafd86b6c2c5363d4815ea0b991d429f04e153737661c343a",
+  "meeting-points/prague-airport-terminal-2-arrivals-exit": "45d2f31d9e4876dcb6d73003d259dfc0ec51bf12e096b5d4117cf3b827c4d65d",
+  "places/karlovy-vary": "fbd64fbc052aa83ef63c7921ed5dbfea5cf6c107df8cc0f97da729edef66a4f6",
+  "places/prague": "d85b4659a01d4b1195da870274f622bfe464dd959d6eccbe9bbad142f880d84f",
+  "places/prague-airport": "d23f32831aa8d9281995e753306b35f75ab479670df599f4e7266df8113e7c6e",
+  "products/group-excursions/karlovy-vary-walking-tour": "18fb34d45791f7e9b5d986f7697c6e5252db67db21039118a99bb9b141a348af",
+  "products/group-excursions/prague-excursion-from-karlovy-vary": "c16a5856b103bb9d8df4928041d2696054690f8d45cecb646a526fa8e3c719dc",
+  "products/group-transfers/shared-transfer-karlovy-vary-to-prague": "c70ea9890583255d6b9228bfec57e405e61864273ee7f5c545494bebeb6e22a7",
+  "products/individual-excursions/prague-private-day-trip-from-karlovy-vary": "eb237f04130149aee9138e16869bb30041fbff5ff7fb05f8bfd41bb8d4102b0e",
+  "products/individual-transfers/private-transfer-karlovy-vary-to-prague-airport": "a95ce7b2856c37c33b4f6da7e9a33f7e3d7672b10deb2c93a036e9164978a25f",
+  "products/individual-transfers/private-transfer-prague-airport-to-karlovy-vary": "4b1a44cf594384436e0058e3e434bc9995ae742b2235e611eb196297b3d493b3",
+  "vehicles/coach": "872cbb7228fb41744eab207a305dadf3afa0ae25e45e8c87908f7919d123b407",
+  "vehicles/minivan": "2d03471a18eb22bd96e0dee869dde3aa7d4d7f3f53d8cbe36ae525240116c355",
+  "vehicles/standard-car": "2202ec3c2cb162a2fa5941d94f84e63416f65aea880c501131bbe1dc59019865"
+}

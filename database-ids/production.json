@@ -1,0 +1,20 @@
+{
+  "attributes/flight-number": "01a289dc-0d3e-75ca-8bc3-9ed21d9a4fa2",
+  "meeting-points/karlovy-vary-city-theatre-main-entrance": "01a28f26-724b-7bd4-adee-38fd6d2bcbe6",
+  "meeting-points/karlovy-vary-hotel-pavlov-concrete-area": "01a28f26-75f8-7095-8da2-3e5f7c3a1a9a",
+  "meeting-points/karlovy-vary-your-hotel": "01a28f26-78b0-7c71-822d-1f9685077bdf",
+  "meeting-points/prague-airport-terminal-1-arrivals-mattoni-bar": "01a28f26-8805-7fa5-b0aa-bdc2de250810",
+  "meeting-points/prague-airport-terminal-2-arrivals-exit": "01a28f26-9356-74a9-b9bc-63a536306f3d",
+  "places/karlovy-vary": "01a289db-c4ac-766e-9d28-bb888689e984",
+  "places/prague": "01a289db-d203-7a72-84d8-fb395fa8ea80",
+  "places/prague-airport": "01a289db-db07-7d9a-b6b4-a45ba7079e62",
+  "products/group-excursions/karlovy-vary-walking-tour": "01a28f26-9917-7a18-81e8-5a574b2dc4cc",
+  "products/group-excursions/prague-excursion-from-karlovy-vary": "01a28f26-d332-7d6f-9c63-940a6a4db81e",
+  "products/group-transfers/shared-transfer-karlovy-vary-to-prague": "01a289dc-152e-7ccc-8eae-f76bdf924972",
+  "products/individual-excursions/prague-private-day-trip-from-karlovy-vary": "01a289dc-28e0-72b1-bb2d-2d3edf322ca6",
+  "products/individual-transfers/private-transfer-karlovy-vary-to-prague-airport": "01a289dc-5c18-7264-9875-50859afe474e",
+  "products/individual-transfers/private-transfer-prague-airport-to-karlovy-vary": "01a28f27-16b5-7338-99b9-bea35b5d031f",
+  "vehicles/coach": "01a289db-e376-7a46-a0b2-793666f1efd5",
+  "vehicles/minivan": "01a289db-e923-7994-9cbb-574c735d775c",
+  "vehicles/standard-car": "01a289db-fa4e-7708-9b71-b5610517d167"
+}

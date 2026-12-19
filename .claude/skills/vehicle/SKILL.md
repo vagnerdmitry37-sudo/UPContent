@@ -96,9 +96,9 @@ Each vehicle is one folder: `vehicles/<slug>/` with `vehicle.json` and `images/`
 }
 ```
 
-Save with `node tools/publish-vehicle.cjs vehicles/<slug> [--images] [--env local|stage|production] [--dry-run]` (local by default: the UP API must be running at `https://localhost:7215`; see "Environments" in `CLAUDE.md`):
+Save with `node tools/publish-vehicle.cjs vehicles/<slug> [--env local|stage|production] [--dry-run]` (local by default: the UP API must be running at `https://localhost:7215`; see "Environments" in `CLAUDE.md`):
 - **No ID for the environment yet:** refuses a duplicate English name, creates the vehicle, uploads `images/` in file order, and saves the new ID in `database-ids/<environment>.json`.
-- **ID present:** updates name, description and capacity. Photos are uploaded only with `--images`, and they are **added** to the existing ones, so remove old photos in UPAdmin first when replacing them.
+- **ID present:** updates name, description and capacity. Photos missing there (compared by file name) are uploaded and **added** to the existing ones. To replace a photo, give the new file a new name and delete the old one in UPAdmin.
 
 Products link to vehicles by slug in `vehicles` of their `product.json`, sent by `publish-product.cjs`. A vehicle used by a product can't be deleted.
 

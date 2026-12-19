@@ -12,6 +12,11 @@
     "minivan"
   ],
   "attributes": [],
+  "prices": {
+    "EUR": 200,
+    "USD": 222,
+    "CZK": 5000
+  },
   "schedule": {
     "availability": "EveryDay",
     "dailyDepartureTimes": []

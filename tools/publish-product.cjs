@@ -3,9 +3,7 @@ const path = require("path");
 const { CONTENT_DIR, environment, idsFile, readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone } = require("./environment.cjs");
 const { scheduleProblems, scheduleRequest, scheduleSummary } = require("./schedule.cjs");
 const { titleHtml, paragraphHtml, sectionsHtml } = require("./rich-text.cjs");
-
-const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
-const imageType = (fileName) => IMAGE_TYPES[path.extname(fileName).toLowerCase()];
+const { imageProblems, imagesSummary, uploadMissingImages } = require("./images.cjs");
 
 const args = process.argv.slice(2);
 const productDir = args[0];
@@ -161,12 +159,7 @@ for (const t of allTexts) {
     if (t[field] && t[field].length > 20000) problems.push(`${t.code}: ${field} HTML longer than 20000`);
   }
 }
-const imagesDir = path.join(productDir, "images");
-const images = fs.existsSync(imagesDir)
-  ? fs.readdirSync(imagesDir).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).sort()
-  : [];
-if (images.length > 10) problems.push("more than 10 images (API limit per upload)");
-for (const f of images) if (fs.statSync(path.join(imagesDir, f)).size > 10 * 1024 * 1024) problems.push(`${f} is larger than 10 MB`);
+problems.push(...imageProblems(productDir));
 exitWithProblems(problems);
 
 console.log(`${databaseId ? `Product to update (${databaseId})` : "Product to create"}:`);
@@ -188,7 +181,7 @@ for (const t of allTexts) {
     if (t[field] !== null) console.log(`    ${field}: ${t[field] || "(empty, clears the field)"}`);
   }
 }
-if (!databaseId) console.log(`  images (${images.length}): ${images.join(", ")}`);
+console.log(`  images: ${imagesSummary(productDir)}`);
 if (DRY_RUN) {
   console.log("Dry run: nothing sent.");
   process.exit(0);
@@ -258,20 +251,6 @@ const saveSchedule = async (token, productId) => {
   console.log(`Schedule: ${scheduleSummary(schedule)}.`);
 };
 
-const uploadImages = async (token, productId) => {
-  if (!images.length) return;
-  const form = new FormData();
-  form.append("entityType", "Product");
-  form.append("entityId", productId);
-  for (const f of images) {
-    const buffer = fs.readFileSync(path.join(imagesDir, f));
-    form.append("files", new Blob([buffer], { type: imageType(f) }), f);
-  }
-  const uploaded = await call("POST", "/api/images", { token, form });
-  console.log(`Uploaded ${uploaded.length} images:`);
-  for (const img of [...uploaded].sort((a, b) => a.sortOrder - b.sortOrder)) console.log(`  ${img.sortOrder}  ${img.fileName}`);
-};
-
 (async () => {
   const { email, password, ...connection } = readConnection();
   api = connection.api;
@@ -297,9 +276,10 @@ const uploadImages = async (token, productId) => {
     if (!current) return publishAgainWithoutId(productDir);
     const request = { id: databaseId, prices: priceRequests(currencyList, baseCurrency, current), ...productFields(current) };
     const [updated] = await call("PUT", "/api/products", { token: accessToken, json: [request] });
-    console.log(`Updated product ${updated.id} (status ${updated.status}, languages: ${Object.keys(updated.name).join(", ")}). Images were not changed.`);
+    console.log(`Updated product ${updated.id} (status ${updated.status}, languages: ${Object.keys(updated.name).join(", ")}).`);
     await replacePlanSteps(accessToken, updated.id);
     await saveSchedule(accessToken, updated.id);
+    await uploadMissingImages(call, accessToken, productDir, updated.id);
     return;
   }
 
@@ -311,10 +291,10 @@ const uploadImages = async (token, productId) => {
   const request = { prices: priceRequests(currencyList, baseCurrency, null), ...productFields(null) };
   const [created] = await call("POST", "/api/products", { token: accessToken, json: [request] });
   console.log(`Created product ${created.id} (prices: ${pricesSummary() || `0 ${baseCurrency.code}`}, languages: ${Object.keys(created.name).join(", ")})`);
-  await replacePlanSteps(accessToken, created.id);
-  await uploadImages(accessToken, created.id);
   saveDatabaseId(productDir, created.id);
+  await replacePlanSteps(accessToken, created.id);
   await saveSchedule(accessToken, created.id);
+  await uploadMissingImages(call, accessToken, productDir, created.id);
 })().catch((e) => {
   console.error(`FAILED: ${e.message}`);
   process.exit(1);

@@ -1,8 +1,9 @@
 const { spawnSync } = require("child_process");
 const fs = require("fs");
 const path = require("path");
-const { CONTENT_DIR, environment, databaseIdOf } = require("./environment.cjs");
+const { CONTENT_DIR, environment, readConnection, databaseIdOf } = require("./environment.cjs");
 const { fingerprintOf, publishedFingerprintOf, saveFingerprint } = require("./fingerprints.cjs");
+const { missingImages } = require("./images.cjs");
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
@@ -58,31 +59,58 @@ if (unmatched.length) {
 }
 const isPublished = ({ dir, dataFile, hasDatabaseId }) =>
   publishedFingerprintOf(dir) === fingerprintOf(dataFile) && (!hasDatabaseId || databaseIdOf(dir) !== null);
-const jobsToSend = () => {
-  if (selections.length) return allJobs.filter((job) => selections.some((selection) => isSelected(job, selection)));
-  return SEND_ALL ? allJobs : allJobs.filter((job) => !isPublished(job));
+const publicGet = async (method, url) => {
+  const response = await fetch(`${readConnection().api}${url}`, { method });
+  if (!response.ok) throw new Error(`${method} ${url} -> ${response.status}`);
+  return response.json();
 };
-const jobs = jobsToSend();
+const photoJobsFor = async (jobs) => {
+  const photoJobs = [];
+  for (const job of jobs.filter(({ hasDatabaseId }) => hasDatabaseId)) {
+    const missing = await missingImages(publicGet, job.dir, databaseIdOf(job.dir));
+    if (missing.length) photoJobs.push({ ...job, tool: "publish-images.cjs" });
+  }
+  return photoJobs;
+};
+const jobsToSend = async () => {
+  if (selections.length) return allJobs.filter((job) => selections.some((selection) => isSelected(job, selection)));
+  if (SEND_ALL) return allJobs;
+  const changedJobs = allJobs.filter((job) => !isPublished(job));
+  const photoJobs = await photoJobsFor(allJobs.filter(isPublished));
+  if (changedJobs.length) console.log(`${changedJobs.length} of ${allJobs.length} folders are new or changed (${environment}).`);
+  if (photoJobs.length) console.log(`${photoJobs.length} unchanged folders have photos missing in ${environment}, only those photos are sent.`);
+  return [...changedJobs, ...photoJobs];
+};
 
-if (!jobs.length) {
-  console.log(`Nothing changed since the last publish (${environment}). Use --all to send everything.`);
-  process.exit(0);
-}
-if (!selections.length && !SEND_ALL) console.log(`${jobs.length} of ${allJobs.length} folders are new or changed (${environment}).`);
-
-const failedFolders = [];
-for (const [index, { tool, dir, dataFile }] of jobs.entries()) {
-  const folder = path.relative(CONTENT_DIR, dir);
-  console.log(`\n[${index + 1}/${jobs.length}] ${folder} -> ${environment}`);
+const publish = ({ tool, dir, dataFile }) => {
   const toolArgs = [path.join(__dirname, tool), dir, "--env", environment, ...(DRY_RUN ? ["--dry-run"] : [])];
   const fingerprint = fingerprintOf(dataFile);
   const { status } = spawnSync(process.execPath, toolArgs, { stdio: "inherit" });
-  if (status !== 0) failedFolders.push(folder);
-  else if (!DRY_RUN) saveFingerprint(dir, fingerprint);
-}
+  if (status !== 0) return false;
+  if (!DRY_RUN) saveFingerprint(dir, fingerprint);
+  return true;
+};
 
-console.log(`\n${DRY_RUN ? "Dry run: checked" : "Published"} ${jobs.length - failedFolders.length} of ${jobs.length} folders (${environment}).`);
-if (failedFolders.length) {
-  console.error(`Failed, see the messages above:\n- ${failedFolders.join("\n- ")}`);
-  process.exit(1);
-}
+(async () => {
+  const jobs = await jobsToSend();
+  if (!jobs.length) {
+    console.log(`Nothing changed and no photos are missing (${environment}). Use --all to send everything.`);
+    return;
+  }
+
+  const failedFolders = [];
+  for (const [index, job] of jobs.entries()) {
+    const folder = path.relative(CONTENT_DIR, job.dir);
+    console.log(`\n[${index + 1}/${jobs.length}] ${folder} -> ${environment}`);
+    if (!publish(job)) failedFolders.push(folder);
+  }
+
+  console.log(`\n${DRY_RUN ? "Dry run: checked" : "Published"} ${jobs.length - failedFolders.length} of ${jobs.length} folders (${environment}).`);
+  if (failedFolders.length) {
+    console.error(`Failed, see the messages above:\n- ${failedFolders.join("\n- ")}`);
+    process.exitCode = 1;
+  }
+})().catch((error) => {
+  console.error(`Nothing was sent, the photos in ${environment} could not be checked: ${error.message}`);
+  process.exitCode = 1;
+});

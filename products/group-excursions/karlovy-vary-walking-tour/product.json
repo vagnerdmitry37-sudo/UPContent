@@ -3,6 +3,7 @@
   "fromPlaces": ["karlovy-vary"],
   "toPlaces": ["karlovy-vary"],
   "meetingPoints": ["karlovy-vary-city-theatre-main-entrance"],
+  "dropoffPoints": [],
   "vehicles": [],
   "attributes": [],
   "prices": {

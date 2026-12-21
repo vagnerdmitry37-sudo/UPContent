@@ -10,6 +10,7 @@
     "prague-airport-terminal-1-arrivals-mattoni-bar",
     "prague-airport-terminal-2-arrivals-exit"
   ],
+  "dropoffPoints": [],
   "vehicles": [
     "minivan",
     "standard-car"

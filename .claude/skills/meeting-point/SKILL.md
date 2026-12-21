@@ -9,6 +9,8 @@ description: Create or improve a meeting point (the reusable place where a drive
 
 A meeting point is one place that many products reuse (`api/meeting-points` in the UP API). It has a translatable **Name** and **Description**, **coordinates** and optional **photos**. Its only job is to get a traveller who has never been there to the exact spot. Every rule below serves that job.
 
+A **drop-off point** (where a transfer ends, such as an airport's departures level) is the same kind of entry in the same `meeting-points/` folder; a product lists it in `dropoffPoints` instead of `meetingPoints`. Follow `meeting-points/prague-airport-terminal-1-departures/`: the description says where the driver drops the traveller off and helps them choose the right point, and nobody waits there. An arrivals spot is never reused for a drop-off.
+
 ## 1. Input
 
 Ask in **one** short question for whatever is missing:

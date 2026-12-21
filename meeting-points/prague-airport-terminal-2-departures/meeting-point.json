@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Prague Airport Terminal 2 – Departures",
+    "cs": "Letiště Praha, Terminál 2 – odlety",
+    "ru": "Аэропорт Праги, Терминал 2 – вылет"
+  },
+  "description": {
+    "en": "Terminal 2 is for flights within the Schengen area. Your driver will drop you off at the departures level of the terminal.",
+    "cs": "Terminál 2 slouží pro lety v rámci schengenského prostoru. Řidič vás vysadí u odletové haly terminálu.",
+    "ru": "Терминал 2 предназначен для рейсов внутри Шенгенской зоны. Водитель высадит вас у зоны вылета терминала."
+  },
+  "latitude": null,
+  "longitude": null,
+  "images": [],
+  "verify": [
+    "No coordinates yet, so the website shows no map: the exact entrance where the driver stops is not confirmed. Copy it from Google Maps.",
+    "No photo: take one of the departures entrance on site.",
+    "Which flights use the terminal is taken from https://www.prg.aero/en/regular-and-charter-flights (see the Karlovy Vary to Prague Airport transfer)."
+  ]
+}

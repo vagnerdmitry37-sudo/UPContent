@@ -7,6 +7,10 @@
     "prague-airport"
   ],
   "meetingPoints": [],
+  "dropoffPoints": [
+    "prague-airport-terminal-1-departures",
+    "prague-airport-terminal-2-departures"
+  ],
   "vehicles": [
     "minivan",
     "standard-car"

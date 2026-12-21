@@ -18,10 +18,10 @@ if (!productDir || !fs.existsSync(path.join(productDir, PRODUCT_FILE))) {
 const RICH_TEXT_FIELDS = ["description", "included", "notIncluded"];
 const TYPES = ["GroupExcursion", "IndividualExcursion", "GroupTransfer", "IndividualTransfer"];
 const FIELDS = [
-  "type", "fromPlaces", "toPlaces", "meetingPoints", "vehicles", "attributes", "prices", "schedule", "mainKeyword",
+  "type", "fromPlaces", "toPlaces", "meetingPoints", "dropoffPoints", "vehicles", "attributes", "prices", "schedule", "mainKeyword",
   "name", "shortDescription", "seoDescription", "description", "plan", "included", "notIncluded", "images",
 ];
-const LIST_FIELDS = ["fromPlaces", "toPlaces", "meetingPoints", "vehicles", "attributes", "description", "plan", "included", "notIncluded", "images"];
+const LIST_FIELDS = ["fromPlaces", "toPlaces", "meetingPoints", "dropoffPoints", "vehicles", "attributes", "description", "plan", "included", "notIncluded", "images"];
 const DEFAULT_PLAN_ICON = "circle";
 const PLAN_ICON_PATTERN = /^[a-z0-9-]+$/;
 const MAX_PLAN_DURATION_MINUTES = 10080;
@@ -96,6 +96,7 @@ const slugLinks = (field, folder) => product[field]?.map((slug) => linkIn(folder
 const fromPlaces = slugLinks("fromPlaces", "places") ?? [];
 const toPlaces = slugLinks("toPlaces", "places") ?? [];
 const meetingPoints = slugLinks("meetingPoints", "meeting-points");
+const dropoffPoints = slugLinks("dropoffPoints", "meeting-points");
 const vehicles = slugLinks("vehicles", "vehicles");
 const attributes = product.attributes?.map((attribute) => linkIn("attributes", attribute)) ?? null;
 const linkSummary = (links) => {
@@ -144,7 +145,7 @@ if (schedule) problems.push(...scheduleProblems(schedule));
 if (!TYPES.includes(type)) problems.push(`type must be ${TYPES.join(", ")}`);
 if (!fromPlaces.length) problems.push("fromPlaces needs at least one place slug");
 if (!toPlaces.length) problems.push("toPlaces needs at least one place slug");
-for (const links of [fromPlaces, toPlaces, meetingPoints, vehicles, attributes]) {
+for (const links of [fromPlaces, toPlaces, meetingPoints, dropoffPoints, vehicles, attributes]) {
   for (const link of links ?? []) if (link.problem) problems.push(link.problem);
 }
 for (const t of allTexts) {
@@ -170,7 +171,7 @@ if (!hasPlan) console.log(`  plan: not in ${PRODUCT_FILE}, ${databaseId ? "keeps
 console.log(`  type:  ${type}\n  prices: ${pricesSummary() || (databaseId ? "keep current" : "none, created with 0")}`);
 console.log(`  schedule: ${schedule ? scheduleSummary(schedule) : `not in ${PRODUCT_FILE}, ${databaseId ? "keeps the database value" : "none"}`}`);
 console.log(`  from:  ${fromPlaces.map((p) => p.slug).join(", ")}\n  to:    ${toPlaces.map((p) => p.slug).join(", ")}`);
-console.log(`  meeting points: ${linkSummary(meetingPoints)}\n  vehicles: ${linkSummary(vehicles)}\n  attributes: ${linkSummary(attributes)}`);
+console.log(`  meeting points: ${linkSummary(meetingPoints)}\n  drop-off points: ${linkSummary(dropoffPoints)}\n  vehicles: ${linkSummary(vehicles)}\n  attributes: ${linkSummary(attributes)}`);
 for (const t of allTexts) {
   console.log(`  ${t.code}: ${t.name} (short ${t.shortDescription.length}, seo ${t.seoDescription.length}${hasPlan ? `, plan ${planSteps.length} steps` : ""})`);
   for (const [index, step] of t.planSteps.entries()) {
@@ -219,6 +220,7 @@ const productFields = (current) => {
     fromPlaceIds: fromPlaces.map((p) => p.id),
     toPlaceIds: toPlaces.map((p) => p.id),
     meetingPointIds: (meetingPoints ?? current?.meetingPoints ?? []).map((m) => m.id),
+    dropoffPointIds: (dropoffPoints ?? current?.dropoffPoints ?? []).map((m) => m.id),
     vehicleIds: (vehicles ?? current?.vehicles ?? []).map((v) => v.id),
     attributes: (attributes ?? current?.attributes ?? []).map(({ id, isRequired }) => ({ id, isRequired })),
   };

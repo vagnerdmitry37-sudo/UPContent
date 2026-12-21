@@ -11,10 +11,16 @@ const MAX_TEXT = 50000;
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
+const onlyIndex = args.indexOf("--only");
+const selectedNames = onlyIndex === -1 ? TEXT_NAMES : TEXT_NAMES.filter((name) => name === args[onlyIndex + 1]);
+if (!selectedNames.length) {
+  console.error(`Use --only with one of: ${TEXT_NAMES.join(", ")}.`);
+  process.exit(1);
+}
 
-const textsDir = args.find((arg, index) => !arg.startsWith("--") && args[index - 1] !== "--env");
+const textsDir = args.find((arg, index) => !arg.startsWith("--") && !["--env", "--only"].includes(args[index - 1]));
 if (!textsDir) {
-  console.error("Usage: node tools/publish-legal-texts.cjs <textsDir> [--env local|stage|production] [--dry-run]");
+  console.error("Usage: node tools/publish-legal-texts.cjs <textsDir> [--only privacyPolicy|termsAndConditions] [--env local|stage|production] [--dry-run]");
   process.exit(1);
 }
 
@@ -53,10 +59,10 @@ if (problems.length) {
 }
 
 const legalTexts = Object.fromEntries(
-  TEXT_NAMES.map((name) => [name, Object.fromEntries(LANGUAGES.map((code) => [code, sectionsHtml(texts[name], code)]))]),
+  selectedNames.map((name) => [name, Object.fromEntries(LANGUAGES.map((code) => [code, sectionsHtml(texts[name], code)]))]),
 );
 
-for (const name of TEXT_NAMES) {
+for (const name of selectedNames) {
   const lengths = LANGUAGES.map((code) => `${code} ${legalTexts[name][code].length}`).join(", ");
   console.log(`${name}: ${texts[name].length} sections, characters of HTML: ${lengths}`);
 }
@@ -79,10 +85,10 @@ const call = async (method, url, { token, json } = {}) => {
   const { email, password, ...connection } = readConnection();
   api = connection.api;
   const company = await call("GET", "/api/company");
-  if (!company.name) throw new Error("Save the company details in the admin panel first (Company -> Company details).");
+  if (!company.name) throw new Error("Publish the company details first (tools/publish-company.cjs).");
   const { accessToken: token } = await call("POST", "/api/auth/login", { json: { email, password } });
   await call("PUT", "/api/company", { token, json: { ...company, ...legalTexts } });
-  console.log(`Saved the privacy policy and the terms and conditions (${environment}).`);
+  console.log(`Saved ${selectedNames.join(" and ")} (${environment}).`);
 })().catch((error) => {
   console.error(`FAILED: ${error.message}`);
   process.exit(1);

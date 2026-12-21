@@ -42,6 +42,7 @@ const productJobs = fs.readdirSync(path.join(CONTENT_DIR, "products"))
 
 const allJobs = [
   listJob("currencies", "publish-currencies.cjs"),
+  listJob("company", "publish-company.cjs"),
   listJob("cancellation-terms", "publish-cancellation-terms.cjs"),
   ...jobsIn("places", "place.json", "publish-place.cjs"),
   ...jobsIn("vehicles", "vehicle.json", "publish-vehicle.cjs"),

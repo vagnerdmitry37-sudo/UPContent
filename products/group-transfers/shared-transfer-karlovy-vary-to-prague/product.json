@@ -13,6 +13,11 @@
     "standard-car"
   ],
   "attributes": [],
+  "prices": {
+    "EUR": 30,
+    "USD": 33,
+    "CZK": 750
+  },
   "schedule": {
     "availability": "EveryDay",
     "dailyDepartureTimes": []

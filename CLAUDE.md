@@ -81,5 +81,8 @@ All terms are in one list, `cancellation-terms/cancellation-terms.json`, saved w
 - Free cancellation: transfers up to 24 hours before departure, excursions up to 72 hours before the start. Later cancellations and no-shows are not refunded. If we cancel, the full price is refunded.
 - Czech Civil Code: the 14-day withdrawal right does not apply to passenger transport (§ 1840 h) or to leisure services on an agreed date (§ 1837 j). A disproportionate penalty is not allowed (§ 1814 (1) l). Check the law again before changing a deadline or a refund rule.
 
+## Privacy policy and terms
+Both legal texts are in `company/legal-texts.json` (`privacyPolicy` and `termsAndConditions`, each a list of sections with a `title` and `paragraphs`), with open points in `company/notes.md`. Save them with `node tools/publish-legal-texts.cjs company [--env ...] [--dry-run]`. It replaces only these two texts and keeps the other company details, which must be saved first in UPAdmin (Company -> Company details). `publish-all.cjs` leaves them out on purpose: a lawyer must approve the texts before they go to production. The free cancellation deadlines are repeated there, so change them together with the cancellation terms.
+
 ## Attributes
 An attribute is a question the customer answers when booking (for example the flight number), reused by every product that needs it. Each one lives in `attributes/<slug>/attribute.json` (`type`: `Booking`; `inputType`: `Text`, `LongText` or `Number`; `label` of at most 200 and `description` of at most 500 characters in EN, CS, RU) and is saved with `node tools/publish-attribute.cjs <attributeDir> [--env ...] [--dry-run]`. Current attributes: Flight number.

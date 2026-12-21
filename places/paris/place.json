@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Paris",
+    "cs": "Paříž",
+    "ru": "Париж"
+  },
+  "description": {
+    "en": "The capital of France on the Seine, known for the Eiffel Tower, Notre-Dame Cathedral, the Louvre and the Champs-Elysees.",
+    "cs": "Hlavní město Francie na řece Seině, známé Eiffelovou věží, katedrálou Notre-Dame, Louvrem a třídou Champs-Élysées.",
+    "ru": "Столица Франции на реке Сене, известная Эйфелевой башней, собором Нотр-Дам, Лувром и Елисейскими полями."
+  },
+  "images": [
+    {
+      "file": "01-paris-eiffel-tower-seine-dusk.jpg",
+      "source": "https://unsplash.com/photos/eiffel-tower-paris-france-nnzkZNYWHaU",
+      "photographer": "Chris Karidis",
+      "license": "Unsplash License, checked on the photo page on 2026-12-21",
+      "alt": "The Eiffel Tower above the Seine in Paris under a pink evening sky"
+    }
+  ],
+  "verify": []
+}

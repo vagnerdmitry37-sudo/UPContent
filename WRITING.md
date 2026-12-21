@@ -24,7 +24,7 @@ Write English, Czech and Russian from the same facts, not word for word. Read ea
 - **Bring:** anything needed but not in the price (a spa cup for the tasting), with what to do about it.
 - **Inside or outside:** say when a sight is only passed or seen from outside. "You see the cathedral" alone leaves the customer guessing. When a paid sight is seen only from outside, its tickets also go under Not included.
 - **Audience:** language of the tour, group size, age and footwear, when confirmed.
-- **Already on the website:** the product page shows the vehicle with its number of seats, the duration, the price with its currency, the meeting point map and the cancellation terms. Don't repeat them in the texts to fill a gap. Group size goes into the texts only for a tour without a vehicle.
+- **Already on the website:** the product page shows the vehicle (without its number of seats), the duration, the price with its currency, the meeting point map and the cancellation terms. Don't repeat them in the texts to fill a gap. Group size goes into the texts only for a tour without a vehicle.
 - **Say each practical fact in one place.** Something the customer must bring or pay for goes under Not included, not under Included as well.
 
 ## 4. Facts

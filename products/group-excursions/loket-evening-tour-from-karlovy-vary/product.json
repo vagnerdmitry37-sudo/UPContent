@@ -1,0 +1,363 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "loket"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "minivan",
+    "coach"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 33,
+    "CZK": 800
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Thursday",
+        "departureTime": "16:00"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Loket evening tour from Karlovy Vary",
+    "cs": "večerní výlet do Lokte z Karlových Varů",
+    "ru": "вечерняя экскурсия в Локет из Карловых Вар"
+  },
+  "name": {
+    "en": "Loket Evening Tour from Karlovy Vary: Castle & Brewery",
+    "cs": "Večerní výlet do Lokte z Karlových Varů: hrad a pivovar",
+    "ru": "Вечерняя экскурсия в Локет из Карловых Вар: замок и пивоварня"
+  },
+  "shortDescription": {
+    "en": "Loket evening tour from Karlovy Vary with a guide: the old town and its castle, then an evening at the St Florian family brewery with a medieval-style show. Dinner is paid separately.",
+    "cs": "Večerní výlet do Lokte z Karlových Varů s průvodcem: staré město a hrad, potom večer v rodinném pivovaru Svatý Florian s programem ve středověkém stylu. Večeře se platí zvlášť.",
+    "ru": "Вечерняя экскурсия в Локет из Карловых Вар с гидом: старый город и замок, затем вечер в семейной пивоварне «Св. Флориан» с шоу в средневековом стиле. Ужин оплачивается отдельно."
+  },
+  "seoDescription": {
+    "en": "Loket evening tour from Karlovy Vary every Thursday: a guided walk through the castle town, local beer and a medieval-style show at a brewery. Book your place.",
+    "cs": "Večerní výlet do Lokte z Karlových Varů každý čtvrtek: město a hrad s průvodcem, místní pivo a středověký program v pivovaru. Rezervujte si místo.",
+    "ru": "Вечерняя экскурсия в Локет из Карловых Вар по четвергам: город и замок с гидом, местное пиво и средневековое шоу в пивоварне. Забронируйте место."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Loket evening tour from Karlovy Vary combines a guided walk with a visit to a local family brewery. You first see the town and its castle in about an hour, then sit down for dinner, beer and a show in medieval style.",
+          "Loket is about 12 km from Karlovy Vary, and the whole evening takes about four hours."
+        ],
+        "cs": [
+          "Večerní výlet do Lokte z Karlových Varů spojuje prohlídku s průvodcem a návštěvu místního rodinného pivovaru. Nejdřív asi za hodinu poznáte město a hrad, potom vás čeká večeře, pivo a program ve středověkém stylu.",
+          "Loket leží asi 12 km od Karlových Varů a celý večer trvá přibližně čtyři hodiny."
+        ],
+        "ru": [
+          "Вечерняя экскурсия в Локет из Карловых Вар объединяет прогулку с гидом и посещение местной семейной пивоварни. Сначала вы примерно за час познакомитесь с городом и замком, а затем вас ждут ужин, пиво и шоу в средневековом стиле.",
+          "Локет находится примерно в 12 км от Карловых Вар, а весь вечер занимает около четырёх часов."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Old Town of Loket",
+        "cs": "Staré město Loket",
+        "ru": "Старый город"
+      },
+      "paragraphs": {
+        "en": [
+          "The Ohre river flows around Loket on three sides, and the old houses stand close together below the castle. Many are painted in pastel colours, and some have half-timbered gables. The James Bond film Casino Royale (2006) was partly shot here, with Loket playing a town in Montenegro."
+        ],
+        "cs": [
+          "Řeka Ohře obtéká Loket ze tří stran a staré domy se tisknou k sobě pod hradem. Mnohé mají pastelové fasády, některé hrázděné štíty. V roce 2006 se Loket objevil v bondovce Casino Royale, kde hrál město v Černé Hoře."
+        ],
+        "ru": [
+          "Река Огрже огибает Локет с трёх сторон, а старые дома стоят вплотную друг к другу под стенами замка. Многие из них выкрашены в пастельные тона, у некоторых фахверковые фронтоны. Здесь снимали часть фильма о Джеймсе Бонде «Казино Рояль» (2006): Локет сыграл город в Черногории."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Fortress, Residence and Prison",
+        "cs": "Pevnost, sídlo a vězení",
+        "ru": "Крепость, резиденция и тюрьма"
+      },
+      "paragraphs": {
+        "en": [
+          "Loket Castle is more than 900 years old. It guarded the border, sheltered the royal family and served as a prison until 1948. The Hussites besieged it twice in the 15th century and never took it.",
+          "The castle is also known for the \"enchanted burgrave\", a meteorite that people once believed to be a cursed nobleman, and for its own dragon, Sarkan."
+        ],
+        "cs": [
+          "Hrad Loket je starý více než 900 let. Střežil hranici, poskytoval útočiště královské rodině a do roku 1948 sloužil jako vězení. Husité ho v 15. století dvakrát obléhali, ale nikdy ho nedobyli.",
+          "K hradu patří také „zakletý purkrabí“, meteorit, který lidé kdysi považovali za prokletého šlechtice, a vlastní drak jménem Šarkan."
+        ],
+        "ru": [
+          "Замку Локет более 900 лет. Он охранял границу, давал убежище королевской семье и до 1948 года служил тюрьмой. В XV веке его дважды осаждали гуситы, но так и не взяли.",
+          "С замком связан и «заколдованный бургграф» — метеорит, который когда-то считали проклятым дворянином. Есть здесь и свой дракон по имени Шаркан."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "St Florian Family Brewery",
+        "cs": "Rodinný pivovar Svatý Florian",
+        "ru": "Семейная пивоварня «Св. Флориан»"
+      },
+      "paragraphs": {
+        "en": [
+          "Beer has a long history in Loket: Charles IV confirmed the town's right to brew it in 1352. The St Florian brewery (Svaty Florian) opened in 2006 in a historic malt house and makes its own light and dark lagers.",
+          "You can try several of its beers with a buffet dinner. The evening also includes a show in medieval style."
+        ],
+        "cs": [
+          "Pivo má v Lokti dlouhou historii: právo ho vařit potvrdil městu Karel IV. v roce 1352. Pivovar Svatý Florian vznikl v roce 2006 v budově historické sladovny a vaří vlastní světlé i tmavé ležáky.",
+          "K večeři formou bufetu můžete ochutnat několik zdejších piv. K večeru patří i program ve středověkém stylu."
+        ],
+        "ru": [
+          "У пива в Локете давняя история: право варить его город получил ещё в Средние века, и в 1352 году это право подтвердил Карл IV. Пивоварня «Св. Флориан» открылась в 2006 году в здании старой солодовни и варит собственные светлые и тёмные лагеры.",
+          "За ужином в формате шведского стола можно попробовать несколько сортов. В программе вечера есть и шоу в средневековом стиле."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The old streets are cobbled and lead uphill to the castle, so wear comfortable shoes. Beer is served only to guests aged 18 and over."
+        ],
+        "cs": [
+          "Prohlídka je v ruštině. Staré ulice jsou dlážděné a k hradu stoupají, vezměte si proto pohodlné boty. Pivo se podává jen hostům od 18 let."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Старые улицы вымощены камнем и поднимаются к замку, поэтому наденьте удобную обувь. Пиво подают только гостям старше 18 лет."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": [
+          "Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."
+        ],
+        "cs": [
+          "Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."
+        ],
+        "ru": [
+          "Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 20,
+      "title": {
+        "en": "Drive to Loket",
+        "cs": "Cesta do Lokte",
+        "ru": "Дорога в Локет"
+      },
+      "description": {
+        "en": [
+          "The drive takes about 15 to 20 minutes."
+        ],
+        "cs": [
+          "Cesta trvá asi 15 až 20 minut."
+        ],
+        "ru": [
+          "Дорога занимает около 15-20 минут."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Tour of the town and castle",
+        "cs": "Prohlídka města a hradu",
+        "ru": "Экскурсия по городу и замку"
+      },
+      "description": {
+        "en": [
+          "In about an hour your guide shows you the old town and Loket Castle."
+        ],
+        "cs": [
+          "Asi za hodinu vám průvodce ukáže staré město a hrad Loket."
+        ],
+        "ru": [
+          "Примерно за час гид покажет вам старый город и замок Локет."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Evening at the St Florian brewery",
+        "cs": "Večer v pivovaru Svatý Florian",
+        "ru": "Вечер в пивоварне «Св. Флориан»"
+      },
+      "description": {
+        "en": [
+          "You have about an hour and a half for a buffet dinner, a tasting of several local beers and a show in medieval style. Dinner and beer are paid separately."
+        ],
+        "cs": [
+          "Máte asi hodinu a půl na večeři formou bufetu, ochutnávku několika místních piv a program ve středověkém stylu. Večeře a pivo se platí zvlášť."
+        ],
+        "ru": [
+          "У вас есть около полутора часов на ужин в формате шведского стола, дегустацию нескольких сортов местного пива и шоу в средневековом стиле. Ужин и пиво оплачиваются отдельно."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 50,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Návrat do Karlových Varů",
+        "ru": "Возвращение в Карловы Вары"
+      },
+      "description": {
+        "en": [
+          "The group gathers after dinner and leaves within about half an hour. The drive takes about 15 to 20 minutes."
+        ],
+        "cs": [
+          "Skupina se po večeři sejde a asi do půl hodiny odjíždí. Cesta trvá asi 15 až 20 minut."
+        ],
+        "ru": [
+          "После ужина группа собирается и отправляется обратно в течение получаса. Дорога занимает около 15-20 минут."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": [
+          "The tour ends at the meeting point near Hotel Pavlov."
+        ],
+        "cs": [
+          "Výlet končí v místě setkání u hotelu Pavlov."
+        ],
+        "ru": [
+          "Экскурсия завершается на месте встречи рядом с отелем Pavlov."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Transport",
+        "cs": "Doprava",
+        "ru": "Трансфер"
+      },
+      "text": {
+        "en": "From Karlovy Vary to Loket and back",
+        "cs": "Z Karlových Varů do Lokte a zpět",
+        "ru": "Из Карловых Вар в Локет и обратно"
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "ru": "Гид"
+      },
+      "text": {
+        "en": "Certified Russian-speaking guide for the town and castle",
+        "cs": "Certifikovaný rusky mluvící průvodce městem a hradem",
+        "ru": "Сертифицированный русскоязычный гид по городу и замку"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Dinner and beer tasting",
+        "cs": "Večeře a ochutnávka piva",
+        "ru": "Ужин и дегустация пива"
+      },
+      "text": {
+        "en": "Buffet dinner with several beers at the St Florian brewery, paid separately",
+        "cs": "Bufet a několik druhů piva v pivovaru Svatý Florian, platí se zvlášť",
+        "ru": "Шведский стол и несколько сортов пива в пивоварне «Св. Флориан», оплачиваются отдельно"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-loket-castle-flowers.jpg",
+      "shows": "Castle on its rock with flowers in front",
+      "alt": "Loket Castle on its rock with pink and white flowers in the foreground",
+      "source": "https://www.pexels.com/photo/historic-loket-castle-with-colorful-blossoms-39474536/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "02-loket-castle-cliff.jpg",
+      "shows": "Castle walls and tower above the cliff",
+      "alt": "Loket Castle and its tall tower above a steep cliff",
+      "source": "https://www.pexels.com/photo/historic-loket-castle-in-the-czech-countryside-39474534/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "03-loket-fountain-half-timbered-house.jpg",
+      "shows": "Fountain steps, flowers and a half-timbered house",
+      "alt": "Stone fountain, flowers and a half-timbered house in the old town of Loket",
+      "source": "https://www.pexels.com/photo/charming-street-view-in-loket-czechia-39474538/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "04-loket-cobbled-street-evening.jpg",
+      "shows": "Cobbled street with old houses in evening light",
+      "alt": "Cobbled street with old houses in Loket in evening light",
+      "source": "https://www.pexels.com/photo/charming-street-in-loket-czechia-at-dusk-32795907/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "05-loket-cafe-street.jpg",
+      "shows": "Cafe chairs and red flowers on a cobbled street",
+      "alt": "Cafe chairs beside a house with red climbing flowers on a cobbled street in Loket",
+      "source": "https://www.pexels.com/photo/charming-street-view-in-loket-czechia-32795912/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "06-czech-beer-mug.jpg",
+      "shows": "Mug of beer on a wooden table (taken in Prague)",
+      "alt": "Glass mug of Czech beer with a thick head of foam on a wooden table",
+      "source": "https://www.pexels.com/photo/clear-glass-mug-on-black-wooden-table-3650616/",
+      "photographer": "Hana Mara",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    }
+  ]
+}

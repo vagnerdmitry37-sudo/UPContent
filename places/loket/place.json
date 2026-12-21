@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Loket",
+    "cs": "Loket",
+    "ru": "Локет"
+  },
+  "description": {
+    "en": "A small historic town near Karlovy Vary, with a royal castle on a granite rock above a bend of the Ohre river.",
+    "cs": "Malé historické město nedaleko Karlových Varů s královským hradem na žulové skále nad ohybem řeky Ohře.",
+    "ru": "Небольшой исторический город недалеко от Карловых Вар с королевским замком на гранитной скале над излучиной реки Огрже."
+  },
+  "images": [
+    {
+      "file": "01-loket-castle-ohre-river.jpg",
+      "source": "https://www.pexels.com/photo/majestic-loket-castle-overlooking-river-31718816/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-21",
+      "alt": "Loket Castle with its tower on a steep rock under a blue sky with clouds"
+    }
+  ],
+  "verify": []
+}

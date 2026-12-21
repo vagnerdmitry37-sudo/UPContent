@@ -1,0 +1,313 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["loket"],
+  "meetingPoints": ["karlovy-vary-hotel-pavlov-concrete-area"],
+  "dropoffPoints": [],
+  "vehicles": ["minivan", "coach"],
+  "attributes": [],
+  "prices": {
+    "EUR": 33,
+    "CZK": 800
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": ["14:00"]
+  },
+  "mainKeyword": {
+    "en": "Loket Castle tour from Karlovy Vary",
+    "cs": "výlet na hrad Loket z Karlových Varů",
+    "ru": "экскурсия в замок Локет из Карловых Вар"
+  },
+  "name": {
+    "en": "Loket Castle Tour from Karlovy Vary: Prison & Meteorite",
+    "cs": "Výlet na hrad Loket z Karlových Varů: vězení a meteorit",
+    "ru": "Экскурсия в замок Локет из Карловых Вар: темница и метеорит"
+  },
+  "shortDescription": {
+    "en": "Loket Castle tour from Karlovy Vary with a Russian-speaking guide: a royal castle above the Ohre river, its old prison cells, a dragon and a piece of a famous meteorite.",
+    "cs": "Výlet na hrad Loket z Karlových Varů s rusky mluvícím průvodcem: královský hrad nad Ohří, staré vězeňské kobky, drak Šarkan a kus slavného meteoritu.",
+    "ru": "Экскурсия в замок Локет из Карловых Вар с русскоязычным гидом: королевский замок над рекой Огрже, старая тюрьма, дракон Шаркан и часть знаменитого метеорита."
+  },
+  "seoDescription": {
+    "en": "Loket Castle tour from Karlovy Vary: three hours with a guide and transport, a medieval royal castle, its prison and the Casino Royale town. Book your place.",
+    "cs": "Výlet na hrad Loket z Karlových Varů: tři hodiny s průvodcem a dopravou, královský hrad, vězení a město z filmu Casino Royale. Rezervujte si místo.",
+    "ru": "Экскурсия в замок Локет из Карловых Вар: 3 часа с гидом и трансфером, королевский замок, темница и город из «Казино Рояль». Забронируйте место."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Loket Castle tour from Karlovy Vary takes you to a medieval royal castle about 12 km from the spa town. The trip takes three hours, including the drive there and back, so it fits into one afternoon.",
+          "The castle stands on a granite rock, and the Ohre river bends around it like an arm. That is where the name comes from: \"loket\" is the Czech word for elbow."
+        ],
+        "cs": [
+          "Na tomto výletu na hrad Loket z Karlových Varů poznáte středověký královský hrad vzdálený asi 12 km od lázní. Celý výlet trvá i s cestou tam a zpět tři hodiny, takže se vejde do jednoho odpoledne.",
+          "Hrad stojí na žulové skále, kterou obtéká řeka Ohře. Její ohyb připomíná ohnutou paži a podle něj dostalo místo své jméno."
+        ],
+        "ru": [
+          "Экскурсия в замок Локет из Карловых Вар знакомит со средневековым королевским замком примерно в 12 км от курорта. Вместе с дорогой туда и обратно она занимает три часа, то есть одну половину дня.",
+          "Замок стоит на гранитной скале, которую огибает река Огрже. Её изгиб похож на согнутую руку, отсюда и название: «локет» по-чешски значит «локоть»."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "A Royal Castle",
+        "cs": "Královský hrad",
+        "ru": "Королевский замок"
+      },
+      "paragraphs": {
+        "en": [
+          "Loket was probably founded as a border fortress around the turn of the 12th century, and it later became a refuge for the royal family. In 1319 the future Emperor Charles IV was held here as a three-year-old, during a revolt against his father, King John of Luxembourg. He still liked to come back as an adult."
+        ],
+        "cs": [
+          "Loket vznikl na přelomu 11. a 12. století, pravděpodobně jako pohraniční pevnost, a později se stal útočištěm královské rodiny. V roce 1319, za nepokojů proti králi Janu Lucemburskému, tu byl vězněn jeho tříletý syn, budoucí císař Karel IV. V dospělosti se sem přesto rád vracel."
+        ],
+        "ru": [
+          "Локет основали на рубеже XI и XII веков, вероятно, как пограничную крепость, а позже он стал убежищем королевской семьи. В 1319 году, во время волнений против короля Иоанна Люксембургского, здесь держали под стражей его трёхлетнего сына, будущего императора Карла IV. Став взрослым, он всё равно любил сюда приезжать."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Meteorite and the Dragon",
+        "cs": "Meteorit a drak Šarkan",
+        "ru": "Метеорит и дракон Шаркан"
+      },
+      "paragraphs": {
+        "en": [
+          "The castle museum shows an original piece of the Loket meteorite, one of the oldest finds of its kind in the world. Legend says it is a burgrave turned to iron by a curse. Goethe took an interest in it too. The largest piece is now in the Natural History Museum in Vienna.",
+          "The Romanesque tower is 26 metres high and has a wide view of the surroundings. It is also the home of Sarkan, the good-natured dragon of Loket."
+        ],
+        "cs": [
+          "V hradním muzeu je vystavena originální část loketského meteoritu, jednoho z nejstarších nálezů svého druhu na světě. Podle pověsti je to purkrabí, kterého kletba proměnila v železo. Zajímal se o něj i Goethe. Největší kus je dnes v Přírodovědném muzeu ve Vídni.",
+          "Románská věž je vysoká 26 metrů a je z ní široký výhled do okolí. Bydlí v ní také Šarkan, dobrácký loketský drak."
+        ],
+        "ru": [
+          "В музее замка выставлена подлинная часть Локетского метеорита, одной из древнейших находок такого рода в мире. По легенде, это бургграф, которого проклятие превратило в железо. Метеоритом интересовался и Гёте. Самый большой фрагмент сейчас хранится в Музее естествознания в Вене.",
+          "Высота романской башни — 26 метров, с неё открывается широкий вид на окрестности. В башне живёт и Шаркан, добродушный локетский дракон."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Castle Prison",
+        "cs": "Hradní vězení",
+        "ru": "Тюрьма в замке"
+      },
+      "paragraphs": {
+        "en": [
+          "In the 19th century the castle was rebuilt as a town prison, which closed only in 1948. Several floors of cold, damp cells have stayed as they were. They now hold an exhibition of medieval torture with moving life-size figures and sound."
+        ],
+        "cs": [
+          "V 19. století se hrad změnil v městské vězení, které fungovalo až do roku 1948. Několik pater studených a vlhkých kobek zůstalo v původní podobě. Dnes je v nich expozice útrpného práva s pohyblivými figurínami v životní velikosti a zvuky."
+        ],
+        "ru": [
+          "В XIX веке замок перестроили в городскую тюрьму, которая работала до 1948 года. Несколько этажей холодных и сырых камер сохранились в прежнем виде. Сейчас в них экспозиция средневековых пыток с движущимися фигурами в человеческий рост и звуком."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Goethe and James Bond in Loket",
+        "cs": "Goethe a James Bond v Lokti",
+        "ru": "Гёте и Джеймс Бонд в Локете"
+      },
+      "paragraphs": {
+        "en": [
+          "Goethe celebrated his 74th birthday in Loket in 1823. Film fans may know the town from the James Bond film Casino Royale (2006), where its streets stand in for a town in Montenegro."
+        ],
+        "cs": [
+          "Goethe v Lokti v roce 1823 oslavil své 74. narozeniny. Filmoví fanoušci mohou město znát z bondovky Casino Royale (2006), kde jeho ulice představují město v Černé Hoře."
+        ],
+        "ru": [
+          "В 1823 году Гёте отпраздновал в Локете своё 74-летие. А поклонники Джеймса Бонда могут узнать город по фильму «Казино Рояль» (2006), где его улицы изображают город в Черногории."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian and is suitable for children aged 6 and over. The torture exhibition is better for children aged 10 and over. Dogs and other pets are not allowed in the castle.",
+          "The castle is under repair, and some of its large halls may be closed until the end of February 2027."
+        ],
+        "cs": [
+          "Prohlídka je v ruštině a je vhodná také pro děti od 6 let. Expozici útrpného práva doporučujeme až dětem od 10 let. Domácí mazlíčci na hrad nesmějí.",
+          "Hrad se opravuje a některé velké sály mohou být do konce února 2027 zavřené."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке и подходит детям от 6 лет. Экспозицию пыток рекомендуем детям от 10 лет. С домашними животными в замок не пускают.",
+          "В замке идёт ремонт, поэтому некоторые большие залы могут быть закрыты до конца февраля 2027 года."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 20,
+      "title": {
+        "en": "Drive to Loket",
+        "cs": "Cesta do Lokte",
+        "ru": "Дорога в Локет"
+      },
+      "description": {
+        "en": ["The drive takes about 15 to 20 minutes."],
+        "cs": ["Cesta trvá asi 15 až 20 minut."],
+        "ru": ["Дорога занимает около 15-20 минут."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 140,
+      "title": {
+        "en": "Loket Castle with a guide",
+        "cs": "Hrad Loket s průvodcem",
+        "ru": "Замок Локет с гидом"
+      },
+      "description": {
+        "en": ["You go inside the castle with your guide and see its historic rooms, the piece of the meteorite, the dragon and the old prison with the torture exhibition. You buy the castle ticket on the spot."],
+        "cs": ["S průvodcem si hrad prohlédnete uvnitř: historické místnosti, část meteoritu, draka Šarkana a staré vězení s expozicí útrpného práva. Vstupenku si koupíte na místě."],
+        "ru": ["Вместе с гидом вы осмотрите замок внутри: исторические помещения, часть метеорита, дракона Шаркана и старую тюрьму с экспозицией пыток. Входной билет покупается на месте."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 20,
+      "title": {
+        "en": "Drive to Karlovy Vary",
+        "cs": "Cesta do Karlových Varů",
+        "ru": "Дорога в Карловы Вары"
+      },
+      "description": {
+        "en": ["You travel back with the group."],
+        "cs": ["Zpět jedete společně se skupinou."],
+        "ru": ["Вы возвращаетесь вместе с группой."]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": ["The tour ends at the meeting point near Hotel Pavlov, about three hours after departure."],
+        "cs": ["Výlet končí v místě setkání u hotelu Pavlov, asi tři hodiny po odjezdu."],
+        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov, примерно через три часа после выезда."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Transport", "cs": "Doprava", "ru": "Трансфер" },
+      "text": {
+        "en": "From Karlovy Vary to Loket and back",
+        "cs": "Z Karlových Varů do Lokte a zpět",
+        "ru": "Из Карловых Вар в Локет и обратно"
+      }
+    },
+    {
+      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "text": {
+        "en": "Certified Russian-speaking guide for the whole trip",
+        "cs": "Certifikovaný rusky mluvící průvodce po celou dobu výletu",
+        "ru": "Сертифицированный русскоязычный гид на протяжении всей экскурсии"
+      }
+    },
+    {
+      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "ru": "Аудиооборудование" },
+      "text": {
+        "en": "So you can hear the guide clearly in the group",
+        "cs": "Abyste průvodce ve skupině dobře slyšeli",
+        "ru": "Чтобы хорошо слышать гида в группе"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": { "en": "Castle ticket", "cs": "Vstupenka na hrad", "ru": "Входной билет в замок" },
+      "text": {
+        "en": "You need one to go inside. Buy it on the spot: adults 220 CZK (10 EUR), children, students and seniors 190 CZK (8 EUR).",
+        "cs": "Budete ji potřebovat ke vstupu na hrad. Koupíte si ji na místě: dospělí 220 Kč (10 €), děti, studenti a senioři 190 Kč (8 €).",
+        "ru": "Нужен для входа в замок. Оплачивается на месте: взрослые - 220 крон (10 €), дети, студенты и пенсионеры - 190 крон (8 €)."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-loket-castle-autumn-hills.jpg",
+      "shows": "Whole castle on its rock with the red church and autumn hills",
+      "alt": "Loket Castle on a rocky hill with the red church beside it and autumn forest behind",
+      "source": "https://unsplash.com/photos/NVSDpC9GVC8",
+      "photographer": "Ondrej e.s. Kormos",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "02-loket-town-castle-church.jpg",
+      "shows": "Town of Loket with the castle and the church tower, summer",
+      "alt": "Colourful houses of Loket below the castle and the church tower on a sunny summer day",
+      "source": "https://www.pexels.com/photo/colorful-historic-townscape-of-loket-castle-38344332/",
+      "photographer": "Ivan Drazic",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "03-loket-castle-rock-tower.jpg",
+      "shows": "Castle walls and tower above the rock, blue sky",
+      "alt": "Stone walls and the tall tower of Loket Castle above a cliff under a blue sky",
+      "source": "https://www.pexels.com/photo/scenic-view-of-loket-castle-in-czechia-31718815/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "04-loket-castle-evening-light.jpg",
+      "shows": "Castle above a wooded slope in warm light",
+      "alt": "Loket Castle above a wooded slope in warm low sunlight",
+      "source": "https://www.pexels.com/photo/aerial-view-of-loket-castle-in-karlovarsky-kraj-32795908/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "05-loket-pastel-houses.jpg",
+      "shows": "Row of pastel houses in the old town",
+      "alt": "Row of pastel-coloured historic houses in the old town of Loket",
+      "source": "https://www.pexels.com/photo/charming-pastel-buildings-in-loket-czechia-32795901/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "06-loket-street-below-castle.jpg",
+      "shows": "Cobbled street with half-timbered houses and a cafe terrace",
+      "alt": "Cobbled street in Loket with half-timbered houses, a cafe terrace and green hills behind",
+      "source": "https://www.pexels.com/photo/charming-loket-town-street-scene-in-summer-39474537/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    }
+  ]
+}

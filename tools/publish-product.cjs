@@ -226,10 +226,19 @@ const productFields = (current) => {
   };
 };
 
-const planStepRequests = () => planSteps.map(({ icon, durationMinutes }, index) => ({
+const hasSameTitle = (databaseStep, fileStep) => languageCodes.some((code) => databaseStep.title[code] !== undefined && databaseStep.title[code] === fileStep.title[code]);
+const databaseStepFor = (index, databaseSteps) => {
+  const sameTitle = databaseSteps.find((step) => hasSameTitle(step, product.plan[index]));
+  if (sameTitle) return sameTitle;
+  const samePosition = databaseSteps.length === planSteps.length ? databaseSteps[index] : undefined;
+  const isAnotherStep = samePosition && product.plan.some((fileStep) => hasSameTitle(samePosition, fileStep));
+  return isAnotherStep ? undefined : samePosition;
+};
+
+const planStepRequests = (databaseSteps) => planSteps.map(({ icon, durationMinutes }, index) => ({
   sortOrder: index + 1,
   icon,
-  durationMinutes,
+  durationMinutes: durationMinutes ?? databaseStepFor(index, databaseSteps)?.durationMinutes ?? null,
   title: localized((t) => t.planSteps[index].title),
   description: localized((t) => t.planSteps[index].description),
 }));
@@ -238,11 +247,13 @@ const replacePlanSteps = async (token, productId) => {
   if (!hasPlan) return;
   const url = `/api/products/${productId}/plan-steps`;
   const current = await call("GET", `${url}?rows=200`, { token });
-  const currentIds = (current.items || []).map((step) => step.id);
+  const databaseSteps = (current.items || []).sort((a, b) => a.sortOrder - b.sortOrder);
+  const currentIds = databaseSteps.map((step) => step.id);
+  const requests = planStepRequests(databaseSteps);
   if (currentIds.length) await call("DELETE", `${url}?${currentIds.map((id) => `ids=${id}`).join("&")}`, { token });
-  const requests = planStepRequests();
   if (requests.length) await call("POST", url, { token, json: requests });
-  console.log(`Plan: replaced ${currentIds.length} steps with ${requests.length}.`);
+  const keptDurations = requests.filter((request, index) => request.durationMinutes !== null && planSteps[index].durationMinutes === null).length;
+  console.log(`Plan: replaced ${currentIds.length} steps with ${requests.length}${keptDurations ? `, kept ${keptDurations} durations from the database` : ""}.`);
 };
 
 const saveSchedule = async (token, productId) => {

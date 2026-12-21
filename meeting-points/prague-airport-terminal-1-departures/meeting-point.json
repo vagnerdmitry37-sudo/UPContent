@@ -9,12 +9,20 @@
     "cs": "Terminál 1 slouží pro lety mimo schengenský prostor. Řidič vás vysadí u odletové haly terminálu.",
     "ru": "Терминал 1 предназначен для рейсов за пределы Шенгенской зоны. Водитель высадит вас у зоны вылета терминала."
   },
-  "latitude": null,
-  "longitude": null,
-  "images": [],
+  "latitude": 50.1079882,
+  "longitude": 14.2681658,
+  "images": [
+    {
+      "file": "01-prague-airport-terminal-1.jpg",
+      "source": "https://www.pexels.com/photo/praha-airport-terminal-1-with-yellow-taxis-36046866/",
+      "photographer": "YL Lew",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-01 (same photo as the Prague Airport transfer)",
+      "alt": "Prague Vaclav Havel Airport Terminal 1 with the large PRAHA sign on a sunny day"
+    }
+  ],
   "verify": [
-    "No coordinates yet, so the website shows no map: the exact entrance where the driver stops is not confirmed. Copy it from Google Maps.",
-    "No photo: take one of the departures entrance on site.",
+    "Coordinates come from the user (2026-12-21). The exact entrance where the driver stops is not confirmed.",
+    "The photo shows the front of Terminal 1, not the exact departures entrance. Replace it when there is a photo taken on site.",
     "Which flights use the terminal is taken from https://www.prg.aero/en/regular-and-charter-flights (see the Karlovy Vary to Prague Airport transfer)."
   ]
 }

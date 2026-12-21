@@ -19,40 +19,49 @@
     "USD": 266,
     "CZK": 6000
   },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Friday",
+        "departureTime": "16:00"
+      }
+    ]
+  },
   "mainKeyword": {
     "en": "Paris tour from Karlovy Vary",
     "cs": "zájezd do Paříže z Karlových Varů",
     "ru": "тур в Париж из Карловых Вар"
   },
   "name": {
-    "en": "Paris Tour from Karlovy Vary: Notre-Dame & Champs-Elysees",
-    "cs": "Zájezd do Paříže z Karlových Varů: Notre-Dame a Champs-Élysées",
-    "ru": "Тур в Париж из Карловых Вар: Нотр-Дам и Елисейские поля"
+    "en": "Paris Tour from Karlovy Vary: Montmartre & Champs-Elysees",
+    "cs": "Zájezd do Paříže z Karlových Varů: Montmartre a Trocadéro",
+    "ru": "Тур в Париж из Карловых Вар: Монмартр и Елисейские поля"
   },
   "shortDescription": {
-    "en": "Paris tour from Karlovy Vary by bus: see Notre-Dame, the Champs-Elysees and the Eiffel Tower with a guide, stay one night in a hotel, then choose museums or Disneyland.",
-    "cs": "Zájezd do Paříže z Karlových Varů autobusem: Notre-Dame, Champs-Élysées a Eiffelova věž s průvodcem, noc v hotelu a další den muzea, nebo Disneyland.",
-    "ru": "Тур в Париж из Карловых Вар на автобусе: Нотр-Дам, Елисейские поля и Эйфелева башня с гидом, ночь в отеле, а на следующий день — музеи или Диснейленд."
+    "en": "Paris tour from Karlovy Vary by bus: see Montmartre, the Champs-Elysees and the Eiffel Tower with a guide, then explore on your own. Museums, Disneyland and hotel are extra.",
+    "cs": "Zájezd do Paříže z Karlových Varů autobusem: Montmartre, Champs-Élysées a Eiffelova věž s průvodcem, potom volný čas. Muzea, Disneyland a hotel se platí zvlášť.",
+    "ru": "Тур в Париж из Карловых Вар на автобусе: Монмартр, Елисейские поля и Эйфелева башня с гидом, затем свободное время. Музеи, Диснейленд и отель — за доплату."
   },
   "seoDescription": {
-    "en": "Paris tour from Karlovy Vary by bus: a guided city tour, one hotel night with breakfast and a second day at Versailles and the Louvre or in Disneyland.",
-    "cs": "Zájezd do Paříže z Karlových Varů: autobus, prohlídka města s průvodcem, noc v hotelu se snídaní a druhý den Versailles a Louvre, nebo Disneyland.",
-    "ru": "Тур в Париж из Карловых Вар на автобусе: экскурсия с гидом, ночь в отеле с завтраком, на второй день Версаль и Лувр или Диснейленд."
+    "en": "Paris tour from Karlovy Vary by bus: a city tour with a guide and two days in Paris. Choose the Louvre and Fontainebleau, Disneyland or free time.",
+    "cs": "Zájezd do Paříže z Karlových Varů: autobus, prohlídka města s průvodcem a dva dny v Paříži. Na výběr Louvre a Fontainebleau, nebo Disneyland.",
+    "ru": "Тур в Париж из Карловых Вар на автобусе: экскурсия с гидом и два дня в городе. На выбор Лувр и Фонтенбло, Диснейленд или свободное время."
   },
   "description": [
     {
       "paragraphs": {
         "en": [
-          "If you are staying in Karlovy Vary, this tour takes you by bus from the spa town to Paris. You spend two days in the city and one night in a hotel, and the journeys there and back are overnight.",
-          "A guide shows you the main sights on the first day. The second day is for Versailles, Les Invalides and the Louvre, or for Disneyland Paris."
+          "If you are staying in Karlovy Vary, this tour takes you by bus from the spa town to Paris. You have two days in the city, and the journeys there and back are overnight.",
+          "A guide shows you the main sights on the first morning, and then you explore on your own. You pay for the bus and the tour, and add a hotel, museums or Disneyland only if you want them."
         ],
         "cs": [
-          "Pokud pobýváte v Karlových Varech, můžete se odtud vydat autobusem do Paříže. Ve městě strávíte dva dny a jednu noc v hotelu, cesta tam i zpět je noční.",
-          "První den vám průvodce ukáže hlavní památky. Druhý den můžete navštívit Versailles, Invalidovnu a Louvre, nebo jet do Disneylandu."
+          "Pokud pobýváte v Karlových Varech, můžete se odtud vydat autobusem do Paříže. Ve městě máte dva dny, cesta tam i zpět je noční.",
+          "První dopoledne vám průvodce ukáže hlavní památky a potom poznáváte město sami. Platíte autobus a prohlídku; hotel, muzea nebo Disneyland si přidáte, jen když chcete."
         ],
         "ru": [
-          "Тур в Париж из Карловых Вар подойдёт тем, кто отдыхает на курорте и хочет увидеть французскую столицу. Вы проведёте в городе два дня и одну ночь в отеле, а дорога туда и обратно проходит ночью.",
-          "В первый день гид покажет вам главные достопримечательности. Второй день можно посвятить Версалю, Дому инвалидов и Лувру или Диснейленду."
+          "Тур в Париж из Карловых Вар подойдёт тем, кто отдыхает на курорте и хочет увидеть французскую столицу. В городе у вас два дня, а дорога туда и обратно проходит ночью.",
+          "В первое утро гид покажет вам главные достопримечательности, а затем вы гуляете самостоятельно. Вы платите за автобус и экскурсию, а отель, музеи или Диснейленд добавляете по желанию."
         ]
       }
     },
@@ -64,49 +73,31 @@
       },
       "paragraphs": {
         "en": [
-          "The Champs-Elysees runs between Place de la Concorde and the Arc de Triomphe. The arch stands in the middle of a round square where twelve avenues meet, and Napoleon had it begun in 1806. You also see the Opera Garnier with its green dome, Place Vendome with its jewellers and the Tuileries Garden."
+          "The Champs-Elysees runs between Place de la Concorde and the Arc de Triomphe. The arch stands in the middle of a round square where twelve avenues meet, and Napoleon had it begun in 1806. Before that you see the city hall, where the tour starts, and the Louvre with its glass pyramid from outside."
         ],
         "cs": [
-          "Třída Champs-Élysées spojuje náměstí Concorde s Vítězným obloukem. Oblouk stojí uprostřed kruhového náměstí, kde se sbíhá dvanáct ulic, a stavět se začal za Napoleona v roce 1806. Uvidíte také Operu Garnier se zelenou kupolí, náměstí Vendôme s klenotnictvími a Tuilerijskou zahradu."
+          "Třída Champs-Élysées spojuje náměstí Concorde s Vítězným obloukem. Oblouk stojí uprostřed kruhového náměstí, kde se sbíhá dvanáct ulic, a stavět se začal za Napoleona v roce 1806. Předtím uvidíte radnici, kde prohlídka začíná, a zvenku Louvre se skleněnou pyramidou."
         ],
         "ru": [
-          "Елисейские поля соединяют площадь Согласия с Триумфальной аркой. Арка стоит в центре круглой площади, где сходятся двенадцать улиц, а строить её начали при Наполеоне в 1806 году. Вы увидите также Оперу Гарнье с зелёным куполом, Вандомскую площадь с ювелирными домами и сад Тюильри."
+          "Елисейские поля соединяют площадь Согласия с Триумфальной аркой. Арка стоит в центре круглой площади, где сходятся двенадцать улиц, а строить её начали при Наполеоне в 1806 году. До этого вы увидите ратушу, где начинается экскурсия, и снаружи — Лувр со стеклянной пирамидой."
         ]
       }
     },
     {
       "title": {
-        "en": "Notre-Dame and the left bank",
-        "cs": "Notre-Dame a levý břeh",
-        "ru": "Нотр-Дам и левый берег"
+        "en": "Montmartre and the view of the Eiffel Tower",
+        "cs": "Montmartre a výhled na Eiffelovu věž",
+        "ru": "Монмартр и вид на Эйфелеву башню"
       },
       "paragraphs": {
         "en": [
-          "Notre-Dame, begun in 1163, stands on an island in the Seine. The cathedral was closed for five years after the fire of 2019 and has been open again since December 2024. Across the river are the Sorbonne, the Pantheon, where famous French men and women are buried, and the Luxembourg Gardens with their palace."
+          "Montmartre was a village outside Paris until 1860, and its steep streets still feel separate from the wide avenues below. Trocadero is on a rise across the Seine from the Eiffel Tower, so the whole tower fits into one photo. Gustave Eiffel's company built it for the World's Fair of 1889."
         ],
         "cs": [
-          "Notre-Dame, jejíž stavba začala v roce 1163, stojí na ostrově v Seině. Po požáru v roce 2019 byla katedrála pět let zavřená a od prosince 2024 je znovu otevřená. Na druhém břehu najdete Sorbonnu, Panthéon, kde jsou pohřbeny slavné osobnosti Francie, a Lucemburskou zahradu s palácem."
+          "Montmartre byl do roku 1860 samostatnou obcí za Paříží a jeho strmé uličky se od širokých bulvárů pod kopcem dodnes liší. Trocadéro leží na vyvýšeném místě naproti Eiffelově věži, takže se na fotku vejde celá. Pro světovou výstavu v roce 1889 ji postavila firma Gustava Eiffela."
         ],
         "ru": [
-          "Нотр-Дам, который начали строить в 1163 году, стоит на острове посреди Сены. После пожара 2019 года собор был закрыт пять лет и вновь открыт с декабря 2024-го. На другом берегу находятся Сорбонна, Пантеон, где похоронены знаменитые французы, и Люксембургский сад с дворцом."
-        ]
-      }
-    },
-    {
-      "title": {
-        "en": "The view of the Eiffel Tower",
-        "cs": "Výhled na Eiffelovu věž",
-        "ru": "Вид на Эйфелеву башню"
-      },
-      "paragraphs": {
-        "en": [
-          "Trocadero is on a rise across the Seine from the Eiffel Tower, so the whole tower fits into one photo. Gustave Eiffel's company built it for the World's Fair of 1889."
-        ],
-        "cs": [
-          "Trocadéro leží na vyvýšeném místě naproti Eiffelově věži, takže se na fotku vejde celá. Pro světovou výstavu v roce 1889 ji postavila firma Gustava Eiffela."
-        ],
-        "ru": [
-          "Площадь Трокадеро расположена на возвышении напротив Эйфелевой башни, поэтому башня целиком помещается в кадр. Её построила компания Гюстава Эйфеля к Всемирной выставке 1889 года."
+          "До 1860 года Монмартр был отдельной деревней под Парижем, и его крутые улицы до сих пор не похожи на широкие проспекты внизу. Площадь Трокадеро расположена на возвышении напротив Эйфелевой башни, поэтому башня целиком помещается в кадр. Её построила компания Гюстава Эйфеля к Всемирной выставке 1889 года."
         ]
       }
     },
@@ -118,13 +109,13 @@
       },
       "paragraphs": {
         "en": [
-          "With the museum programme you see the rooms of Versailles, the palace of Louis XIV, then Les Invalides and the Louvre. Families may prefer Disneyland Paris, about 40-45 minutes by train from the centre."
+          "With the museum pass you visit the Louvre, home of the Mona Lisa, and Fontainebleau, a royal palace with a large park south-east of Paris. Families may prefer a day at Disneyland Paris. You can also keep the day free for walks, cafes and shops."
         ],
         "cs": [
-          "S muzejním programem uvidíte sály Versailles, zámku Ludvíka XIV., a potom Invalidovnu a Louvre. Rodiny možná dají přednost Disneylandu, kam se z centra jede vlakem asi 40-45 minut."
+          "S muzejní kartou navštívíte Louvre, kde visí Mona Lisa, a Fontainebleau, královský zámek s velkým parkem jihovýchodně od Paříže. Rodiny možná dají přednost Disneylandu. Den si také můžete nechat volný na procházky, kavárny a obchody."
         ],
         "ru": [
-          "С музейной программой вы увидите залы Версаля, дворца Людовика XIV, а затем Дом инвалидов и Лувр. Семьям может больше подойти Диснейленд: из центра туда едут на поезде около 40-45 минут."
+          "С музейной картой вы посетите Лувр, где находится «Мона Лиза», и Фонтенбло — королевский дворец с большим парком к юго-востоку от Парижа. Семьям может больше подойти Диснейленд. Этот день можно оставить и свободным — для прогулок, кафе и магазинов."
         ]
       }
     },
@@ -136,13 +127,13 @@
       },
       "paragraphs": {
         "en": [
-          "You can take the tour in English, Czech or Russian. You sleep two nights on the bus and one in a hotel, so bring something warm and comfortable for the journey. During the city tour you see the buildings from outside, and the guide may change the order of the programme. Pack your passport or, if you are an EU citizen, your identity card. Travellers under 18 can join only with an adult."
+          "You can take the tour in English, Czech or Russian. You sleep two nights on the bus, so bring something warm and comfortable, a small pillow and good walking shoes. The guide may change the order of the programme, and the times depend on traffic. Pack your passport or, if you are an EU citizen, your identity card."
         ],
         "cs": [
-          "Zájezd nabízíme v češtině, angličtině a ruštině. Dvě noci spíte v autobuse a jednu v hotelu, vezměte si proto na cestu teplé a pohodlné oblečení. Při prohlídce města uvidíte budovy zvenku a průvodce může změnit pořadí programu. Nezapomeňte cestovní pas, občanům EU stačí občanský průkaz. Cestující mladší 18 let mohou jet jen v doprovodu dospělého."
+          "Zájezd nabízíme v češtině, angličtině a ruštině. Dvě noci spíte v autobuse, vezměte si proto teplé a pohodlné oblečení, malý polštářek a dobré boty na chození. Průvodce může změnit pořadí programu a časy závisí na provozu. Nezapomeňte cestovní pas, občanům EU stačí občanský průkaz."
         ],
         "ru": [
-          "Тур можно выбрать на русском, чешском или английском языке. Две ночи вы спите в автобусе и одну в отеле, поэтому возьмите в дорогу тёплую и удобную одежду. Во время экскурсии по городу здания осматривают снаружи, а гид может изменить порядок программы. Не забудьте паспорт (гражданам ЕС достаточно удостоверения личности). Путешественники младше 18 лет едут только в сопровождении взрослого."
+          "Тур можно выбрать на русском, чешском или английском языке. Две ночи вы спите в автобусе, поэтому возьмите тёплую удобную одежду, небольшую подушку и обувь для прогулок. Гид может изменить порядок программы, а время зависит от ситуации на дороге. Не забудьте паспорт (гражданам ЕС достаточно удостоверения личности)."
         ]
       }
     }
@@ -169,6 +160,7 @@
     },
     {
       "icon": "car",
+      "durationMinutes": 960,
       "title": {
         "en": "Day 1: overnight bus journey to Paris",
         "cs": "1. den: noční cesta autobusem do Paříže",
@@ -176,59 +168,99 @@
       },
       "description": {
         "en": [
-          "You travel through the night and arrive in Paris early in the morning. Before the tour there is a break for breakfast, which you buy yourself."
+          "You travel through the night and arrive in Paris in the morning."
         ],
         "cs": [
-          "Cestujete přes noc a do Paříže přijedete brzy ráno. Před prohlídkou je přestávka na snídani, kterou si platíte sami."
+          "Cestujete přes noc a do Paříže přijedete ráno."
         ],
         "ru": [
-          "Вы едете всю ночь и рано утром прибываете в Париж. Перед экскурсией будет пауза на завтрак, его вы оплачиваете сами."
+          "Вы едете всю ночь и утром прибываете в Париж."
         ]
       }
     },
     {
       "icon": "camera",
+      "durationMinutes": 240,
       "title": {
-        "en": "Day 2: Paris with a guide and a night in a hotel",
-        "cs": "2. den: Paříž s průvodcem a noc v hotelu",
-        "ru": "День 2: Париж с гидом и ночь в отеле"
+        "en": "Day 2: Paris with a guide",
+        "cs": "2. den: Paříž s průvodcem",
+        "ru": "День 2: Париж с гидом"
       },
       "description": {
         "en": [
-          "The sightseeing tour by bus and on foot takes you past the Opera Garnier, Notre-Dame, the Latin Quarter, Place de la Concorde, the Champs-Elysees and the Arc de Triomphe to the view of the Eiffel Tower from Trocadero.",
-          "After the tour there is a lunch break. You can then join a boat trip on the Seine before the transfer to the hotel, and in the evening a tour of Montmartre and the Champs-Elysees."
+          "The tour starts at the city hall (Hotel de Ville). By bus and on foot you see the Louvre from outside, Place de la Concorde, the Champs-Elysees, the Arc de Triomphe, Montmartre and the view of the Eiffel Tower from Trocadero."
         ],
         "cs": [
-          "Prohlídka autobusem i pěšky vede kolem Opery Garnier, Notre-Dame, Latinské čtvrti, náměstí Concorde, třídy Champs-Élysées a Vítězného oblouku až k výhledu na Eiffelovu věž z Trocadéra.",
-          "Po prohlídce je přestávka na oběd. Potom se můžete přidat k plavbě lodí po Seině, následuje přejezd do hotelu a večer výlet na Montmartre a Champs-Élysées pro zájemce."
+          "Prohlídka začíná u radnice (Hôtel de Ville). Autobusem i pěšky uvidíte Louvre zvenku, náměstí Concorde, třídu Champs-Élysées, Vítězný oblouk, Montmartre a výhled na Eiffelovu věž z Trocadéra."
         ],
         "ru": [
-          "Обзорная экскурсия на автобусе и пешком проходит мимо Оперы Гарнье, Нотр-Дама, Латинского квартала, площади Согласия, Елисейских полей и Триумфальной арки к площади Трокадеро с видом на Эйфелеву башню.",
-          "После экскурсии — перерыв на обед. Затем можно отправиться на прогулку на кораблике по Сене. После этого группа едет в отель, а вечером желающие могут поехать на Монмартр и Елисейские поля."
+          "Экскурсия начинается у городской ратуши (Hôtel de Ville). На автобусе и пешком вы увидите Лувр снаружи, площадь Согласия, Елисейские поля, Триумфальную арку, Монмартр и вид на Эйфелеву башню с площади Трокадеро."
+        ]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 600,
+      "title": {
+        "en": "Day 2: free time in Paris",
+        "cs": "2. den: volný čas v Paříži",
+        "ru": "День 2: свободное время в Париже"
+      },
+      "description": {
+        "en": [
+          "The rest of the day is yours. Soon after the tour you can join a boat trip on the Seine. Late in the evening the group meets near the Eiffel Tower."
+        ],
+        "cs": [
+          "Zbytek dne máte pro sebe. Krátce po prohlídce se můžete přidat k plavbě lodí po Seině. Pozdě večer se skupina sejde u Eiffelovy věže."
+        ],
+        "ru": [
+          "Остаток дня вы проводите самостоятельно. Вскоре после экскурсии можно отправиться на прогулку на кораблике по Сене. Поздно вечером группа собирается у Эйфелевой башни."
+        ]
+      }
+    },
+    {
+      "icon": "building",
+      "durationMinutes": 600,
+      "title": {
+        "en": "Night in Paris",
+        "cs": "Noc v Paříži",
+        "ru": "Ночь в Париже"
+      },
+      "description": {
+        "en": [
+          "If you have booked the hotel with us, the bus takes you there and picks you up in the morning. Without it, you arrange the night yourself."
+        ],
+        "cs": [
+          "Pokud jste si u nás objednali hotel, autobus vás tam odveze a ráno vás vyzvedne. Bez něj si nocleh zajistíte sami."
+        ],
+        "ru": [
+          "Если вы заказали у нас отель, автобус отвезёт вас туда и заберёт утром. Без отеля вы организуете ночлег самостоятельно."
         ]
       }
     },
     {
       "icon": "ticket",
+      "durationMinutes": 780,
       "title": {
-        "en": "Day 3: museums or Disneyland",
-        "cs": "3. den: muzea, nebo Disneyland",
-        "ru": "День 3: музеи или Диснейленд"
+        "en": "Day 3: museums, Disneyland or free time",
+        "cs": "3. den: muzea, Disneyland, nebo volný čas",
+        "ru": "День 3: музеи, Диснейленд или свободное время"
       },
       "description": {
         "en": [
-          "After breakfast you leave the hotel. You visit Versailles, Les Invalides and the Louvre with the group, or spend the day at Disneyland Paris. After the programme you have free time until the bus leaves."
+          "You choose one of three: the Louvre and Fontainebleau with the museum pass, a day at Disneyland Paris, or the day on your own in the city. The bus takes you to the first museum or to the park and picks you up in the evening."
         ],
         "cs": [
-          "Po snídani opustíte hotel. Se skupinou navštívíte Versailles, Invalidovnu a Louvre, nebo strávíte den v Disneylandu. Po programu máte volný čas do odjezdu autobusu."
+          "Vyberete si jednu ze tří možností: Louvre a Fontainebleau s muzejní kartou, den v Disneylandu, nebo celý den ve městě po svém. K prvnímu muzeu nebo do parku vás doveze autobus a večer vás vyzvedne."
         ],
         "ru": [
-          "После завтрака вы выезжаете из отеля. Вместе с группой вы посещаете Версаль, Дом инвалидов и Лувр или проводите день в Диснейленде. После программы у вас есть свободное время до отправления автобуса."
+          "Вы выбираете один из трёх вариантов: Лувр и Фонтенбло с музейной картой, день в Диснейленде или самостоятельный день в городе. К первому музею или в парк вас отвезёт автобус, а вечером заберёт."
         ]
       }
     },
     {
       "icon": "car",
+      "durationMinutes": 1080,
       "title": {
         "en": "Overnight bus journey to Karlovy Vary",
         "cs": "Noční cesta autobusem do Karlových Varů",
@@ -236,13 +268,13 @@
       },
       "description": {
         "en": [
-          "The bus leaves Paris in the evening and travels through the night."
+          "The bus leaves Paris in the evening from Port de la Bourdonnais, by the Eiffel Tower, and also stops at Disneyland. Your guide tells you the exact time."
         ],
         "cs": [
-          "Autobus vyjíždí z Paříže večer a jede přes noc."
+          "Autobus odjíždí z Paříže večer z nábřeží Port de la Bourdonnais u Eiffelovy věže a zastaví i u Disneylandu. Přesný čas vám řekne průvodce."
         ],
         "ru": [
-          "Автобус отправляется из Парижа вечером и едет всю ночь."
+          "Автобус отправляется из Парижа вечером с набережной Port de la Bourdonnais у Эйфелевой башни и заезжает за группой в Диснейленд. Точное время сообщит гид."
         ]
       }
     },
@@ -274,21 +306,21 @@
         "ru": "Проезд на автобусе"
       },
       "text": {
-        "en": "From Karlovy Vary to Paris and back",
-        "cs": "Z Karlových Varů do Paříže a zpět",
-        "ru": "Из Карловых Вар в Париж и обратно"
+        "en": "From Karlovy Vary to Paris and back in an air-conditioned bus",
+        "cs": "Z Karlových Varů do Paříže a zpět klimatizovaným autobusem",
+        "ru": "Из Карловых Вар в Париж и обратно на автобусе с кондиционером"
       }
     },
     {
       "title": {
-        "en": "Hotel",
-        "cs": "Hotel",
-        "ru": "Отель"
+        "en": "Guide",
+        "cs": "Průvodce",
+        "ru": "Гид"
       },
       "text": {
-        "en": "One night with breakfast in a room for two or three with a private bathroom",
-        "cs": "Jedna noc se snídaní ve dvoulůžkovém nebo třílůžkovém pokoji s vlastní koupelnou",
-        "ru": "Одна ночь с завтраком в двухместном или трёхместном номере с ванной комнатой"
+        "en": "Travels with the group",
+        "cs": "Doprovází skupinu na cestě",
+        "ru": "Сопровождает группу в поездке"
       }
     },
     {
@@ -298,47 +330,59 @@
         "ru": "Обзорная экскурсия по Парижу"
       },
       "text": {
-        "en": "With a guide, by bus and on foot",
-        "cs": "S průvodcem, autobusem i pěšky",
-        "ru": "С гидом, на автобусе и пешком"
+        "en": "By bus and on foot, on day 2",
+        "cs": "Autobusem i pěšky, 2. den",
+        "ru": "На автобусе и пешком, на второй день"
       }
     },
     {
       "title": {
-        "en": "Fuel, road and city fees",
-        "cs": "Palivo, silniční a městské poplatky",
-        "ru": "Топливо, дорожные и городские сборы"
+        "en": "Fuel and road fees",
+        "cs": "Palivo a silniční poplatky",
+        "ru": "Топливо и дорожные сборы"
       },
       "text": {
-        "en": "Fuel surcharge, entry, road and parking fees and the city tax in Paris",
-        "cs": "Palivový příplatek, vjezdové, silniční a parkovací poplatky a městská daň v Paříži",
-        "ru": "Топливный сбор, плата за въезд, дороги и парковку и городской налог в Париже"
+        "en": "Fuel surcharge, entry, road and parking fees",
+        "cs": "Palivový příplatek, vjezdové, silniční a parkovací poplatky",
+        "ru": "Топливный сбор, плата за въезд, дороги и парковку"
       }
     }
   ],
   "notIncluded": [
     {
       "title": {
-        "en": "Programme on day 3",
-        "cs": "Program 3. dne",
-        "ru": "Программа третьего дня"
+        "en": "Hotel",
+        "cs": "Hotel",
+        "ru": "Отель"
       },
       "text": {
-        "en": "Choose the museum programme with tickets, a Disneyland ticket, or travelling with the group without museum visits. Each option is paid extra.",
-        "cs": "Vyberte si muzejní program se vstupenkami, vstupenku do Disneylandu, nebo cestu se skupinou bez návštěvy muzeí. Každá možnost se platí zvlášť.",
-        "ru": "Выберите музейную программу с билетами, билет в Диснейленд или поездку с группой без посещения музеев. Каждый вариант оплачивается отдельно."
+        "en": "One night, from day 2 to day 3, with the transfer to the hotel and back: 50 EUR per person in a double room, 100 EUR in a single room. Tell us when you book if you want it.",
+        "cs": "Jedna noc z 2. na 3. den včetně dopravy do hotelu a zpět: 50 EUR za osobu ve dvoulůžkovém pokoji, 100 EUR v jednolůžkovém. Pokud o něj máte zájem, napište nám to při rezervaci.",
+        "ru": "Одна ночь со второго на третий день с трансфером до отеля и обратно: 50 евро с человека в двухместном номере, 100 евро в одноместном. Если вам нужен отель, сообщите нам при бронировании."
       }
     },
     {
       "title": {
-        "en": "Disneyland transfer",
-        "cs": "Doprava do Disneylandu",
-        "ru": "Дорога до Диснейленда"
+        "en": "Museum pass",
+        "cs": "Muzejní karta",
+        "ru": "Музейная карта"
       },
       "text": {
-        "en": "The bus takes you to a metro station, and you continue by train. A bus back from the park is available at extra cost.",
-        "cs": "Autobus vás doveze ke stanici metra a dál jedete vlakem. Zpět z parku můžete za příplatek jet autobusem.",
-        "ru": "Автобус довезёт вас до станции метро, дальше вы едете на поезде. Обратно из парка можно доехать на автобусе за доплату."
+        "en": "The Louvre and Fontainebleau on day 3, with reserved entry times: 96 EUR for EU residents, 105 EUR for visitors staying in the EU on a visa.",
+        "cs": "Louvre a Fontainebleau 3. den, s rezervovaným časem vstupu: 96 EUR pro rezidenty EU, 105 EUR pro návštěvníky, kteří jsou v EU na vízum.",
+        "ru": "Лувр и Фонтенбло на третий день, с забронированным временем входа: 96 евро для резидентов ЕС, 105 евро для граждан, пребывающих в ЕС по визе."
+      }
+    },
+    {
+      "title": {
+        "en": "Disneyland Paris",
+        "cs": "Disneyland Paris",
+        "ru": "Диснейленд"
+      },
+      "text": {
+        "en": "Ticket to one park on day 3: 155 EUR for adults, 147 EUR for children up to 11, free for children up to 3.",
+        "cs": "Vstupenka do jednoho parku 3. den: 155 EUR pro dospělé, 147 EUR pro děti do 11 let, děti do 3 let zdarma.",
+        "ru": "Билет в один парк на третий день: 155 евро для взрослых, 147 евро для детей до 11 лет, для детей до 3 лет бесплатно."
       }
     },
     {
@@ -348,45 +392,21 @@
         "ru": "Прогулка на кораблике по Сене"
       },
       "text": {
-        "en": "Optional, on day 2",
-        "cs": "Pro zájemce, 2. den",
-        "ru": "По желанию, на второй день"
+        "en": "Optional, on day 2: 20 EUR for adults, 10 EUR for children up to 11.",
+        "cs": "Pro zájemce, 2. den: 20 EUR pro dospělé, 10 EUR pro děti do 11 let.",
+        "ru": "По желанию, на второй день: 20 евро для взрослых, 10 евро для детей до 11 лет."
       }
     },
     {
       "title": {
-        "en": "Evening tour of Paris",
-        "cs": "Večerní Paříž",
-        "ru": "Вечерний Париж"
+        "en": "Entrance tickets",
+        "cs": "Vstupenky",
+        "ru": "Входные билеты"
       },
       "text": {
-        "en": "Optional, on day 2: Montmartre, Sacre-Coeur, the Moulin Rouge from outside and the Champs-Elysees",
-        "cs": "Pro zájemce, 2. den: Montmartre, Sacré-Cœur, Moulin Rouge zvenku a Champs-Élysées",
-        "ru": "По желанию, на второй день: Монмартр, Сакре-Кёр, Мулен Руж снаружи и Елисейские поля"
-      }
-    },
-    {
-      "title": {
-        "en": "Meals",
-        "cs": "Strava",
-        "ru": "Питание"
-      },
-      "text": {
-        "en": "Everything except breakfast at the hotel",
-        "cs": "Vše kromě snídaně v hotelu",
-        "ru": "Всё, кроме завтрака в отеле"
-      }
-    },
-    {
-      "title": {
-        "en": "Single room",
-        "cs": "Jednolůžkový pokoj",
-        "ru": "Одноместный номер"
-      },
-      "text": {
-        "en": "Available at extra cost",
-        "cs": "Za příplatek",
-        "ru": "За доплату"
+        "en": "Museums, viewing platforms and other paid sights. During the city tour you see the buildings from outside.",
+        "cs": "Muzea, vyhlídky a další placené památky. Při prohlídce města uvidíte budovy zvenku.",
+        "ru": "Музеи, смотровые площадки и другие платные места. Во время экскурсии по городу здания осматривают снаружи."
       }
     },
     {
@@ -396,9 +416,33 @@
         "ru": "Выбор места в автобусе"
       },
       "text": {
-        "en": "Available at extra cost",
-        "cs": "Za příplatek",
-        "ru": "За доплату"
+        "en": "Rows 2 to 9: 30 EUR per person.",
+        "cs": "2. až 9. řada: 30 EUR za osobu.",
+        "ru": "Ряды со 2-го по 9-й: 30 евро с человека."
+      }
+    },
+    {
+      "title": {
+        "en": "Meals and drinks",
+        "cs": "Jídlo a pití",
+        "ru": "Питание и напитки"
+      },
+      "text": {
+        "en": "Bring water and a snack for the journey.",
+        "cs": "Vezměte si na cestu vodu a svačinu.",
+        "ru": "Возьмите в дорогу воду и перекус."
+      }
+    },
+    {
+      "title": {
+        "en": "Travel insurance",
+        "cs": "Cestovní pojištění",
+        "ru": "Страховка"
+      },
+      "text": {
+        "en": "You need valid medical insurance for the trip. Arrange it yourself.",
+        "cs": "Na cestu potřebujete platné zdravotní pojištění. Zajistěte si ho sami.",
+        "ru": "Для поездки нужна действующая медицинская страховка. Оформите её самостоятельно."
       }
     }
   ],

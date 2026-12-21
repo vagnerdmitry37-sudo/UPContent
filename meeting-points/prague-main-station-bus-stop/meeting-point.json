@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Prague Main Railway Station – bus stop by the glass domes",
+    "cs": "Praha hlavní nádraží – autobusová zastávka u skleněných kopulí",
+    "ru": "Прага, главный вокзал – автобусная остановка у стеклянных куполов"
+  },
+  "description": {
+    "en": "The meeting point is outside Prague main railway station (Praha hlavní nádraží), at the Hlavní nádraží bus stop by the glass domes. Please wait for your guide outside, at the stop.",
+    "cs": "Místo setkání je venku u pražského hlavního nádraží, na autobusové zastávce Hlavní nádraží u skleněných kopulí. Na průvodce prosím čekejte venku na zastávce.",
+    "ru": "Место встречи — на улице у главного вокзала Праги (Praha hlavní nádraží), на автобусной остановке Hlavní nádraží у стеклянных куполов. Пожалуйста, ожидайте гида на улице, на остановке."
+  },
+  "latitude": 50.083413,
+  "longitude": 14.43469,
+  "images": [],
+  "verify": [
+    "Coordinates are the Google Maps pin 'Prague Wilsonova', sent by the user on 2026-12-21. Check that the bus to Paris stops there.",
+    "No photo of the exact spot yet. Take one on site.",
+    "The spot comes from the MegaTour programme pasted by the user on 2026-12-21."
+  ]
+}

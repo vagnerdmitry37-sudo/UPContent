@@ -102,7 +102,7 @@ Write the Plan into the `plan` list of `product.json`, all languages side by sid
 - `durationMinutes` (optional) is the step's length; leave it out when it isn't known.
 - **Icons:** an Optimus icon name. Pick the closest meaning: `users` (meeting the driver), `send` (flight monitoring), `briefcase` (luggage help, escort), `car` (the journey), `building` (arrival at the accommodation), `map-marker` (a drop-off or meeting place), `clock` (waiting time, timing), `ticket`, `camera`, `shop` (food), `compass` (walk), or `circle` when none fits.
 - The reference texts in [examples.md](examples.md) show a step as `### Title {icon}` followed by its paragraphs.
-- `tools/publish-product.cjs` sends the steps to the product's plan steps, replacing the old ones.
+- `tools/publish-product.cjs` sends the steps to the product's plan steps, replacing the old ones. A step without `durationMinutes` keeps the duration set in UPAdmin.
 
 ## 7. Workflow
 

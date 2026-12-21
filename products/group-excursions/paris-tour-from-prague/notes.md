@@ -1,44 +1,46 @@
-# Notes: Paris Tour from Prague by Bus: Eiffel Tower & Notre-Dame
+# Notes: Paris Tour from Prague by Bus: Eiffel Tower & Montmartre
 
 Not for publication. The product itself is in [product.json](product.json).
 
 ## Confirmed by the user (2026-12-21)
 
 - Two products: one from Prague (this one) and one from Karlovy Vary.
-- The compulsory fees of the reference tour, 60 EUR (25 EUR entry, road, parking and city tax + 35 EUR diesel), are part of our price.
+- The MegaTour programme (Sources) is the correct one. It replaces the earlier programme with Versailles, Les Invalides, Notre-Dame and a hotel in the price.
+- The hotel, museums, Disneyland, the boat trip and the other extras are **not** in the price.
+- Museum pass, paid extra, for both tours: 96 EUR for EU residents, 105 EUR for people staying in the EU on a visa.
 - The tour runs in English, Czech and Russian.
-- Price per person: 270 EUR, 6700 CZK. USD is converted by the API (about 300).
+- Departure every Friday at 17:30. Day 3 is a Sunday, so the Louvre and Fontainebleau (closed on Tuesdays) are open.
+- Price per person: 270 EUR, 6700 CZK. USD is converted by the API (about 300). **It was set when the hotel was included**, see below.
 
-## Taken from the reference page, to confirm
+## Taken from the MegaTour page
 
-- Meeting at the Powder Tower with a sign for Paris, departure 12:30, sightseeing from 08:00 on day 2, leaving Paris at 19:00 on day 3, back in Prague at about 11:30 on day 4.
-- Hotel: one night with breakfast, rooms for two or three with a private bathroom.
-- Under 18s only with an adult. The guide may change the order of the programme.
-- Extras at the organiser: museum package 75 EUR (35 EUR under 18), Disneyland 125 EUR (117 EUR up to 11), day 3 without either 35 EUR, boat 15 EUR (10 EUR under 11, free under 4), evening tour 15 EUR (10 EUR under 12), single room 40 EUR, seat choice 15 EUR, bus back from Disneyland 15 EUR, morning bus to Disneyland 25 EUR (not guaranteed). Child up to 12: 20 EUR off with two adults in a triple room.
+- Times: Prague 17:30, Pilsen 19:00, Nuremberg 21:00, Frankfurt 00:30, Paris about 08:00 on day 2; guided tour until 12:00; boat trip at 13:00; group meets at 22:00; day 3 starts about 08:00 (Disneyland) or 09:00 (museums); bus leaves at 21:00 from Port de la Bourdonnais and at 22:00 from Disneyland; Nuremberg 09:00, Pilsen 12:00, Prague 13:30 on day 4. The plan steps add up to these 68 hours.
+- Prices of the extras: hotel 50 EUR per person in a double room or 100 EUR single, boat 20 EUR (10 EUR up to 11), Disneyland one park 155 EUR (147 EUR up to 11, free up to 3), seats in rows 2-9 30 EUR.
 
 ## To verify
 
-- **Days:** not known, so `schedule` is left out. Versailles is closed on Mondays and the Louvre on Tuesdays, so day 3 must not be a Monday or a Tuesday: no departures on Saturdays or Sundays. Versailles is also closed on 1 January, 1 May and 25 December.
-- **Day 3 is compulsory to choose and costs at least 35 EUR.** Should this minimum be in our price too? The booking form does not ask for the choice yet; an attribute could.
-- **Package travel:** transport and a hotel sold together are a package (zajezd) under Czech Act 159/1999. Check whether we may sell it ourselves or only as an intermediary of a licensed travel agency.
+- **Price:** the hotel is no longer included, and MegaTour sells this programme for 200 EUR. Do 270 EUR (Prague) and 240 EUR (Karlovy Vary) stay?
+- **Dates:** the MegaTour page lists only single, past dates (5 June, 9 July and 6 August 2026), but the user wants every Friday. Check that the bus really runs every week, and all year.
+- **Museum pass:** the page says 85 EUR and 35 EUR under 17; we use the user's 96 and 105 EUR. What do children pay, and visitors from outside the EU who need no visa?
+- **The night of day 2 without our hotel:** the page does not say what these guests do between 22:00 and the morning. We say that they arrange the night themselves.
+- **Fuel and road fees:** listed as included, from the user's answer about the earlier programme (60 EUR). The city tax was taken out, because it belongs to the hotel. Is it in the 50 EUR?
+- **Departure from Paris on day 3:** the page says 21:00 in one place and 23:00 in another. We use 21:00.
+- **Montmartre:** the page lists it in the tour, but also says "if the programme of the departure includes it". It is in the name of both products.
+- **Meeting point:** the coordinates are the Google Maps pin "Prague Wilsonova"; check that the bus stops there.
+- **How a customer chooses extras:** the booking form does not ask. Until an attribute exists, they write it in the notes.
+- **Package travel:** the hotel is now sold separately, which may still count as a package or a linked travel arrangement when it is chosen in the same booking (Czech Act 159/1999). Ask the lawyer.
 - **Cancellation:** the website shows the excursion terms (free up to 72 hours before). Check that the organiser gives the same.
-- Is each tour in one language, or does one guide speak all three?
-- Where in Prague the bus stops at the end.
-- Whether any building is visited inside during the sightseeing tour; the texts say from outside.
-- Plan times: the journey out (19.5 h), the two days (35 h) and the return (16.5 h) follow from the reference times. The split of the two days at 08:00 on day 3 is an assumption. Total 71 hours; the reference says 72.
-
-## Left out on purpose
-
-- Montparnasse Tower: the reference offers its observation deck, but it closed on 31 March 2026 for renovation, with no reopening date.
 
 ## Photos
 
-All free for commercial use with no credit required. Each license was checked on the photo's own page on 2026-12-21. All 6 are 4:3 JPEG; 2-6 were cropped at the sides. No photo shows the lit Eiffel Tower at night, because its lighting is protected by copyright. No Notre-Dame photo: those found were too tall for 4:3.
+All free for commercial use with no credit required. Each license was checked on the photo's own page on 2026-12-21. All 6 are 4:3 JPEG; 2-6 were cropped at the sides. No photo shows the lit Eiffel Tower at night, because its lighting is protected by copyright.
+
+- **Replace photo 5 (Versailles):** the programme no longer goes there.
 
 Reserve: Arc de Triomphe from the street, https://unsplash.com/photos/white-concrete-arc-under-blue-sky-during-daytime-KX5ZQkluQ9U (license not checked).
 
 ## Sources
 
-- Reference, facts only: https://moj-tur.com/ekskursia-parizh-iz-pragi-gradatus.aspx, text pasted by the user on 2026-12-21.
-- From search results only, pages not opened: [Versailles opening days](https://en.chateauversailles.fr/plan-your-visit/practical-information), [Louvre](https://www.louvre.fr/en/visit), [UNESCO, Banks of the Seine, 1991](https://whc.unesco.org/en/list/600), [Notre-Dame, begun in 1163](https://www.france.fr/pt/artigo/notre-dame-de-paris-em-12-datas-marcantes/) and [reopened in December 2024](https://www.nationalgeographic.com/travel/article/notre-dame-cathedral-reopening), [Montparnasse closure](https://euronews.com/travel/2026/02/23/iconic-paris-observation-deck-set-to-close-for-renovations-next-month), [Powder Tower](https://prague.eu/en/objevujte/powder-gate-tower-prasna-brana/).
-- General knowledge: Arc de Triomphe 1806, World's Fairs of 1889 and 1900, the Luxor obelisk, Les Invalides.
+- Programme and extras, facts only: MegaTour, "Экскурсия в Париж из Праги (4 дня)", text pasted by the user on 2026-12-21.
+- Earlier programme, no longer used: https://moj-tur.com/ekskursia-parizh-iz-pragi-gradatus.aspx.
+- General knowledge: Arc de Triomphe 1806, World's Fair of 1889, the Luxor obelisk, Picasso in Montmartre, Montmartre joined to Paris in 1860, Napoleon's abdication at Fontainebleau in 1814.

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Munich",
+    "cs": "Mnichov",
+    "ru": "Мюнхен"
+  },
+  "description": {
+    "en": "The capital of Bavaria in southern Germany, known for Marienplatz, the twin towers of the Frauenkirche, its beer halls and the Oktoberfest.",
+    "cs": "Hlavní město Bavorska na jihu Německa, známé náměstím Marienplatz, dvěma věžemi kostela Frauenkirche, pivnicemi a Oktoberfestem.",
+    "ru": "Столица Баварии на юге Германии, известная площадью Мариенплац, двумя башнями церкви Фрауэнкирхе, пивными и Октоберфестом."
+  },
+  "images": [
+    {
+      "file": "01-munich-marienplatz-from-above.jpg",
+      "source": "https://www.pexels.com/photo/aerial-view-of-the-marienplatz-in-munich-germany-13762982/",
+      "photographer": "Prakhyath DESHPANDE",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-21",
+      "alt": "The New Town Hall and the twin towers of the Frauenkirche above the roofs of Munich"
+    }
+  ],
+  "verify": []
+}

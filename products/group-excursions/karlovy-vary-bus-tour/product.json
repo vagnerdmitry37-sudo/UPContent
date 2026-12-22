@@ -1,0 +1,261 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["karlovy-vary"],
+  "meetingPoints": ["karlovy-vary-hotel-pavlov-concrete-area"],
+  "dropoffPoints": [],
+  "vehicles": ["coach"],
+  "attributes": [],
+  "prices": {
+    "EUR": 15,
+    "CZK": 375
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [{ "day": "Tuesday", "departureTime": "16:00" }]
+  },
+  "mainKeyword": {
+    "en": "Karlovy Vary bus tour",
+    "cs": "prohlídka Karlových Varů autobusem",
+    "ru": "автобусная экскурсия по Карловым Варам"
+  },
+  "name": {
+    "en": "Karlovy Vary Bus Tour: City Sightseeing with a Guide",
+    "cs": "Prohlídka Karlových Varů autobusem s průvodcem",
+    "ru": "Автобусная экскурсия по Карловым Варам с гидом"
+  },
+  "shortDescription": {
+    "en": "Karlovy Vary bus tour with a Russian-speaking guide: two hours of sightseeing around the famous spa town and its history, without a long walk between the sights.",
+    "cs": "Prohlídka Karlových Varů autobusem s rusky mluvícím průvodcem: dvě hodiny po slavném lázeňském městě a jeho historii, bez dlouhého přecházení mezi památkami.",
+    "ru": "Автобусная экскурсия по Карловым Варам с русскоязычным гидом: два часа знакомства со знаменитым курортом и его историей без долгих пеших переходов."
+  },
+  "seoDescription": {
+    "en": "Karlovy Vary bus tour in Russian: see the UNESCO-listed spa town in two hours by coach, with a guide who tells you about its history. Book your place.",
+    "cs": "Prohlídka Karlových Varů autobusem v ruštině: lázeňské město ze seznamu UNESCO za dvě hodiny, s výkladem průvodce. Rezervujte si místo.",
+    "ru": "Автобусная экскурсия по Карловым Варам на русском языке: курорт из списка ЮНЕСКО за два часа, с рассказом гида об истории города. Забронируйте место."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Karlovy Vary bus tour is a two-hour introduction to the spa town. You travel by coach with a Russian-speaking guide, who tells you about the town and its history.",
+          "Karlovy Vary lies in a narrow valley, and many of its well-known buildings stand on the slopes above the colonnades. In 2021 it joined the UNESCO World Heritage List as one of eleven Great Spa Towns of Europe. Here are some of the landmarks the town is known for."
+        ],
+        "cs": [
+          "Prohlídka Karlových Varů autobusem vás za dvě hodiny seznámí s lázeňským městem. Jede s vámi rusky mluvící průvodce, který vypráví o městě a jeho historii.",
+          "Karlovy Vary leží v úzkém údolí a mnoho známých staveb stojí ve svazích nad kolonádami. V roce 2021 bylo město zapsáno na seznam světového dědictví UNESCO jako jedno z jedenácti slavných lázeňských měst Evropy. Tady jsou některé stavby, kterými je známé."
+        ],
+        "ru": [
+          "Автобусная экскурсия по Карловым Варам за два часа познакомит вас с курортом. С вами едет русскоязычный гид, который рассказывает о городе и его истории.",
+          "Карловы Вары лежат в узкой долине, и многие известные здания стоят на склонах над колоннадами. В 2021 году город вошёл в список Всемирного наследия ЮНЕСКО как один из одиннадцати знаменитых курортов Европы. Вот некоторые из зданий, которыми он известен."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Church of St Peter and Paul",
+        "cs": "Kostel svatých Petra a Pavla",
+        "ru": "Храм Петра и Павла"
+      },
+      "paragraphs": {
+        "en": [
+          "The golden domes of the Orthodox church rise above the villas of the Westend district. It was built between 1893 and 1898 in the Byzantine style, to a design by Gustav Wiedermann."
+        ],
+        "cs": [
+          "Zlaté kopule pravoslavného kostela se zvedají nad vilami čtvrti Westend. Kostel byl postaven v letech 1893 až 1898 v byzantském slohu podle návrhu Gustava Wiedermanna."
+        ],
+        "ru": [
+          "Золотые купола православного храма поднимаются над виллами района Вестенд. Его построили в 1893–1898 годах в византийском стиле по проекту архитектора Густава Видермана."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Hotel Imperial",
+        "cs": "Hotel Imperial",
+        "ru": "Отель «Империал»"
+      },
+      "paragraphs": {
+        "en": [
+          "The long building with red roofs on the hillside is Hotel Imperial. It opened in June 1912, after two years of construction, and is easy to spot from many places in the valley."
+        ],
+        "cs": [
+          "Dlouhá budova s červenými střechami ve svahu nad městem je hotel Imperial. Otevřel v červnu 1912 po dvou letech stavby a z údolí je vidět z mnoha míst."
+        ],
+        "ru": [
+          "Длинное здание с красными крышами на склоне над городом — отель «Империал». Он открылся в июне 1912 года после двух лет строительства и хорошо виден из многих точек долины."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Imperial Spa",
+        "cs": "Císařské lázně",
+        "ru": "Императорские ванны"
+      },
+      "paragraphs": {
+        "en": [
+          "The Imperial Spa opened in 1895. Its architects, Fellner and Helmer from Vienna, also designed the City Theatre and the Market Colonnade. After a long restoration the building opened to the public again in 2023."
+        ],
+        "cs": [
+          "Císařské lázně byly otevřeny v roce 1895. Navrhli je vídeňští architekti Fellner a Helmer, autoři Městského divadla a Tržní kolonády. Po rozsáhlé obnově se budova v roce 2023 znovu otevřela veřejnosti."
+        ],
+        "ru": [
+          "Императорские ванны (Císařské lázně) открылись в 1895 году. Их спроектировали венские архитекторы Фельнер и Гельмер, авторы Городского театра и Рыночной колоннады. После большой реставрации здание снова открыли для посетителей в 2023 году."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Hotel Thermal and the Film Festival",
+        "cs": "Hotel Thermal a filmový festival",
+        "ru": "Отель «Термал» и кинофестиваль"
+      },
+      "paragraphs": {
+        "en": [
+          "The concrete tower of Hotel Thermal looks nothing like the rest of the spa centre. Vera Machoninova and Vladimir Machonin designed it as a festival palace, and it opened in 1977. It is still a home of the Karlovy Vary International Film Festival."
+        ],
+        "cs": [
+          "Betonová věž hotelu Thermal se od zbytku lázeňského centra na první pohled liší. Věra Machoninová a Vladimír Machonin ji navrhli jako festivalový palác a hotel byl otevřen v roce 1977. Mezinárodní filmový festival Karlovy Vary se tu koná dodnes."
+        ],
+        "ru": [
+          "Бетонная башня отеля «Термал» совсем не похожа на остальной курортный центр. Вера Махонинова и Владимир Махонин спроектировали его как фестивальный дворец, и в 1977 году отель открылся. Международный кинофестиваль в Карловых Варах проходит здесь до сих пор."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. It works well at the start of your stay: afterwards you will know which parts of the town you want to come back to."
+        ],
+        "cs": [
+          "Prohlídka je v ruštině. Doporučujeme ji hned na začátek pobytu: budete pak vědět, kam se ve městě chcete vrátit."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Рекомендуем посетить её в начале пребывания: после неё вы будете знать, куда в городе хочется вернуться."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov, not at the hotel entrance."],
+        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov, ne přímo u vchodu do hotelu."],
+        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov, а не у входа в отель."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Sightseeing tour by coach",
+        "cs": "Prohlídka města autobusem",
+        "ru": "Обзорная экскурсия на автобусе"
+      },
+      "description": {
+        "en": ["You travel around Karlovy Vary by coach, and your guide tells you about the town, its buildings and its history."],
+        "cs": ["Autobusem projíždíte Karlovy Vary a průvodce vypráví o městě, jeho stavbách a historii."],
+        "ru": ["Вы едете на автобусе по Карловым Варам, а гид рассказывает о городе, его зданиях и истории."]
+      }
+    },
+    {
+      "icon": "map-marker",
+      "title": {
+        "en": "End near Hotel Pavlov",
+        "cs": "Konec prohlídky u hotelu Pavlov",
+        "ru": "Окончание рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["The tour ends at the meeting point near Hotel Pavlov."],
+        "cs": ["Prohlídka končí v místě setkání u hotelu Pavlov."],
+        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Transport", "cs": "Doprava", "ru": "Транспорт" },
+      "text": {
+        "en": "Coach for the whole tour",
+        "cs": "Autobus po celou dobu prohlídky",
+        "ru": "Автобус на протяжении всей экскурсии"
+      }
+    },
+    {
+      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "text": {
+        "en": "Certified Russian-speaking guide",
+        "cs": "Certifikovaný rusky mluvící průvodce",
+        "ru": "Сертифицированный русскоязычный гид"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-karlovy-vary-hotel-imperial-panorama.jpg",
+      "shows": "Hotel Imperial on the hillside above the spa centre, summer",
+      "alt": "Hotel Imperial with red roofs on a green hillside above the colourful houses of Karlovy Vary",
+      "source": "https://www.pexels.com/photo/scenic-view-of-karlovy-vary-architecture-41422158/",
+      "photographer": "JaredShots",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "02-karlovy-vary-orthodox-church-domes.jpg",
+      "shows": "Golden domes of the Orthodox Church of St Peter and Paul, blue sky",
+      "alt": "Golden domes of the Orthodox Church of St Peter and Paul in Karlovy Vary under a deep blue sky",
+      "source": "https://www.pexels.com/photo/golden-domes-of-the-orthodox-church-of-saint-peter-and-paul-in-karlovy-vary-16643890/",
+      "photographer": "Jan Kopřiva",
+      "license": "Pexels License (Free)",
+      "size": "2128x1596"
+    },
+    {
+      "file": "03-karlovy-vary-hot-spring-colonnade-autumn.jpg",
+      "shows": "Tepla river, steam at the Hot Spring Colonnade and St Mary Magdalene Church, autumn",
+      "alt": "Steam over the Hot Spring Colonnade by the Tepla river in Karlovy Vary, with autumn trees and a church",
+      "source": "https://www.pexels.com/photo/picturesque-karlovy-vary-riverside-with-architecture-34169092/",
+      "photographer": "Viktor Färber",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "04-karlovy-vary-colourful-street.jpg",
+      "shows": "Street in the spa centre from above, summer",
+      "alt": "Street with colourful historic houses in Karlovy Vary seen from above, with a wooded hill behind",
+      "source": "https://www.pexels.com/photo/41422160/",
+      "photographer": "JaredShots",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "05-karlovy-vary-tepla-riverside-summer.jpg",
+      "shows": "Tepla river with a bridge and spa houses, summer",
+      "alt": "The Tepla river in Karlovy Vary with a bridge and pastel spa houses on a summer day",
+      "source": "https://www.pexels.com/photo/bridge-over-a-river-between-concrete-buildings-under-blue-sky-10472683/",
+      "photographer": "Nikolai Kolosov",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "06-karlovy-vary-town-and-forest.jpg",
+      "shows": "Historic houses among trees below a wooded hill, summer",
+      "alt": "Historic yellow houses of Karlovy Vary among green trees below a wooded hill",
+      "source": "https://www.pexels.com/photo/picturesque-karlovy-vary-cityscape-in-summer-41422161/",
+      "photographer": "JaredShots",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    }
+  ]
+}

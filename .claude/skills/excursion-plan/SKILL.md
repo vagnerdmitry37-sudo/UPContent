@@ -34,7 +34,7 @@ Read [WRITING.md](../../../WRITING.md) first: its rules apply to every line here
 - Only confirmed items. Each is a title of 1-4 words plus one line that says what the guest gets.
 - **Included:** guide (language, certificate), tastings, tickets, transport, equipment.
 - **Not included:** tickets to paid sights that are seen only from outside ("Castle tickets: The tour does not go inside the cathedral, the palace or the basilica."), and what guests must bring or pay for themselves. Say why they need it and what to do: "Spa cup: You need one for the water tasting. Bring your own or buy one yourself."
-- Never put the same fact in both lists. No prices or cancellation terms.
+- Never put the same fact in both lists. No cancellation terms. No prices, except the confirmed amount of a large extra that the guest pays separately (a castle ticket, a dinner cruise), under Not included.
 
 ## 4. Save
 

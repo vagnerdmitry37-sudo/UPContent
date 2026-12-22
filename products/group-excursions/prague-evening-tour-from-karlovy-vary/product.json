@@ -1,0 +1,292 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["prague"],
+  "meetingPoints": ["karlovy-vary-hotel-pavlov-concrete-area"],
+  "dropoffPoints": [],
+  "vehicles": ["coach"],
+  "attributes": [],
+  "prices": {
+    "EUR": 55,
+    "CZK": 1350
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [{ "day": "Wednesday", "departureTime": "13:00" }]
+  },
+  "mainKeyword": {
+    "en": "Prague evening tour from Karlovy Vary",
+    "cs": "večerní Praha z Karlových Varů",
+    "ru": "вечерняя Прага из Карловых Вар"
+  },
+  "name": {
+    "en": "Prague Evening Tour from Karlovy Vary: Old Town & Vltava",
+    "cs": "Večerní Praha z Karlových Varů: Staré Město a Vltava",
+    "ru": "Вечерняя Прага из Карловых Вар: Старый город и Влтава"
+  },
+  "shortDescription": {
+    "en": "Prague evening tour from Karlovy Vary with a Russian-speaking guide: the lanes and legends of the Old Town, the Jewish Quarter and a dinner cruise on the Vltava, paid separately.",
+    "cs": "Večerní Praha z Karlových Varů s rusky mluvícím průvodcem: uličky a pověsti Starého Města, židovská čtvrť Josefov a plavba po Vltavě s večeří, která se platí zvlášť.",
+    "ru": "Вечерняя Прага из Карловых Вар с русскоязычным гидом: улочки и легенды Старого города, еврейский квартал и ужин на теплоходе по Влтаве (оплачивается отдельно)."
+  },
+  "seoDescription": {
+    "en": "Prague evening tour from Karlovy Vary by bus: a guided walk through the Old Town and Jewish Quarter, then Prague Castle seen from the river. Book your place.",
+    "cs": "Večerní Praha z Karlových Varů autobusem: Staré Město a Josefov s průvodcem a potom Pražský hrad z paluby lodi na Vltavě. Rezervujte si místo.",
+    "ru": "Вечерняя Прага из Карловых Вар на автобусе: Старый город и еврейский квартал с гидом, а затем Пражский Град с борта теплохода. Забронируйте место."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Prague evening tour from Karlovy Vary leaves at lunchtime and brings you back the same night. You travel by bus, walk through the historic centre with a guide and can end the day on a boat on the Vltava.",
+          "It shows a different Prague from a daytime visit to the castle: the lanes of the Old Town and the New Town, their legends and ghost stories, and the lights along the river."
+        ],
+        "cs": [
+          "Na tento výlet do večerní Prahy z Karlových Varů vyrazíte po poledni a ještě týž večer jste zpátky. Do Prahy jedete autobusem, historické centrum projdete s průvodcem a den můžete zakončit na lodi na Vltavě.",
+          "Poznáte jinou Prahu než při denní návštěvě Hradu: uličky Starého a Nového Města, jejich pověsti a strašidla a světla podél řeky."
+        ],
+        "ru": [
+          "Экскурсия «Вечерняя Прага» из Карловых Вар начинается днём, а возвращаетесь вы в тот же вечер. Вы едете в Прагу на автобусе, гуляете с гидом по историческому центру и можете завершить день на теплоходе по Влтаве.",
+          "Это другая Прага, не та, что во время дневной прогулки по Граду: улочки Старого и Нового города, их легенды и привидения, огни вдоль реки."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Old Town and New Town",
+        "cs": "Staré a Nové Město",
+        "ru": "Старый и Новый город"
+      },
+      "paragraphs": {
+        "en": [
+          "The New Town is new only by name: Charles IV founded it in 1348. The Old Town beside it is older still, and its best-known sight is the Astronomical Clock of 1410 on Old Town Square. Your guide tells you about the buildings, the people who lived here and the ghosts said to walk the narrow lanes."
+        ],
+        "cs": [
+          "Nové Město je nové jen podle jména: Karel IV. ho založil v roce 1348. Sousední Staré Město je ještě starší a nejznámější je v něm orloj z roku 1410 na Staroměstském náměstí. Průvodce vypráví o domech, o lidech, kteří tu žili, i o strašidlech, která se prý v úzkých uličkách zjevují."
+        ],
+        "ru": [
+          "Новый город нов только по названию: его основал Карл IV в 1348 году. Соседний Старый город ещё старше, а самое известное в нём — Пражские куранты 1410 года на Староместской площади. Гид расскажет о домах, о людях, которые здесь жили, и о привидениях, которые, по легендам, бродят по узким улочкам."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Josefov, the Jewish Quarter",
+        "cs": "Josefov, židovská čtvrť",
+        "ru": "Йозефов, еврейский квартал"
+      },
+      "paragraphs": {
+        "en": [
+          "Josefov is known for its synagogues. The Old-New Synagogue dates from the last third of the 13th century and is the oldest in Europe still in use. Legend says that Rabbi Loew, who is linked with it, made the Golem, a giant of clay.",
+          "The Old Jewish Cemetery was used from the 15th century until 1787. More than 12,000 tombstones stand here close together."
+        ],
+        "cs": [
+          "Josefov je známý svými synagogami. Staronová synagoga pochází z poslední třetiny 13. století a je nejstarší dosud užívanou synagogou v Evropě. Podle pověsti rabi Löw, který je s ní spojený, stvořil z hlíny Golema.",
+          "Na Starém židovském hřbitově se pohřbívalo od 15. století do roku 1787. Těsně vedle sebe tu stojí více než 12 000 náhrobků."
+        ],
+        "ru": [
+          "Йозефов известен своими синагогами. Староновая синагога построена в последней трети XIII века, это старейшая действующая синагога Европы. По легенде, связанный с ней раввин Лёв создал из глины Голема.",
+          "На Старом еврейском кладбище хоронили с XV века до 1787 года. Здесь тесно стоят более 12 000 надгробий."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Prague from the River",
+        "cs": "Praha z řeky",
+        "ru": "Прага с реки"
+      },
+      "paragraphs": {
+        "en": [
+          "You can end the evening with a cruise on the Vltava. From the boat you see Prague Castle, Charles Bridge, the National Theatre and Petrin Hill. The theatre burned down in 1881, soon after it opened. People collected a million florins in 47 days to rebuild it, and it opened again in 1883."
+        ],
+        "cs": [
+          "Večer můžete zakončit plavbou po Vltavě. Z lodi uvidíte Pražský hrad, Karlův most, Národní divadlo a Petřín. Divadlo v roce 1881 krátce po otevření vyhořelo. Lidé na jeho obnovu během 47 dní vybrali milion zlatých a v roce 1883 se znovu otevřelo."
+        ],
+        "ru": [
+          "Вечер можно завершить прогулкой на теплоходе по Влтаве. С борта видны Пражский Град, Карлов мост, Национальный театр и холм Петршин. Театр сгорел в 1881 году, вскоре после открытия. На его восстановление за 47 дней собрали миллион золотых, и в 1883 году он открылся снова."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The sightseeing in the city is on foot, so wear comfortable shoes, and bring a warm layer for the evening by the river."
+        ],
+        "cs": [
+          "Prohlídka je v ruštině. Město se prochází pěšky, vezměte si proto pohodlné boty a na večer u řeky něco teplého na sebe."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. По городу вы ходите пешком, поэтому наденьте удобную обувь и возьмите тёплую одежду для вечера у реки."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Bus journey to Prague",
+        "cs": "Cesta autobusem do Prahy",
+        "ru": "Дорога в Прагу на автобусе"
+      },
+      "description": {
+        "en": ["The drive takes about an hour and a half."],
+        "cs": ["Cesta trvá asi hodinu a půl."],
+        "ru": ["Дорога занимает около полутора часов."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 360,
+      "title": {
+        "en": "Guided walk and dinner cruise",
+        "cs": "Prohlídka s průvodcem a plavba s večeří",
+        "ru": "Прогулка с гидом и ужин на теплоходе"
+      },
+      "description": {
+        "en": ["You spend about six hours in Prague. First you walk with your guide through the Old Town, the New Town and the Jewish Quarter (Josefov), where you see the synagogues and the cemetery from outside. Then you board a boat for dinner and a cruise on the Vltava. The cruise with dinner is optional and paid separately: if you skip it, you have free time in the city."],
+        "cs": ["V Praze strávíte asi šest hodin. Nejdřív projdete s průvodcem Staré Město, Nové Město a židovskou čtvrť Josefov, kde si synagogy a hřbitov prohlédnete zvenku. Potom nastoupíte na loď na večeři a plavbu po Vltavě. Plavba s večeří je nepovinná a platí se zvlášť. Pokud na ni nepůjdete, máte ve městě volno."],
+        "ru": ["В Праге вы проведёте около шести часов. Сначала вы гуляете с гидом по Старому городу, Новому городу и еврейскому кварталу Йозефов, где осматриваете синагоги и кладбище снаружи. Затем вас ждут ужин и прогулка на теплоходе по Влтаве. Теплоход с ужином — по желанию и оплачивается отдельно. Если вы от него откажетесь, у вас будет свободное время в городе."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Bus journey to Karlovy Vary",
+        "cs": "Cesta autobusem do Karlových Varů",
+        "ru": "Дорога в Карловы Вары на автобусе"
+      },
+      "description": {
+        "en": ["The bus takes the group back. The drive takes about an hour and a half."],
+        "cs": ["Autobus odveze skupinu zpět. Cesta trvá asi hodinu a půl."],
+        "ru": ["Автобус везёт группу обратно. Дорога занимает около полутора часов."]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": ["The tour ends at the meeting point near Hotel Pavlov, about nine hours after departure."],
+        "cs": ["Výlet končí v místě setkání u hotelu Pavlov, asi devět hodin po odjezdu."],
+        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov, примерно через девять часов после выезда."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Bus transport", "cs": "Doprava autobusem", "ru": "Проезд на автобусе" },
+      "text": {
+        "en": "From Karlovy Vary to Prague and back",
+        "cs": "Z Karlových Varů do Prahy a zpět",
+        "ru": "Из Карловых Вар в Прагу и обратно"
+      }
+    },
+    {
+      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "text": {
+        "en": "Certified Russian-speaking guide for the walk through Prague",
+        "cs": "Certifikovaný rusky mluvící průvodce na prohlídce Prahy",
+        "ru": "Сертифицированный русскоязычный гид на прогулке по Праге"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": { "en": "Dinner cruise", "cs": "Plavba s večeří", "ru": "Теплоход с ужином" },
+      "text": {
+        "en": "Boat trip on the Vltava with dinner, paid separately: 850 CZK (35 EUR) per person",
+        "cs": "Plavba lodí po Vltavě s večeří, platí se zvlášť: 850 Kč (35 €) na osobu",
+        "ru": "Прогулка на теплоходе по Влтаве с ужином, оплачивается отдельно: 850 крон (35 €) с человека"
+      }
+    },
+    {
+      "title": { "en": "Synagogue and cemetery tickets", "cs": "Vstupenky do synagog a na hřbitov", "ru": "Билеты в синагоги и на кладбище" },
+      "text": {
+        "en": "The tour does not go inside the synagogues or the Old Jewish Cemetery.",
+        "cs": "Do synagog ani na Starý židovský hřbitov se během prohlídky nevstupuje.",
+        "ru": "Посещение синагог и Старого еврейского кладбища внутри не входит в экскурсию."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-prague-castle-charles-bridge-twilight.jpg",
+      "shows": "Prague Castle and Charles Bridge from above, purple evening sky",
+      "alt": "Prague Castle and the lights of Charles Bridge above the Vltava under a purple evening sky",
+      "source": "https://www.pexels.com/photo/stunning-prague-cityscape-at-twilight-35475026/",
+      "photographer": "Flick N Blink",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "02-prague-vltava-restaurant-boats-night.jpg",
+      "shows": "Lit boats moored on the Vltava, Charles Bridge behind, night",
+      "alt": "Lit boats on the Vltava in Prague at night with Charles Bridge in the background",
+      "source": "https://www.pexels.com/photo/scenic-prague-night-view-with-vltava-river-30595329/",
+      "photographer": "Yassen Kounchev",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "03-prague-old-town-square-night.jpg",
+      "shows": "Old Town Square with the Tyn Church at night, stalls on the right",
+      "alt": "Old Town Square in Prague at night with the lit towers of the Tyn Church",
+      "source": "https://www.pexels.com/photo/night-view-of-old-town-square-in-prague-30595375/",
+      "photographer": "Yassen Kounchev",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "04-prague-national-theatre-dusk.jpg",
+      "shows": "National Theatre and the embankment at dusk",
+      "alt": "The National Theatre in Prague at dusk with lights reflected in the Vltava",
+      "source": "https://www.pexels.com/photo/prague-national-theatre-and-vltava-river-at-dusk-38402495/",
+      "photographer": "Anna Grey",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "05-prague-old-town-riverside-dusk.jpg",
+      "shows": "Old Town towers and small boats on the Vltava at dusk",
+      "alt": "Towers of the Old Town in Prague above the Vltava with small boats at dusk",
+      "source": "https://www.pexels.com/photo/paddle-boats-on-lake-783739/",
+      "photographer": "Todoran Bogdan",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "06-prague-castle-vltava-evening.jpg",
+      "shows": "Prague Castle lit up above the river, dark blue evening",
+      "alt": "Prague Castle and St Vitus Cathedral lit up above the Vltava on a dark blue evening",
+      "source": "https://www.pexels.com/photo/prague-castle-at-night-3977192/",
+      "photographer": "Viktor Mogilat",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    }
+  ]
+}

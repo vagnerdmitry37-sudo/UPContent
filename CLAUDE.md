@@ -71,7 +71,7 @@ Every publish of a product, place, vehicle or meeting point compares the file na
 More skills (full product builder, other product types) will be added step by step.
 
 ## Places
-A place is a town or sight that products start from (From) or visit (To). Each one lives in `places/<slug>/place.json` (name and description in EN, CS, RU, plus the photo's license record) with one 4:3 photo in `images/`, and is saved with `node tools/publish-place.cjs <placeDir> [--dry-run]` (built like `publish-vehicle.cjs`). Current places: Karlovy Vary, Loket, Paris, Prague, Prague Airport.
+A place is a town or sight that products start from (From) or visit (To). Each one lives in `places/<slug>/place.json` (name and description in EN, CS, RU, plus the photo's license record) with one 4:3 photo in `images/`, and is saved with `node tools/publish-place.cjs <placeDir> [--dry-run]` (built like `publish-vehicle.cjs`). Current places: Karlovy Vary, Loket, Munich, Paris, Prague, Prague Airport.
 
 ## Currencies
 All currencies are in one list, `currencies/currencies.json` (`code`, `name`, `symbol`, `rate` = units per one unit of the base currency), saved with `node tools/publish-currencies.cjs currencies [--env ...] [--dry-run]`. The first one is the base currency, with rate 1. They are matched by code, so they have no entry in `database-ids/`. `rate` is used only when a currency is created: existing rates are changed in UPAdmin and survive a publish. Nothing is deleted, and a different base currency in the database stops the publish. Current currencies: EUR (base), USD, CZK.

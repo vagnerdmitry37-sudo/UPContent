@@ -1,0 +1,324 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["munich"],
+  "meetingPoints": ["karlovy-vary-hotel-pavlov-concrete-area"],
+  "dropoffPoints": [],
+  "vehicles": ["minivan", "coach"],
+  "attributes": [],
+  "prices": {
+    "EUR": 98,
+    "CZK": 2400
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      { "day": "Wednesday", "departureTime": "07:30" },
+      { "day": "Saturday", "departureTime": "07:30" }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Munich day trip from Karlovy Vary",
+    "cs": "výlet do Mnichova z Karlových Varů",
+    "ru": "экскурсия в Мюнхен из Карловых Вар"
+  },
+  "name": {
+    "en": "Munich Day Trip from Karlovy Vary: Marienplatz & Old Town",
+    "cs": "Výlet do Mnichova z Karlových Varů: Marienplatz a centrum",
+    "ru": "Экскурсия в Мюнхен из Карловых Вар: столица Баварии"
+  },
+  "shortDescription": {
+    "en": "Munich day trip from Karlovy Vary with a Russian-speaking guide: Marienplatz, the Frauenkirche, the Viktualienmarkt and the Residenz, then almost three hours of free time.",
+    "cs": "Výlet do Mnichova z Karlových Varů s rusky mluvícím průvodcem: Marienplatz, kostel Frauenkirche, trh Viktualienmarkt a Rezidence, potom téměř tři hodiny volna.",
+    "ru": "Экскурсия в Мюнхен из Карловых Вар с русскоязычным гидом: Мариенплац, Фрауэнкирхе, рынок Виктуалиенмаркт и Резиденция, а затем почти три часа свободного времени."
+  },
+  "seoDescription": {
+    "en": "Munich day trip from Karlovy Vary: a two-hour guided walk from Marienplatz to Odeonsplatz, free time for Bavarian food and transport both ways. Book your place.",
+    "cs": "Výlet do Mnichova z Karlových Varů: dvě hodiny s průvodcem po centru, volný čas na bavorskou kuchyni a doprava tam i zpět. Rezervujte si místo.",
+    "ru": "Экскурсия в Мюнхен из Карловых Вар: 2 часа с гидом по центру, свободное время для баварской кухни и дорога туда и обратно. Забронируйте место."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Munich day trip from Karlovy Vary takes you to the capital of Bavaria and back in one day. You leave early in the morning, see the main sights of the centre with a guide and then have the afternoon to yourself.",
+          "For more than 700 years, from 1180 to 1918, Bavaria was ruled by one family, the Wittelsbachs. Their palace, churches and squares still shape the centre of Munich, and your guide tells you their story."
+        ],
+        "cs": [
+          "Na tomto výletu do Mnichova z Karlových Varů poznáte hlavní město Bavorska během jediného dne. Vyrazíte brzy ráno, s průvodcem si prohlédnete hlavní památky centra a odpoledne máte pro sebe.",
+          "Více než 700 let, od roku 1180 do roku 1918, vládl Bavorsku jediný rod, Wittelsbachové. Jejich palác, kostely a náměstí dodnes určují podobu centra a průvodce vám povypráví jejich příběh."
+        ],
+        "ru": [
+          "Экскурсия в Мюнхен из Карловых Вар знакомит со столицей Баварии за один день. Вы выезжаете рано утром, осматриваете с гидом главные места центра, а потом гуляете самостоятельно.",
+          "Более 700 лет, с 1180 по 1918 год, Баварией правила одна династия — Виттельсбахи. Их дворец, церкви и площади до сих пор определяют облик центра Мюнхена, и гид расскажет вам их историю."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Marienplatz and the New Town Hall",
+        "cs": "Marienplatz a Nová radnice",
+        "ru": "Мариенплац и Новая ратуша"
+      },
+      "paragraphs": {
+        "en": [
+          "Marienplatz has been the main square of Munich since 1158. The New Town Hall, begun in 1867, looks medieval but is only about 150 years old. Every day at 11 am and noon the figures in its tower move to the sound of bells: they show a ducal wedding of 1568 and the dance of the coopers."
+        ],
+        "cs": [
+          "Marienplatz je hlavním náměstím Mnichova od roku 1158. Nová radnice vypadá středověce, ale stavět se začala až v roce 1867. Každý den v 11 a ve 12 hodin se na její věži za zvuku zvonků rozpohybují figurky: předvádějí vévodskou svatbu z roku 1568 a tanec bednářů."
+        ],
+        "ru": [
+          "Мариенплац — главная площадь Мюнхена с 1158 года. Новая ратуша выглядит средневековой, но строить её начали только в 1867 году. Каждый день в 11 и 12 часов на её башне под звон колоколов движутся фигуры: они изображают герцогскую свадьбу 1568 года и танец бочаров."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Frauenkirche and the Devil's Footprint",
+        "cs": "Frauenkirche a čertova stopa",
+        "ru": "Фрауэнкирхе и след дьявола"
+      },
+      "paragraphs": {
+        "en": [
+          "The two towers of the Frauenkirche, each almost 99 metres high, are the symbol of the city. The Gothic brick church was begun in 1468 and stood after only 20 years. Legend says that a footprint in its entrance hall was left by the devil himself."
+        ],
+        "cs": [
+          "Dvě věže kostela Frauenkirche, vysoké téměř 99 metrů, jsou symbolem města. Gotický kostel z cihel se začal stavět v roce 1468 a hotový byl už za 20 let. Otisk nohy ve vstupní hale tu podle pověsti zanechal sám čert."
+        ],
+        "ru": [
+          "Две башни Фрауэнкирхе высотой почти 99 метров — символ города. Готическую церковь из кирпича начали строить в 1468 году и закончили всего за 20 лет. След ноги у входа, по легенде, оставил сам дьявол."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Residenz and Odeonsplatz",
+        "cs": "Rezidence a Odeonsplatz",
+        "ru": "Резиденция и Одеонсплац"
+      },
+      "paragraphs": {
+        "en": [
+          "The Residenz was the seat of the Bavarian rulers until 1918 and is the largest palace inside a German city. Next to it lies Odeonsplatz, which looks almost Italian: the Feldherrnhalle was modelled on a loggia in Florence, and the yellow Theatine Church was built in the Italian Baroque style."
+        ],
+        "cs": [
+          "Rezidence byla sídlem bavorských panovníků až do roku 1918 a je největším městským palácem v Německu. Hned vedle leží náměstí Odeonsplatz, které působí skoro italsky: Feldherrnhalle má vzor ve florentské lodžii a žlutý Theatinerkirche je postavený ve stylu italského baroka."
+        ],
+        "ru": [
+          "Резиденция была дворцом баварских правителей до 1918 года, это самый большой городской дворец Германии. Рядом находится площадь Одеонсплац, похожая на итальянскую: образцом для Фельдхеррнхалле стала лоджия во Флоренции, а жёлтая Театинеркирхе построена в стиле итальянского барокко."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Bavarian Food and Beer",
+        "cs": "Bavorská kuchyně a pivo",
+        "ru": "Баварская кухня и пиво"
+      },
+      "paragraphs": {
+        "en": [
+          "The Viktualienmarkt has been the city's food market since 1807, with stalls of bread, cheese and sausages. In your free time you can try white sausages or a Bavarian beer. Your guide recommends places to eat, among them the Hofbraeuhaus, founded in 1589 as the duke's own brewery."
+        ],
+        "cs": [
+          "Na trhu Viktualienmarkt se jídlo prodává od roku 1807 a ve stáncích najdete pečivo, sýry i klobásy. Ve volném čase můžete ochutnat bílé klobásy nebo bavorské pivo. Průvodce vám doporučí, kam na jídlo, například do pivnice Hofbräuhaus, založené v roce 1589 jako vévodský pivovar."
+        ],
+        "ru": [
+          "Продуктовый рынок Виктуалиенмаркт работает с 1807 года, здесь продают хлеб, сыры и колбасы. В свободное время можно попробовать белые колбаски или баварское пиво. Гид подскажет, где поесть, например в пивной «Хофбройхаус», основанной в 1589 году как герцогская пивоварня."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The day is long: you spend about four hours on the road each way, and the times depend on traffic. Wear comfortable shoes for the walk. You cross the German border, so pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Prohlídka je v ruštině. Počítejte s dlouhým dnem: cesta trvá asi čtyři hodiny tam a stejně tak zpět a časy závisejí na provozu. Na procházku si vezměte pohodlné boty. Jede se přes německé hranice, nezapomeňte proto pas nebo, pokud jste občané EU, občanský průkaz."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. День будет долгим: дорога занимает около четырёх часов в одну сторону, а время зависит от ситуации на дороге. Для прогулки наденьте удобную обувь. Вы пересекаете границу Германии, поэтому не забудьте паспорт (гражданам ЕС достаточно удостоверения личности)."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 240,
+      "title": {
+        "en": "Journey to Munich",
+        "cs": "Cesta do Mnichova",
+        "ru": "Дорога в Мюнхен"
+      },
+      "description": {
+        "en": ["The journey takes about four hours."],
+        "cs": ["Cesta trvá asi čtyři hodiny."],
+        "ru": ["Дорога занимает около четырёх часов."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Guided walk through Munich",
+        "cs": "Prohlídka Mnichova s průvodcem",
+        "ru": "Прогулка по Мюнхену с гидом"
+      },
+      "description": {
+        "en": ["In about two hours you see Marienplatz with the New Town Hall, the Viktualienmarkt, the Frauenkirche, the Residenz and Odeonsplatz."],
+        "cs": ["Asi za dvě hodiny uvidíte Marienplatz s Novou radnicí, trh Viktualienmarkt, kostel Frauenkirche, Rezidenci a náměstí Odeonsplatz."],
+        "ru": ["Примерно за два часа вы увидите Мариенплац с Новой ратушей, рынок Виктуалиенмаркт, церковь Фрауэнкирхе, Резиденцию и площадь Одеонсплац."]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 170,
+      "title": {
+        "en": "Free time in Munich",
+        "cs": "Volný čas v Mnichově",
+        "ru": "Свободное время в Мюнхене"
+      },
+      "description": {
+        "en": ["You have almost three hours to yourself for a meal, a stroll or shopping. Your guide recommends places with Bavarian food."],
+        "cs": ["Máte téměř tři hodiny pro sebe na jídlo, procházku nebo nákupy. Průvodce vám doporučí podniky s bavorskou kuchyní."],
+        "ru": ["У вас есть почти три часа, чтобы поесть, погулять или сделать покупки. Гид подскажет места с баварской кухней."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 280,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Návrat do Karlových Varů",
+        "ru": "Возвращение в Карловы Вары"
+      },
+      "description": {
+        "en": ["The group gathers after the free time and sets off. The journey takes about four hours."],
+        "cs": ["Po volném čase se skupina sejde a vydá se na cestu zpět. Cesta trvá asi čtyři hodiny."],
+        "ru": ["После свободного времени группа собирается и отправляется обратно. Дорога занимает около четырёх часов."]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": ["The day trip ends at the meeting point near Hotel Pavlov, about thirteen and a half hours after departure."],
+        "cs": ["Výlet končí v místě setkání u hotelu Pavlov, asi třináct a půl hodiny po odjezdu."],
+        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov, примерно через тринадцать с половиной часов после выезда."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Transport", "cs": "Doprava", "ru": "Трансфер" },
+      "text": {
+        "en": "From Karlovy Vary to Munich and back",
+        "cs": "Z Karlových Varů do Mnichova a zpět",
+        "ru": "Из Карловых Вар в Мюнхен и обратно"
+      }
+    },
+    {
+      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "text": {
+        "en": "Certified Russian-speaking guide for the walk through Munich",
+        "cs": "Certifikovaný rusky mluvící průvodce na prohlídce Mnichova",
+        "ru": "Сертифицированный русскоязычный гид на прогулке по Мюнхену"
+      }
+    },
+    {
+      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "ru": "Аудиооборудование" },
+      "text": {
+        "en": "So you can hear the guide clearly in the group",
+        "cs": "Abyste průvodce ve skupině dobře slyšeli",
+        "ru": "Чтобы хорошо слышать гида в группе"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": { "en": "Food and drinks", "cs": "Jídlo a nápoje", "ru": "Еда и напитки" },
+      "text": {
+        "en": "You choose and pay for your meal yourself during the free time.",
+        "cs": "Jídlo si ve volném čase vybíráte a platíte sami.",
+        "ru": "В свободное время вы сами выбираете, где поесть, и оплачиваете заказ."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-munich-new-town-hall-frauenkirche.jpg",
+      "shows": "New Town Hall, Marienplatz and the Frauenkirche from above, sunny day",
+      "alt": "The New Town Hall on Marienplatz and the Frauenkirche in Munich from above on a sunny day",
+      "source": "https://www.pexels.com/photo/aerial-view-of-a-cityscape-3623710/",
+      "photographer": "Chuck Henjes",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "02-munich-marienplatz-sunset.jpg",
+      "shows": "Marienplatz with the Old Town Hall and the tower of St Peter's Church, pink sky",
+      "alt": "Marienplatz in Munich with the Old Town Hall and St Peter's Church under a pink sky",
+      "source": "https://www.pexels.com/photo/panorama-of-marienplatz-4074126/",
+      "photographer": "Andrey Omelyanchuk",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "03-munich-frauenkirche-roofs.jpg",
+      "shows": "Frauenkirche above the roofs of the centre",
+      "alt": "The twin towers and red roof of the Frauenkirche above the centre of Munich",
+      "source": "https://www.pexels.com/photo/munich-aerial-view-featuring-frauenkirche-37584876/",
+      "photographer": "Marlon Castor",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "04-munich-viktualienmarkt.jpg",
+      "shows": "Viktualienmarkt with its stalls and maypole from above",
+      "alt": "Stalls and the maypole of the Viktualienmarkt in Munich seen from above",
+      "source": "https://www.pexels.com/photo/viktualienmarkt-in-munich-17608931/",
+      "photographer": "Mari M",
+      "license": "Pexels License (Free)",
+      "size": "2124x1593"
+    },
+    {
+      "file": "05-munich-residenz-courtyard.jpg",
+      "shows": "Courtyard of the Residenz",
+      "alt": "Cobbled courtyard of the Munich Residenz with painted facades and red roofs",
+      "source": "https://www.pexels.com/photo/photo-of-the-residenz-in-munich-germany-19429416/",
+      "photographer": "Masood Aslami",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "06-munich-hofgarten-pavilion.jpg",
+      "shows": "Pavilion in the Hofgarten, the garden next to the Residenz and Odeonsplatz",
+      "alt": "Pavilion with a green dome in the Hofgarten in Munich in warm low sunlight",
+      "source": "https://www.pexels.com/photo/beautiful-day-at-munich-hofgarten-pavilion-41365560/",
+      "photographer": "Miriam Vieira",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    }
+  ]
+}

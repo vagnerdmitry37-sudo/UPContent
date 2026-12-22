@@ -1,0 +1,398 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "cheb",
+    "frantiskovy-lazne",
+    "marianske-lazne"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "coach"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 40,
+    "CZK": 999
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Wednesday",
+        "departureTime": "13:00"
+      },
+      {
+        "day": "Saturday",
+        "departureTime": "13:00"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "spa triangle day trip from Karlovy Vary",
+    "cs": "výlet po lázeňském trojúhelníku z Karlových Varů",
+    "ru": "экскурсия «Курортный треугольник» из Карловых Вар"
+  },
+  "name": {
+    "en": "Spa Triangle Day Trip from Karlovy Vary: Marienbad & Cheb",
+    "cs": "Lázeňský trojúhelník z Karlových Varů: Mariánské Lázně a Cheb",
+    "ru": "Курортный треугольник из Карловых Вар: Марианске-Лазне и Хеб"
+  },
+  "shortDescription": {
+    "en": "Spa triangle day trip from Karlovy Vary with a Russian-speaking guide: medieval Cheb, Frantiskovy Lazne and Marianske Lazne, then dinner in a brewery's rock cellars.",
+    "cs": "Výlet po lázeňském trojúhelníku z Karlových Varů s rusky mluvícím průvodcem: středověký Cheb, Františkovy a Mariánské Lázně a na závěr večeře ve skalních sklepích pivovaru.",
+    "ru": "Экскурсия «Курортный треугольник» из Карловых Вар с русскоязычным гидом: средневековый Хеб, Франтишковы-Лазне и Марианске-Лазне, а вечером ужин в скальных погребах пивоварни."
+  },
+  "seoDescription": {
+    "en": "Spa triangle day trip from Karlovy Vary: two UNESCO spa towns and medieval Cheb in one afternoon with a guide, ending at a brewery restaurant. Book your place.",
+    "cs": "Výlet po lázeňském trojúhelníku z Karlových Varů: dvoje lázně UNESCO a středověký Cheb za jedno odpoledne s průvodcem a večer pivovar. Rezervujte si místo.",
+    "ru": "Экскурсия «Курортный треугольник» из Карловых Вар: два курорта ЮНЕСКО и средневековый Хеб за полдня с гидом, а вечером пивоварня. Забронируйте место."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This spa triangle day trip from Karlovy Vary takes you to the two other famous spa towns of West Bohemia, Frantiskovy Lazne and Marianske Lazne, and to Cheb, a medieval town on the German border. In one afternoon you see three very different places with a guide, and the day ends with dinner at a brewery restaurant.",
+          "Together with Karlovy Vary, the two spa towns have been part of the UNESCO World Heritage Site Great Spa Towns of Europe since 2021, along with eight other spa towns in six countries. Czechs call the three of them the spa triangle."
+        ],
+        "cs": [
+          "Na výletu po lázeňském trojúhelníku z Karlových Varů poznáte další dvoje slavné západočeské lázně, Františkovy a Mariánské Lázně, a k tomu Cheb, středověké město u německých hranic. Za jedno odpoledne s průvodcem uvidíte tři úplně odlišná místa a den zakončíte večeří v pivovarské restauraci.",
+          "Obě lázeňská města patří spolu s Karlovými Vary od roku 2021 k památce UNESCO Významná lázeňská města Evropy, společně s dalšími osmi lázněmi v šesti zemích. Těmto třem městům se říká lázeňský trojúhelník."
+        ],
+        "ru": [
+          "Экскурсия «Курортный треугольник» из Карловых Вар знакомит с двумя другими знаменитыми курортами Западной Чехии, Франтишковыми-Лазне и Марианске-Лазне, а также с Хебом, средневековым городом у границы с Германией. За одну половину дня вы с гидом увидите три совсем разных места, а вечером поужинаете в ресторане пивоварни.",
+          "Вместе с Карловыми Варами оба курорта с 2021 года входят в объект ЮНЕСКО «Великие курорты Европы», где кроме них ещё восемь курортных городов из шести стран. Эти три города называют курортным треугольником."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Cheb: a Medieval Border Town",
+        "cs": "Cheb, středověké město u hranic",
+        "ru": "Хеб, средневековый город у границы"
+      },
+      "paragraphs": {
+        "en": [
+          "Cheb is one of the oldest towns in the country. Its castle dates back to the 12th century and is known for its Black Tower and a rare Romanesque-Gothic double chapel. On the long market square stand colourful merchant houses and Spalicek, a cluster of narrow half-timbered houses in the middle of the square.",
+          "In 1634 the imperial general Albrecht von Wallenstein was murdered in Cheb, one of the best-known events of the Thirty Years' War. The house on the square where it happened is now the town museum."
+        ],
+        "cs": [
+          "Cheb patří k nejstarším městům v zemi. Hrad pochází z 12. století a proslavila ho Černá věž a vzácná románsko-gotická dvojitá kaple. Na protáhlém náměstí stojí barevné měšťanské domy a uprostřed Špalíček, skupina úzkých hrázděných domů.",
+          "V roce 1634 byl v Chebu zavražděn císařský generalissimus Albrecht z Valdštejna, což patří k nejznámějším událostem třicetileté války. V domě na náměstí, kde se to stalo, je dnes městské muzeum."
+        ],
+        "ru": [
+          "Хеб — один из старейших городов страны. Замок основан в XII веке и известен Чёрной башней и редкой романско-готической двухъярусной капеллой. На вытянутой рыночной площади стоят яркие купеческие дома, а посередине — Шпаличек, группа узких фахверковых домов.",
+          "В 1634 году в Хебе был убит имперский полководец Альбрехт фон Валленштейн, это одно из самых известных событий Тридцатилетней войны. В доме на площади, где это произошло, сейчас городской музей."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Frantiskovy Lazne: the Smallest of the Three",
+        "cs": "Františkovy Lázně, nejmenší z trojice",
+        "ru": "Франтишковы-Лазне, самый маленький из трёх"
+      },
+      "paragraphs": {
+        "en": [
+          "Frantiskovy Lazne (Franzensbad) was founded in 1793 and named after Emperor Francis. Its yellow and white classicist houses, parks and spring pavilions have hardly changed since the 19th century. The spa is known above all for treating women's health problems.",
+          "Its symbol is a small bronze statue of a boy with a fish, called Frantisek. Legend says that a woman who touches him will soon become a mother."
+        ],
+        "cs": [
+          "Františkovy Lázně vznikly v roce 1793 a jsou pojmenované po císaři Františkovi. Žlutobílé klasicistní domy, parky a pavilony pramenů se od 19. století téměř nezměnily. Lázně jsou známé hlavně léčbou ženských nemocí.",
+          "Jejich symbolem je malá bronzová socha chlapce s rybou, které se říká Františku. Podle pověsti žena, která se ho dotkne, brzy otěhotní."
+        ],
+        "ru": [
+          "Франтишковы-Лазне основаны в 1793 году и названы в честь императора Франца. Жёлто-белые дома в стиле классицизма, парки и павильоны источников почти не изменились с XIX века. Курорт известен прежде всего лечением женских болезней.",
+          "Его символ — небольшая бронзовая статуя мальчика с рыбой, которую называют Франтишек. По легенде, женщина, которая прикоснётся к нему, скоро станет матерью."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Marianske Lazne: Parks and Colonnade",
+        "cs": "Mariánské Lázně, parky a kolonáda",
+        "ru": "Марианске-Лазне, парки и колоннада"
+      },
+      "paragraphs": {
+        "en": [
+          "Marianske Lazne (Marienbad) grew up in the early 19th century in a green valley, as a town of parks with dozens of cold mineral springs. Its long cast-iron colonnade is the heart of the spa. In front of it, from spring to the end of October, the Singing Fountain plays to music.",
+          "Goethe spent several summers here and, past seventy, fell in love with the young Ulrike von Levetzow. The British King Edward VII also came back here many times."
+        ],
+        "cs": [
+          "Mariánské Lázně vyrostly na začátku 19. století v zeleném údolí jako město parků s desítkami studených minerálních pramenů. Srdcem lázní je dlouhá litinová kolonáda. Před ní od jara do konce října hraje Zpívající fontána.",
+          "Goethe tu strávil několik letních pobytů a po sedmdesátce se tu zamiloval do mladé Ulriky von Levetzow. Opakovaně sem jezdil i britský král Eduard VII."
+        ],
+        "ru": [
+          "Марианске-Лазне (Мариенбад) выросли в начале XIX века в зелёной долине как город парков с десятками холодных минеральных источников. Сердце курорта — длинная чугунная колоннада. Перед ней с весны до конца октября под музыку играет Поющий фонтан.",
+          "Гёте провёл здесь несколько летних сезонов и, когда ему было за семьдесят, влюбился в юную Ульрику фон Леветцов. Сюда много раз приезжал и британский король Эдуард VII."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Dinner in the Rock Cellars",
+        "cs": "Večeře ve skalních sklepích",
+        "ru": "Ужин в скальных погребах"
+      },
+      "paragraphs": {
+        "en": [
+          "The day ends at the restaurant Ve Skale of the Chodovar family brewery in Chodova Plana, near Marianske Lazne. It lies in old cellars cut into the granite rock, under stone vaults. The brewery has been brewing since at least 1573, and the menu offers Czech dishes and its own beer."
+        ],
+        "cs": [
+          "Den končí v restauraci Ve Skále rodinného pivovaru Chodovar v Chodové Plané nedaleko Mariánských Lázní. Je ve starých sklepích vytesaných do žulové skály, pod kamennými klenbami. Pivovar se poprvé připomíná v roce 1573 a v restauraci nabízí české speciality a vlastní pivo."
+        ],
+        "ru": [
+          "День завершается в ресторане «Ве Скале» семейной пивоварни Ходовар в Ходовой Плане, недалеко от Марианске-Лазне. Он находится в старых погребах, вырубленных в гранитной скале, под каменными сводами. Пивоварня упоминается с 1573 года, а в ресторане подают чешские блюда и собственное пиво."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The whole day takes about six hours, and you walk in all three towns, so wear comfortable shoes."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Celý den trvá asi šest hodin a ve všech třech městech se chodí pěšky, vezměte si proto pohodlné boty."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Весь день занимает около шести часов, во всех трёх городах вы гуляете пешком, поэтому наденьте удобную обувь."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": [
+          "Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."
+        ],
+        "cs": [
+          "Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."
+        ],
+        "ru": [
+          "Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Bus journey to Cheb",
+        "cs": "Cesta autobusem do Chebu",
+        "ru": "Дорога в Хеб на автобусе"
+      },
+      "description": {
+        "en": [
+          "You travel with your guide and the group. The drive takes about an hour."
+        ],
+        "cs": [
+          "Jedete s průvodcem a celou skupinou. Cesta trvá asi hodinu."
+        ],
+        "ru": [
+          "Вы едете вместе с гидом и группой. Дорога занимает около часа."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Cheb, Frantiskovy Lazne and Marianske Lazne",
+        "cs": "Cheb, Františkovy Lázně a Mariánské Lázně",
+        "ru": "Хеб, Франтишковы-Лазне и Марианске-Лазне"
+      },
+      "description": {
+        "en": [
+          "In about three hours you visit the three towns one after another with your guide, with short bus rides between them: the old town of Cheb, the spa centre of Frantiskovy Lazne and the colonnade and parks of Marianske Lazne."
+        ],
+        "cs": [
+          "Asi za tři hodiny s průvodcem postupně navštívíte všechna tři města, mezi nimi vás krátce sveze autobus: staré město v Chebu, lázeňské centrum Františkových Lázní a kolonádu a parky Mariánských Lázní."
+        ],
+        "ru": [
+          "Примерно за три часа вы с гидом посетите все три города по очереди, переезжая между ними на автобусе: старый город Хеба, курортный центр Франтишковых-Лазне и колоннаду и парки Марианске-Лазне."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Dinner at the Chodovar brewery",
+        "cs": "Večeře v pivovaru Chodovar",
+        "ru": "Ужин в пивоварне Ходовар"
+      },
+      "description": {
+        "en": [
+          "The group has dinner at the Ve Skale restaurant in the brewery's rock cellars in Chodova Plana. You order and pay for your meal yourself."
+        ],
+        "cs": [
+          "Skupina večeří v restauraci Ve Skále ve skalních sklepích pivovaru v Chodové Plané. Jídlo si objednáte a zaplatíte sami."
+        ],
+        "ru": [
+          "Группа ужинает в ресторане «Ве Скале» в скальных погребах пивоварни в Ходовой Плане. Блюда вы заказываете и оплачиваете сами."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Bus journey to Karlovy Vary",
+        "cs": "Cesta autobusem do Karlových Varů",
+        "ru": "Дорога в Карловы Вары на автобусе"
+      },
+      "description": {
+        "en": [
+          "The bus takes the group back. The drive takes about an hour."
+        ],
+        "cs": [
+          "Autobus odveze skupinu zpět. Cesta trvá asi hodinu."
+        ],
+        "ru": [
+          "Автобус везёт группу обратно. Дорога занимает около часа."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": [
+          "The day trip ends at the meeting point near Hotel Pavlov, about six hours after departure."
+        ],
+        "cs": [
+          "Výlet končí v místě setkání u hotelu Pavlov, asi šest hodin po odjezdu."
+        ],
+        "ru": [
+          "Экскурсия завершается на месте встречи рядом с отелем Pavlov, примерно через шесть часов после выезда."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Bus transport",
+        "cs": "Doprava autobusem",
+        "ru": "Проезд на автобусе"
+      },
+      "text": {
+        "en": "From Karlovy Vary to the three towns and the brewery, and back",
+        "cs": "Z Karlových Varů do všech tří měst a do pivovaru a zpět",
+        "ru": "Из Карловых Вар в три города и пивоварню и обратно"
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "ru": "Гид"
+      },
+      "text": {
+        "en": "Russian-speaking guide for the whole trip",
+        "cs": "Rusky mluvící průvodce po celou dobu výletu",
+        "ru": "Русскоязычный гид на протяжении всей экскурсии"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Dinner",
+        "cs": "Večeře",
+        "ru": "Ужин"
+      },
+      "text": {
+        "en": "You order and pay for it yourself at the brewery restaurant.",
+        "cs": "Objednáte a zaplatíte si ji sami v pivovarské restauraci.",
+        "ru": "Вы заказываете и оплачиваете его сами в ресторане пивоварни."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-marianske-lazne-singing-fountain-colonnade.jpg",
+      "shows": "Singing Fountain in front of the yellow Main Colonnade, summer",
+      "alt": "Singing Fountain in front of the yellow Main Colonnade in Marianske Lazne on a sunny summer day",
+      "source": "https://www.pexels.com/photo/a-fountain-near-brown-old-building-13295090/",
+      "photographer": "Petr Ganaj",
+      "license": "Pexels License (Free)",
+      "size": "2136x1602"
+    },
+    {
+      "file": "02-cheb-old-town-rooftops.jpg",
+      "shows": "Old town of Cheb from the observation tower",
+      "alt": "Red roofs and colourful houses of the old town of Cheb seen from above, with church towers",
+      "source": "https://unsplash.com/photos/grN36VyMgC8",
+      "photographer": "Michal Pokorny",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    },
+    {
+      "file": "03-cheb-spalicek-market-square.jpg",
+      "shows": "Houses at Spalicek on the market square of Cheb",
+      "alt": "Green burgher house and half-timbered house by Spalicek on the market square in Cheb",
+      "source": "https://pixabay.com/photos/house-medieval-square-cheb-4549518/",
+      "photographer": "Normall69",
+      "license": "Pixabay Content License",
+      "size": "1136x852"
+    },
+    {
+      "file": "04-frantiskovy-lazne-fountain-spa-street.jpg",
+      "shows": "Fountain in the main spa street of Frantiskovy Lazne",
+      "alt": "Fountain between yellow classicist spa houses in Frantiskovy Lazne under a cloudy blue sky",
+      "source": "https://unsplash.com/photos/91XWGn8jfMo",
+      "photographer": "Michal Pokorny",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    },
+    {
+      "file": "05-frantiskovy-lazne-spa-promenade.jpg",
+      "shows": "Spa promenade with white benches and yellow buildings",
+      "alt": "Spa promenade in Frantiskovy Lazne with white benches, trimmed trees and yellow buildings",
+      "source": "https://unsplash.com/photos/ciTpS7B4qRQ",
+      "photographer": "Max Bohme",
+      "license": "Unsplash License",
+      "size": "1800x1350"
+    },
+    {
+      "file": "06-marianske-lazne-main-colonnade.jpg",
+      "shows": "Main Colonnade with its golden pavilion",
+      "alt": "Long cast-iron Main Colonnade with its yellow pavilion in Marianske Lazne on a sunny day",
+      "source": "https://www.pexels.com/photo/beautiful-colonnade-in-marianske-lazne-czech-repu-5829036/",
+      "photographer": "Petr Ganaj",
+      "license": "Pexels License (Free)",
+      "size": "1816x1362"
+    },
+    {
+      "file": "07-marianske-lazne-cross-spring-pavilion.jpg",
+      "shows": "Cross Spring pavilion with its dome and columns",
+      "alt": "White domed Cross Spring pavilion with columns in the spa park of Marianske Lazne",
+      "source": "https://www.pexels.com/photo/view-of-a-colonnade-13282187/",
+      "photographer": "Petr Ganaj",
+      "license": "Pexels License (Free)",
+      "size": "2348x1761"
+    }
+  ]
+}

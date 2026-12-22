@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Frantiskovy Lazne",
+    "cs": "Františkovy Lázně",
+    "ru": "Франтишковы-Лазне"
+  },
+  "description": {
+    "en": "A small spa town near Cheb in West Bohemia, founded in 1793, with yellow and white classicist buildings, parks and mineral springs.",
+    "cs": "Malé lázeňské město u Chebu v západních Čechách, založené v roce 1793, se žlutobílými klasicistními domy, parky a minerálními prameny.",
+    "ru": "Небольшой курортный город рядом с Хебом в Западной Чехии, основанный в 1793 году, с жёлто-белыми зданиями в стиле классицизма, парками и минеральными источниками."
+  },
+  "images": [
+    {
+      "file": "01-frantiskovy-lazne-fountain-spa-street.jpg",
+      "source": "https://unsplash.com/photos/91XWGn8jfMo",
+      "photographer": "Michal Pokorny",
+      "license": "Unsplash License, checked on the photo page on 2026-12-22",
+      "alt": "Fountain between yellow classicist spa houses in Frantiskovy Lazne under a cloudy blue sky"
+    }
+  ],
+  "verify": []
+}

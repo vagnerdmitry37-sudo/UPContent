@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Marianske Lazne",
+    "cs": "Mariánské Lázně",
+    "ru": "Марианске-Лазне"
+  },
+  "description": {
+    "en": "A spa town in West Bohemia, also known as Marienbad, with a long cast-iron colonnade, landscaped parks and dozens of cold mineral springs.",
+    "cs": "Lázeňské město v západních Čechách s dlouhou litinovou kolonádou, lázeňskými parky a desítkami studených minerálních pramenů.",
+    "ru": "Курортный город в Западной Чехии, известный также как Мариенбад, с длинной чугунной колоннадой, парками и десятками холодных минеральных источников."
+  },
+  "images": [
+    {
+      "file": "01-marianske-lazne-singing-fountain-colonnade.jpg",
+      "source": "https://www.pexels.com/photo/a-fountain-near-brown-old-building-13295090/",
+      "photographer": "Petr Ganaj",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-22",
+      "alt": "Singing Fountain in front of the yellow Main Colonnade in Marianske Lazne on a sunny summer day"
+    }
+  ],
+  "verify": []
+}

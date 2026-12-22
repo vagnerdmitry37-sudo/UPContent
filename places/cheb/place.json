@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Cheb",
+    "cs": "Cheb",
+    "ru": "Хеб"
+  },
+  "description": {
+    "en": "A historic town in West Bohemia near the German border, with a medieval castle and a market square of colourful old houses.",
+    "cs": "Historické město v západních Čechách u hranic s Německem se středověkým hradem a náměstím plným barevných starých domů.",
+    "ru": "Исторический город в Западной Чехии у границы с Германией со средневековым замком и площадью, окружённой яркими старинными домами."
+  },
+  "images": [
+    {
+      "file": "01-cheb-old-town-rooftops.jpg",
+      "source": "https://unsplash.com/photos/grN36VyMgC8",
+      "photographer": "Michal Pokorny",
+      "license": "Unsplash License, checked on the photo page on 2026-12-22",
+      "alt": "Red roofs and colourful houses of the old town of Cheb seen from above, with church towers"
+    }
+  ],
+  "verify": []
+}

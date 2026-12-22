@@ -15,7 +15,7 @@ Taken from it: Wednesday and Saturday, departure 13:00, 999 CZK / 40 EUR per per
 - **Inside or outside:** not known whether the group goes into Cheb Castle or any museum. The texts promise only walks through the towns; the castle and the Wallenstein house are destination highlights, not stops. If the castle is visited inside, add its ticket under Not included.
 - **Meeting point:** the page says "Hotel Pavlov". The texts use the existing point, the concrete area near the hotel, as for the other Karlovy Vary day trips.
 - **End:** the return to the meeting point is an assumption from the schedule ("18:00 return").
-- **Vehicle:** Coach, assumed from the group size of 15-25. Group size is not in the texts (the vehicle is shown on the page).
+- **Vehicle:** Minivan and Coach, confirmed by the user on 2026-12-22; the texts say "drive", not "bus". Group size is not in the texts (the vehicle is shown on the page).
 - **Audio equipment:** not mentioned on the page, so not included.
 - **Singing Fountain:** plays from 30 April to the end of October (Marianske Lazne tourist site), so the text says "from spring to the end of October".
 - **Winter:** no season was given; the schedule runs all year.

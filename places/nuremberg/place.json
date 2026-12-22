@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Nuremberg",
+    "cs": "Norimberk",
+    "ru": "Нюрнберг"
+  },
+  "description": {
+    "en": "A historic city in Franconia, northern Bavaria, known for its Imperial Castle, the Gothic churches of its old town and its gingerbread.",
+    "cs": "Historické město ve Francích na severu Bavorska, známé císařským hradem, gotickými kostely ve starém městě a perníkem.",
+    "ru": "Исторический город во Франконии на севере Баварии, известный Императорской крепостью, готическими церквями Старого города и пряниками."
+  },
+  "images": [
+    {
+      "file": "01-nuremberg-imperial-castle-sinwell-tower.jpg",
+      "source": "https://www.pexels.com/photo/nuremberg-castle-under-a-clear-blue-sky-31183387/",
+      "photographer": "Sabine Freiberger",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-22",
+      "alt": "Round Sinwell Tower and half-timbered houses of the Imperial Castle in Nuremberg under a blue sky"
+    }
+  ],
+  "verify": []
+}

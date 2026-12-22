@@ -1,0 +1,394 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "nuremberg"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "minivan",
+    "coach"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 99,
+    "CZK": 2400
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Thursday",
+        "departureTime": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "departureTime": "08:00"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Nuremberg day trip from Karlovy Vary",
+    "cs": "výlet do Norimberku z Karlových Varů",
+    "ru": "экскурсия в Нюрнберг из Карловых Вар"
+  },
+  "name": {
+    "en": "Nuremberg Day Trip from Karlovy Vary: Castle & Old Town",
+    "cs": "Výlet do Norimberku z Karlových Varů: hrad a staré město",
+    "ru": "Экскурсия в Нюрнберг из Карловых Вар: крепость и Старый город"
+  },
+  "shortDescription": {
+    "en": "Nuremberg day trip from Karlovy Vary with a Russian-speaking guide: the Imperial Castle, the Beautiful Fountain, Gothic churches and Durer's house, plus free time in the city.",
+    "cs": "Výlet do Norimberku z Karlových Varů s rusky mluvícím průvodcem: císařský hrad, Krásná kašna, gotické kostely a Dürerův dům a k tomu volný čas ve městě.",
+    "ru": "Экскурсия в Нюрнберг из Карловых Вар с русскоязычным гидом: Императорская крепость, Прекрасный фонтан, готические церкви и дом Дюрера, а также свободное время в городе."
+  },
+  "seoDescription": {
+    "en": "Nuremberg day trip from Karlovy Vary: a guided walk from the Imperial Castle to the market square of the old imperial city, then free time. Book your place.",
+    "cs": "Výlet do Norimberku z Karlových Varů: procházka s průvodcem od císařského hradu po tržní náměstí a pak volný čas ve městě. Rezervujte si místo.",
+    "ru": "Экскурсия в Нюрнберг из Карловых Вар: прогулка с гидом от Императорской крепости до Рыночной площади и свободное время. Забронируйте место."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Nuremberg day trip from Karlovy Vary takes you across the border to Franconia, in the north of Bavaria. With a guide you walk through the old town, from the Imperial Castle down to the market square, and then you have time to explore on your own.",
+          "For centuries Nuremberg was one of the most important cities of the Holy Roman Empire. Emperors stayed in its castle, and from 1424 to 1796 the imperial crown jewels were kept here. Much of the old town was destroyed in the Second World War and has been carefully rebuilt."
+        ],
+        "cs": [
+          "Na výletu do Norimberku z Karlových Varů přejedete hranici do Franků na severu Bavorska. S průvodcem projdete staré město od císařského hradu dolů na tržní náměstí a pak máte čas na vlastní procházku.",
+          "Norimberk patřil po staletí k nejvýznamnějším městům Svaté říše římské. Na zdejším hradě pobývali císaři a v letech 1424 až 1796 se tu uchovávaly říšské klenoty. Velká část starého města byla za druhé světové války zničena a pečlivě obnovena."
+        ],
+        "ru": [
+          "Экскурсия в Нюрнберг из Карловых Вар ведёт через границу во Франконию, на север Баварии. С гидом вы пройдёте по Старому городу от Императорской крепости до Рыночной площади, а потом у вас будет время погулять самостоятельно.",
+          "Веками Нюрнберг был одним из важнейших городов Священной Римской империи. В его крепости останавливались императоры, а с 1424 по 1796 год здесь хранились имперские регалии. Большая часть Старого города была разрушена во Второй мировой войне и бережно восстановлена."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Imperial Castle",
+        "cs": "Císařský hrad",
+        "ru": "Императорская крепость"
+      },
+      "paragraphs": {
+        "en": [
+          "The Imperial Castle (Kaiserburg) stands on a sandstone rock above the old town and dates back to the 11th century. From its walls you look out over the red roofs and church towers of the city."
+        ],
+        "cs": [
+          "Císařský hrad (Kaiserburg) stojí na pískovcové skále nad starým městem a jeho počátky sahají do 11. století. Z hradeb je výhled na červené střechy a kostelní věže města."
+        ],
+        "ru": [
+          "Императорская крепость (Кайзербург) стоит на песчаниковой скале над Старым городом, её история начинается в XI веке. С крепостных стен открывается вид на красные крыши и церковные башни."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Albrecht Durer's House",
+        "cs": "Dům Albrechta Dürera",
+        "ru": "Дом Альбрехта Дюрера"
+      },
+      "paragraphs": {
+        "en": [
+          "Below the castle stands the half-timbered house where the painter Albrecht Durer lived and worked from 1509 until his death in 1528. It survived the war and is now a museum."
+        ],
+        "cs": [
+          "Pod hradem stojí hrázděný dům, ve kterém malíř Albrecht Dürer žil a tvořil od roku 1509 až do své smrti v roce 1528. Válku přečkal a dnes je v něm muzeum."
+        ],
+        "ru": [
+          "Под крепостью стоит фахверковый дом, где художник Альбрехт Дюрер жил и работал с 1509 года до своей смерти в 1528 году. Он пережил войну, и сейчас в нём музей."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Market Square and the Beautiful Fountain",
+        "cs": "Tržní náměstí a Krásná kašna",
+        "ru": "Рыночная площадь и Прекрасный фонтан"
+      },
+      "paragraphs": {
+        "en": [
+          "On the main market square rises the Beautiful Fountain (Schoner Brunnen), a Gothic spire of stone figures built at the end of the 14th century. A brass ring is set into its railing, and turning it is said to bring luck.",
+          "On the east side of the square stands the Church of Our Lady, built in the 1350s under Emperor Charles IV on the site of the synagogue destroyed in 1349. Every day at noon the seven electors on its clock come out and walk around the emperor."
+        ],
+        "cs": [
+          "Na Hlavním trhu se tyčí Krásná kašna (Schöner Brunnen), gotická věž z kamenných soch z konce 14. století. V její mříži je zasazený mosazný kruh a otočit jím prý přináší štěstí.",
+          "Na východní straně náměstí stojí kostel Panny Marie, postavený v 50. letech 14. století za císaře Karla IV. na místě synagogy zničené v roce 1349. Každý den v poledne vyjde na jeho hodinách sedm kurfiřtů a obejde postavu císaře."
+        ],
+        "ru": [
+          "На Главной рыночной площади возвышается Прекрасный фонтан (Шёнер Бруннен), готический шпиль из каменных фигур, созданный в конце XIV века. В его решётку вделано латунное кольцо: говорят, если его повернуть, это приносит удачу.",
+          "На восточной стороне площади стоит церковь Богоматери, построенная в 1350-х годах при императоре Карле IV на месте синагоги, разрушенной в 1349 году. Каждый день в полдень на её часах выходят семь курфюрстов и обходят вокруг императора."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "St Lorenz Church",
+        "cs": "Kostel svatého Vavřince",
+        "ru": "Церковь Святого Лаврентия"
+      },
+      "paragraphs": {
+        "en": [
+          "St Lorenz is the largest Gothic church of the old town, with two tall towers at its front. Nuremberg was one of the first cities to accept the Reformation, in 1525, and the church has been Lutheran ever since. Inside hangs the Angelic Salutation, a carving by Veit Stoss."
+        ],
+        "cs": [
+          "Kostel svatého Vavřince je největší gotický kostel starého města se dvěma vysokými věžemi v průčelí. Norimberk přijal reformaci jako jedno z prvních měst, v roce 1525, a kostel je od té doby luterský. Uvnitř visí Andělské zvěstování, řezba Víta Stoše."
+        ],
+        "ru": [
+          "Церковь Святого Лаврентия — самая большая готическая церковь Старого города с двумя высокими башнями на фасаде. Нюрнберг одним из первых принял Реформацию, в 1525 году, и с тех пор церковь лютеранская. Внутри висит «Благовещение», резная работа Фейта Штосса."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The day is long, the drive takes two to two and a half hours each way, and the times depend on traffic. Wear comfortable shoes for the walk. You cross the German border, so pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Den je dlouhý, cesta trvá dvě až dvě a půl hodiny každým směrem a časy závisí na provozu. Na procházku si vezměte pohodlné boty. Přejíždíte německou hranici, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. День долгий: дорога в одну сторону занимает два-два с половиной часа, а время зависит от пробок. Для прогулки наденьте удобную обувь. Вы пересекаете границу Германии, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": [
+          "Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."
+        ],
+        "cs": [
+          "Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."
+        ],
+        "ru": [
+          "Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Drive to Nuremberg",
+        "cs": "Cesta do Norimberku",
+        "ru": "Дорога в Нюрнберг"
+      },
+      "description": {
+        "en": [
+          "You travel with your guide and the group. The drive takes two to two and a half hours."
+        ],
+        "cs": [
+          "Jedete s průvodcem a celou skupinou. Cesta trvá dvě až dvě a půl hodiny."
+        ],
+        "ru": [
+          "Вы едете вместе с гидом и группой. Дорога занимает два-два с половиной часа."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 150,
+      "title": {
+        "en": "Guided walk through Nuremberg",
+        "cs": "Prohlídka Norimberku s průvodcem",
+        "ru": "Прогулка по Нюрнбергу с гидом"
+      },
+      "description": {
+        "en": [
+          "In about two and a half hours you see the Imperial Castle, Albrecht Durer's House, the main market square with the Beautiful Fountain and the Church of Our Lady, and St Lorenz Church."
+        ],
+        "cs": [
+          "Asi za dvě a půl hodiny uvidíte císařský hrad, dům Albrechta Dürera, Hlavní trh s Krásnou kašnou a kostelem Panny Marie a kostel svatého Vavřince."
+        ],
+        "ru": [
+          "Примерно за два с половиной часа вы увидите Императорскую крепость, дом Альбрехта Дюрера, Главную рыночную площадь с Прекрасным фонтаном и церковью Богоматери и церковь Святого Лаврентия."
+        ]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Free time in Nuremberg",
+        "cs": "Volný čas v Norimberku",
+        "ru": "Свободное время в Нюрнберге"
+      },
+      "description": {
+        "en": [
+          "After the guided walk you have time to yourself for a meal, a stroll or shopping."
+        ],
+        "cs": [
+          "Po prohlídce máte čas pro sebe na jídlo, procházku nebo nákupy."
+        ],
+        "ru": [
+          "После экскурсии у вас есть свободное время, чтобы поесть, погулять или сделать покупки."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 210,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Cesta zpět do Karlových Varů",
+        "ru": "Дорога обратно в Карловы Вары"
+      },
+      "description": {
+        "en": [
+          "The group gathers after the free time and sets off. The journey takes about three hours."
+        ],
+        "cs": [
+          "Po volném čase se skupina sejde a vyrazí na cestu. Cesta trvá asi tři hodiny."
+        ],
+        "ru": [
+          "После свободного времени группа собирается и отправляется в путь. Дорога занимает около трёх часов."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": [
+          "The day trip ends at the meeting point near Hotel Pavlov."
+        ],
+        "cs": [
+          "Výlet končí v místě setkání u hotelu Pavlov."
+        ],
+        "ru": [
+          "Экскурсия завершается на месте встречи рядом с отелем Pavlov."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Transport",
+        "cs": "Doprava",
+        "ru": "Трансфер"
+      },
+      "text": {
+        "en": "From Karlovy Vary to Nuremberg and back",
+        "cs": "Z Karlových Varů do Norimberku a zpět",
+        "ru": "Из Карловых Вар в Нюрнберг и обратно"
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "ru": "Гид"
+      },
+      "text": {
+        "en": "Certified Russian-speaking guide for the walk through Nuremberg",
+        "cs": "Certifikovaný rusky mluvící průvodce na prohlídce Norimberku",
+        "ru": "Сертифицированный русскоязычный гид на прогулке по Нюрнбергу"
+      }
+    },
+    {
+      "title": {
+        "en": "Audio receiver and earphones",
+        "cs": "Audiozařízení",
+        "ru": "Аудиооборудование"
+      },
+      "text": {
+        "en": "So you can hear the guide clearly in the group",
+        "cs": "Abyste průvodce ve skupině dobře slyšeli",
+        "ru": "Чтобы хорошо слышать гида в группе"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "ru": "Еда и напитки"
+      },
+      "text": {
+        "en": "You choose and pay for your meal yourself during the free time.",
+        "cs": "Jídlo si vyberete a zaplatíte sami během volného času.",
+        "ru": "Еду вы выбираете и оплачиваете сами в свободное время."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-nuremberg-imperial-castle-sinwell-tower.jpg",
+      "shows": "Imperial Castle courtyard with the round Sinwell Tower and half-timbered houses",
+      "alt": "Round Sinwell Tower and half-timbered houses of the Imperial Castle in Nuremberg under a blue sky",
+      "source": "https://www.pexels.com/photo/nuremberg-castle-under-a-clear-blue-sky-31183387/",
+      "photographer": "Sabine Freiberger",
+      "license": "Pexels License (Free)",
+      "size": "2236x1677"
+    },
+    {
+      "file": "02-nuremberg-old-town-rooftops.jpg",
+      "shows": "Old town rooftops and church towers seen from the castle",
+      "alt": "Red roofs and green church spires of the old town of Nuremberg seen from above on a clear day",
+      "source": "https://unsplash.com/photos/NUBE_m4v5VM",
+      "photographer": "Aleksey Rusov",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    },
+    {
+      "file": "03-nuremberg-tiergartnertor-square.jpg",
+      "shows": "Half-timbered houses on the square below the castle, near Durer's House",
+      "alt": "Half-timbered and sandstone houses on a cobbled square below the castle in Nuremberg",
+      "source": "https://www.pexels.com/photo/charming-old-town-architecture-in-nuremberg-33692842/",
+      "photographer": "Bernhard Egger",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "04-nuremberg-old-town-from-above.jpg",
+      "shows": "Old town roofs and Gothic churches from the castle, autumn",
+      "alt": "Steep red roofs and Gothic church towers of the Nuremberg old town on a cloudy autumn day",
+      "source": "https://www.pexels.com/photo/scenic-aerial-view-of-nuremberg-s-historic-rooftops-35082663/",
+      "photographer": "Karolina",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "05-nuremberg-weinstadel-pegnitz.jpg",
+      "shows": "Weinstadel, Water Tower and Hangman's Bridge on the Pegnitz, autumn",
+      "alt": "Half-timbered Weinstadel, the stone Water Tower and a covered bridge on the Pegnitz river in Nuremberg",
+      "source": "https://unsplash.com/photos/Fkxvtc1zo0Y",
+      "photographer": "Aleksey Rusov",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    },
+    {
+      "file": "06-nuremberg-church-towers-sunset.jpg",
+      "shows": "Twin church towers above the old town at sunset",
+      "alt": "Twin Gothic church towers above the roofs of Nuremberg in warm evening light",
+      "source": "https://www.pexels.com/photo/41825511/",
+      "photographer": "Mohamed B.",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    }
+  ]
+}

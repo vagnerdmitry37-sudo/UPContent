@@ -13,6 +13,7 @@
   ],
   "dropoffPoints": [],
   "vehicles": [
+    "minivan",
     "coach"
   ],
   "attributes": [],
@@ -194,9 +195,9 @@
       "icon": "car",
       "durationMinutes": 60,
       "title": {
-        "en": "Bus journey to Cheb",
-        "cs": "Cesta autobusem do Chebu",
-        "ru": "Дорога в Хеб на автобусе"
+        "en": "Drive to Cheb",
+        "cs": "Cesta do Chebu",
+        "ru": "Дорога в Хеб"
       },
       "description": {
         "en": [
@@ -220,13 +221,13 @@
       },
       "description": {
         "en": [
-          "In about three hours you visit the three towns one after another with your guide, with short bus rides between them: the old town of Cheb, the spa centre of Frantiskovy Lazne and the colonnade and parks of Marianske Lazne."
+          "In about three hours you visit the three towns one after another with your guide, with short drives between them: the old town of Cheb, the spa centre of Frantiskovy Lazne and the colonnade and parks of Marianske Lazne."
         ],
         "cs": [
-          "Asi za tři hodiny s průvodcem postupně navštívíte všechna tři města, mezi nimi vás krátce sveze autobus: staré město v Chebu, lázeňské centrum Františkových Lázní a kolonádu a parky Mariánských Lázní."
+          "Asi za tři hodiny s průvodcem postupně navštívíte všechna tři města, mezi nimi krátce popojedete: staré město v Chebu, lázeňské centrum Františkových Lázní a kolonádu a parky Mariánských Lázní."
         ],
         "ru": [
-          "Примерно за три часа вы с гидом посетите все три города по очереди, переезжая между ними на автобусе: старый город Хеба, курортный центр Франтишковых-Лазне и колоннаду и парки Марианске-Лазне."
+          "Примерно за три часа вы с гидом посетите все три города по очереди, с короткими переездами между ними: старый город Хеба, курортный центр Франтишковых-Лазне и колоннаду и парки Марианске-Лазне."
         ]
       }
     },
@@ -254,19 +255,19 @@
       "icon": "car",
       "durationMinutes": 60,
       "title": {
-        "en": "Bus journey to Karlovy Vary",
-        "cs": "Cesta autobusem do Karlových Varů",
-        "ru": "Дорога в Карловы Вары на автобусе"
+        "en": "Drive to Karlovy Vary",
+        "cs": "Cesta do Karlových Varů",
+        "ru": "Дорога в Карловы Вары"
       },
       "description": {
         "en": [
-          "The bus takes the group back. The drive takes about an hour."
+          "You travel back with the group. The drive takes about an hour."
         ],
         "cs": [
-          "Autobus odveze skupinu zpět. Cesta trvá asi hodinu."
+          "Zpět jedete společně se skupinou. Cesta trvá asi hodinu."
         ],
         "ru": [
-          "Автобус везёт группу обратно. Дорога занимает около часа."
+          "Вы возвращаетесь вместе с группой. Дорога занимает около часа."
         ]
       }
     },
@@ -293,9 +294,9 @@
   "included": [
     {
       "title": {
-        "en": "Bus transport",
-        "cs": "Doprava autobusem",
-        "ru": "Проезд на автобусе"
+        "en": "Transport",
+        "cs": "Doprava",
+        "ru": "Трансфер"
       },
       "text": {
         "en": "From Karlovy Vary to the three towns and the brewery, and back",

@@ -1,0 +1,245 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["bayreuth"],
+  "meetingPoints": ["karlovy-vary-hotel-pavlov-concrete-area"],
+  "dropoffPoints": [],
+  "vehicles": ["minivan", "coach"],
+  "attributes": [],
+  "prices": {
+    "EUR": 50,
+    "CZK": 1200
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      { "day": "Friday", "departureTime": "13:00" }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Bayreuth shopping trip from Karlovy Vary",
+    "cs": "nákupní výlet do Bayreuthu z Karlových Varů",
+    "ru": "шопинг-тур в Байройт из Карловых Вар"
+  },
+  "name": {
+    "en": "Bayreuth Shopping Day Trip from Karlovy Vary",
+    "cs": "Nákupní výlet do Bayreuthu z Karlových Varů",
+    "ru": "Шопинг-тур в Байройт из Карловых Вар"
+  },
+  "shortDescription": {
+    "en": "Bayreuth shopping trip from Karlovy Vary to Germany: three and a half hours for the Rotmain-Center, the shops of the old town and a walk past the UNESCO-listed opera house.",
+    "cs": "Nákupní výlet do Bayreuthu z Karlových Varů: tři a půl hodiny na obchodní centrum Rotmain-Center, obchody ve starém městě a procházku kolem opery zapsané v UNESCO.",
+    "ru": "Шопинг-тур в Байройт из Карловых Вар: три с половиной часа на торговый центр Rotmain-Center, магазины старого города и прогулку к оперному театру из списка ЮНЕСКО."
+  },
+  "seoDescription": {
+    "en": "Bayreuth shopping trip from Karlovy Vary: transport to Germany and back, with three and a half hours for the Rotmain-Center and the old town shops.",
+    "cs": "Nákupní výlet do Bayreuthu z Karlových Varů: doprava do Německa a zpět a tři a půl hodiny na Rotmain-Center i obchody ve starém městě.",
+    "ru": "Шопинг-тур в Байройт из Карловых Вар: дорога в Германию и обратно, три с половиной часа на Rotmain-Center и магазины старого города."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Bayreuth shopping trip from Karlovy Vary takes you across the border to a town in Upper Franconia, Bavaria. You get about three and a half hours to shop and walk on your own, and the group travels back together in the evening.",
+          "It suits guests who want German brands, shoes, cosmetics or gifts, and it is also a chance to see one more town in Germany during your stay."
+        ],
+        "cs": [
+          "Nákupní výlet do Bayreuthu z Karlových Varů vás zaveze přes hranici do města v Horních Francích v Bavorsku. Na nákupy a procházku máte asi tři a půl hodiny volného času a večer se skupina vrací společně.",
+          "Hodí se pro ty, kdo hledají německé značky, obuv, kosmetiku nebo dárky, a zároveň je to příležitost poznat během pobytu další německé město."
+        ],
+        "ru": [
+          "Шопинг-тур в Байройт из Карловых Вар - это поездка через границу в город в Верхней Франконии, в Баварии. На покупки и прогулку у вас будет около трёх с половиной часов свободного времени, а вечером группа вместе возвращается обратно.",
+          "Поездка подойдёт тем, кто ищет немецкие бренды, обувь, косметику или подарки, а заодно хочет увидеть во время пребывания ещё один город Германии."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Rotmain-Center and Maximilianstrasse",
+        "cs": "Rotmain-Center a Maximilianstraße",
+        "ru": "Rotmain-Center и Максимилианштрассе"
+      },
+      "paragraphs": {
+        "en": [
+          "The Rotmain-Center is the town's large shopping centre, with fashion, shoes, cosmetics, a pharmacy and household goods under one roof.",
+          "A few minutes' walk away is Maximilianstrasse, the old market street at the heart of Bayreuth, lined with department stores, shops and cafes."
+        ],
+        "cs": [
+          "Rotmain-Center je velké obchodní centrum města: móda, obuv, kosmetika, lékárna i potřeby pro domácnost pod jednou střechou.",
+          "Pár minut chůze odtud leží Maximilianstraße, bývalé tržiště v samém srdci Bayreuthu, kde jsou obchodní domy, obchody a kavárny."
+        ],
+        "ru": [
+          "Rotmain-Center - большой торговый центр города: одежда, обувь, косметика, аптека и товары для дома под одной крышей.",
+          "В нескольких минутах ходьбы - Максимилианштрассе, старая рыночная улица в самом сердце Байройта, с универмагами, магазинами и кафе."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "More Than Shopping",
+        "cs": "Nejen nákupy",
+        "ru": "Не только покупки"
+      },
+      "paragraphs": {
+        "en": [
+          "Bayreuth was the seat of the Margraves of Brandenburg-Bayreuth. Margravine Wilhelmine, sister of Frederick the Great, left the town the Margravial Opera House, one of the few 18th-century theatres preserved almost as built and a UNESCO World Heritage Site since 2012.",
+          "The town is also known worldwide for the Richard Wagner Festival, held every summer in the Festival Theatre on the Green Hill. In your free time you can walk past the opera house, the New Palace and its court garden, or sit in a cafe in the old town."
+        ],
+        "cs": [
+          "Bayreuth byl sídlem markrabat braniborsko-bayreuthských. Markraběnka Vilemína, sestra Fridricha Velikého, městu zanechala Markraběcí operu, jedno z mála divadel 18. století zachovaných téměř v původní podobě, od roku 2012 na seznamu UNESCO.",
+          "Město je také světově známé Wagnerovým festivalem, který se každé léto koná ve Festivalovém divadle na Zeleném vršku. Ve volném čase můžete projít kolem opery, Nového zámku a jeho zahrady nebo si sednout do kavárny ve starém městě."
+        ],
+        "ru": [
+          "Байройт был резиденцией маркграфов Бранденбург-Байройтских. Маркграфиня Вильгельмина, сестра Фридриха Великого, оставила городу Маркграфский оперный театр - один из немногих театров XVIII века, сохранившихся почти в первоначальном виде. С 2012 года он входит в список Всемирного наследия ЮНЕСКО.",
+          "Город известен на весь мир и Вагнеровским фестивалем, который каждое лето проходит в Фестшпильхаусе на Зелёном холме. В свободное время можно пройти мимо оперного театра, Нового дворца и его сада или посидеть в кафе в старом городе."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The trip is in Russian. It crosses into Germany, so take your passport. Shops in Germany take euros, and most also take cards."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Jede se do Německa, vezměte si proto cestovní pas. V německých obchodech se platí eury, ve většině z nich i kartou."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Поездка ведёт в Германию, поэтому возьмите с собой паспорт. В немецких магазинах платят евро, в большинстве из них можно расплатиться и картой."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["The group meets on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Skupina se schází na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Группа собирается на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Drive to Bayreuth",
+        "cs": "Cesta do Bayreuthu",
+        "ru": "Дорога в Байройт"
+      },
+      "description": {
+        "en": ["You travel with the group across the border into Germany. The drive takes about two hours."],
+        "cs": ["Jedete se skupinou přes hranici do Německa. Cesta trvá asi dvě hodiny."],
+        "ru": ["Вы едете вместе с группой через границу в Германию. Дорога занимает около двух часов."]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 210,
+      "title": {
+        "en": "Free time for shopping in Bayreuth",
+        "cs": "Volný čas na nákupy v Bayreuthu",
+        "ru": "Свободное время для шопинга в Байройте"
+      },
+      "description": {
+        "en": ["About three and a half hours on your own for the Rotmain-Center and the shops and cafes around Maximilianstrasse. Before you set off, you are told where and when the group meets for the journey back."],
+        "cs": ["Asi tři a půl hodiny volného času na Rotmain-Center a obchody a kavárny kolem Maximilianstraße. Předem se dozvíte, kde a kdy se skupina sejde na cestu zpět."],
+        "ru": ["Около трёх с половиной часов свободного времени на Rotmain-Center, магазины и кафе вокруг Максимилианштрассе. Заранее вам скажут, где и когда группа встречается для обратной дороги."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Drive to Karlovy Vary",
+        "cs": "Cesta do Karlových Varů",
+        "ru": "Дорога в Карловы Вары"
+      },
+      "description": {
+        "en": ["You travel back with the group. The drive takes about an hour and a half."],
+        "cs": ["Zpět jedete společně se skupinou. Cesta trvá asi hodinu a půl."],
+        "ru": ["Вы возвращаетесь вместе с группой. Дорога занимает около полутора часов."]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": ["The day trip ends at the meeting point near Hotel Pavlov, about seven hours after departure."],
+        "cs": ["Výlet končí v místě setkání u hotelu Pavlov, asi sedm hodin po odjezdu."],
+        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov, примерно через семь часов после выезда."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Transport", "cs": "Doprava", "ru": "Трансфер" },
+      "text": {
+        "en": "From Karlovy Vary to Bayreuth and back",
+        "cs": "Z Karlových Varů do Bayreuthu a zpět",
+        "ru": "Из Карловых Вар в Байройт и обратно"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": { "en": "Food and drinks", "cs": "Jídlo a pití", "ru": "Еда и напитки" },
+      "text": {
+        "en": "You pay for them yourself during your free time.",
+        "cs": "Platíte si je sami během volného času.",
+        "ru": "Оплачиваются самостоятельно во время свободного времени."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-bayreuth-festival-theatre-flowers.jpg",
+      "shows": "Festival Theatre on the Green Hill with a flower bed in front",
+      "alt": "Bayreuth Festival Theatre with a colourful flower bed and bare trees under a blue sky",
+      "source": "https://pixabay.com/photos/bayreuth-festival-hall-conductor-8669561/",
+      "photographer": "SabFrei",
+      "license": "Pixabay Content License",
+      "size": "1137x853"
+    },
+    {
+      "file": "02-bayreuth-old-town-street-cafe.jpg",
+      "shows": "Old town street with historic facades and a cafe terrace",
+      "alt": "Cobbled street in the old town of Bayreuth with historic facades and a cafe terrace",
+      "source": "https://pixabay.com/photos/bayreuth-downtown-historic-center-4560609/",
+      "photographer": "not shown on the page",
+      "license": "Pixabay Content License",
+      "size": "1137x853"
+    },
+    {
+      "file": "03-bayreuth-lane-city-church-towers.jpg",
+      "shows": "Narrow lane with colourful houses and the towers of the City Church",
+      "alt": "Narrow lane in Bayreuth with colourful houses and the two towers of the City Church",
+      "source": "https://pixabay.com/photos/city-alley-city-church-steeples-1613099/",
+      "photographer": "AngelikaGraczyk",
+      "license": "Pixabay Content License",
+      "size": "1251x938"
+    },
+    {
+      "file": "04-bayreuth-court-garden-canal.jpg",
+      "shows": "Tree-lined canal in the court garden of the New Palace, early autumn",
+      "alt": "Tree-lined canal in the court garden of Bayreuth in early autumn light",
+      "source": "https://pixabay.com/photos/bayreuth-courtyard-garden-park-952436/",
+      "photographer": "bixa",
+      "license": "Pixabay Content License",
+      "size": "1280x960"
+    }
+  ]
+}

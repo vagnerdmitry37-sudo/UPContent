@@ -1,0 +1,176 @@
+{
+  "kind": "Hotel",
+  "place": "karlovy-vary",
+  "stars": null,
+  "address": "Sadová 43/45, 360 01 Karlovy Vary",
+  "latitude": 50.225536,
+  "longitude": 12.876367,
+  "website": "https://globostay.com/rezidence-sadova-karlovy-vary",
+  "phone": "+420 777 059 550",
+  "email": "rezidencesadova@post.cz",
+  "name": {
+    "en": "Rezidence Sadová",
+    "cs": "Rezidence Sadová",
+    "ru": "Резиденция Садова"
+  },
+  "shortDescription": {
+    "en": "Apart-hotel on Sadová street in Karlovy Vary, next to the Orthodox Church of St Peter and Paul. Apartments with a kitchenette, free WiFi and parking.",
+    "cs": "Aparthotel v Sadové ulici v Karlových Varech, vedle pravoslavného kostela sv. Petra a Pavla. Apartmány s kuchyňkou, Wi-Fi zdarma a parkování.",
+    "ru": "Апарт-отель на улице Садова в Карловых Варах, рядом с православным храмом Святых Петра и Павла. Апартаменты с мини-кухней, бесплатный Wi-Fi и парковка."
+  },
+  "seoDescription": {
+    "en": "Rezidence Sadová, Karlovy Vary: apart-hotel with kitchenettes, free WiFi and parking, next to the Orthodox Church of St Peter and Paul.",
+    "cs": "Rezidence Sadová, Karlovy Vary: aparthotel s kuchyňkami, Wi-Fi zdarma a parkováním, vedle pravoslavného kostela sv. Petra a Pavla.",
+    "ru": "Резиденция Садова, Карловы Вары: апарт-отель с мини-кухнями, бесплатным Wi-Fi и парковкой рядом с храмом Святых Петра и Павла."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Rezidence Sadová is an apart-hotel at Sadová 43/45 in Karlovy Vary. Instead of hotel rooms it has apartments, each with its own kitchenette."
+        ],
+        "cs": [
+          "Rezidence Sadová je aparthotel v Sadové ulici 43/45 v Karlových Varech. Místo hotelových pokojů nabízí apartmány, každý s vlastní kuchyňkou."
+        ],
+        "ru": [
+          "Резиденция Садова — апарт-отель на улице Садова, 43/45, в Карловых Варах. Вместо гостиничных номеров здесь апартаменты, в каждом есть своя мини-кухня."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Apartments",
+        "cs": "Apartmány",
+        "ru": "Апартаменты"
+      },
+      "paragraphs": {
+        "en": [
+          "The apartments have a king-size bed, a flat-screen TV with satellite channels and a bathroom with a rain shower. The bedrooms face a quiet inner courtyard."
+        ],
+        "cs": [
+          "V apartmánech je manželská postel king-size, plochá televize se satelitními programy a koupelna s dešťovou sprchou. Ložnice jsou orientované do klidného vnitřního dvora."
+        ],
+        "ru": [
+          "В апартаментах — кровать king-size, телевизор с плоским экраном и спутниковыми каналами и ванная комната с тропическим душем. Окна спален выходят в тихий внутренний двор."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "In the building",
+        "cs": "V budově",
+        "ru": "В здании"
+      },
+      "paragraphs": {
+        "en": [
+          "Guests have free WiFi, parking and a courtyard with a barbecue. The whole building is non-smoking, and pets are not allowed."
+        ],
+        "cs": [
+          "Hosté mají k dispozici Wi-Fi zdarma, parkování a dvůr s grilem. V celé budově se nekouří a domácí zvířata nejsou povolena."
+        ],
+        "ru": [
+          "Для гостей — бесплатный Wi-Fi, парковка и двор с грилем. Курить в здании нельзя, с домашними животными не принимают."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Location",
+        "cs": "Poloha",
+        "ru": "Расположение"
+      },
+      "paragraphs": {
+        "en": [
+          "The Orthodox Church of St Peter and Paul is about 70 m away, and the Krále Jiřího bus stop is about an 8-minute walk. Grocery shops and restaurants are within 5 minutes on foot."
+        ],
+        "cs": [
+          "Pravoslavný kostel sv. Petra a Pavla je asi 70 m daleko a autobusová zastávka Krále Jiřího asi 8 minut chůze. Obchody s potravinami a restaurace jsou do 5 minut pěšky."
+        ],
+        "ru": [
+          "Православный храм Святых Петра и Павла — примерно в 70 м, автобусная остановка «Краля Йиржиго» — примерно в 8 минутах ходьбы. Продуктовые магазины и рестораны — в пределах 5 минут пешком."
+        ]
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-living-room-dining-table.jpg",
+      "shows": "Large apartment living room with sofas, dining table and chandelier",
+      "alt": "Bright apartment living room with sofas, round dining table and chandelier at Rezidence Sadova in Karlovy Vary",
+      "source": "https://www.booking.com/hotel/cz/rezidence-sadova.html",
+      "photographer": null,
+      "license": "Property photo from Booking.com; use permitted by the property (confirmed by the user, 2026-12-23)",
+      "size": "1200x900"
+    },
+    {
+      "file": "02-living-room-sofa.jpg",
+      "shows": "Living room with sofa, armchair and dining corner by tall windows",
+      "alt": "Apartment living room with sofa, armchair and dining corner by tall windows at Rezidence Sadova, Karlovy Vary",
+      "source": "https://www.booking.com/hotel/cz/rezidence-sadova.html",
+      "photographer": null,
+      "license": "Property photo from Booking.com; use permitted by the property (confirmed by the user, 2026-12-23)",
+      "size": "1200x900"
+    },
+    {
+      "file": "03-bedroom-double-bed.jpg",
+      "shows": "Bedroom with a large double bed and chest of drawers",
+      "alt": "Bedroom with a large double bed and wooden chest of drawers in an apartment at Rezidence Sadova, Karlovy Vary",
+      "source": "https://www.booking.com/hotel/cz/rezidence-sadova.html",
+      "photographer": null,
+      "license": "Property photo from Booking.com; use permitted by the property (confirmed by the user, 2026-12-23)",
+      "size": "1200x900"
+    },
+    {
+      "file": "04-attic-bedroom.jpg",
+      "shows": "Attic bedroom with double bed and two armchairs",
+      "alt": "Attic apartment bedroom with double bed and two armchairs at Rezidence Sadova in Karlovy Vary",
+      "source": "https://www.booking.com/hotel/cz/rezidence-sadova.html",
+      "photographer": null,
+      "license": "Property photo from Booking.com; use permitted by the property (confirmed by the user, 2026-12-23)",
+      "size": "1200x900"
+    },
+    {
+      "file": "05-kitchenette-dining.jpg",
+      "shows": "Living area with kitchenette, round dining table and TV",
+      "alt": "Apartment living area with kitchenette, round dining table and TV at Rezidence Sadova, Karlovy Vary",
+      "source": "https://www.booking.com/hotel/cz/rezidence-sadova.html",
+      "photographer": null,
+      "license": "Property photo from Booking.com; use permitted by the property (confirmed by the user, 2026-12-23)",
+      "size": "1200x900"
+    },
+    {
+      "file": "06-bathroom.jpg",
+      "shows": "Bathroom with shower, washbasin and toilet",
+      "alt": "Apartment bathroom with glass shower, washbasin and toilet at Rezidence Sadova in Karlovy Vary",
+      "source": "https://www.booking.com/hotel/cz/rezidence-sadova.html",
+      "photographer": null,
+      "license": "Property photo from Booking.com; use permitted by the property (confirmed by the user, 2026-12-23)",
+      "size": "1200x900"
+    },
+    {
+      "file": "07-staircase-lift.jpg",
+      "shows": "Stone staircase and lift in the building",
+      "alt": "Stone staircase and lift in the historic building of Rezidence Sadova, Karlovy Vary",
+      "source": "https://www.booking.com/hotel/cz/rezidence-sadova.html",
+      "photographer": null,
+      "license": "Property photo from Booking.com; use permitted by the property (confirmed by the user, 2026-12-23)",
+      "size": "1200x900"
+    },
+    {
+      "file": "08-view-from-balcony.jpg",
+      "shows": "Historic spa houses seen from a balcony",
+      "alt": "Historic spa houses and greenery seen from a balcony of Rezidence Sadova in Karlovy Vary",
+      "source": "https://www.booking.com/hotel/cz/rezidence-sadova.html",
+      "photographer": null,
+      "license": "Property photo from Booking.com; use permitted by the property (confirmed by the user, 2026-12-23)",
+      "size": "1136x852"
+    }
+  ],
+  "verify": [
+    "Photos are the property's own from Booking.com, used with its permission (confirmed by the user, 2026-12-23). No exterior photo in good resolution yet: ask the hotel for one.",
+    "Phone, email and coordinates come from Firmy.cz (marked there as not updated for a long time); the coordinates are those of its map pin. Confirm with the hotel.",
+    "Website is the Globostay page, set by the user (2026-12-23); Globostay calls itself \"not an official hotel website\" and no own site of the hotel exists (rezidencesadova.cz and rezidence-sadova.cz are unrelated housing projects in Prague and Zlin). Official stars unknown.",
+    "Distances to the colonnades on Globostay (Main 100 m, Mill 200 m, Hot Spring 900 m) look wrong for this address and are left out.",
+    "Check-in from 14:00 and check-out until 11:00 appear only in search snippets of Booking.com; left out until confirmed."
+  ]
+}

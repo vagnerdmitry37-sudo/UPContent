@@ -1,0 +1,14 @@
+{
+  "name": {
+    "en": "Chyse",
+    "cs": "Chyše",
+    "ru": "Хише"
+  },
+  "description": {
+    "en": "A small town about 35 km from Karlovy Vary, with a chateau of the Lazansky family, a large castle park and a brewery that has brewed beer since 1580.",
+    "cs": "Městečko asi 35 km od Karlových Varů se zámkem rodu Lažanských, velkým zámeckým parkem a pivovarem, který vaří pivo od roku 1580.",
+    "ru": "Небольшой городок примерно в 35 км от Карловых Вар с замком рода Лажанских, большим замковым парком и пивоварней, где варят пиво с 1580 года."
+  },
+  "images": [],
+  "verify": ["No free photo of Chyse found on the approved sites (2026-12-22); add one before publishing."]
+}

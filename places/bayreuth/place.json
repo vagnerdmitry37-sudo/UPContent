@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Bayreuth",
+    "cs": "Bayreuth",
+    "ru": "Байройт"
+  },
+  "description": {
+    "en": "A town in Upper Franconia, Bavaria, known for the Richard Wagner Festival and the Margravial Opera House, a UNESCO World Heritage Site.",
+    "cs": "Město v Horních Francích v Bavorsku, známé Wagnerovým festivalem a Markraběcí operou zapsanou na seznam UNESCO.",
+    "ru": "Город в Верхней Франконии в Баварии, известный Вагнеровским фестивалем и Маркграфским оперным театром из списка ЮНЕСКО."
+  },
+  "images": [
+    {
+      "file": "01-bayreuth-festival-theatre.jpg",
+      "source": "https://pixabay.com/photos/bayreuth-festival-hall-conductor-8669561/",
+      "photographer": "SabFrei",
+      "license": "Pixabay Content License, checked on the photo page on 2026-12-22",
+      "alt": "Bayreuth Festival Theatre with a colourful flower bed in front under a blue sky"
+    }
+  ],
+  "verify": []
+}

@@ -3,7 +3,7 @@ const path = require("path");
 const { idKey } = require("./environment.cjs");
 
 const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
-const ENTITY_TYPES = { products: "Product", places: "Place", vehicles: "Vehicle", "meeting-points": "MeetingPoint" };
+const ENTITY_TYPES = { products: "Product", places: "Place", vehicles: "Vehicle", "meeting-points": "MeetingPoint", hotels: "Hotel" };
 const MAX_IMAGES = 10;
 const MAX_IMAGE_BYTES = 10 * 1024 * 1024;
 

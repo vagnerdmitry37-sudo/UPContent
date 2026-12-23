@@ -48,6 +48,7 @@ const allJobs = [
   ...jobsIn("vehicles", "vehicle.json", "publish-vehicle.cjs"),
   ...jobsIn("meeting-points", "meeting-point.json", "publish-meeting-point.cjs"),
   ...jobsIn("attributes", "attribute.json", "publish-attribute.cjs"),
+  ...jobsIn("hotels", "hotel.json", "publish-hotel.cjs"),
   ...productJobs,
 ];
 

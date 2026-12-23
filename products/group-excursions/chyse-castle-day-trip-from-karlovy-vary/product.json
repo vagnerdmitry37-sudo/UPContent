@@ -1,0 +1,303 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["chyse"],
+  "meetingPoints": ["karlovy-vary-hotel-pavlov-concrete-area"],
+  "dropoffPoints": [],
+  "vehicles": ["minivan", "coach"],
+  "attributes": [],
+  "prices": {
+    "EUR": 36,
+    "CZK": 850
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      { "day": "Friday", "departureTime": "14:00" }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Chyse Castle day trip from Karlovy Vary",
+    "cs": "výlet na zámek Chyše z Karlových Varů",
+    "ru": "экскурсия в замок Хише из Карловых Вар"
+  },
+  "name": {
+    "en": "Chyse Castle Day Trip from Karlovy Vary: Capek & Brewery",
+    "cs": "Výlet na zámek Chyše z Karlových Varů: Čapek a pivovar",
+    "ru": "Экскурсия в замок Хише из Карловых Вар: Чапек и пивоварня"
+  },
+  "shortDescription": {
+    "en": "Chyse Castle day trip from Karlovy Vary with a Russian-speaking guide: Baroque halls, the Karel Capek exhibition, a 9-hectare park and a brewery that has made beer since 1580.",
+    "cs": "Výlet na zámek Chyše z Karlových Varů s rusky mluvícím průvodcem: barokní sály, expozice Karla Čapka, devítihektarový park a pivovar, který vaří pivo od roku 1580.",
+    "ru": "Экскурсия в замок Хише из Карловых Вар с русскоязычным гидом: барочные залы, экспозиция Карела Чапека, парк площадью 9 гектаров и пивоварня, где варят пиво с 1580 года."
+  },
+  "seoDescription": {
+    "en": "Chyse Castle day trip from Karlovy Vary: six hours with a guide and transport, Baroque interiors, Karel Capek's summer of 1917 and the castle brewery.",
+    "cs": "Výlet na zámek Chyše z Karlových Varů: šest hodin s průvodcem a dopravou, barokní interiéry, Čapkovo léto 1917 a zámecký pivovar. Rezervujte si místo.",
+    "ru": "Экскурсия в замок Хише из Карловых Вар: 6 часов с гидом и трансфером, барочные интерьеры, лето Карела Чапека 1917 года и замковая пивоварня."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Chyse Castle day trip from Karlovy Vary takes you to a chateau about 35 km from the spa town. Far fewer visitors come here than to the big castles of the region, and the house is still owned by the family that lived in it for almost two centuries.",
+          "In one afternoon you see the castle with your guide, walk through its park and visit the castle brewery."
+        ],
+        "cs": [
+          "Výlet na zámek Chyše z Karlových Varů vás zavede na zámek asi 35 km od lázní. Turistů sem jezdí mnohem méně než na velké hrady v kraji a zámek dodnes patří rodu, který v něm žil téměř dvě století.",
+          "Během jednoho odpoledne si s průvodcem prohlédnete zámek, projdete se zámeckým parkem a navštívíte zámecký pivovar."
+        ],
+        "ru": [
+          "Экскурсия в замок Хише из Карловых Вар знакомит с замком примерно в 35 км от курорта. Туристов здесь гораздо меньше, чем в больших замках края, а сам замок до сих пор принадлежит роду, который прожил в нём почти два столетия.",
+          "За одну вторую половину дня вы с гидом осмотрите замок, погуляете по парку и побываете в замковой пивоварне."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "A Castle of Many Eras",
+        "cs": "Zámek mnoha epoch",
+        "ru": "Замок разных эпох"
+      },
+      "paragraphs": {
+        "en": [
+          "Chyse began as a medieval fort. It became a Gothic castle, then in 1578 a Renaissance chateau under the Lobkowicz family, and later a Baroque residence. Its present look comes from a rebuild in 1856-1858 in the English Tudor Gothic style.",
+          "The Lazansky family bought the estate in 1766 and kept it until 1945, when it was taken by the state. In 1996 their descendants bought it back, and they have been restoring it ever since."
+        ],
+        "cs": [
+          "Chyše začínaly jako středověká tvrz. Ta se změnila v gotický hrad, v roce 1578 ji Lobkovicové přestavěli na renesanční zámek a později vzniklo barokní sídlo. Dnešní podobu v duchu anglické tudorovské gotiky dostal zámek při přestavbě v letech 1856-1858.",
+          "Rod Lažanských koupil panství v roce 1766 a držel ho až do roku 1945, kdy připadlo státu. V roce 1996 ho potomci rodu koupili zpět a od té doby zámek obnovují."
+        ],
+        "ru": [
+          "Хише начинался как средневековая крепость. Потом здесь появился готический замок, в 1578 году Лобковицы перестроили его в ренессансный дворец, а позже он стал барочной резиденцией. Нынешний облик в стиле английской тюдоровской готики замок получил при перестройке 1856-1858 годов.",
+          "Род Лажанских купил имение в 1766 году и владел им до 1945 года, когда его забрало государство. В 1996 году потомки рода выкупили замок и с тех пор его восстанавливают."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Petr Brandl's Ceiling Painting",
+        "cs": "Strop s malbou Petra Brandla",
+        "ru": "Плафон Петра Брандла"
+      },
+      "paragraphs": {
+        "en": [
+          "The finest work of art in the castle is a ceiling painting from 1699 by Petr Brandl, one of the great painters of the Czech Baroque. It is an original, not a copy."
+        ],
+        "cs": [
+          "Nejcennějším uměleckým dílem zámku je stropní malba Petra Brandla, jednoho z největších malířů českého baroka, z roku 1699. Je to originál, ne kopie."
+        ],
+        "ru": [
+          "Главное художественное сокровище замка - потолочная роспись 1699 года работы Петра Брандла, одного из крупнейших художников чешского барокко. Это подлинник, а не копия."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Karel Capek at Chyse",
+        "cs": "Karel Čapek v Chyších",
+        "ru": "Карел Чапек в Хише"
+      },
+      "paragraphs": {
+        "en": [
+          "From May to September 1917 the young writer Karel Capek, whose play R.U.R. later gave the world the word robot, worked here as tutor to the count's son Prokop. The hero of his novel Krakatit is also called Prokop.",
+          "A castle legend tells of an old lady who drank an elixir of youth and still walks the tower room. It is linked to Capek's play The Makropulos Case. A permanent exhibition in the castle tells the story of his stay."
+        ],
+        "cs": [
+          "Od května do září 1917 tu jako vychovatel hraběcího syna Prokopa působil mladý Karel Čapek, jehož hra R.U.R. později dala světu slovo robot. Prokop se jmenuje také hrdina jeho románu Krakatit.",
+          "Zámecká pověst vypráví o staré paní, která vypila elixír mládí a dodnes bloudí pokojem ve věži. Spojuje se s Čapkovou hrou Věc Makropulos. Čapkovu pobytu je na zámku věnována stálá expozice."
+        ],
+        "ru": [
+          "С мая по сентябрь 1917 года здесь работал воспитателем графского сына Прокопа молодой Карел Чапек, чья пьеса «R.U.R.» позже подарила миру слово «робот». Прокопом зовут и героя его романа «Кракатит».",
+          "Замковая легенда рассказывает о старой даме, которая выпила эликсир молодости и до сих пор бродит по комнате в башне. Её связывают с пьесой Чапека «Средство Макропулоса». Пребыванию писателя в замке посвящена постоянная экспозиция."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Park and the Castle Brewery",
+        "cs": "Park a zámecký pivovar",
+        "ru": "Парк и замковая пивоварня"
+      },
+      "paragraphs": {
+        "en": [
+          "The castle park covers 9 hectares, with a pond and a lime tree more than 400 years old.",
+          "Beer has been brewed at Chyse since 1580. The present brewery building dates from 1839-1841, and in 2006, after a break of 74 years, it started brewing unpasteurised beer again."
+        ],
+        "cs": [
+          "Zámecký park má rozlohu 9 hektarů, je v něm rybník a více než 400 let stará lípa.",
+          "Pivo se v Chyších vaří od roku 1580. Dnešní budova pivovaru pochází z let 1839-1841 a v roce 2006 se v ní po 74 letech znovu začalo vařit nepasterizované pivo."
+        ],
+        "ru": [
+          "Замковый парк занимает 9 гектаров, в нём есть пруд и липа возрастом более 400 лет.",
+          "Пиво в Хише варят с 1580 года. Нынешнее здание пивоварни построено в 1839-1841 годах, а в 2006 году, после перерыва в 74 года, здесь снова начали варить непастеризованное пиво."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The whole trip takes about six hours, and it ends with about an hour of free time at the brewery and its restaurant."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Celý trvá asi šest hodin a na konci máte asi hodinu volného času v pivovaru a jeho restauraci."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Она занимает около шести часов, а в конце у вас будет около часа свободного времени в пивоварне и её ресторане."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 35,
+      "title": {
+        "en": "Drive to Chyse",
+        "cs": "Cesta do Chyší",
+        "ru": "Дорога в Хише"
+      },
+      "description": {
+        "en": ["You travel with your guide and the group. The drive takes about 35 minutes."],
+        "cs": ["Jedete s průvodcem a celou skupinou. Cesta trvá asi 35 minut."],
+        "ru": ["Вы едете вместе с гидом и группой. Дорога занимает около 35 минут."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 230,
+      "title": {
+        "en": "Chyse Castle, park and brewery",
+        "cs": "Zámek Chyše, park a pivovar",
+        "ru": "Замок Хише, парк и пивоварня"
+      },
+      "description": {
+        "en": ["With your guide you go inside the castle and see its Baroque halls with Brandl's ceiling painting and the Karel Capek exhibition. Then you walk through the park and visit the castle brewery, where you can taste its beers. You pay for the castle ticket and the tasting on the spot."],
+        "cs": ["S průvodcem si prohlédnete zámek uvnitř: barokní sály s Brandlovou stropní malbou a expozici Karla Čapka. Pak se projdete parkem a navštívíte zámecký pivovar, kde můžete ochutnat jeho piva. Vstupenku na zámek i degustaci zaplatíte na místě."],
+        "ru": ["Вместе с гидом вы осмотрите замок внутри: барочные залы с плафоном Брандла и экспозицию Карела Чапека. Потом вы погуляете по парку и побываете в замковой пивоварне, где можно попробовать её сорта пива. Входной билет в замок и дегустация оплачиваются на месте."]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Free time at the brewery",
+        "cs": "Volný čas v pivovaru",
+        "ru": "Свободное время в пивоварне"
+      },
+      "description": {
+        "en": ["About an hour of free time at the brewery and its restaurant. You order and pay for food and drinks yourself."],
+        "cs": ["Asi hodina volného času v pivovaru a jeho restauraci. Jídlo a pití si objednáte a zaplatíte sami."],
+        "ru": ["Около часа свободного времени в пивоварне и её ресторане. Еду и напитки вы заказываете и оплачиваете сами."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 35,
+      "title": {
+        "en": "Drive to Karlovy Vary",
+        "cs": "Cesta do Karlových Varů",
+        "ru": "Дорога в Карловы Вары"
+      },
+      "description": {
+        "en": ["You travel back with the group. The drive takes about 35 minutes."],
+        "cs": ["Zpět jedete společně se skupinou. Cesta trvá asi 35 minut."],
+        "ru": ["Вы возвращаетесь вместе с группой. Дорога занимает около 35 минут."]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": ["The day trip ends at the meeting point near Hotel Pavlov, about six hours after departure."],
+        "cs": ["Výlet končí v místě setkání u hotelu Pavlov, asi šest hodin po odjezdu."],
+        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov, примерно через шесть часов после выезда."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Transport", "cs": "Doprava", "ru": "Трансфер" },
+      "text": {
+        "en": "From Karlovy Vary to Chyse and back",
+        "cs": "Z Karlových Varů do Chyší a zpět",
+        "ru": "Из Карловых Вар в Хише и обратно"
+      }
+    },
+    {
+      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "text": {
+        "en": "Certified Russian-speaking guide for the whole trip",
+        "cs": "Certifikovaný rusky mluvící průvodce po celou dobu výletu",
+        "ru": "Сертифицированный русскоязычный гид на протяжении всей экскурсии"
+      }
+    },
+    {
+      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "ru": "Аудиооборудование" },
+      "text": {
+        "en": "So you can hear the guide clearly in the group",
+        "cs": "Abyste průvodce ve skupině dobře slyšeli",
+        "ru": "Чтобы хорошо слышать гида в группе"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": { "en": "Castle ticket", "cs": "Vstupenka na zámek", "ru": "Входной билет в замок" },
+      "text": {
+        "en": "You need one to go inside. Buy it on the spot: adults 350 CZK, children 120 CZK.",
+        "cs": "Budete ji potřebovat ke vstupu na zámek. Koupíte si ji na místě: dospělí 350 Kč, děti 120 Kč.",
+        "ru": "Нужен для входа в замок. Оплачивается на месте: взрослые - 350 крон, дети - 120 крон."
+      }
+    },
+    {
+      "title": { "en": "Beer tasting", "cs": "Degustace piva", "ru": "Дегустация пива" },
+      "text": {
+        "en": "You pay for it yourself at the brewery.",
+        "cs": "Zaplatíte si ji sami v pivovaru.",
+        "ru": "Оплачивается самостоятельно в пивоварне."
+      }
+    },
+    {
+      "title": { "en": "Food and drinks", "cs": "Jídlo a pití", "ru": "Еда и напитки" },
+      "text": {
+        "en": "You order and pay for them yourself at the brewery restaurant.",
+        "cs": "Objednáte a zaplatíte si je sami v pivovarské restauraci.",
+        "ru": "Вы заказываете и оплачиваете их сами в ресторане пивоварни."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-chyse-castle-facade.jpg",
+      "shows": "Castle facade with the square tower, terrace and formal garden with a fountain",
+      "alt": "Chyse Castle in western Bohemia with its tall square tower and formal garden with a fountain in warm evening light",
+      "source": "Provided by the user on 2026-12-22, original source unknown",
+      "photographer": "Unknown",
+      "license": "Unknown, to verify",
+      "size": "1255x941"
+    }
+  ]
+}

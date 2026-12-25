@@ -122,9 +122,9 @@
         "ru": "Встреча рядом с отелем Pavlov"
       },
       "description": {
-        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
-        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
-        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+        "en": ["The group meets on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Skupina se schází na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Группа собирается на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
       }
     },
     {
@@ -136,9 +136,9 @@
         "ru": "Дорога в Вену"
       },
       "description": {
-        "en": ["You travel with your guide and the group, with stops along the way, and arrive in Vienna at lunchtime."],
-        "cs": ["Jedete s průvodcem a celou skupinou, s přestávkami cestou, a do Vídně přijedete kolem poledne."],
-        "ru": ["Вы едете вместе с гидом и группой, с остановками по пути, и прибываете в Вену к обеду."]
+        "en": ["You travel with the group, with stops along the way, and arrive in Vienna at lunchtime."],
+        "cs": ["Jedete s celou skupinou, s přestávkami cestou, a do Vídně přijedete kolem poledne."],
+        "ru": ["Вы едете вместе с группой, с остановками по пути, и прибываете в Вену к обеду."]
       }
     },
     {
@@ -237,9 +237,9 @@
     {
       "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
       "text": {
-        "en": "Certified Russian-speaking guide for the whole tour",
-        "cs": "Certifikovaný rusky mluvící průvodce po celou dobu zájezdu",
-        "ru": "Сертифицированный русскоязычный гид на протяжении всей поездки"
+        "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Vienna; by coach, the guide travels with the group and leads the tour on arrival.",
+        "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká ve Vídni, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Вене, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
       }
     },
     {

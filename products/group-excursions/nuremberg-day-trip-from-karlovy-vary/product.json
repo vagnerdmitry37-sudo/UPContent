@@ -173,13 +173,13 @@
       },
       "description": {
         "en": [
-          "Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."
+          "The group meets on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."
         ],
         "cs": [
-          "Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."
+          "Skupina se schází na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."
         ],
         "ru": [
-          "Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."
+          "Группа собирается на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."
         ]
       }
     },
@@ -193,13 +193,13 @@
       },
       "description": {
         "en": [
-          "You travel with your guide and the group. The drive takes two to two and a half hours."
+          "You travel with the group. The drive takes two to two and a half hours."
         ],
         "cs": [
-          "Jedete s průvodcem a celou skupinou. Cesta trvá dvě až dvě a půl hodiny."
+          "Jedete s celou skupinou. Cesta trvá dvě až dvě a půl hodiny."
         ],
         "ru": [
-          "Вы едете вместе с гидом и группой. Дорога занимает два-два с половиной часа."
+          "Вы едете вместе с группой. Дорога занимает два-два с половиной часа."
         ]
       }
     },
@@ -303,9 +303,9 @@
         "ru": "Гид"
       },
       "text": {
-        "en": "Certified Russian-speaking guide for the walk through Nuremberg",
-        "cs": "Certifikovaný rusky mluvící průvodce na prohlídce Norimberku",
-        "ru": "Сертифицированный русскоязычный гид на прогулке по Нюрнбергу"
+        "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Nuremberg; by coach, the guide travels with the group and leads the tour on arrival.",
+        "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Norimberku, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Нюрнберге, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
       }
     },
     {

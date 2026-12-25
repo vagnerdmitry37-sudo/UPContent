@@ -154,9 +154,9 @@
         "ru": "Встреча рядом с отелем Pavlov"
       },
       "description": {
-        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
-        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
-        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+        "en": ["The group meets on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Skupina se schází na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Группа собирается на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
       }
     },
     {
@@ -241,9 +241,9 @@
     {
       "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
       "text": {
-        "en": "Certified Russian-speaking guide for the walk through Munich",
-        "cs": "Certifikovaný rusky mluvící průvodce na prohlídce Mnichova",
-        "ru": "Сертифицированный русскоязычный гид на прогулке по Мюнхену"
+        "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Munich; by coach, the guide travels with the group and leads the tour on arrival.",
+        "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Mnichově, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Мюнхене, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
       }
     },
     {

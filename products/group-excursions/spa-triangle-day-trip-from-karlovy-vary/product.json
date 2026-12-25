@@ -181,13 +181,13 @@
       },
       "description": {
         "en": [
-          "Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."
+          "The group meets on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."
         ],
         "cs": [
-          "Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."
+          "Skupina se schází na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."
         ],
         "ru": [
-          "Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."
+          "Группа собирается на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."
         ]
       }
     },
@@ -201,13 +201,13 @@
       },
       "description": {
         "en": [
-          "You travel with your guide and the group. The drive takes about an hour."
+          "You travel with the group. The drive takes about an hour."
         ],
         "cs": [
-          "Jedete s průvodcem a celou skupinou. Cesta trvá asi hodinu."
+          "Jedete s celou skupinou. Cesta trvá asi hodinu."
         ],
         "ru": [
-          "Вы едете вместе с гидом и группой. Дорога занимает около часа."
+          "Вы едете вместе с группой. Дорога занимает около часа."
         ]
       }
     },
@@ -311,9 +311,9 @@
         "ru": "Гид"
       },
       "text": {
-        "en": "Russian-speaking guide for the whole trip",
-        "cs": "Rusky mluvící průvodce po celou dobu výletu",
-        "ru": "Русскоязычный гид на протяжении всей экскурсии"
+        "en": "Russian-speaking guide. By minivan, your guide meets the group in Cheb; by coach, the guide travels with the group and leads the tour on arrival.",
+        "cs": "Rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Chebu, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "ru": "Русскоязычный гид. При поездке на минивэне гид встречает группу в Хебе, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
       }
     }
   ],

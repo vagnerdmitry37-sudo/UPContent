@@ -10,6 +10,8 @@ Taken from it: 350 EUR per person; Saturdays; 06:00 departure, 13:00 arrival in 
 
 ## To verify
 
+- **Guide by minivan** (rule from 2026-12-25: the guide travels only in a coach): the texts say the guide waits in Vienna. Who guides in Budapest with a minivan group: the same guide by own transport, or a local guide?
+
 - **Arrival time:** the user's header says 24:00, the page 23:00. The Plan uses 24:00 (510 minutes back from 15:30), 42 hours in total.
 - **Plan times:** Vienna 13:00-18:00 and the drive to the hotel 18:00-21:00 are assumptions; the page gives no times for them.
 - **Inside or outside, bus or on foot:** the texts say the sights are seen from outside and entrance tickets are under Not included. With this many sights in Budapest, much of the tour is probably by bus; confirm.

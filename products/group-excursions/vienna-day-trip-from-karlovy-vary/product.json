@@ -61,13 +61,13 @@
       },
       "paragraphs": {
         "en": [
-          "On the drive your guide tells you about the history of Vienna from Roman times to today, about Empress Elisabeth, known as Sisi, about the composers, painters and architects of Vienna, and about its coffee houses, Viennese coffee and the famous Sacher cake."
+          "When you travel by coach, your guide tells you on the drive about the history of Vienna from Roman times to today, about Empress Elisabeth, known as Sisi, about the composers, painters and architects of Vienna, and about its coffee houses, Viennese coffee and the famous Sacher cake."
         ],
         "cs": [
-          "Cestou vám průvodce vypráví o historii Vídně od římských dob po dnešek, o císařovně Alžbětě zvané Sisi, o vídeňských skladatelích, malířích a architektech i o kavárnách, vídeňské kávě a slavném Sacherově dortu."
+          "Při cestě zájezdovým autobusem vám průvodce cestou vypráví o historii Vídně od římských dob po dnešek, o císařovně Alžbětě zvané Sisi, o vídeňských skladatelích, malířích a architektech i o kavárnách, vídeňské kávě a slavném Sacherově dortu."
         ],
         "ru": [
-          "В дороге гид расскажет об истории Вены от римских времён до наших дней, об императрице Елизавете, которую называли Сиси, о венских композиторах, художниках и архитекторах, о кофейнях, венском кофе и знаменитом торте «Захер»."
+          "Если вы едете на туристическом автобусе, гид в дороге расскажет об истории Вены от римских времён до наших дней, об императрице Елизавете, которую называли Сиси, о венских композиторах, художниках и архитекторах, о кофейнях, венском кофе и знаменитом торте «Захер»."
         ]
       }
     },
@@ -120,9 +120,9 @@
         "ru": "Встреча рядом с отелем Pavlov"
       },
       "description": {
-        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
-        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
-        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+        "en": ["The group meets on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Skupina se schází na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Группа собирается на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
       }
     },
     {
@@ -134,9 +134,9 @@
         "ru": "Дорога в Вену"
       },
       "description": {
-        "en": ["You travel with your guide and the group, with stops along the way. On the drive your guide tells you about Vienna and its history."],
-        "cs": ["Jedete s průvodcem a celou skupinou, s přestávkami cestou. Cestou vám průvodce vypráví o Vídni a její historii."],
-        "ru": ["Вы едете вместе с гидом и группой, с остановками по пути. В дороге гид рассказывает о Вене и её истории."]
+        "en": ["You travel with the group, with stops along the way."],
+        "cs": ["Jedete s celou skupinou, s přestávkami cestou."],
+        "ru": ["Вы едете вместе с группой, с остановками по пути."]
       }
     },
     {
@@ -207,9 +207,9 @@
     {
       "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
       "text": {
-        "en": "Certified Russian-speaking guide for the whole trip",
-        "cs": "Certifikovaný rusky mluvící průvodce po celou dobu výletu",
-        "ru": "Сертифицированный русскоязычный гид на протяжении всей экскурсии"
+        "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Vienna; by coach, the guide travels with the group and leads the tour on arrival.",
+        "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká ve Vídni, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Вене, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
       }
     }
   ],

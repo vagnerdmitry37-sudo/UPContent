@@ -10,6 +10,8 @@ Taken from it: Wednesday and Saturday, departure 13:00, 999 CZK / 40 EUR per per
 
 ## To verify
 
+- **Guide by minivan** (rule from 2026-12-25: the guide travels only in a coach): the texts say the guide waits in Cheb. How does the guide get to Frantiskovy Lazne and Marianske Lazne with a minivan group?
+
 - **End time:** the page gives 19:00, 19:30 and "6-7 hours". The Plan adds up to 6 hours (13:00-19:00): 60 min drive, 180 min in the three towns, 60 min dinner, 60 min drive back. The drive back from Chodova Plana takes about an hour.
 - **Time per town:** not known, so the three towns are one Plan step of 180 minutes, with the bus rides between them inside it.
 - **Inside or outside:** not known whether the group goes into Cheb Castle or any museum. The texts promise only walks through the towns; the castle and the Wallenstein house are destination highlights, not stops. If the castle is visited inside, add its ticket under Not included.

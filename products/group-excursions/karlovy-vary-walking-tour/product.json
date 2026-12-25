@@ -12,8 +12,12 @@
     "CZK": 300
   },
   "schedule": {
-    "availability": "EveryDay",
-    "dailyDepartureTimes": ["15:00"]
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      { "day": "Monday", "departureTime": "15:00" },
+      { "day": "Wednesday", "departureTime": "15:00" },
+      { "day": "Friday", "departureTime": "15:00" }
+    ]
   },
   "mainKeyword": {
     "en": "Karlovy Vary walking tour",

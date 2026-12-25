@@ -1,7 +1,7 @@
 {
-  "kind": "Hotel",
+  "kind": "Aparthotel",
   "place": "karlovy-vary",
-  "stars": null,
+  "stars": 4,
   "address": "Sadová 43/45, 360 01 Karlovy Vary",
   "latitude": 50.225536,
   "longitude": 12.876367,
@@ -14,26 +14,26 @@
     "ru": "Резиденция Садова"
   },
   "shortDescription": {
-    "en": "Apart-hotel on Sadová street in Karlovy Vary, next to the Orthodox Church of St Peter and Paul. Apartments with a kitchenette, free WiFi and parking.",
-    "cs": "Aparthotel v Sadové ulici v Karlových Varech, vedle pravoslavného kostela sv. Petra a Pavla. Apartmány s kuchyňkou, Wi-Fi zdarma a parkování.",
-    "ru": "Апарт-отель на улице Садова в Карловых Варах, рядом с православным храмом Святых Петра и Павла. Апартаменты с мини-кухней, бесплатный Wi-Fi и парковка."
+    "en": "Apart-hotel on Sadová street in Karlovy Vary, next to the Orthodox Church of St Peter and Paul. Some apartments with a kitchenette, free WiFi and parking.",
+    "cs": "Aparthotel v Sadové ulici v Karlových Varech, vedle pravoslavného kostela sv. Petra a Pavla. Některé apartmány s kuchyňkou, Wi-Fi zdarma a parkování.",
+    "ru": "Апарт-отель на улице Садова в Карловых Варах, рядом с православным храмом Святых Петра и Павла. Часть апартаментов с кухней, бесплатный Wi-Fi и парковка."
   },
   "seoDescription": {
-    "en": "Rezidence Sadová, Karlovy Vary: apart-hotel with kitchenettes, free WiFi and parking, next to the Orthodox Church of St Peter and Paul.",
-    "cs": "Rezidence Sadová, Karlovy Vary: aparthotel s kuchyňkami, Wi-Fi zdarma a parkováním, vedle pravoslavného kostela sv. Petra a Pavla.",
-    "ru": "Резиденция Садова, Карловы Вары: апарт-отель с мини-кухнями, бесплатным Wi-Fi и парковкой рядом с храмом Святых Петра и Павла."
+    "en": "Rezidence Sadová, Karlovy Vary: apart-hotel, some apartments with kitchenettes, free WiFi and parking, next to the Orthodox Church of St Peter and Paul.",
+    "cs": "Rezidence Sadová, Karlovy Vary: aparthotel, část apartmánů s kuchyňkou, Wi-Fi zdarma a parkováním, vedle pravoslavného kostela sv. Petra a Pavla.",
+    "ru": "Резиденция Садова, Карловы Вары: апарт-отель, часть апартаментов с кухней, бесплатный Wi-Fi и парковка рядом с храмом Святых Петра и Павла."
   },
   "description": [
     {
       "paragraphs": {
         "en": [
-          "Rezidence Sadová is an apart-hotel at Sadová 43/45 in Karlovy Vary. Instead of hotel rooms it has apartments, each with its own kitchenette."
+          "Rezidence Sadová is an apart-hotel at Sadová 43/45 in Karlovy Vary. Instead of hotel rooms it has apartments, and some of them have their own kitchenette."
         ],
         "cs": [
-          "Rezidence Sadová je aparthotel v Sadové ulici 43/45 v Karlových Varech. Místo hotelových pokojů nabízí apartmány, každý s vlastní kuchyňkou."
+          "Rezidence Sadová je aparthotel v Sadové ulici 43/45 v Karlových Varech. Místo hotelových pokojů nabízí apartmány a některé z nich mají vlastní kuchyňku."
         ],
         "ru": [
-          "Резиденция Садова — апарт-отель на улице Садова, 43/45, в Карловых Варах. Вместо гостиничных номеров здесь апартаменты, в каждом есть своя мини-кухня."
+          "Резиденция Садова — апарт-отель на улице Садова, 43/45, в Карловых Варах. Вместо гостиничных номеров здесь апартаменты, и в некоторых из них есть своя кухня."
         ]
       }
     },
@@ -89,6 +89,47 @@
         "ru": [
           "Православный храм Святых Петра и Павла — примерно в 70 м, автобусная остановка «Краля Йиржиго» — примерно в 8 минутах ходьбы. Продуктовые магазины и рестораны — в пределах 5 минут пешком."
         ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "category": "Location",
+      "title": {
+        "en": "4 minutes to the springs",
+        "cs": "4 minuty k pramenům",
+        "ru": "4 минуты до источников"
+      },
+      "text": {
+        "en": "The hotel is just a 4-minute walk (or 30 seconds, if you’re Usain Bolt) from the Snake Spring and the Mill Colonnade, where you’ll find famous springs led by the Mill Spring, No. 6.",
+        "cs": "Hotel je jen 4 minuty chůze (nebo 30 sekund, pokud jste Usain Bolt) od Hadího pramene a Mlýnské kolonády, kde najdete slavné prameny v čele s Mlýnským pramenem č. 6.",
+        "ru": "Всего 4 минуты пешком от отеля (или 30 секунд, если вы Усэйн Болт) до Змеиного источника и Мельничной колоннады, где бьют знаменитые источники во главе с Мельничным, № 6."
+      }
+    },
+    {
+      "category": "Location",
+      "title": {
+        "en": "One of the most beautiful streets in town",
+        "cs": "Jedna z nejkrásnějších ulic ve městě",
+        "ru": "Одна из самых красивых улиц города"
+      },
+      "text": {
+        "en": "Sadová is, in our opinion, one of the most beautiful streets in Karlovy Vary: old spa villas on both sides and the Orthodox Church of St Peter and Paul with its golden domes just 70 m away. Even a walk to the shop feels like sightseeing.",
+        "cs": "Sadová je podle nás jedna z nejkrásnějších ulic v Karlových Varech: po obou stranách staré lázeňské vily a jen 70 m odtud pravoslavný kostel sv. Petra a Pavla se zlatými kopulemi. I cesta do obchodu tu působí jako prohlídka města.",
+        "ru": "Садова, на наш взгляд, одна из самых красивых улиц Карловых Вар: по обе стороны старинные курортные виллы, а всего в 70 м православный храм Святых Петра и Павла с золотыми куполами. Даже поход в магазин здесь похож на экскурсию."
+      }
+    },
+    {
+      "category": "Food",
+      "title": {
+        "en": "No breakfast: time to be your own chef",
+        "cs": "Bez snídaně: buďte sami sobě šéfkuchařem",
+        "ru": "Без завтраков: время стать шеф-поваром"
+      },
+      "text": {
+        "en": "There's no breakfast or dinner at Rezidence Sadová, and no restaurant on site. The good news: some apartments come with their own kitchenette, so you can cook whatever you're craving (assuming you know your way around a kitchen). Not much of a chef? No worries: grocery stores and restaurants are less than a 5-minute walk away.",
+        "cs": "Se snídaní ani večeří tu nepočítejte, Rezidence Sadová nemá vlastní restauraci. Některé apartmány ale mají kuchyňku, takže si můžete uvařit přesně to, na co máte chuť (pokud tedy vaření patří mezi vaše silné stránky). A jestli ne, žádná tragédie: obchody s potravinami i restaurace jsou do 5 minut chůze.",
+        "ru": "В Rezidence Sadová не подают ни завтраки, ни ужины, да и собственного ресторана здесь нет. Зато в некоторых апартаментах есть кухня, где можно приготовить всё, что душе угодно (если, конечно, вы умеете готовить). Не дружите с плитой? Не беда: продуктовые магазины и рестораны всего в пяти минутах ходьбы."
       }
     }
   ],
@@ -169,7 +210,7 @@
   "verify": [
     "Photos are the property's own from Booking.com, used with its permission (confirmed by the user, 2026-12-23). No exterior photo in good resolution yet: ask the hotel for one.",
     "Phone, email and coordinates come from Firmy.cz (marked there as not updated for a long time); the coordinates are those of its map pin. Confirm with the hotel.",
-    "Website is the Globostay page, set by the user (2026-12-23); Globostay calls itself \"not an official hotel website\" and no own site of the hotel exists (rezidencesadova.cz and rezidence-sadova.cz are unrelated housing projects in Prague and Zlin). Official stars unknown.",
+    "Website is the Globostay page, set by the user (2026-12-23); Globostay calls itself \"not an official hotel website\" and no own site of the hotel exists (rezidencesadova.cz and rezidence-sadova.cz are unrelated housing projects in Prague and Zlin). Stars: 4, as set in UPAdmin and shown by resellers (Admiral Travel, hotelskarlsbad.com); not confirmed by an official classification.",
     "Distances to the colonnades on Globostay (Main 100 m, Mill 200 m, Hot Spring 900 m) look wrong for this address and are left out.",
     "Check-in from 14:00 and check-out until 11:00 appear only in search snippets of Booking.com; left out until confirmed."
   ]

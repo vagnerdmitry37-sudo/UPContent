@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Pilsen",
+    "cs": "Plzeň",
+    "ru": "Пльзень"
+  },
+  "description": {
+    "en": "The capital of West Bohemia, about 85 km from Karlovy Vary, home of the Pilsner Urquell brewery, with the tallest church tower in the Czech Republic and the Great Synagogue.",
+    "cs": "Metropole západních Čech asi 85 km od Karlových Varů, domov pivovaru Plzeňský Prazdroj, s nejvyšší kostelní věží v Česku a Velkou synagogou.",
+    "ru": "Главный город Западной Чехии примерно в 85 км от Карловых Вар, родина пивоварни Pilsner Urquell, с самой высокой церковной башней в Чехии и Большой синагогой."
+  },
+  "images": [
+    {
+      "file": "01-plzen-old-town-rooftops.jpg",
+      "source": "https://www.pexels.com/photo/aerial-view-of-historic-plzen-cityscape-33000252/",
+      "photographer": "merwak. raw",
+      "license": "Pexels License (Free), checked on the search page on 2026-12-25",
+      "alt": "Red roofs of the Pilsen old town seen from above, with church towers and green hills on the horizon"
+    }
+  ],
+  "verify": ["Distance of about 85 km by road to verify. The photo's own page was not opened, only the search result (same photographer as product photo 02)."]
+}

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Venice",
+    "cs": "Benátky",
+    "ru": "Венеция"
+  },
+  "description": {
+    "en": "A city in north-eastern Italy built on islands in a lagoon, with the Grand Canal, St Mark's Square and hundreds of bridges instead of streets for cars.",
+    "cs": "Město na severovýchodě Itálie postavené na ostrovech v laguně, s Canal Grande, náměstím svatého Marka a stovkami mostů místo ulic pro auta.",
+    "ru": "Город на северо-востоке Италии, построенный на островах лагуны, с Гранд-каналом, площадью Сан-Марко и сотнями мостов вместо улиц для машин."
+  },
+  "images": [
+    {
+      "file": "01-venice-st-marks-square-aerial.jpg",
+      "source": "https://www.pexels.com/photo/31447909/",
+      "photographer": "Gotta Be Worth It",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-25",
+      "alt": "St Mark's Square in Venice seen from above, with the long arcades and the red roofs of the city behind"
+    }
+  ],
+  "verify": []
+}

@@ -7,10 +7,12 @@ const { sectionsHtml } = require("./rich-text.cjs");
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
 const LANGUAGES = ["en", "cs", "ru"];
-const KINDS = ["SpaHotel", "Sanatorium", "SpaHouse", "WellnessHotel", "Hotel"];
-const FIELDS = ["kind", "place", "stars", "address", "latitude", "longitude", "website", "phone", "email", "name", "shortDescription", "seoDescription", "description", "images", "verify"];
+const KINDS = ["MedicalSpa", "WellnessHotel", "Hotel", "Aparthotel", "Apartment", "Guesthouse"];
+const FIELDS = ["kind", "place", "stars", "address", "latitude", "longitude", "website", "phone", "email", "name", "shortDescription", "seoDescription", "description", "insights", "images", "verify"];
 const TEXT_LIMITS = { name: 200, shortDescription: 200, seoDescription: 160 };
 const DESCRIPTION_LIMIT = 20000;
+const INSIGHT_CATEGORIES = ["Springs", "Treatment", "Location", "Quiet", "Food", "Rooms", "Practical"];
+const INSIGHT_LIMITS = { title: 200, text: 2000 };
 
 const hotelDir = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--env");
 if (!hotelDir) {
@@ -52,6 +54,18 @@ for (const code of LANGUAGES) {
   if (!description[code].trim()) problems.push(`description.${code} is empty`);
   if (description[code].length > DESCRIPTION_LIMIT) problems.push(`description.${code} is longer than ${DESCRIPTION_LIMIT} characters of HTML`);
 }
+const insights = data.insights;
+if (insights !== undefined && !Array.isArray(insights)) problems.push("insights must be a list");
+for (const [index, insight] of (Array.isArray(insights) ? insights : []).entries()) {
+  if (!INSIGHT_CATEGORIES.includes(insight.category)) problems.push(`insights[${index}].category must be one of ${INSIGHT_CATEGORIES.join(", ")}`);
+  for (const [field, max] of Object.entries(INSIGHT_LIMITS)) {
+    for (const code of LANGUAGES) {
+      const text = insight[field]?.[code] ?? "";
+      if (!text.trim()) problems.push(`insights[${index}].${field}.${code} is empty`);
+      if (text.length > max) problems.push(`insights[${index}].${field}.${code} is longer than ${max} characters (${text.length})`);
+    }
+  }
+}
 problems.push(...imageProblems(hotelDir));
 if (problems.length) {
   console.error(`Not sent:\n  ${problems.join("\n  ")}`);
@@ -76,9 +90,10 @@ const body = {
 console.log(databaseId ? `Update hotel ${databaseId}` : "Create hotel (Draft)");
 console.log(`  name: ${data.name.en}`);
 console.log(`  place: ${data.place}`);
+console.log(`  insights: ${insights === undefined ? "kept as they are" : insights.length}`);
 console.log(`  images: ${imagesSummary(hotelDir)}`);
 if (DRY_RUN) {
-  console.log(JSON.stringify(body, null, 2));
+  console.log(JSON.stringify({ ...body, insights }, null, 2));
   console.log("Dry run: nothing sent.");
   process.exit(0);
 }
@@ -94,6 +109,20 @@ const call = async (method, url, { token, json, form } = {}) => {
   return text ? JSON.parse(text) : null;
 };
 
+const replaceInsights = async (token, hotelId) => {
+  if (insights === undefined) return;
+  const base = `/api/hotels/${hotelId}/insights`;
+  const { items: existing } = await call("GET", `${base}?rows=200`, { token });
+  const toInsight = ({ category, title, text }) => ({ category, title, text });
+  const updates = existing.slice(0, insights.length).map((current, index) => ({ id: current.id, ...toInsight(insights[index]) }));
+  const additions = insights.slice(existing.length).map(toInsight);
+  const surplusIds = existing.slice(insights.length).map((current) => current.id);
+  if (updates.length) await call("PUT", base, { token, json: updates });
+  if (additions.length) await call("POST", base, { token, json: additions });
+  if (surplusIds.length) await call("DELETE", `${base}?${surplusIds.map((id) => `ids=${id}`).join("&")}`, { token });
+  console.log(`Local insights: ${updates.length} updated, ${additions.length} added, ${surplusIds.length} removed.`);
+};
+
 (async () => {
   const { email, password, ...connection } = readConnection();
   api = connection.api;
@@ -104,6 +133,7 @@ const call = async (method, url, { token, json, form } = {}) => {
     if (!found) return publishAgainWithoutId(hotelDir);
     const [updated] = await call("PUT", "/api/hotels", { token: accessToken, json: [{ id: databaseId, ...body }] });
     console.log(`Updated hotel ${updated.id} (status kept: ${updated.status}).`);
+    await replaceInsights(accessToken, databaseId);
     await uploadMissingImages(call, accessToken, hotelDir, databaseId);
     return;
   }
@@ -111,6 +141,7 @@ const call = async (method, url, { token, json, form } = {}) => {
   const [created] = await call("POST", "/api/hotels", { token: accessToken, json: [body] });
   console.log(`Created hotel ${created.id} as a Draft.`);
   saveDatabaseId(hotelDir, created.id);
+  await replaceInsights(accessToken, created.id);
   await uploadMissingImages(call, accessToken, hotelDir, created.id);
 })().catch((error) => {
   console.error(error.message);

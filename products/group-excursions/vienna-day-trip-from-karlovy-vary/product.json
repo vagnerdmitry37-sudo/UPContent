@@ -1,0 +1,272 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["vienna"],
+  "meetingPoints": ["karlovy-vary-hotel-pavlov-concrete-area"],
+  "dropoffPoints": [],
+  "vehicles": ["minivan", "coach"],
+  "attributes": [],
+  "prices": {
+    "EUR": 145,
+    "CZK": 3500
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      { "day": "Saturday", "departureTime": "06:00" }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Vienna day trip from Karlovy Vary",
+    "cs": "výlet do Vídně z Karlových Varů",
+    "ru": "экскурсия в Вену из Карловых Вар"
+  },
+  "name": {
+    "en": "Vienna Day Trip from Karlovy Vary: Hofburg & Old Town",
+    "cs": "Výlet do Vídně z Karlových Varů: Hofburg a staré město",
+    "ru": "Экскурсия в Вену из Карловых Вар: Хофбург и старый город"
+  },
+  "shortDescription": {
+    "en": "Vienna day trip from Karlovy Vary with a Russian-speaking guide: a walk past the Hofburg, Maria-Theresien-Platz and St Stephen's Cathedral, then free time for a Viennese coffee.",
+    "cs": "Výlet do Vídně z Karlových Varů s rusky mluvícím průvodcem: procházka kolem Hofburgu, Maria-Theresien-Platz a katedrály sv. Štěpána a pak volný čas na vídeňskou kávu.",
+    "ru": "Экскурсия в Вену из Карловых Вар с русскоязычным гидом: прогулка мимо Хофбурга, площади Марии Терезии и собора Святого Стефана, а затем свободное время для венского кофе."
+  },
+  "seoDescription": {
+    "en": "Vienna day trip from Karlovy Vary: a guided walk through the Hofburg courtyards and the old town to St Stephen's Cathedral, with free time in the city.",
+    "cs": "Výlet do Vídně z Karlových Varů: procházka s průvodcem nádvořími Hofburgu a starým městem ke katedrále sv. Štěpána a volný čas ve městě.",
+    "ru": "Экскурсия в Вену из Карловых Вар: прогулка с гидом по дворам Хофбурга и старому городу к собору Святого Стефана и свободное время в городе."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Vienna day trip from Karlovy Vary takes you to the capital of Austria, for centuries the seat of the Habsburgs. Its historic centre is a UNESCO World Heritage Site.",
+          "In one long Saturday you walk through the old town with your guide and have free time in the city, and you are back in Karlovy Vary at night."
+        ],
+        "cs": [
+          "Výlet do Vídně z Karlových Varů vás zavede do hlavního města Rakouska, po staletí sídla Habsburků. Jeho historické centrum je zapsáno na seznamu světového dědictví UNESCO.",
+          "Během jedné dlouhé soboty projdete s průvodcem staré město, užijete si volný čas ve městě a v noci jste zpět v Karlových Varech."
+        ],
+        "ru": [
+          "Экскурсия в Вену из Карловых Вар знакомит со столицей Австрии, веками бывшей резиденцией Габсбургов. Её исторический центр внесён в список Всемирного наследия ЮНЕСКО.",
+          "За одну долгую субботу вы с гидом пройдёте по старому городу, проведёте свободное время в Вене, а ночью вернётесь в Карловы Вары."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Stories on the Way",
+        "cs": "Vyprávění cestou",
+        "ru": "Рассказы в дороге"
+      },
+      "paragraphs": {
+        "en": [
+          "On the drive your guide tells you about the history of Vienna from Roman times to today, about Empress Elisabeth, known as Sisi, about the composers, painters and architects of Vienna, and about its coffee houses, Viennese coffee and the famous Sacher cake."
+        ],
+        "cs": [
+          "Cestou vám průvodce vypráví o historii Vídně od římských dob po dnešek, o císařovně Alžbětě zvané Sisi, o vídeňských skladatelích, malířích a architektech i o kavárnách, vídeňské kávě a slavném Sacherově dortu."
+        ],
+        "ru": [
+          "В дороге гид расскажет об истории Вены от римских времён до наших дней, об императрице Елизавете, которую называли Сиси, о венских композиторах, художниках и архитекторах, о кофейнях, венском кофе и знаменитом торте «Захер»."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Walk Through Vienna",
+        "cs": "Procházka Vídní",
+        "ru": "Прогулка по Вене"
+      },
+      "paragraphs": {
+        "en": [
+          "The walk starts on Maria-Theresien-Platz, with the monument to Empress Maria Theresa between two great museums. Nearby are the MuseumsQuartier, a cultural centre in the former imperial stables, and the rose garden of the Volksgarten park.",
+          "You walk through the courtyards of the Hofburg, the imperial palace of the Habsburgs, and then along the old lanes of the centre past St Peter's Church to St Stephen's Cathedral, the symbol of Vienna. After the walk you have free time for a cafe or the souvenir shops."
+        ],
+        "cs": [
+          "Procházka začíná na Maria-Theresien-Platz s pomníkem císařovny Marie Terezie mezi dvěma velkými muzei. Nedaleko je MuseumsQuartier, kulturní centrum v bývalých císařských stájích, a růžová zahrada v parku Volksgarten.",
+          "Projdete nádvořími Hofburgu, císařského paláce Habsburků, a pak starými uličkami centra kolem kostela sv. Petra až ke katedrále sv. Štěpána, symbolu Vídně. Po procházce máte volný čas na kavárnu nebo obchody se suvenýry."
+        ],
+        "ru": [
+          "Прогулка начинается на площади Марии Терезии с памятником императрице между двумя большими музеями. Рядом находятся MuseumsQuartier - культурный центр в бывших императорских конюшнях - и розарий парка Фольксгартен.",
+          "Вы пройдёте через дворы Хофбурга, императорского дворца Габсбургов, а затем по старым улочкам центра мимо церкви Святого Петра к собору Святого Стефана - символу Вены. После прогулки у вас будет свободное время для кафе или сувенирных лавок."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The day is long, the drive takes about six hours each way, and the times depend on traffic. Wear comfortable shoes for the walk. You cross the Austrian border, so pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Den je dlouhý, cesta trvá asi šest hodin každým směrem a časy závisí na provozu. Na procházku si vezměte pohodlné boty. Přejíždíte rakouskou hranici, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. День долгий: дорога в одну сторону занимает около шести часов, а время зависит от пробок. Для прогулки наденьте удобную обувь. Вы пересекаете границу Австрии, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 360,
+      "title": {
+        "en": "Drive to Vienna",
+        "cs": "Cesta do Vídně",
+        "ru": "Дорога в Вену"
+      },
+      "description": {
+        "en": ["You travel with your guide and the group, with stops along the way. On the drive your guide tells you about Vienna and its history."],
+        "cs": ["Jedete s průvodcem a celou skupinou, s přestávkami cestou. Cestou vám průvodce vypráví o Vídni a její historii."],
+        "ru": ["Вы едете вместе с гидом и группой, с остановками по пути. В дороге гид рассказывает о Вене и её истории."]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 150,
+      "title": {
+        "en": "Walking tour of Vienna",
+        "cs": "Procházka Vídní s průvodcem",
+        "ru": "Пешеходная экскурсия по Вене"
+      },
+      "description": {
+        "en": ["With your guide you walk from Maria-Theresien-Platz past the MuseumsQuartier and the Volksgarten rose garden, through the Hofburg courtyards and the old lanes, past St Peter's Church to St Stephen's Cathedral. The buildings are seen from outside."],
+        "cs": ["S průvodcem projdete od Maria-Theresien-Platz kolem MuseumsQuartier a růžové zahrady ve Volksgartenu, nádvořími Hofburgu a starými uličkami kolem kostela sv. Petra až ke katedrále sv. Štěpána. Stavby si prohlédnete zvenčí."],
+        "ru": ["Вместе с гидом вы пройдёте от площади Марии Терезии мимо MuseumsQuartier и розария Фольксгартена, через дворы Хофбурга и старые улочки, мимо церкви Святого Петра к собору Святого Стефана. Здания осматриваются снаружи."]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Free time in Vienna",
+        "cs": "Volný čas ve Vídni",
+        "ru": "Свободное время в Вене"
+      },
+      "description": {
+        "en": ["About two hours on your own for a cafe, a walk or the souvenir shops. Your guide tells you where and when the group meets for the journey back."],
+        "cs": ["Asi dvě hodiny jen pro vás na kavárnu, procházku nebo obchody se suvenýry. Průvodce vám řekne, kde a kdy se skupina sejde na cestu zpět."],
+        "ru": ["Около двух часов на кафе, прогулку или сувенирные лавки. Гид скажет, где и когда группа собирается для обратной дороги."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 450,
+      "title": {
+        "en": "Drive to Karlovy Vary",
+        "cs": "Cesta do Karlových Varů",
+        "ru": "Дорога в Карловы Вары"
+      },
+      "description": {
+        "en": ["In the late afternoon you travel back with the group, with stops along the way."],
+        "cs": ["Pozdě odpoledne se vracíte se skupinou zpět, s přestávkami cestou."],
+        "ru": ["Ближе к вечеру вы возвращаетесь вместе с группой, с остановками по пути."]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": ["The day trip ends at the meeting point near Hotel Pavlov around midnight. The exact time depends on traffic."],
+        "cs": ["Výlet končí v místě setkání u hotelu Pavlov kolem půlnoci. Přesný čas závisí na provozu."],
+        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov около полуночи. Точное время зависит от дорожной ситуации."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Transport", "cs": "Doprava", "ru": "Трансфер" },
+      "text": {
+        "en": "From Karlovy Vary to Vienna and back",
+        "cs": "Z Karlových Varů do Vídně a zpět",
+        "ru": "Из Карловых Вар в Вену и обратно"
+      }
+    },
+    {
+      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "text": {
+        "en": "Certified Russian-speaking guide for the whole trip",
+        "cs": "Certifikovaný rusky mluvící průvodce po celou dobu výletu",
+        "ru": "Сертифицированный русскоязычный гид на протяжении всей экскурсии"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "ru": "Входные билеты" },
+      "text": {
+        "en": "Palace rooms, museums and other paid sights. During the walk you see the buildings from outside.",
+        "cs": "Palácové interiéry, muzea a další placené památky. Při procházce vidíte stavby zvenčí.",
+        "ru": "Залы дворца, музеи и другие платные достопримечательности. Во время прогулки здания осматриваются снаружи."
+      }
+    },
+    {
+      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "ru": "Питание и напитки" },
+      "text": {
+        "en": "Bring water and a snack for the journey.",
+        "cs": "Na cestu si vezměte vodu a svačinu.",
+        "ru": "Возьмите в дорогу воду и перекус."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-vienna-hofburg-michaeler-wing.jpg",
+      "shows": "Michaeler wing of the Hofburg with its green dome and gateway under a light blue sky",
+      "alt": "White facade and green copper dome of the Hofburg imperial palace in Vienna on Michaelerplatz",
+      "source": "https://unsplash.com/photos/9mjZaMgNSZI",
+      "photographer": "Leonhard Niederwimmer",
+      "license": "Unsplash License",
+      "size": "2400x1800"
+    },
+    {
+      "file": "02-vienna-st-stephens-cathedral-rooftops.jpg",
+      "shows": "St Stephen's Cathedral with its Gothic spire and tiled roof above Vienna rooftops under dramatic clouds",
+      "alt": "Gothic spire and patterned tile roof of St Stephen's Cathedral above the rooftops of Vienna under storm clouds",
+      "source": "https://www.pexels.com/photo/st-stephen-s-cathedral-in-austria-5229431/",
+      "photographer": "Martin Hungerbuhler",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "03-vienna-st-peters-church.jpg",
+      "shows": "Baroque St Peter's Church with its green dome between old town houses",
+      "alt": "Baroque St Peter's Church with a green dome at the end of a street in the old town of Vienna",
+      "source": "https://www.pexels.com/photo/baroque-architecture-in-vienna-s-historic-center-38094380/",
+      "photographer": "Oleksiy Konstantinidi",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "04-vienna-maria-theresa-monument.jpg",
+      "shows": "Maria Theresa monument in front of the Natural History Museum on Maria-Theresien-Platz",
+      "alt": "Bronze monument to Empress Maria Theresa in front of a domed museum on Maria-Theresien-Platz in Vienna",
+      "source": "https://www.pexels.com/photo/maria-theresien-platz-in-vienna-23484057/",
+      "photographer": "Ozan Tabakoglu",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    }
+  ]
+}

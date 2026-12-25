@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Budapest",
+    "cs": "Budapešť",
+    "ru": "Будапешт"
+  },
+  "description": {
+    "en": "The capital of Hungary, with hilly Buda and flat Pest on the two banks of the Danube, the Parliament on the river, Buda Castle, the Chain Bridge and thermal baths.",
+    "cs": "Hlavní město Maďarska, kopcovitá Buda a rovinatá Pešť na dvou březích Dunaje, s parlamentem u řeky, Budínským hradem, Řetězovým mostem a termálními lázněmi.",
+    "ru": "Столица Венгрии: холмистая Буда и равнинный Пешт на двух берегах Дуная, Парламент у реки, Королевский дворец, Цепной мост и термальные купальни."
+  },
+  "images": [
+    {
+      "file": "01-budapest-buda-castle-chain-bridge.jpg",
+      "source": "https://www.pexels.com/photo/night-view-of-buda-castle-and-chain-bridge-budapest-40779382/",
+      "photographer": "Ahmet AZAKLI",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-25",
+      "alt": "Buda Castle and the Chain Bridge over the Danube in Budapest lit up at night"
+    }
+  ],
+  "verify": []
+}

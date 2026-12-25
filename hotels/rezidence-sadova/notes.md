@@ -11,6 +11,9 @@ No official website of the operator found, and no operator name or company ID.
 ## Photos
 The user confirmed on 2026-12-23 that the property allows its photos from Booking.com and its own site to be used. The 8 photos in `images/` are the property's Booking.com photos (all labelled "Rezidence Sadová - Karlovy Vary" on https://www.a-hotel.com/cs/ceska-republika/117719-karlovy-vary/710894-1-rezidence-sadova/, which shows Booking's gallery), downloaded at 1200x900. Not used: the Globostay facade photo (432x768, too small for 4:3) and Globostay's three room pictures, which are generic illustrations, not this property. Reserve: 91068340 (kitchen and living room), 91068367 (bedroom), 429429049 (living room with kitchen).
 
+## Local insights
+Written by the user from local knowledge (2026-12-23): 4 minutes on foot to the Snake Spring and the Mill Colonnade (springs led by the Mill Spring, No. 6). The Usain Bolt line is intended humour. Food (2026-12-23, user): no breakfast or other meals in the house, only some apartments have a kitchenette (user's correction; Globostay implied all); the "if you can cook" line is intended humour; shops and restaurants within 5 min from Globostay. Location 2 (2026-12-23, user): Sadová is one of the most beautiful streets in town (the user's opinion, written as "in our opinion"); church 70 m from Globostay; golden domes and spa villas from general knowledge, to be confirmed by the user.
+
 ## Rights
 Only facts were taken, and all texts are our own. Photos: see Photos above.
 

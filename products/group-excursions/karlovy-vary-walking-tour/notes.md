@@ -14,7 +14,7 @@ Reserve: Mill Colonnade under a blue sky, people in front ([Unsplash AlfFQJM0Qg8
 
 ## Confirmed on 2026-12-17
 
-- Starts at 15:00, every day.
+- Starts at 15:00 on Monday, Wednesday and Friday (user, 2026-12-25; before: every day). The time was kept at 15:00 for all three days.
 - Ends at the main entrance of Grandhotel Pupp, with no walk back to the City Theatre (confirmed on 2026-12-18).
 - Guests get an audio receiver and earphones (confirmed on 2026-12-18).
 - The tour is in Russian only. The texts stay in EN, CS and RU; showing a product only in certain site languages is a feature planned for the next iteration.

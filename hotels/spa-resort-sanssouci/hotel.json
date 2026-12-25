@@ -1,0 +1,217 @@
+{
+  "kind": "MedicalSpa",
+  "place": "karlovy-vary",
+  "stars": 4,
+  "address": "U Imperiálu 198/11, 360 01 Karlovy Vary",
+  "latitude": 50.2193157,
+  "longitude": 12.8878844,
+  "website": "https://www.spa-resort-sanssouci.cz/en/",
+  "phone": "+420 353 207 113",
+  "email": "reservation@spa-resort-sanssouci.cz",
+  "name": {
+    "en": "Spa Resort Sanssouci",
+    "cs": "Spa Resort Sanssouci",
+    "ru": "Spa Resort Sanssouci"
+  },
+  "shortDescription": {
+    "en": "Spa hotel in Karlovy Vary with its own doctors and the Hot Spring piped into the house: drinking cure, mineral baths and peloid wraps, plus a pool and sauna free for guests.",
+    "cs": "Lázeňský hotel v Karlových Varech s vlastními lékaři a Vřídlem přivedeným do domu: pitná kúra, minerální koupele a zábaly z peloidů, bazén a sauna pro hosty zdarma.",
+    "ru": "Курортный отель в Карловых Варах со своими врачами и водой Гейзера прямо в здании: питьевое лечение, минеральные ванны, грязевые обёртывания, бассейн и сауна бесплатно."
+  },
+  "seoDescription": {
+    "en": "Spa Resort Sanssouci, Karlovy Vary: medical spa with doctors, Hot Spring water in the hotel, drinking cure, mineral baths, pool and sauna.",
+    "cs": "Spa Resort Sanssouci, Karlovy Vary: lázeňský hotel s lékaři, Vřídlo přímo v hotelu, pitná kúra, minerální koupele, bazén a sauna.",
+    "ru": "Spa Resort Sanssouci, Карловы Вары: лечебный курортный отель с врачами, водой Гейзера в здании, питьевым лечением, ваннами, бассейном и сауной."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Spa Resort Sanssouci is a spa and wellness hotel at U Imperiálu 198/11 in Karlovy Vary, in a quiet part of town above the Teplá valley, about 2 km from the centre. It has three buildings, the Blue House, the Green House and the Villa Mercedes spa centre, joined by an underground corridor."
+        ],
+        "cs": [
+          "Spa Resort Sanssouci je lázeňský a wellness hotel v ulici U Imperiálu 198/11 v Karlových Varech, v klidné části města nad údolím Teplé, asi 2 km od centra. Tvoří ho tři budovy, Modrý dům, Zelený dům a lázeňské centrum Vila Mercedes, propojené podzemní chodbou."
+        ],
+        "ru": [
+          "Spa Resort Sanssouci — курортный и велнес-отель на улице У Империалу, 198/11, в Карловых Варах, в тихой части города над долиной реки Тепла, примерно в 2 км от центра. Он состоит из трёх зданий — Синего дома, Зелёного дома и спа-центра «Вилла Мерседес», соединённых подземным переходом."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Medical care",
+        "cs": "Lékařská péče",
+        "ru": "Медицинская помощь"
+      },
+      "paragraphs": {
+        "en": [
+          "The hotel has its own doctors (internal medicine, rehabilitation, balneology and neurology), nurses on duty around the clock, physiotherapists and a nutritional therapist. Spa stays start with an initial examination by a doctor; the Premium stay adds follow-up and final examinations and lab tests when medically needed."
+        ],
+        "cs": [
+          "Hotel má vlastní lékaře (vnitřní lékařství, rehabilitace, balneologie a neurologie), zdravotní sestry nepřetržitě ve službě, fyzioterapeuty a nutričního terapeuta. Lázeňské pobyty začínají vstupním vyšetřením u lékaře; pobyt Premium přidává kontrolní a výstupní vyšetření a laboratorní testy, pokud jsou lékařsky potřeba."
+        ],
+        "ru": [
+          "В отеле работают свои врачи (терапия, реабилитация, бальнеология и неврология), медсёстры дежурят круглосуточно, есть физиотерапевты и диетолог. Курортное лечение начинается с первичного осмотра у врача; в программе Premium добавляются контрольный и заключительный осмотры и анализы, если они нужны по медицинским показаниям."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Mineral water and treatments",
+        "cs": "Minerální voda a procedury",
+        "ru": "Минеральная вода и процедуры"
+      },
+      "paragraphs": {
+        "en": [
+          "Water from the Hot Spring (Vřídlo) is piped directly into the hotel's spa centre and used for the drinking cure, mineral baths and irrigations. The hotel also offers peloid wraps, hydrotherapy, massages, physiotherapy, rehabilitation, electrotherapy, oxygen therapy and lymphatic drainage.",
+          "According to the hotel, its spa treatment is meant mainly for digestive and metabolic diseases (including diabetes and obesity), problems of the spine and large joints, some nervous system diseases and recovery after completed cancer treatment. Ask a doctor whether a spa stay is right for you."
+        ],
+        "cs": [
+          "Voda z Vřídla je přivedena přímo do lázeňského centra hotelu a slouží k pitné kúře, minerálním koupelím a výplachům. Hotel nabízí také zábaly z peloidů, hydroterapii, masáže, fyzioterapii, rehabilitaci, elektroterapii, oxygenoterapii a lymfatickou drenáž.",
+          "Podle hotelu je jeho léčba určena hlavně pro nemoci trávicího ústrojí a látkové výměny (včetně cukrovky a obezity), potíže páteře a velkých kloubů, některé nemoci nervového systému a zotavení po ukončené onkologické léčbě. Zda je pro vás lázeňský pobyt vhodný, se poraďte s lékařem."
+        ],
+        "ru": [
+          "Вода из Гейзера (Вржидло) подведена прямо в спа-центр отеля и используется для питьевого лечения, минеральных ванн и орошений. Также отель предлагает грязевые обёртывания, гидротерапию, массажи, физиотерапию, реабилитацию, электротерапию, кислородную терапию и лимфодренаж.",
+          "По словам отеля, лечение здесь предназначено прежде всего при заболеваниях пищеварения и обмена веществ (в том числе диабете и ожирении), проблемах позвоночника и крупных суставов, некоторых болезнях нервной системы и для восстановления после завершённого онкологического лечения. Подходит ли вам курортное лечение, уточните у врача."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Wellness",
+        "cs": "Wellness",
+        "ru": "Велнес"
+      },
+      "paragraphs": {
+        "en": [
+          "Hotel guests use the 16.7 m pool (28 °C, no mineral water), whirlpool, sauna, steam bath and Kneipp path free of charge. Children under 15 come only with an adult, and after 19:00 the area is for guests over 15."
+        ],
+        "cs": [
+          "Hosté hotelu mají zdarma bazén o délce 16,7 m (28 °C, bez minerální vody), vířivku, saunu, parní lázeň a Kneippův chodník. Děti do 15 let jen s dospělým, po 19:00 je zóna jen pro hosty starší 15 let."
+        ],
+        "ru": [
+          "Гости отеля бесплатно пользуются бассейном длиной 16,7 м (28 °C, без минеральной воды), джакузи, сауной, паровой баней и тропой Кнейпа. Дети до 15 лет — только со взрослыми, после 19:00 зона открыта только для гостей старше 15 лет."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Rooms and restaurants",
+        "cs": "Pokoje a restaurace",
+        "ru": "Номера и рестораны"
+      },
+      "paragraphs": {
+        "en": [
+          "Rooms range from singles and doubles to family rooms and suites, all non-smoking, with a bathroom, minibar, safe and free WiFi. Restaurant Charleston serves buffet breakfast, lunch and dinner, and the hotel also has Restaurant Melody, Blues Café and a lobby bar."
+        ],
+        "cs": [
+          "Pokoje sahají od jednolůžkových a dvoulůžkových po rodinné pokoje a apartmá, všechny nekuřácké, s koupelnou, minibarem, trezorem a Wi-Fi zdarma. Restaurace Charleston podává bufetovou snídani, oběd i večeři, v hotelu je také restaurace Melody, Blues Café a lobby bar."
+        ],
+        "ru": [
+          "Номера — от одноместных и двухместных до семейных и люксов, все для некурящих, с ванной комнатой, мини-баром, сейфом и бесплатным Wi-Fi. Ресторан Charleston подаёт завтрак, обед и ужин в формате шведского стола; в отеле есть также ресторан Melody, Blues Café и лобби-бар."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "Check-in is from 14:00, check-out until 11:00. Parking is paid and cannot be booked in advance. Pets are allowed by arrangement for a fee. Guests on a spa stay ride bus No. 2 to the spa zone for free. The city tax of CZK 50 per person per night is not included."
+        ],
+        "cs": [
+          "Příjezd od 14:00, odjezd do 11:00. Parkování je placené a nelze ho rezervovat předem. Domácí zvířata po domluvě za poplatek. Hosté na lázeňském pobytu jezdí autobusem č. 2 do lázeňské zóny zdarma. Místní poplatek 50 Kč za osobu a noc není v ceně."
+        ],
+        "ru": [
+          "Заезд с 14:00, выезд до 11:00. Парковка платная, забронировать её заранее нельзя. С домашними животными — по договорённости и за доплату. Гости на курортном лечении бесплатно ездят на автобусе № 2 в курортную зону. Курортный сбор 50 крон с человека за ночь в стоимость не входит."
+        ]
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-exterior.jpg",
+      "shows": "Hotel buildings and entrance with the parking area",
+      "alt": "Spa Resort Sanssouci hotel buildings and entrance on a sunny day in Karlovy Vary",
+      "source": "https://www.spa-resort-sanssouci.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official gallery; use permitted by the property (confirmed by the user, 2026-12-25)",
+      "size": "1137x853"
+    },
+    {
+      "file": "02-spa-bath.jpg",
+      "shows": "Guest relaxing in a bath with rose petals in a treatment room",
+      "alt": "Guest relaxing in a spa bath with rose petals at Spa Resort Sanssouci, Karlovy Vary",
+      "source": "https://www.spa-resort-sanssouci.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official gallery; use permitted by the property (confirmed by the user, 2026-12-25)",
+      "size": "1139x854"
+    },
+    {
+      "file": "03-inhalation.jpg",
+      "shows": "Guest at an inhalation treatment",
+      "alt": "Guest during an inhalation treatment in the spa centre of Spa Resort Sanssouci, Karlovy Vary",
+      "source": "https://www.spa-resort-sanssouci.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official gallery; use permitted by the property (confirmed by the user, 2026-12-25)",
+      "size": "1137x853"
+    },
+    {
+      "file": "04-massage.jpg",
+      "shows": "Therapist giving a back massage",
+      "alt": "Therapist giving a back massage at Spa Resort Sanssouci in Karlovy Vary",
+      "source": "https://www.spa-resort-sanssouci.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official gallery; use permitted by the property (confirmed by the user, 2026-12-25)",
+      "size": "1137x853"
+    },
+    {
+      "file": "05-indoor-pool.jpg",
+      "shows": "Indoor pool under a glass roof with guests swimming",
+      "alt": "Indoor pool under a glass roof at Spa Resort Sanssouci, Karlovy Vary",
+      "source": "https://www.spa-resort-sanssouci.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official gallery; use permitted by the property (confirmed by the user, 2026-12-25)",
+      "size": "1140x855"
+    },
+    {
+      "file": "06-sauna.jpg",
+      "shows": "Wooden sauna with three guests",
+      "alt": "Guests in the wooden sauna of Spa Resort Sanssouci in Karlovy Vary",
+      "source": "https://www.spa-resort-sanssouci.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official gallery; use permitted by the property (confirmed by the user, 2026-12-25)",
+      "size": "1253x940"
+    },
+    {
+      "file": "07-double-room-balcony.jpg",
+      "shows": "Room with a table, armchair and open balcony door to wooded hills",
+      "alt": "Hotel room with an open balcony door and a view of wooded hills at Spa Resort Sanssouci, Karlovy Vary",
+      "source": "https://www.spa-resort-sanssouci.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official gallery; use permitted by the property (confirmed by the user, 2026-12-25)",
+      "size": "1127x845"
+    },
+    {
+      "file": "08-restaurant-charleston.jpg",
+      "shows": "Restaurant Charleston with the buffet and tables",
+      "alt": "Restaurant Charleston with buffet and tables at Spa Resort Sanssouci in Karlovy Vary",
+      "source": "https://www.spa-resort-sanssouci.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official gallery; use permitted by the property (confirmed by the user, 2026-12-25)",
+      "size": "1129x847"
+    }
+  ],
+  "verify": [
+    "Photos: 8 from the hotel's official gallery (1280 px originals, cropped to 4:3), use permitted by the property (confirmed by the user, 2026-12-25). Photo 03 shows an inhalation, which the hotel's procedure pages do not list: confirm it is still offered.",
+    "Coordinates come from the Google Maps link on VisitCzechia, not from the hotel; confirm the pin.",
+    "Stars: the hotel writes \"classified as Hotel **** according to international European standards\"; no Hotelstars mention found.",
+    "Phone is the booking office; receptions: Blue House +420 353 207 112, Green House +420 353 207 111. VisitCzechia lists info@spa-resort-sanssouci.cz; reservation@ from the hotel's contacts page is used.",
+    "Inhalation and CO2 baths are not named on the hotel's pages (only \"gases\"); left out.",
+    "Distances to the colonnades are not stated by the hotel; they will come from coordinates (feature 7).",
+    "Programme details (Classic: 2 treatments a day, min 5 nights; Premium: min 6 nights, up to 18 treatments a week, though the Czech homepage says 3 a day) are kept in notes.md for feature 5, not in the texts."
+  ]
+}

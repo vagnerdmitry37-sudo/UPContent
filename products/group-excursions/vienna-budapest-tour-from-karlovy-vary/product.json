@@ -1,0 +1,328 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["vienna", "budapest"],
+  "meetingPoints": ["karlovy-vary-hotel-pavlov-concrete-area"],
+  "dropoffPoints": [],
+  "vehicles": ["minivan", "coach"],
+  "attributes": [],
+  "prices": {
+    "EUR": 350
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      { "day": "Saturday", "departureTime": "06:00" }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Vienna and Budapest tour from Karlovy Vary",
+    "cs": "zájezd do Vídně a Budapešti z Karlových Varů",
+    "ru": "экскурсия в Вену и Будапешт из Карловых Вар"
+  },
+  "name": {
+    "en": "Vienna & Budapest 2-Day Tour from Karlovy Vary",
+    "cs": "Vídeň a Budapešť z Karlových Varů: dvoudenní zájezd",
+    "ru": "Вена и Будапешт из Карловых Вар: экскурсия на 2 дня"
+  },
+  "shortDescription": {
+    "en": "Vienna and Budapest tour from Karlovy Vary with a Russian-speaking guide: the centre of Vienna on Saturday, a hotel night with breakfast, then Budapest on both banks of the Danube.",
+    "cs": "Zájezd do Vídně a Budapešti z Karlových Varů s rusky mluvícím průvodcem: v sobotu Vídeň, noc v hotelu se snídaní a v neděli Budapešť na obou březích Dunaje.",
+    "ru": "Экскурсия в Вену и Будапешт из Карловых Вар с русскоязычным гидом: в субботу Вена, ночь в отеле с завтраком, а в воскресенье Будапешт на обоих берегах Дуная."
+  },
+  "seoDescription": {
+    "en": "Vienna and Budapest tour from Karlovy Vary: two days with a guide and transport, St Stephen's Cathedral, the Opera, Budapest Parliament and a hotel night.",
+    "cs": "Zájezd do Vídně a Budapešti z Karlových Varů: dva dny s průvodcem a dopravou, katedrála sv. Štěpána, opera, budapešťský parlament a noc v hotelu.",
+    "ru": "Экскурсия в Вену и Будапешт из Карловых Вар: два дня с гидом и трансфером, собор Святого Стефана, Венская опера, Парламент Будапешта и ночь в отеле."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Vienna and Budapest tour from Karlovy Vary shows you two capitals on the Danube in one weekend. You leave early on Saturday, spend the afternoon in Vienna and the night in a hotel near Budapest.",
+          "On Sunday, after breakfast, your guide shows you Budapest, and in the afternoon you travel back to Karlovy Vary."
+        ],
+        "cs": [
+          "Zájezd do Vídně a Budapešti z Karlových Varů vám za jeden víkend ukáže dvě metropole na Dunaji. V sobotu brzy ráno vyjedete, odpoledne strávíte ve Vídni a noc v hotelu nedaleko Budapešti.",
+          "V neděli po snídani vám průvodce ukáže Budapešť a odpoledne se vracíte do Karlových Varů."
+        ],
+        "ru": [
+          "Экскурсия в Вену и Будапешт из Карловых Вар знакомит с двумя столицами на Дунае за одни выходные. Вы выезжаете рано утром в субботу, вторую половину дня проводите в Вене, а ночь - в отеле под Будапештом.",
+          "В воскресенье после завтрака гид покажет вам Будапешт, а во второй половине дня вы возвращаетесь в Карловы Вары."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Vienna: the Habsburg Capital",
+        "cs": "Vídeň: město Habsburků",
+        "ru": "Вена: столица Габсбургов"
+      },
+      "paragraphs": {
+        "en": [
+          "For centuries Vienna was the seat of the Habsburgs, and Mozart, Beethoven and Strauss all worked here. Your guide shows you St Stephen's Cathedral, the symbol of the city, the State Opera, the Parliament and the City Hall, the Museum Square and the Hofburg, the Habsburgs' winter residence.",
+          "You also walk along the pedestrian streets Kohlmarkt, Graben and Karntner Strasse. After the tour you have free time for a walk, shopping or a cup of coffee in one of the famous Viennese coffee houses."
+        ],
+        "cs": [
+          "Vídeň byla po staletí sídlem Habsburků a tvořili tu Mozart, Beethoven i Strauss. Průvodce vám ukáže katedrálu sv. Štěpána, symbol města, Státní operu, parlament a radnici, Muzejní náměstí a Hofburg, zimní sídlo Habsburků.",
+          "Projdete se také pěšími ulicemi Kohlmarkt, Graben a Kärntner Straße. Po prohlídce máte volný čas na procházku, nákupy nebo kávu v některé ze slavných vídeňských kaváren."
+        ],
+        "ru": [
+          "Веками Вена была резиденцией Габсбургов, здесь творили Моцарт, Бетховен и Штраус. Гид покажет вам собор Святого Стефана - символ города, Венскую государственную оперу, Парламент и ратушу, Музейную площадь и Хофбург - зимнюю резиденцию Габсбургов.",
+          "Вы также пройдёте по пешеходным улицам Кольмаркт, Грабен и Кертнерштрассе. После экскурсии у вас будет свободное время для прогулки, покупок или чашки кофе в одной из знаменитых венских кофеен."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Budapest: Buda and Pest on the Danube",
+        "cs": "Budapešť: Buda a Pešť na Dunaji",
+        "ru": "Будапешт: Буда и Пешт на Дунае"
+      },
+      "paragraphs": {
+        "en": [
+          "The Danube divides Budapest into hilly Buda and flat Pest. Your guide shows you the Parliament, the best-known building in Hungary, St Stephen's Basilica, the Chain Bridge and Andrassy Avenue.",
+          "On the Buda side you see the Royal Palace and the Fisherman's Bastion with the statue of St Stephen. In Pest you see Heroes' Square with the Millennium Monument, built for the 1000th anniversary of the Hungarian state, Vajdahunyad Castle and the Szechenyi Baths. The tour also passes the Wallenberg memorial with its metal tree and the Turkish-era Rudas Baths, and ends with a walk along Vaci Street, the liveliest street in the centre."
+        ],
+        "cs": [
+          "Dunaj dělí Budapešť na kopcovitou Budu a rovinatou Pešť. Průvodce vám ukáže parlament, nejznámější stavbu Maďarska, baziliku sv. Štěpána, Řetězový most a Andrássyho třídu.",
+          "Na budínské straně uvidíte Královský palác a Rybářskou baštu se sochou sv. Štěpána. V Pešti uvidíte náměstí Hrdinů s Pomníkem tisíciletí, postaveným k 1000. výročí maďarského státu, hrad Vajdahunyad a Széchenyiho lázně. Prohlídka vede také kolem Wallenbergova památníku s kovovým stromem a tureckých lázní Rudas a končí procházkou po ulici Váci, nejživější ulici centra."
+        ],
+        "ru": [
+          "Дунай делит Будапешт на холмистую Буду и равнинный Пешт. Гид покажет вам Парламент - главный символ Венгрии, базилику Святого Иштвана, Цепной мост и проспект Андраши.",
+          "На стороне Буды вы увидите Королевский дворец и Рыбацкий бастион с памятником Святому Иштвану. В Пеште - площадь Героев с памятником 1000-летию венгерского государства, замок Вайдахуняд и купальни Сечени. Экскурсия проходит также мимо мемориала Валленберга с металлическим деревом и турецких бань Рудаш и завершается прогулкой по улице Ваци, самой оживлённой улице центра."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The days are long and the times depend on traffic. Wear comfortable shoes for the walks. You cross Austria and Hungary, so pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Zájezd je v ruštině. Dny jsou dlouhé a časy závisí na provozu. Na procházky si vezměte pohodlné boty. Projíždíte Rakouskem a Maďarskem, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Дни долгие, а время зависит от дорожной ситуации. Для прогулок наденьте удобную обувь. Вы проезжаете Австрию и Венгрию, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 420,
+      "title": {
+        "en": "Drive to Vienna",
+        "cs": "Cesta do Vídně",
+        "ru": "Дорога в Вену"
+      },
+      "description": {
+        "en": ["You travel with your guide and the group, with stops along the way, and arrive in Vienna at lunchtime."],
+        "cs": ["Jedete s průvodcem a celou skupinou, s přestávkami cestou, a do Vídně přijedete kolem poledne."],
+        "ru": ["Вы едете вместе с гидом и группой, с остановками по пути, и прибываете в Вену к обеду."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 300,
+      "title": {
+        "en": "Day 1: Vienna with a guide and free time",
+        "cs": "1. den: Vídeň s průvodcem a volný čas",
+        "ru": "День 1: Вена с гидом и свободное время"
+      },
+      "description": {
+        "en": ["Your guide shows you the centre of Vienna: St Stephen's Cathedral, the State Opera, the Parliament and the City Hall, the Museum Square, the Hofburg and the pedestrian streets Kohlmarkt, Graben and Karntner Strasse. The sights are seen from outside. Then you have free time."],
+        "cs": ["Průvodce vám ukáže centrum Vídně: katedrálu sv. Štěpána, Státní operu, parlament a radnici, Muzejní náměstí, Hofburg a pěší ulice Kohlmarkt, Graben a Kärntner Straße. Památky si prohlédnete zvenčí. Pak máte volný čas."],
+        "ru": ["Гид покажет вам центр Вены: собор Святого Стефана, Венскую оперу, Парламент и ратушу, Музейную площадь, Хофбург и пешеходные улицы Кольмаркт, Грабен и Кертнерштрассе. Достопримечательности осматриваются снаружи. Затем у вас свободное время."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Evening drive to Budapest",
+        "cs": "Večerní cesta do Budapešti",
+        "ru": "Вечерний переезд в Будапешт"
+      },
+      "description": {
+        "en": ["In the evening you travel from Vienna to the hotel near Budapest."],
+        "cs": ["Večer jedete z Vídně do hotelu nedaleko Budapešti."],
+        "ru": ["Вечером вы едете из Вены в отель под Будапештом."]
+      }
+    },
+    {
+      "icon": "building",
+      "durationMinutes": 780,
+      "title": {
+        "en": "Night at the hotel and breakfast",
+        "cs": "Noc v hotelu a snídaně",
+        "ru": "Ночь в отеле и завтрак"
+      },
+      "description": {
+        "en": ["You check in and spend the night at the hotel. In the morning you have breakfast there, and then the group checks out."],
+        "cs": ["Ubytujete se a strávíte noc v hotelu. Ráno tam posnídáte a pak se skupina odhlásí z hotelu."],
+        "ru": ["Вы заселяетесь в отель и ночуете там. Утром завтракаете в отеле, а затем группа выселяется."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 330,
+      "title": {
+        "en": "Day 2: Budapest with a guide",
+        "cs": "2. den: Budapešť s průvodcem",
+        "ru": "День 2: Будапешт с гидом"
+      },
+      "description": {
+        "en": ["Your guide shows you Budapest on both banks of the Danube: the Parliament, St Stephen's Basilica, the Chain Bridge, the Royal Palace, the Fisherman's Bastion, Heroes' Square, Vajdahunyad Castle and the Szechenyi Baths. The sights are seen from outside. The tour ends with a walk along Vaci Street and some time on your own."],
+        "cs": ["Průvodce vám ukáže Budapešť na obou březích Dunaje: parlament, baziliku sv. Štěpána, Řetězový most, Královský palác, Rybářskou baštu, náměstí Hrdinů, hrad Vajdahunyad a Széchenyiho lázně. Památky si prohlédnete zvenčí. Prohlídka končí procházkou po ulici Váci a chvílí volného času."],
+        "ru": ["Гид покажет вам Будапешт на обоих берегах Дуная: Парламент, базилику Святого Иштвана, Цепной мост, Королевский дворец, Рыбацкий бастион, площадь Героев, замок Вайдахуняд и купальни Сечени. Достопримечательности осматриваются снаружи. Экскурсия завершается прогулкой по улице Ваци и небольшим свободным временем."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 510,
+      "title": {
+        "en": "Drive to Karlovy Vary",
+        "cs": "Cesta do Karlových Varů",
+        "ru": "Дорога в Карловы Вары"
+      },
+      "description": {
+        "en": ["In the afternoon you leave Budapest and travel back with the group, with stops along the way."],
+        "cs": ["Odpoledne z Budapešti vyjíždíte a vracíte se se skupinou, s přestávkami cestou."],
+        "ru": ["Во второй половине дня вы выезжаете из Будапешта и возвращаетесь вместе с группой, с остановками по пути."]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": ["The tour ends at the meeting point near Hotel Pavlov late on Sunday evening. The exact time depends on traffic."],
+        "cs": ["Zájezd končí v místě setkání u hotelu Pavlov v neděli pozdě večer. Přesný čas závisí na provozu."],
+        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov поздно вечером в воскресенье. Точное время зависит от дорожной ситуации."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Transport", "cs": "Doprava", "ru": "Трансфер" },
+      "text": {
+        "en": "From Karlovy Vary to Vienna and Budapest and back",
+        "cs": "Z Karlových Varů do Vídně a Budapešti a zpět",
+        "ru": "Из Карловых Вар в Вену и Будапешт и обратно"
+      }
+    },
+    {
+      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "text": {
+        "en": "Certified Russian-speaking guide for the whole tour",
+        "cs": "Certifikovaný rusky mluvící průvodce po celou dobu zájezdu",
+        "ru": "Сертифицированный русскоязычный гид на протяжении всей поездки"
+      }
+    },
+    {
+      "title": { "en": "Hotel and breakfast", "cs": "Hotel a snídaně", "ru": "Отель и завтрак" },
+      "text": {
+        "en": "One night in a hotel near Budapest, with breakfast",
+        "cs": "Jedna noc v hotelu nedaleko Budapešti se snídaní",
+        "ru": "Одна ночь в отеле под Будапештом с завтраком"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "ru": "Входные билеты" },
+      "text": {
+        "en": "Palaces, churches, baths and other paid sights. During the tours you see the buildings from outside.",
+        "cs": "Paláce, kostely, lázně a další placené památky. Při prohlídkách vidíte stavby zvenčí.",
+        "ru": "Дворцы, храмы, купальни и другие платные достопримечательности. Во время экскурсий здания осматриваются снаружи."
+      }
+    },
+    {
+      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "ru": "Питание и напитки" },
+      "text": {
+        "en": "Except breakfast at the hotel. Bring water and a snack for the journey.",
+        "cs": "Kromě snídaně v hotelu. Na cestu si vezměte vodu a svačinu.",
+        "ru": "Кроме завтрака в отеле. Возьмите в дорогу воду и перекус."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-budapest-parliament-night.jpg",
+      "shows": "Hungarian Parliament lit up at night and reflected in the Danube",
+      "alt": "Hungarian Parliament in Budapest lit up at night with its reflection in the Danube",
+      "source": "https://www.pexels.com/photo/illuminated-hungarian-parliament-building-at-night-35787230/",
+      "photographer": "Balazs Nemes",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "02-vienna-st-stephens-cathedral.jpg",
+      "shows": "St Stephen's Cathedral with its tall Gothic spire and tiled roof above Vienna rooftops under dramatic clouds",
+      "alt": "Gothic spire and patterned tile roof of St Stephen's Cathedral rising above the rooftops of Vienna",
+      "source": "https://www.pexels.com/photo/st-stephen-s-cathedral-in-austria-5229431/",
+      "photographer": "Martin Hungerbuhler",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "03-vienna-state-opera-dusk.jpg",
+      "shows": "Vienna State Opera lit up at dusk with light trails on the Ring road",
+      "alt": "Vienna State Opera lit up at dusk under a purple sky with light trails of passing traffic",
+      "source": "https://www.pexels.com/photo/vienna-state-opera-at-dusk-illuminated-40748474/",
+      "photographer": "Mikalaj Prakopcyk",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "04-vienna-parliament-sunset.jpg",
+      "shows": "Austrian Parliament with its columned portico lit at sunset",
+      "alt": "Columned facade of the Austrian Parliament in Vienna lit up against a pink sunset sky",
+      "source": "https://www.pexels.com/photo/austrian-parliament-building-at-sunset-41222871/",
+      "photographer": "Alessia Tomeo",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "05-budapest-chain-bridge-buda-castle.jpg",
+      "shows": "Chain Bridge with a stone lion and Buda Castle behind at sunset",
+      "alt": "Chain Bridge in Budapest with its stone lion and Buda Castle on the hill behind at sunset",
+      "source": "https://www.pexels.com/photo/szchenyi-chain-bridge-in-budapest-at-sunset-5546458/",
+      "photographer": "Robby der Berliner",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "06-budapest-heroes-square.jpg",
+      "shows": "Colonnade of the Millennium Monument on Heroes' Square with bronze statues at dusk",
+      "alt": "Curved colonnade with bronze statues of the Millennium Monument on Heroes' Square in Budapest at dusk",
+      "source": "https://www.pexels.com/photo/heroes-square-statues-at-dusk-in-budapest-34783067/",
+      "photographer": "Fidan Jafarova",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    }
+  ]
+}

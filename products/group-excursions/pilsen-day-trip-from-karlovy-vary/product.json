@@ -1,0 +1,273 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["plzen", "pilsner-urquell-brewery"],
+  "meetingPoints": ["karlovy-vary-hotel-pavlov-concrete-area"],
+  "dropoffPoints": [],
+  "vehicles": ["minivan", "coach"],
+  "attributes": [],
+  "prices": {
+    "EUR": 40,
+    "CZK": 1000
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      { "day": "Friday", "departureTime": "13:00" }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Pilsen day trip from Karlovy Vary",
+    "cs": "výlet do Plzně z Karlových Varů",
+    "ru": "экскурсия в Пльзень из Карловых Вар"
+  },
+  "name": {
+    "en": "Pilsen Day Trip from Karlovy Vary: Old Town & Brewery",
+    "cs": "Výlet do Plzně z Karlových Varů: centrum a pivovar",
+    "ru": "Экскурсия в Пльзень из Карловых Вар: город и пивоварня"
+  },
+  "shortDescription": {
+    "en": "Pilsen day trip from Karlovy Vary with a Russian-speaking guide: a walk round the old town and a tour of the Pilsner Urquell brewery, ending with beer from an oak barrel in its cellars.",
+    "cs": "Výlet do Plzně z Karlových Varů s rusky mluvícím průvodcem: procházka historickým centrem a prohlídka pivovaru Plzeňský Prazdroj s ochutnávkou piva z dubového sudu ve sklepích.",
+    "ru": "Экскурсия в Пльзень из Карловых Вар с русскоязычным гидом: прогулка по старому городу и экскурсия на пивоварню Pilsner Urquell с дегустацией пива из дубовой бочки в подвалах."
+  },
+  "seoDescription": {
+    "en": "Pilsen day trip from Karlovy Vary: the old town with St Bartholomew's Cathedral and the Pilsner Urquell brewery tour with a tasting in its cellars.",
+    "cs": "Výlet do Plzně z Karlových Varů: historické centrum s katedrálou sv. Bartoloměje a prohlídka pivovaru Plzeňský Prazdroj s ochutnávkou ve sklepích.",
+    "ru": "Экскурсия в Пльзень из Карловых Вар: старый город с собором Святого Варфоломея и пивоварня Pilsner Urquell с дегустацией в подвалах."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Pilsen day trip from Karlovy Vary takes you to the capital of West Bohemia, the town that gave its name to pilsner beer.",
+          "In one afternoon you walk round the old town with your guide and then go on a tour of the Pilsner Urquell brewery, where the first golden lager was brewed."
+        ],
+        "cs": [
+          "Výlet do Plzně z Karlových Varů vás zavede do metropole západních Čech, města, podle kterého dostal jméno celý pivní styl plzeňského ležáku.",
+          "Během jednoho odpoledne si s průvodcem projdete historické centrum a pak se vydáte na prohlídku pivovaru Plzeňský Prazdroj, kde se uvařil první zlatý ležák."
+        ],
+        "ru": [
+          "Экскурсия в Пльзень из Карловых Вар знакомит с главным городом Западной Чехии, по имени которого назван целый стиль пива - пильзнер.",
+          "За одну вторую половину дня вы с гидом погуляете по старому городу, а затем отправитесь на экскурсию по пивоварне Pilsner Urquell, где сварили первый в мире золотистый лагер."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Old Town of Pilsen",
+        "cs": "Historické centrum Plzně",
+        "ru": "Старый город Пльзеня"
+      },
+      "paragraphs": {
+        "en": [
+          "At the heart of the town is Republic Square (namesti Republiky), lined with Renaissance and Baroque houses and the Renaissance Town Hall.",
+          "In the middle of the square stands the Gothic Cathedral of St Bartholomew. Its tower is 103 m tall, the tallest church tower in the Czech Republic.",
+          "A few streets away is the Great Synagogue, completed in 1893 with two towers and red domes. It is the second largest synagogue in Europe."
+        ],
+        "cs": [
+          "Srdcem města je náměstí Republiky lemované renesančními a barokními domy a renesanční radnicí.",
+          "Uprostřed náměstí stojí gotická katedrála sv. Bartoloměje. Její věž měří 103 metrů a je nejvyšší kostelní věží v Česku.",
+          "Pár ulic odtud stojí Velká synagoga, dokončená v roce 1893, se dvěma věžemi a červenými kopulemi. Je druhou největší synagogou v Evropě."
+        ],
+        "ru": [
+          "Сердце города - площадь Республики, окружённая домами эпохи Ренессанса и барокко и ренессансной ратушей.",
+          "В центре площади стоит готический собор Святого Варфоломея. Высота его башни - 103 метра, это самая высокая церковная башня в Чехии.",
+          "В нескольких кварталах от площади находится Большая синагога с двумя башнями и красными куполами, достроенная в 1893 году. Это вторая по величине синагога в Европе."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Pilsner Urquell Brewery",
+        "cs": "Pivovar Plzeňský Prazdroj",
+        "ru": "Пивоварня Pilsner Urquell"
+      },
+      "paragraphs": {
+        "en": [
+          "In 1842 the brewer Josef Groll brewed the first golden lager here. Beer of this kind, named pilsner after the town, is now brewed all over the world.",
+          "The brewery tour shows the historic brewhouse with its copper kettles from 1931 and the modern one from 2004. It ends in the brewery cellars, which run for 9 km. There adults taste unfiltered, unpasteurised Pilsner Urquell poured straight from an oak barrel."
+        ],
+        "cs": [
+          "V roce 1842 tu sládek Josef Groll uvařil první zlatý ležák. Pivo tohoto typu, pojmenované podle města jako pils, se dnes vaří po celém světě.",
+          "Prohlídka pivovaru vede historickou varnou s měděnými kotli z roku 1931 i moderní varnou z roku 2004. Končí v pivovarských sklepích dlouhých 9 kilometrů, kde dospělí ochutnají nefiltrovaný a nepasterizovaný Prazdroj čepovaný přímo z dubového sudu."
+        ],
+        "ru": [
+          "В 1842 году пивовар Йозеф Грол сварил здесь первый золотистый лагер. Пиво этого типа, названное по городу пильзнером, сегодня варят по всему миру.",
+          "Экскурсия проходит через историческую варню с медными котлами 1931 года и современную варню 2004 года. Она завершается в пивных подвалах длиной 9 километров, где взрослые пробуют нефильтрованный и непастеризованный Pilsner Urquell прямо из дубовой бочки."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. For the brewery cellars, wear closed shoes. The beer tasting is only for guests aged 18 and over."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Do pivovarských sklepů si vezměte uzavřenou obuv. Ochutnávka piva je jen pro hosty od 18 let."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Для пивных подвалов наденьте закрытую обувь. Дегустация пива - только для гостей старше 18 лет."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 75,
+      "title": {
+        "en": "Drive to Pilsen",
+        "cs": "Cesta do Plzně",
+        "ru": "Дорога в Пльзень"
+      },
+      "description": {
+        "en": ["You travel with your guide and the group. The drive takes about an hour and a quarter."],
+        "cs": ["Jedete s průvodcem a celou skupinou. Cesta trvá asi hodinu a čtvrt."],
+        "ru": ["Вы едете вместе с гидом и группой. Дорога занимает около часа с четвертью."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 270,
+      "title": {
+        "en": "Old town walk and Pilsner Urquell brewery",
+        "cs": "Procházka centrem a pivovar Plzeňský Prazdroj",
+        "ru": "Прогулка по городу и пивоварня Pilsner Urquell"
+      },
+      "description": {
+        "en": ["With your guide you walk round the old town: Republic Square, the Cathedral of St Bartholomew, the Town Hall and the Great Synagogue, seen from outside. Then you tour the Pilsner Urquell brewery, which ends with a beer tasting in its cellars. You pay for the brewery ticket separately."],
+        "cs": ["S průvodcem si projdete historické centrum: náměstí Republiky, katedrálu sv. Bartoloměje, radnici a Velkou synagogu zvenčí. Pak vás čeká prohlídka pivovaru Plzeňský Prazdroj, která končí ochutnávkou piva ve sklepích. Vstupenku do pivovaru platíte zvlášť."],
+        "ru": ["Вместе с гидом вы погуляете по старому городу: площадь Республики, собор Святого Варфоломея, ратуша и Большая синагога снаружи. Затем вас ждёт экскурсия по пивоварне Pilsner Urquell, которая завершается дегустацией пива в подвалах. Билет на пивоварню оплачивается отдельно."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 75,
+      "title": {
+        "en": "Drive to Karlovy Vary",
+        "cs": "Cesta do Karlových Varů",
+        "ru": "Дорога в Карловы Вары"
+      },
+      "description": {
+        "en": ["You travel back with the group. The drive takes about an hour and a quarter."],
+        "cs": ["Zpět jedete společně se skupinou. Cesta trvá asi hodinu a čtvrt."],
+        "ru": ["Вы возвращаетесь вместе с группой. Дорога занимает около часа с четвертью."]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "ru": "Прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": ["The day trip ends at the meeting point near Hotel Pavlov, about seven hours after departure."],
+        "cs": ["Výlet končí v místě setkání u hotelu Pavlov, asi sedm hodin po odjezdu."],
+        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov, примерно через семь часов после выезда."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Transport", "cs": "Doprava", "ru": "Трансфер" },
+      "text": {
+        "en": "From Karlovy Vary to Pilsen and back",
+        "cs": "Z Karlových Varů do Plzně a zpět",
+        "ru": "Из Карловых Вар в Пльзень и обратно"
+      }
+    },
+    {
+      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "text": {
+        "en": "Certified Russian-speaking guide for the whole trip",
+        "cs": "Certifikovaný rusky mluvící průvodce po celou dobu výletu",
+        "ru": "Сертифицированный русскоязычный гид на протяжении всей экскурсии"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": { "en": "Brewery tour ticket", "cs": "Vstupenka do pivovaru", "ru": "Билет на пивоварню" },
+      "text": {
+        "en": "380 CZK per person, paid separately. It includes the beer tasting.",
+        "cs": "380 Kč za osobu, platí se zvlášť. Ochutnávka piva je v ceně vstupenky.",
+        "ru": "380 крон с человека, оплачивается отдельно. Дегустация пива входит в стоимость билета."
+      }
+    },
+    {
+      "title": { "en": "Warm clothing", "cs": "Teplé oblečení", "ru": "Тёплая одежда" },
+      "text": {
+        "en": "The brewery cellars are about 5 degrees. Bring a warm jacket.",
+        "cs": "V pivovarských sklepích je asi 5 stupňů. Vezměte si teplou bundu.",
+        "ru": "В пивных подвалах около 5 градусов. Возьмите тёплую куртку."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-pilsen-st-bartholomew-cathedral.jpg",
+      "shows": "Gothic Cathedral of St Bartholomew with its green spire on Republic Square under a blue sky",
+      "alt": "Gothic Cathedral of St Bartholomew with its tall green spire on Republic Square in Pilsen under a clear blue sky",
+      "source": "https://pixabay.com/photos/czech-republic-pilsen-4580002/",
+      "photographer": "Makalu",
+      "license": "Pixabay Content License",
+      "size": "1280x960"
+    },
+    {
+      "file": "02-pilsen-rooftops-great-synagogue.jpg",
+      "shows": "Old town rooftops from above with the twin towers of the Great Synagogue",
+      "alt": "Red roofs of Pilsen seen from above with the two towers and domes of the Great Synagogue in the middle",
+      "source": "https://www.pexels.com/photo/aerial-view-of-plzen-cityscape-in-cesko-33000241/",
+      "photographer": "merwak. raw",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "03-pilsen-republic-square-facades.jpg",
+      "shows": "Row of ornate pastel house facades on Republic Square",
+      "alt": "Ornate pastel Renaissance and Baroque house facades on Republic Square in Pilsen",
+      "source": "https://www.pexels.com/photo/facade-of-house-in-pilsen-15234759/",
+      "photographer": "Magda Ehlers",
+      "license": "Pexels License (Free)",
+      "size": "2016x1512"
+    },
+    {
+      "file": "04-pilsen-republic-square-gables.jpg",
+      "shows": "Renaissance gabled houses on Republic Square with wooden Christmas market stalls in front",
+      "alt": "Renaissance gabled houses on Republic Square in Pilsen with wooden market stalls in front",
+      "source": "https://www.pexels.com/photo/xmas-market-in-pilsen-15234757/",
+      "photographer": "Magda Ehlers",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "05-czech-lager-mug.jpg",
+      "shows": "Mug of golden lager on a wooden table in a dim pub, not taken in Pilsen",
+      "alt": "Mug of golden Czech lager with a white head on a wooden pub table",
+      "source": "https://unsplash.com/photos/1jmaucakaRs",
+      "photographer": "Evgeniy Smersh",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    }
+  ]
+}

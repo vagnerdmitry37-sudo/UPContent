@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Vienna",
+    "cs": "Vídeň",
+    "ru": "Вена"
+  },
+  "description": {
+    "en": "The capital of Austria on the Danube, for centuries the seat of the Habsburgs, with the Hofburg palace, St Stephen's Cathedral, the State Opera and its famous coffee houses.",
+    "cs": "Hlavní město Rakouska na Dunaji, po staletí sídlo Habsburků, s palácem Hofburg, katedrálou sv. Štěpána, Státní operou a slavnými kavárnami.",
+    "ru": "Столица Австрии на Дунае, веками резиденция Габсбургов, с дворцом Хофбург, собором Святого Стефана, Венской оперой и знаменитыми кофейнями."
+  },
+  "images": [
+    {
+      "file": "01-vienna-state-opera-night.jpg",
+      "source": "https://www.pexels.com/photo/illuminated-state-opera-in-vienna-at-night-4220961/",
+      "photographer": "Clive Kim",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-25",
+      "alt": "Vienna State Opera lit up at night with warm street lights and light trails on the Ring road"
+    }
+  ],
+  "verify": []
+}

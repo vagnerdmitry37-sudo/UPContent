@@ -1,0 +1,22 @@
+{
+  "name": {
+    "en": "Milan",
+    "cs": "Milán",
+    "ru": "Милан"
+  },
+  "description": {
+    "en": "The capital of Lombardy in northern Italy, known for its Gothic cathedral (Duomo) with a forest of marble spires, the Galleria Vittorio Emanuele II and the La Scala opera house.",
+    "cs": "Hlavní město Lombardie na severu Itálie, proslulé gotickou katedrálou (Duomo) s lesem mramorových věžiček, pasáží Galleria Vittorio Emanuele II a operou La Scala.",
+    "ru": "Столица Ломбардии на севере Италии, известная готическим собором Дуомо с лесом мраморных шпилей, галереей Виктора Эммануила II и оперным театром Ла Скала."
+  },
+  "images": [
+    {
+      "file": "01-milan-duomo-sunset.jpg",
+      "source": "https://www.pexels.com/photo/stunning-view-of-milan-cathedral-at-sunset-36161904/",
+      "photographer": "Joanna Kmiecik",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-25",
+      "alt": "Marble facade and spires of Milan Cathedral lit by the low evening sun under a blue sky"
+    }
+  ],
+  "verify": []
+}

@@ -1,0 +1,14 @@
+{
+  "name": {
+    "en": "Pilsner Urquell Brewery",
+    "cs": "Pivovar Plzeňský Prazdroj",
+    "ru": "Пивоварня Pilsner Urquell"
+  },
+  "description": {
+    "en": "The brewery in Pilsen where the first golden lager was brewed in 1842, with historic and modern brewhouses and 9 km of cellars.",
+    "cs": "Pivovar v Plzni, kde se v roce 1842 uvařil první zlatý ležák, s historickou i moderní varnou a 9 kilometry sklepů.",
+    "ru": "Пивоварня в Пльзене, где в 1842 году сварили первый золотистый лагер, с исторической и современной варнями и 9 километрами подвалов."
+  },
+  "images": [],
+  "verify": ["No free photo of the brewery found on the approved sites (2026-12-25); the only one is a close-up of a Pilsner Urquell pub sign (Pexels 15269349), rejected as a logo shot. Add a photo of the brewery gate before publishing."]
+}

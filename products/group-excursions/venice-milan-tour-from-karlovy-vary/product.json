@@ -1,0 +1,345 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["venice", "milan"],
+  "meetingPoints": ["karlovy-vary-hotel-pavlov-concrete-area"],
+  "dropoffPoints": [],
+  "vehicles": ["coach"],
+  "attributes": [],
+  "prices": {
+    "EUR": 380
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      { "day": "Friday", "departureTime": "22:00" }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Venice and Milan tour from Karlovy Vary",
+    "cs": "zájezd do Benátek a Milána z Karlových Varů",
+    "ru": "экскурсия в Венецию и Милан из Карловых Вар"
+  },
+  "name": {
+    "en": "Venice & Milan Tour from Karlovy Vary: Weekend by Bus",
+    "cs": "Benátky a Milán z Karlových Varů: víkend v Itálii",
+    "ru": "Венеция и Милан из Карловых Вар: Италия за выходные"
+  },
+  "shortDescription": {
+    "en": "Venice and Milan tour from Karlovy Vary by bus with a Russian-speaking guide: St Mark's Square and the Grand Canal on Saturday, the Duomo and the Galleria on Sunday, a hotel night between.",
+    "cs": "Zájezd do Benátek a Milána z Karlových Varů autobusem s rusky mluvícím průvodcem: v sobotu náměstí sv. Marka a Canal Grande, v neděli Duomo a Galleria, mezi nimi noc v hotelu.",
+    "ru": "Экскурсия в Венецию и Милан из Карловых Вар на автобусе с русскоязычным гидом: в субботу площадь Сан-Марко и Гранд-канал, в воскресенье Дуомо и галерея, между ними ночь в отеле."
+  },
+  "seoDescription": {
+    "en": "Venice and Milan tour from Karlovy Vary: a weekend in Italy by bus with a guide, St Mark's Square, the Grand Canal, Milan Cathedral and a hotel night.",
+    "cs": "Zájezd do Benátek a Milána z Karlových Varů: víkend v Itálii autobusem s průvodcem, náměstí sv. Marka, Canal Grande, milánský dóm a noc v hotelu.",
+    "ru": "Экскурсия в Венецию и Милан из Карловых Вар: выходные в Италии на автобусе с гидом, площадь Сан-Марко, Гранд-канал, Миланский собор и ночь в отеле."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "If you are staying in Karlovy Vary, this tour takes you to Italy for a weekend without a flight. The bus leaves on Friday night and travels while you sleep, so you wake up near Venice.",
+          "You spend Saturday in Venice, sleep in a hotel, and spend Sunday in Milan. The bus brings you back to Karlovy Vary early on Monday morning."
+        ],
+        "cs": [
+          "Pokud jste na pobytu v Karlových Varech, tento zájezd vás na víkend zaveze do Itálie bez letadla. Autobus vyjíždí v pátek večer a jede přes noc, takže se probudíte nedaleko Benátek.",
+          "Sobotu strávíte v Benátkách, přespíte v hotelu a neděli strávíte v Miláně. Do Karlových Varů vás autobus přiveze v pondělí brzy ráno."
+        ],
+        "ru": [
+          "Если вы отдыхаете в Карловых Варах, эта экскурсия на выходные отвезёт вас в Италию без перелёта. Автобус выезжает в пятницу вечером и едет ночью, пока вы спите, так что утром вы уже рядом с Венецией.",
+          "Субботу вы проводите в Венеции, ночуете в отеле, а воскресенье проводите в Милане. В Карловы Вары автобус возвращается рано утром в понедельник."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Venice: St Mark's Square and the Grand Canal",
+        "cs": "Benátky: náměstí svatého Marka a Canal Grande",
+        "ru": "Венеция: площадь Сан-Марко и Гранд-канал"
+      },
+      "paragraphs": {
+        "en": [
+          "Venice stands on more than a hundred islands in a lagoon, joined by bridges, and there are no cars in the old town. With your guide you walk through the historic centre, over its bridges and along its canals, to St Mark's Square (Piazza San Marco) with St Mark's Basilica, its bell tower and the Doge's Palace.",
+          "The Grand Canal is the city's main street of water. It curves through Venice in the shape of a reversed S, past palaces and under the stone Rialto Bridge. After the walk you have free time in the city."
+        ],
+        "cs": [
+          "Benátky stojí na více než stovce ostrovů v laguně, které spojují mosty, a v historickém centru nejezdí auta. S průvodcem projdete historické centrum, přes mosty a podél kanálů až na náměstí svatého Marka (Piazza San Marco) s bazilikou svatého Marka, její zvonicí a Dóžecím palácem.",
+          "Canal Grande je hlavní vodní třídou města. Vine se Benátkami ve tvaru obráceného S kolem paláců a pod kamenným mostem Rialto. Po procházce máte ve městě volný čas."
+        ],
+        "ru": [
+          "Венеция стоит более чем на сотне островов лагуны, соединённых мостами, и в историческом центре нет машин. Вместе с гидом вы пройдёте по историческому центру, по мостам и вдоль каналов к площади Сан-Марко с собором Святого Марка, его колокольней и Дворцом дожей.",
+          "Гранд-канал - главная водная улица города. Он изгибается через Венецию в форме перевёрнутой буквы S мимо дворцов и под каменным мостом Риальто. После прогулки у вас будет свободное время в городе."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Milan: the Duomo and the Galleria",
+        "cs": "Milán: Duomo a Galleria",
+        "ru": "Милан: Дуомо и галерея"
+      },
+      "paragraphs": {
+        "en": [
+          "In Milan your guide shows you the historic centre, its main squares and its best-known buildings. The heart of the city is Piazza del Duomo with Milan Cathedral (Duomo), a Gothic church of white marble with a forest of spires. Its building began in 1386 and went on for centuries.",
+          "Next to the cathedral is the Galleria Vittorio Emanuele II, a shopping arcade under a glass and iron roof with a large glass dome. It leads from Piazza del Duomo to the square in front of the La Scala opera house."
+        ],
+        "cs": [
+          "V Miláně vám průvodce ukáže historické centrum, hlavní náměstí a nejznámější stavby. Srdcem města je Piazza del Duomo s milánským dómem (Duomo), gotickým chrámem z bílého mramoru s lesem věžiček. Jeho stavba začala v roce 1386 a trvala staletí.",
+          "Vedle katedrály je Galleria Vittorio Emanuele II, obchodní pasáž pod střechou ze skla a železa s velkou skleněnou kupolí. Vede z Piazza del Duomo na náměstí před operou La Scala."
+        ],
+        "ru": [
+          "В Милане гид покажет вам исторический центр, главные площади и самые известные здания. Сердце города - Соборная площадь (Piazza del Duomo) с Миланским собором Дуомо, готическим храмом из белого мрамора с лесом шпилей. Его начали строить в 1386 году, и стройка длилась веками.",
+          "Рядом с собором находится галерея Виктора Эммануила II - торговый пассаж под крышей из стекла и железа с большим стеклянным куполом. Она ведёт с Соборной площади к площади перед оперным театром Ла Скала."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "ru": "Полезно знать"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. You spend two nights on the bus, so bring something warm and comfortable, a small pillow and good walking shoes. The times depend on traffic, and we confirm the exact stops before the trip. You cross Germany and Austria into Italy, so pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Zájezd je v ruštině. Dvě noci strávíte v autobuse, proto si vezměte něco teplého a pohodlného, malý polštářek a dobré boty na chůzi. Časy závisí na provozu a přesné zastávky vám potvrdíme před cestou. Přes Německo a Rakousko jedete do Itálie, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Две ночи вы проводите в автобусе, поэтому возьмите тёплую и удобную одежду, небольшую подушку и удобную обувь для прогулок. Время зависит от дорожной ситуации, а точные остановки мы подтвердим перед поездкой. Вы едете в Италию через Германию и Австрию, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting near Hotel Pavlov",
+        "cs": "Setkání u hotelu Pavlov",
+        "ru": "Встреча рядом с отелем Pavlov"
+      },
+      "description": {
+        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
+        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
+        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 600,
+      "title": {
+        "en": "Overnight bus journey to Venice",
+        "cs": "Noční cesta autobusem do Benátek",
+        "ru": "Ночной переезд в Венецию"
+      },
+      "description": {
+        "en": ["You travel through the night with stops along the way and arrive in Venice in the morning."],
+        "cs": ["Jedete přes noc s přestávkami cestou a do Benátek přijedete ráno."],
+        "ru": ["Вы едете ночью с остановками по пути и утром прибываете в Венецию."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 540,
+      "title": {
+        "en": "Day 2: Venice with a guide and free time",
+        "cs": "2. den: Benátky s průvodcem a volný čas",
+        "ru": "День 2: Венеция с гидом и свободное время"
+      },
+      "description": {
+        "en": ["With your guide you walk through the historic centre, over its bridges and along its canals to St Mark's Square, and see the Grand Canal. The sights are seen from outside. Then you have free time in the city."],
+        "cs": ["S průvodcem projdete historické centrum přes mosty a podél kanálů až na náměstí svatého Marka a uvidíte Canal Grande. Památky si prohlédnete zvenčí. Pak máte ve městě volný čas."],
+        "ru": ["Вместе с гидом вы пройдёте по историческому центру, по мостам и вдоль каналов к площади Сан-Марко и увидите Гранд-канал. Достопримечательности осматриваются снаружи. Затем у вас свободное время в городе."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 240,
+      "title": {
+        "en": "Bus journey to the hotel",
+        "cs": "Cesta autobusem do hotelu",
+        "ru": "Переезд в отель"
+      },
+      "description": {
+        "en": ["In the evening the bus takes the group from Venice towards Milan, to the hotel."],
+        "cs": ["Večer vás autobus odveze z Benátek směrem na Milán do hotelu."],
+        "ru": ["Вечером автобус везёт группу из Венеции в сторону Милана, в отель."]
+      }
+    },
+    {
+      "icon": "building",
+      "durationMinutes": 660,
+      "title": {
+        "en": "Night at the hotel",
+        "cs": "Noc v hotelu",
+        "ru": "Ночь в отеле"
+      },
+      "description": {
+        "en": ["You spend the night in a hotel. The bus picks the group up there in the morning."],
+        "cs": ["Noc strávíte v hotelu. Ráno vás tam autobus vyzvedne."],
+        "ru": ["Вы ночуете в отеле. Утром автобус забирает группу оттуда."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 540,
+      "title": {
+        "en": "Day 3: Milan with a guide and free time",
+        "cs": "3. den: Milán s průvodcem a volný čas",
+        "ru": "День 3: Милан с гидом и свободное время"
+      },
+      "description": {
+        "en": ["With your guide you see the historic centre of Milan: Piazza del Duomo with the cathedral and the Galleria Vittorio Emanuele II, seen from outside. Then you have free time in the city."],
+        "cs": ["S průvodcem si prohlédnete historické centrum Milána: Piazza del Duomo s katedrálou a pasáž Galleria Vittorio Emanuele II zvenčí. Pak máte ve městě volný čas."],
+        "ru": ["Вместе с гидом вы осмотрите исторический центр Милана: Соборную площадь с собором и галерею Виктора Эммануила II снаружи. Затем у вас свободное время в городе."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 600,
+      "title": {
+        "en": "Overnight bus journey to Karlovy Vary",
+        "cs": "Noční cesta autobusem do Karlových Varů",
+        "ru": "Ночной переезд в Карловы Вары"
+      },
+      "description": {
+        "en": ["In the evening the bus leaves Milan and travels through the night, with stops along the way."],
+        "cs": ["Večer autobus vyjíždí z Milána a jede přes noc s přestávkami cestou."],
+        "ru": ["Вечером автобус выезжает из Милана и едет ночью с остановками по пути."]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Day 4: arrival in Karlovy Vary",
+        "cs": "4. den: příjezd do Karlových Varů",
+        "ru": "День 4: прибытие в Карловы Вары"
+      },
+      "description": {
+        "en": ["The tour ends at the meeting point near Hotel Pavlov early on Monday morning. The exact time depends on traffic."],
+        "cs": ["Zájezd končí v místě setkání u hotelu Pavlov v pondělí brzy ráno. Přesný čas závisí na provozu."],
+        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov рано утром в понедельник. Точное время зависит от дорожной ситуации."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": { "en": "Bus transport", "cs": "Doprava autobusem", "ru": "Проезд на автобусе" },
+      "text": {
+        "en": "From Karlovy Vary to Venice and Milan and back",
+        "cs": "Z Karlových Varů do Benátek a Milána a zpět",
+        "ru": "Из Карловых Вар в Венецию и Милан и обратно"
+      }
+    },
+    {
+      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "text": {
+        "en": "Russian-speaking guide for the whole tour",
+        "cs": "Rusky mluvící průvodce po celou dobu zájezdu",
+        "ru": "Русскоязычный гид на протяжении всей поездки"
+      }
+    },
+    {
+      "title": { "en": "Hotel", "cs": "Hotel", "ru": "Отель" },
+      "text": {
+        "en": "One night between Venice and Milan",
+        "cs": "Jedna noc mezi Benátkami a Milánem",
+        "ru": "Одна ночь между Венецией и Миланом"
+      }
+    },
+    {
+      "title": { "en": "City walks", "cs": "Prohlídky měst", "ru": "Обзорные экскурсии" },
+      "text": {
+        "en": "Venice on day 2 and Milan on day 3, with your guide",
+        "cs": "Benátky 2. den a Milán 3. den s průvodcem",
+        "ru": "Венеция во второй день и Милан в третий, с гидом"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "ru": "Входные билеты" },
+      "text": {
+        "en": "Basilica, palace, cathedral and other paid sights. During the walks you see the buildings from outside.",
+        "cs": "Bazilika, palác, katedrála a další placené památky. Při procházkách vidíte stavby zvenčí.",
+        "ru": "Базилика, дворец, собор и другие платные достопримечательности. Во время прогулок здания осматриваются снаружи."
+      }
+    },
+    {
+      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "ru": "Питание и напитки" },
+      "text": {
+        "en": "Bring water and a snack for the journey.",
+        "cs": "Na cestu si vezměte vodu a svačinu.",
+        "ru": "Возьмите в дорогу воду и перекус."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-venice-grand-canal-sunset.jpg",
+      "shows": "Grand Canal at sunset with gondolas, a vaporetto and palaces along the water",
+      "alt": "Grand Canal in Venice at sunset with gondolas, a water bus and old palaces along both banks",
+      "source": "https://www.pexels.com/photo/stunning-sunset-view-of-venice-grand-canal-39573165/",
+      "photographer": "Domenico Adornato",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "02-venice-st-marks-square-campanile.jpg",
+      "shows": "St Mark's Square with the Campanile, the basilica domes and the arcades under a blue sky",
+      "alt": "St Mark's Square in Venice with the tall brick bell tower, the domes of the basilica and long arcades",
+      "source": "https://www.pexels.com/photo/st-mark-s-square-with-campanile-in-venice-29925804/",
+      "photographer": "Magda Ehlers",
+      "license": "Pexels License (Free)",
+      "size": "2184x1638"
+    },
+    {
+      "file": "03-venice-rialto-bridge.jpg",
+      "shows": "Rialto Bridge over the Grand Canal with gondolas moored in front of a white palace",
+      "alt": "Rialto Bridge over the Grand Canal in Venice with gondolas moored by a white marble palace",
+      "source": "https://www.pexels.com/photo/picturesque-view-of-rialto-bridge-in-venice-39345442/",
+      "photographer": "Helena Jankovicova Kovacova",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "04-venice-grand-canal-salute.jpg",
+      "shows": "Grand Canal with the dome of Santa Maria della Salute at the end and a small boat",
+      "alt": "Grand Canal in Venice with the white dome of Santa Maria della Salute in the distance",
+      "source": "https://unsplash.com/photos/iEOATKFQyTo",
+      "photographer": "Stijn te Strake",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "05-venice-grand-canal-gondola.jpg",
+      "shows": "Gondola on the Grand Canal between colourful palaces under a blue sky with clouds",
+      "alt": "Gondola gliding on the Grand Canal in Venice between colourful palaces on a sunny day",
+      "source": "https://www.pexels.com/photo/view-of-gondolas-on-the-grand-canal-in-venice-italy-22848736/",
+      "photographer": "Michelle Toma",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "06-milan-duomo-piazza.jpg",
+      "shows": "Milan Cathedral facade on an almost empty Piazza del Duomo under a pink and blue sky",
+      "alt": "White marble facade and spires of Milan Cathedral on Piazza del Duomo under a soft pink sky",
+      "source": "https://unsplash.com/photos/duomo-di-milano-cathedral-in-milan-0xe2FGo7Vc0",
+      "photographer": "Ouael Ben Salah",
+      "license": "Unsplash License",
+      "size": "2397x1798"
+    },
+    {
+      "file": "07-milan-galleria-glass-dome.jpg",
+      "shows": "Glass and iron dome of the Galleria Vittorio Emanuele II from below, with painted lunettes",
+      "alt": "Glass and iron dome of the Galleria Vittorio Emanuele II in Milan seen from below",
+      "source": "https://www.pexels.com/photo/architectural-grandeur-inside-galleria-vittorio-emanuele-ii-41354131/",
+      "photographer": "Abdus Samad Mahkri",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    }
+  ]
+}

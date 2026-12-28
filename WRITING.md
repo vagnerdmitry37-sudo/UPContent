@@ -19,8 +19,8 @@ Write English, Czech and Russian from the same facts, not word for word. Read ea
 
 ## 3. Answer what the customer needs to know
 
-- **Start:** the exact door or spot, inside or outside.
-- **End:** the exact spot, never only the town ("at the meeting point near Hotel Pavlov", not "in Karlovy Vary"). If the tour ends elsewhere than it starts, say that the group does not return.
+- **Start:** when the product uses a meeting point (`meetingPoints`), the Plan does not name the spot (user, 2026-12-25): the page shows it with its map and description, and the text would go wrong when the point changes. Write "the meeting point in Karlovy Vary shown on the map", and word each product's meeting step differently, tied to its trip ("The long Saturday in Vienna starts early in the morning at the meeting point..."). The exact door or spot, inside or outside, belongs in the meeting point's own description.
+- **End:** a precise end, never only the town: "ends back at the meeting point", not "in Karlovy Vary". If the tour ends elsewhere than it starts, name that spot and say that the group does not return.
 - **Bring:** anything needed but not in the price (a spa cup for the tasting), with what to do about it.
 - **Inside or outside:** say when a sight is only passed or seen from outside. "You see the cathedral" alone leaves the customer guessing. When a paid sight is seen only from outside, its tickets also go under Not included.
 - **Audience:** language of the tour, group size, age and footwear, when confirmed.

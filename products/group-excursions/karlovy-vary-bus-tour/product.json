@@ -146,14 +146,14 @@
     {
       "icon": "users",
       "title": {
-        "en": "Meeting near Hotel Pavlov",
-        "cs": "Setkání u hotelu Pavlov",
-        "ru": "Встреча рядом с отелем Pavlov"
+        "en": "Meeting your guide",
+        "cs": "Setkání s průvodcem",
+        "ru": "Встреча с гидом"
       },
       "description": {
-        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov, not at the hotel entrance."],
-        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov, ne přímo u vchodu do hotelu."],
-        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov, а не у входа в отель."]
+        "en": ["Your guide meets the group at the meeting point shown on the map, and the bus tour of Karlovy Vary starts from there."],
+        "cs": ["Průvodce se se skupinou setká na místě setkání vyznačeném na mapě, odkud začíná prohlídka Karlových Varů autobusem."],
+        "ru": ["Гид встречает группу на месте встречи, отмеченном на карте, и оттуда начинается автобусная экскурсия по Карловым Варам."]
       }
     },
     {
@@ -173,14 +173,14 @@
     {
       "icon": "map-marker",
       "title": {
-        "en": "End near Hotel Pavlov",
-        "cs": "Konec prohlídky u hotelu Pavlov",
-        "ru": "Окончание рядом с отелем Pavlov"
+        "en": "Back at the meeting point",
+        "cs": "Konec prohlídky na místě setkání",
+        "ru": "Окончание на месте встречи"
       },
       "description": {
-        "en": ["The tour ends at the meeting point near Hotel Pavlov."],
-        "cs": ["Prohlídka končí v místě setkání u hotelu Pavlov."],
-        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov."]
+        "en": ["The tour ends back at the meeting point."],
+        "cs": ["Prohlídka končí opět na místě setkání."],
+        "ru": ["Экскурсия завершается на месте встречи, где и начиналась."]
       }
     }
   ],

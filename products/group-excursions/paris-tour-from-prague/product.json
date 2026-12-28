@@ -141,19 +141,19 @@
     {
       "icon": "users",
       "title": {
-        "en": "Meeting at Prague main railway station",
-        "cs": "Setkání u pražského hlavního nádraží",
-        "ru": "Встреча у главного вокзала Праги"
+        "en": "Meeting your guide in Prague",
+        "cs": "Setkání s průvodcem v Praze",
+        "ru": "Встреча с гидом в Праге"
       },
       "description": {
         "en": [
-          "Your guide meets the group at the bus stop by the glass domes of the main railway station (Hlavní nádraží)."
+          "The trip to Paris starts in Prague: your guide meets the group at the meeting point marked on the map."
         ],
         "cs": [
-          "Průvodce se se skupinou setká na autobusové zastávce u skleněných kopulí hlavního nádraží."
+          "Cesta do Paříže začíná v Praze: průvodce se se skupinou setká na místě setkání, které najdete na mapě."
         ],
         "ru": [
-          "Гид встречает группу на автобусной остановке у стеклянных куполов главного вокзала (Hlavní nádraží)."
+          "Поездка в Париж начинается в Праге: гид встречает группу на месте встречи, отмеченном на карте."
         ]
       }
     },

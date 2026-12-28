@@ -151,14 +151,14 @@
     {
       "icon": "users",
       "title": {
-        "en": "Meeting at the City Theatre",
-        "cs": "Setkání u Městského divadla",
-        "ru": "Встреча у Городского театра"
+        "en": "Start of the walk",
+        "cs": "Začátek prohlídky",
+        "ru": "Начало прогулки"
       },
       "description": {
-        "en": ["Your guide meets the group outside the main entrance of the City Theatre in the spa centre."],
-        "cs": ["Průvodce se se skupinou setká před hlavním vchodem do Městského divadla v lázeňském centru."],
-        "ru": ["Гид встречает группу у главного входа в Городской театр в курортном центре."]
+        "en": ["Your guide meets the group at the meeting point shown on the map, and the walk through Karlovy Vary starts there."],
+        "cs": ["Průvodce se se skupinou setká na místě setkání vyznačeném na mapě a odtud začíná procházka Karlovými Vary."],
+        "ru": ["Гид встречает группу на месте встречи, отмеченном на карте, и оттуда начинается прогулка по Карловым Варам."]
       }
     },
     {
@@ -183,9 +183,9 @@
         "ru": "Окончание у Гранд-отеля Пупп"
       },
       "description": {
-        "en": ["The tour ends at the main entrance of Grandhotel Pupp, where your guide tells you about the hotel and its role in the James Bond film Casino Royale. The group does not return to the City Theatre."],
-        "cs": ["Prohlídka končí u hlavního vchodu do Grandhotelu Pupp, kde vám průvodce poví o hotelu a o natáčení filmu Casino Royale. Skupina se k Městskému divadlu nevrací."],
-        "ru": ["Экскурсия завершается у главного входа в Гранд-отель Пупп, где гид расскажет об отеле и о съёмках фильма «Казино Рояль». Возвращение к Городскому театру не предусмотрено."]
+        "en": ["The tour ends at the main entrance of Grandhotel Pupp, where your guide tells you about the hotel and its role in the James Bond film Casino Royale. The group does not return to the meeting point."],
+        "cs": ["Prohlídka končí u hlavního vchodu do Grandhotelu Pupp, kde vám průvodce poví o hotelu a o natáčení filmu Casino Royale. Skupina se na místo setkání nevrací."],
+        "ru": ["Экскурсия завершается у главного входа в Гранд-отель Пупп, где гид расскажет об отеле и о съёмках фильма «Казино Рояль». Возвращение к месту встречи не предусмотрено."]
       }
     }
   ],

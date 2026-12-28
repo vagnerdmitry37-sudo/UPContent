@@ -131,14 +131,14 @@
     {
       "icon": "users",
       "title": {
-        "en": "Meeting near Hotel Pavlov",
-        "cs": "Setkání u hotelu Pavlov",
-        "ru": "Встреча рядом с отелем Pavlov"
+        "en": "Meeting for evening Prague",
+        "cs": "Sraz před večerní Prahou",
+        "ru": "Сбор перед поездкой в вечернюю Прагу"
       },
       "description": {
-        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
-        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
-        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+        "en": ["Your guide meets the group at the meeting point in Karlovy Vary marked on the map before the bus leaves for Prague."],
+        "cs": ["Průvodce se se skupinou setká na místě setkání v Karlových Varech, které najdete na mapě, a pak autobus vyráží do Prahy."],
+        "ru": ["Гид встречает группу на месте встречи в Карловых Варах, отмеченном на карте, после чего автобус отправляется в Прагу."]
       }
     },
     {
@@ -191,9 +191,9 @@
         "ru": "Прибытие в Карловы Вары"
       },
       "description": {
-        "en": ["The tour ends at the meeting point near Hotel Pavlov, about nine hours after departure."],
-        "cs": ["Výlet končí v místě setkání u hotelu Pavlov, asi devět hodin po odjezdu."],
-        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov, примерно через девять часов после выезда."]
+        "en": ["The tour ends back at the meeting point, about nine hours after departure."],
+        "cs": ["Výlet končí opět na místě setkání, asi devět hodin po odjezdu."],
+        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через девять часов после выезда."]
       }
     }
   ],

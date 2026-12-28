@@ -117,14 +117,14 @@
     {
       "icon": "users",
       "title": {
-        "en": "Meeting near Hotel Pavlov",
-        "cs": "Setkání u hotelu Pavlov",
-        "ru": "Встреча рядом с отелем Pavlov"
+        "en": "Meeting for the weekend in Italy",
+        "cs": "Sraz před víkendem v Itálii",
+        "ru": "Сбор перед выходными в Италии"
       },
       "description": {
-        "en": ["Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."],
-        "cs": ["Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."],
-        "ru": ["Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."]
+        "en": ["Your guide meets the group at the meeting point in Karlovy Vary marked on the map, and the overnight journey to Venice begins."],
+        "cs": ["Průvodce se se skupinou setká na místě setkání v Karlových Varech, které najdete na mapě, a začíná noční cesta do Benátek."],
+        "ru": ["Гид встречает группу на месте встречи в Карловых Варах, отмеченном на карте, и начинается ночной переезд в Венецию."]
       }
     },
     {
@@ -219,9 +219,9 @@
         "ru": "День 4: прибытие в Карловы Вары"
       },
       "description": {
-        "en": ["The tour ends at the meeting point near Hotel Pavlov early on Monday morning. The exact time depends on traffic."],
-        "cs": ["Zájezd končí v místě setkání u hotelu Pavlov v pondělí brzy ráno. Přesný čas závisí na provozu."],
-        "ru": ["Экскурсия завершается на месте встречи рядом с отелем Pavlov рано утром в понедельник. Точное время зависит от дорожной ситуации."]
+        "en": ["The tour ends back at the meeting point early on Monday morning. The exact time depends on traffic."],
+        "cs": ["Zájezd končí opět na místě setkání v pondělí brzy ráno. Přesný čas závisí na provozu."],
+        "ru": ["Экскурсия завершается на месте встречи, где и начиналась рано утром в понедельник. Точное время зависит от дорожной ситуации."]
       }
     }
   ],

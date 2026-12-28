@@ -148,19 +148,19 @@
     {
       "icon": "users",
       "title": {
-        "en": "Meeting near Hotel Pavlov",
-        "cs": "Setkání u hotelu Pavlov",
-        "ru": "Встреча рядом с отелем Pavlov"
+        "en": "Meeting for the evening in Loket",
+        "cs": "Sraz před večerem v Lokti",
+        "ru": "Сбор перед вечером в Локте"
       },
       "description": {
         "en": [
-          "The group meets on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."
+          "The group gathers at the meeting point in Karlovy Vary marked on the map and sets off for an evening in Loket."
         ],
         "cs": [
-          "Skupina se schází na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."
+          "Skupina se schází na místě setkání v Karlových Varech, které najdete na mapě, a vyráží na večer do Lokte."
         ],
         "ru": [
-          "Группа собирается на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."
+          "Группа собирается на месте встречи в Карловых Варах, отмеченном на карте, и отправляется на вечер в Локет."
         ]
       }
     },
@@ -253,13 +253,13 @@
       },
       "description": {
         "en": [
-          "The tour ends at the meeting point near Hotel Pavlov."
+          "The tour ends back at the meeting point."
         ],
         "cs": [
-          "Výlet končí v místě setkání u hotelu Pavlov."
+          "Výlet končí opět na místě setkání."
         ],
         "ru": [
-          "Экскурсия завершается на месте встречи рядом с отелем Pavlov."
+          "Экскурсия завершается на месте встречи, где и начиналась."
         ]
       }
     }

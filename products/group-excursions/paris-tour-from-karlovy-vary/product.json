@@ -142,19 +142,19 @@
     {
       "icon": "users",
       "title": {
-        "en": "Meeting near Hotel Pavlov",
-        "cs": "Setkání u hotelu Pavlov",
-        "ru": "Встреча рядом с отелем Pavlov"
+        "en": "Meeting your guide for Paris",
+        "cs": "Setkání s průvodcem před cestou do Paříže",
+        "ru": "Встреча с гидом перед поездкой в Париж"
       },
       "description": {
         "en": [
-          "Your guide meets the group on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."
+          "Your guide meets the group at the meeting point in Karlovy Vary shown on the map, and the overnight bus journey to Paris starts from there."
         ],
         "cs": [
-          "Průvodce se se skupinou setká na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."
+          "Průvodce se se skupinou setká na místě setkání v Karlových Varech, které je vyznačeno na mapě, a odtud vyrážíte nočním autobusem do Paříže."
         ],
         "ru": [
-          "Гид встречает группу на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."
+          "Гид встречает группу на месте встречи в Карловых Варах, отмеченном на карте, и оттуда начинается ночной переезд на автобусе в Париж."
         ]
       }
     },

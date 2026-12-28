@@ -167,19 +167,19 @@
     {
       "icon": "users",
       "title": {
-        "en": "Meeting near Hotel Pavlov",
-        "cs": "Setkání u hotelu Pavlov",
-        "ru": "Встреча рядом с отелем Pavlov"
+        "en": "Meeting for Nuremberg",
+        "cs": "Sraz před cestou do Norimberku",
+        "ru": "Сбор перед поездкой в Нюрнберг"
       },
       "description": {
         "en": [
-          "The group meets on the small concrete area near Hotel Pavlov in Karlovy Vary, not at the hotel entrance."
+          "The group gathers at the meeting point in Karlovy Vary marked on the map before the drive across the border to Franconia."
         ],
         "cs": [
-          "Skupina se schází na malé betonové ploše u hotelu Pavlov v Karlových Varech, ne přímo u vchodu do hotelu."
+          "Skupina se schází na místě setkání v Karlových Varech, které najdete na mapě, a pak vyráží přes hranici do Franků."
         ],
         "ru": [
-          "Группа собирается на небольшой бетонной площадке рядом с отелем Pavlov в Карловых Варах, а не у входа в отель."
+          "Группа собирается на месте встречи в Карловых Варах, отмеченном на карте, и отправляется через границу во Франконию."
         ]
       }
     },
@@ -272,13 +272,13 @@
       },
       "description": {
         "en": [
-          "The day trip ends at the meeting point near Hotel Pavlov."
+          "The day trip ends back at the meeting point."
         ],
         "cs": [
-          "Výlet končí v místě setkání u hotelu Pavlov."
+          "Výlet končí opět na místě setkání."
         ],
         "ru": [
-          "Экскурсия завершается на месте встречи рядом с отелем Pavlov."
+          "Экскурсия завершается на месте встречи, где и начиналась."
         ]
       }
     }

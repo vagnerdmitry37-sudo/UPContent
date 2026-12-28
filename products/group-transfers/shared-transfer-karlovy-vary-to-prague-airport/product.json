@@ -1,0 +1,204 @@
+{
+  "type": "GroupTransfer",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "prague-airport"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [
+    "prague-airport-terminal-1-departures",
+    "prague-airport-terminal-2-departures"
+  ],
+  "vehicles": [
+    "minivan",
+    "standard-car"
+  ],
+  "attributes": [
+    {
+      "slug": "flight-number",
+      "isRequired": true
+    }
+  ],
+  "prices": {
+    "EUR": 30,
+    "USD": 33,
+    "CZK": 750
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": []
+  },
+  "mainKeyword": {
+    "en": "shared transfer from Karlovy Vary to Prague Airport",
+    "cs": "sdílený transfer z Karlových Varů na letiště Praha",
+    "ru": "групповой трансфер из Карловых Вар в аэропорт Праги"
+  },
+  "name": {
+    "en": "Shared Transfer from Karlovy Vary to Prague Airport",
+    "cs": "Sdílený transfer z Karlových Varů na letiště Praha",
+    "ru": "Групповой трансфер из Карловых Вар в аэропорт Праги"
+  },
+  "shortDescription": {
+    "en": "Shared shuttle from Karlovy Vary to Prague Airport, with pickup at your hotel and drop-off at Terminal 1 or Terminal 2. You travel with other passengers.",
+    "cs": "Sdílený transfer z Karlových Varů na letiště Praha s vyzvednutím u vašeho hotelu a vysazením u Terminálu 1 nebo 2. Cestujete spolu s dalšími cestujícími.",
+    "ru": "Групповой трансфер из Карловых Вар в аэропорт Праги: заберём вас от отеля и довезём до Терминала 1 или 2. Вы едете вместе с другими пассажирами."
+  },
+  "seoDescription": {
+    "en": "Shared transfer from Karlovy Vary to Prague Airport: hotel pickup in the spa town, a seat in a shared shuttle and drop-off at Terminal 1 or 2. Book your seat.",
+    "cs": "Sdílený transfer z Karlových Varů na letiště Praha: vyzvednutí u hotelu, místo ve voze s dalšími cestujícími a vysazení u Terminálu 1 nebo 2. Rezervujte.",
+    "ru": "Групповой трансфер из Карловых Вар в аэропорт Праги: встреча у отеля, место в машине с другими пассажирами, высадка у Терминала 1 или 2. Забронируйте."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Our Karlovy Vary to Prague Airport transfer is a shared shuttle: you book a seat, and the vehicle carries other travellers on the same route. We pick you up at your hotel in Karlovy Vary and take you to your terminal at Vaclav Havel Airport (PRG).",
+          "The route runs mainly on the D6 motorway. The drive usually takes about 1.5 hours, depending on traffic, plus the time needed to collect and drop off the other passengers. Allow for these stops when you choose your departure time.",
+          "A shared transfer suits solo travellers, couples and anyone who wants to get from the hotel to the airport at the price of a seat. Unlike a scheduled bus, it saves you the trip to the bus station with your luggage.",
+          "Book your shared airport transfer in advance and travel to your flight from your hotel door."
+        ],
+        "cs": [
+          "Náš transfer z Karlových Varů na letiště Praha je sdílený: rezervujete si místo a vozem cestují i další lidé na stejné trase. Vyzvedneme vás u vašeho hotelu v Karlových Varech a odvezeme k vašemu terminálu na Letišti Václava Havla Praha (PRG).",
+          "Trasa vede převážně po dálnici D6. Jízda obvykle trvá přibližně 1,5 hodiny podle provozu, k tomu čas na vyzvednutí a vysazení ostatních cestujících. Při výběru času odjezdu s těmito zastávkami počítejte.",
+          "Sdílený transfer se hodí pro ty, kdo cestují sami nebo ve dvou, a pro všechny, kdo se chtějí dostat od hotelu na letiště za cenu jednoho místa. Na rozdíl od linkového autobusu nemusíte se zavazadly na autobusové nádraží.",
+          "Rezervujte si sdílený transfer na letiště předem a vyrazte na svůj let přímo od dveří hotelu."
+        ],
+        "ru": [
+          "Наш трансфер из Карловых Вар в аэропорт Праги — групповой: вы бронируете место, а в машине едут и другие пассажиры по тому же маршруту. Мы заберём вас от вашего отеля в Карловых Варах и довезём до вашего терминала в аэропорту имени Вацлава Гавела (PRG).",
+          "Маршрут идёт в основном по автомагистрали D6. Дорога обычно занимает около 1,5 часа в зависимости от движения, плюс время на посадку и высадку других пассажиров. Учитывайте эти остановки, когда выбираете время отправления.",
+          "Групповой трансфер подойдёт тем, кто путешествует один или вдвоём, и всем, кто хочет доехать от отеля до аэропорта по цене одного места. В отличие от рейсового автобуса, вам не нужно добираться с багажом до автовокзала.",
+          "Забронируйте групповой трансфер в аэропорт заранее и отправляйтесь на рейс прямо от дверей отеля."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "title": {
+        "en": "Pickup at your hotel in Karlovy Vary",
+        "cs": "Vyzvednutí u hotelu v Karlových Varech",
+        "ru": "Встреча у отеля в Карловых Варах"
+      },
+      "description": {
+        "en": [
+          "Your shared transfer from Karlovy Vary to Prague Airport starts at your hotel in the spa town, where your driver picks you up."
+        ],
+        "cs": [
+          "Váš sdílený transfer z Karlových Varů na letiště Praha začíná u vašeho hotelu v lázeňském městě, kde vás vyzvedne řidič."
+        ],
+        "ru": [
+          "Ваш групповой трансфер из Карловых Вар в аэропорт Праги начинается у вашего отеля в курортном городе, где вас заберёт водитель."
+        ]
+      }
+    },
+    {
+      "icon": "users",
+      "title": {
+        "en": "Shared ride",
+        "cs": "Sdílená jízda",
+        "ru": "Совместная поездка"
+      },
+      "description": {
+        "en": [
+          "You share the vehicle with other travellers going to the airport, so your driver may also pick up or drop off other passengers on the way."
+        ],
+        "cs": [
+          "Vůz sdílíte s dalšími cestujícími na letiště, proto řidič může cestou vyzvednout nebo vysadit i další cestující."
+        ],
+        "ru": [
+          "Вы едете в одной машине с другими путешественниками в аэропорт, поэтому по пути водитель может забирать или высаживать других пассажиров."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "title": {
+        "en": "Journey to Prague Airport",
+        "cs": "Cesta na letiště Praha",
+        "ru": "Дорога в аэропорт Праги"
+      },
+      "description": {
+        "en": [
+          "The route runs mainly on the D6 motorway. The drive itself usually takes about 1.5 hours, depending on traffic, plus the time for the other passengers' stops."
+        ],
+        "cs": [
+          "Trasa vede převážně po dálnici D6. Samotná jízda obvykle trvá přibližně 1,5 hodiny podle provozu, k tomu čas na zastávky ostatních cestujících."
+        ],
+        "ru": [
+          "Маршрут идёт в основном по автомагистрали D6. Сама дорога обычно занимает около 1,5 часа в зависимости от движения, плюс время на остановки других пассажиров."
+        ]
+      }
+    },
+    {
+      "icon": "send",
+      "title": {
+        "en": "Drop-off at your terminal",
+        "cs": "Vysazení u vašeho terminálu",
+        "ru": "Высадка у вашего терминала"
+      },
+      "description": {
+        "en": [
+          "Your transfer ends at the departures level of the terminal you chose when booking: Terminal 1 for flights outside the Schengen area, Terminal 2 for flights within it."
+        ],
+        "cs": [
+          "Transfer končí u odletové haly terminálu, který si zvolíte při rezervaci: Terminál 1 pro lety mimo schengenský prostor, Terminál 2 pro lety v jeho rámci."
+        ],
+        "ru": [
+          "Трансфер заканчивается у зоны вылета терминала, который вы выбрали при бронировании: Терминал 1 для рейсов за пределы Шенгенской зоны, Терминал 2 для рейсов внутри неё."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Seat in a shared vehicle",
+        "cs": "Místo ve sdíleném voze",
+        "ru": "Место в общей машине"
+      },
+      "text": {
+        "en": "Transport from Karlovy Vary to Prague Airport with other travellers",
+        "cs": "Doprava z Karlových Varů na letiště Praha s dalšími cestujícími",
+        "ru": "Поездка из Карловых Вар в аэропорт Праги вместе с другими пассажирами"
+      }
+    },
+    {
+      "title": {
+        "en": "Hotel pickup",
+        "cs": "Vyzvednutí u hotelu",
+        "ru": "Встреча у отеля"
+      },
+      "text": {
+        "en": "At your hotel in Karlovy Vary",
+        "cs": "U vašeho hotelu v Karlových Varech",
+        "ru": "У вашего отеля в Карловых Варах"
+      }
+    },
+    {
+      "title": {
+        "en": "Terminal drop-off",
+        "cs": "Odvoz k terminálu",
+        "ru": "Поездка до терминала"
+      },
+      "text": {
+        "en": "At Terminal 1 or Terminal 2 of Prague Airport (PRG)",
+        "cs": "K Terminálu 1 nebo 2 na letišti Praha (PRG)",
+        "ru": "К Терминалу 1 или 2 аэропорта Праги (PRG)"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-karlovy-vary-tepla-river-spa-town.jpg",
+      "shows": "Tepla river through the spa town, steam from the Hot Spring Colonnade, St Mary Magdalene Church, autumn trees, blue sky",
+      "alt": "The Tepla river in Karlovy Vary with colourful spa houses, autumn trees and steam from the hot spring",
+      "source": "https://www.pexels.com/photo/picturesque-karlovy-vary-riverside-with-architecture-34169092/",
+      "photographer": "Viktor Farber",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Not for publication. The product itself is in [product.json](product.json).
 
 ## Photos
 
-Transfers get **one photo of the starting point**. It is the same photo as the place Karlovy Vary and the shared transfer to Prague; its license was checked on the photo's own page on 2026-12-04: free for commercial use, no credit required.
+Transfers get **one photo of the starting point**. It is the same photo as the place Karlovy Vary and the shared transfer to Prague Airport; its license was checked on the photo's own page on 2026-12-04: free for commercial use, no credit required.
 
 ## To verify
 

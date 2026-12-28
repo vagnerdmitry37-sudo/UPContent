@@ -37,6 +37,7 @@ description: Find, verify and download the best free, commercial-use photos for 
 ## Transfers (individual and group): one photo of the starting point
 Transfers don't get a destination gallery. They get **exactly one photo, showing where the transfer starts**, so the traveller recognises the pickup place.
 - From an airport: the airport itself, ideally the terminal exterior with readable signage (e.g. Prague: Terminal 1 with the "PRAHA" sign). From a station or city: that station or the city's most recognisable spot.
+- **Never the same photo for two transfers** (user, 2026-12-28), also when they start at the same place, e.g. the private and the shared one. The cards stand side by side, so they must look clearly different: another subject, view or colours, not a second shot of the same scene. Check `images` of every product in `products/group-transfers/` and `products/individual-transfers/` first.
 - Search `<airport/city> airport`, `<airport name>`, `<city> terminal` on the approved sites. Confirm the place from the location tag, title and the visible signage.
 - Same license, 4:3 and quality rules as above. File name: `01-<start-place>-<subject>.jpg`. `images` has one record.
 - Rule 3 (6-8 photos) does not apply to transfers.

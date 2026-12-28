@@ -4,9 +4,9 @@ Not for publication. The product itself is in [product.json](product.json).
 
 ## Photos
 
-Transfers get **one photo of the starting point**. License checked on the photo's own page on 2026-12-04: free for commercial use, no credit required.
+Transfers get **one photo of the starting point**, different from every other transfer (user, 2026-12-28); the private transfer uses the Tepla river. License checked on the photo's own page on 2026-12-28: free for commercial use, no credit required.
 
-The photo in [images/](images/) is **4:3** JPEG (3:2 original cropped at the sides), 1.0 MB.
+The photo in [images/](images/) is **4:3** JPEG, 1.0 MB, cropped on the right to leave out an information sign.
 
 **Reserve (verified free, not downloaded):** [Pixabay 6853478](https://pixabay.com/photos/karlovy-vary-czech-republic-river-6853478/): the Tepla with bridges and green hills (nikolai_kolosov); [Pexels 15247668](https://www.pexels.com/photo/river-in-karlovy-vary-in-czech-republic-15247668/): riverside facades in winter (Magda Ehlers).
 

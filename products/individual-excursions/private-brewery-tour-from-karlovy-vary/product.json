@@ -1,0 +1,499 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "kynsperk-nad-ohri",
+    "chodova-plana"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": [
+    "standard-car",
+    "minivan"
+  ],
+  "attributes": [
+    {
+      "slug": "brewery-production-tour",
+      "isRequired": false
+    }
+  ],
+  "prices": {
+    "EUR": 250,
+    "USD": 278,
+    "CZK": 6200
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": []
+  },
+  "mainKeyword": {
+    "en": "private brewery tour from Karlovy Vary",
+    "cs": "soukromý výlet do pivovarů z Karlových Varů",
+    "de": "private Brauereitour ab Karlsbad",
+    "ru": "индивидуальный пивной тур из Карловых Вар",
+    "uk": "індивідуальний пивний тур із Карлових Вар"
+  },
+  "name": {
+    "en": "Private Brewery Tour from Karlovy Vary: Kynsperk & Chodovar",
+    "cs": "Soukromý výlet do pivovarů z Karlových Varů: Kynšperk a Chodovar",
+    "de": "Private Brauereitour ab Karlsbad: Kynšperk und Chodovar",
+    "ru": "Индивидуальный пивной тур из Карловых Вар: Киншперк и Chodovar",
+    "uk": "Індивідуальний пивний тур із Карлових Вар: Кіншперк і Chodovar"
+  },
+  "shortDescription": {
+    "en": "Private brewery tour from Karlovy Vary by car with driver: Craft & Grill Gastropub and Becherplatz in town, then Kynsperk and Chodovar breweries. You choose what to taste.",
+    "cs": "Soukromý výlet do pivovarů z Karlových Varů vozem s řidičem: ve městě Craft & Grill Gastropub a Becherplatz, potom Kynšperský pivovar a Chodovar. Co ochutnáte, je na vás.",
+    "de": "Private Brauereitour ab Karlsbad im Auto mit Fahrer: Craft & Grill Gastropub und Becherplatz in der Stadt, danach die Brauereien Kynšperk und Chodovar. Was Sie probieren, wählen Sie.",
+    "ru": "Индивидуальный пивной тур из Карловых Вар на автомобиле с водителем: Craft & Grill Gastropub и Becherplatz в городе, затем пивоварни Киншперк и Chodovar. Что пробовать, решаете вы.",
+    "uk": "Індивідуальний пивний тур із Карлових Вар автомобілем із водієм: Craft & Grill Gastropub і Becherplatz у місті, потім пивоварні Кіншперк і Chodovar. Що куштувати, вирішуєте ви."
+  },
+  "seoDescription": {
+    "en": "Private brewery tour from Karlovy Vary with hotel pickup: taste Czech beer at Kynsperk and in the rock cellars of Chodovar while your driver takes the wheel.",
+    "cs": "Soukromý výlet do pivovarů z Karlových Varů: vyzvednutí v hotelu, pivo v Kynšperku i ve skalních sklepích Chodovaru. Řídí za vás řidič.",
+    "de": "Private Brauereitour ab Karlsbad mit Abholung am Hotel: tschechisches Bier in Kynšperk und in den Felsenkellern von Chodovar. Ihr Fahrer sitzt am Steuer.",
+    "ru": "Индивидуальный пивной тур из Карловых Вар: встреча у отеля, чешское пиво в Киншперке и в скальных подвалах Chodovar. За рулём ваш водитель.",
+    "uk": "Індивідуальний пивний тур із Карлових Вар: зустріч біля готелю, чеське пиво в Кіншперку та в скельних підвалах Chodovar. За кермом ваш водій."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This private brewery tour from Karlovy Vary starts at two places for beer and food in the town itself, Craft & Grill Gastropub and Becherplatz, and then takes you to two breweries of West Bohemia: Kynsperk and Chodovar.",
+          "The car and driver are only for you and your travel companions, so everyone in your party can taste. At each stop you choose a tasting set or simply a glass of what you like."
+        ],
+        "cs": [
+          "Soukromý výlet do pivovarů z Karlových Varů začíná na dvou místech s pivem a dobrým jídlem přímo ve městě, v Craft & Grill Gastropubu a v restauraci Becherplatz, a potom vás zaveze do dvou západočeských pivovarů: do Kynšperského pivovaru a do Chodovaru.",
+          "Vůz s řidičem je jen pro vás a vaše spolucestující, takže ochutnávat můžete všichni. Na každé zastávce si vyberete degustační sadu, nebo jen sklenici toho, na co máte chuť."
+        ],
+        "de": [
+          "Diese private Brauereitour ab Karlsbad (Karlovy Vary) beginnt in zwei Lokalen in der Stadt selbst, Craft & Grill Gastropub und Becherplatz, und führt Sie danach zu zwei Brauereien in Westböhmen: Kynšperk und Chodovar.",
+          "Auto und Fahrer sind nur für Sie und Ihre Mitreisenden da, so können alle mitprobieren. An jeder Station wählen Sie ein Probierset oder einfach ein Glas nach Ihrem Geschmack."
+        ],
+        "ru": [
+          "Индивидуальный пивной тур из Карловых Вар начинается в двух заведениях в самом городе, Craft & Grill Gastropub и ресторане Becherplatz, а затем познакомит вас с двумя пивоварнями Западной Чехии: Киншперкской и Chodovar.",
+          "Автомобиль с водителем забронирован только для вас и ваших спутников, поэтому пробовать пиво могут все. На каждой остановке вы выбираете дегустационный сет или просто бокал того, что вам по вкусу."
+        ],
+        "uk": [
+          "Індивідуальний пивний тур із Карлових Вар починається у двох закладах у самому місті, Craft & Grill Gastropub і ресторані Becherplatz, а потім познайомить вас із двома пивоварнями Західної Чехії: Кіншперкською та Chodovar.",
+          "Автомобіль із водієм заброньовано лише для вас і ваших супутників, тож куштувати пиво можуть усі. На кожній зупинці ви обираєте дегустаційний сет або просто келих того, що вам до смаку."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Craft & Grill and Becherplatz in Karlovy Vary",
+        "cs": "Craft & Grill a Becherplatz v Karlových Varech",
+        "de": "Craft & Grill und Becherplatz in Karlsbad",
+        "ru": "Craft & Grill и Becherplatz в Карловых Варах",
+        "uk": "Craft & Grill і Becherplatz у Карлових Варах"
+      },
+      "paragraphs": {
+        "en": [
+          "The first stop is Craft & Grill Gastropub. The second, Becherplatz, is a restaurant in the former Becherovka factory. The herbal liqueur was made in these cellars from 1867, and the dining rooms are in the original vaults. Besides Czech beer on tap, you can try different kinds of Becherovka here."
+        ],
+        "cs": [
+          "První zastávkou je Craft & Grill Gastropub. Druhou je Becherplatz, restaurace v bývalé továrně na Becherovku. Bylinný likér se v těchto sklepích vyráběl od roku 1867 a hosté dnes sedí v původních sklepních prostorách. Kromě točeného českého piva tu můžete ochutnat různé druhy Becherovky."
+        ],
+        "de": [
+          "Die erste Station ist Craft & Grill Gastropub. Die zweite, Becherplatz, ist ein Restaurant in der ehemaligen Becherovka-Fabrik. Ab 1867 wurde der Kräuterlikör in diesen Kellern hergestellt, und die Gäste sitzen heute in den ursprünglichen Kellerräumen. Neben tschechischem Bier vom Fass können Sie hier verschiedene Sorten Becherovka probieren."
+        ],
+        "ru": [
+          "Первая остановка — Craft & Grill Gastropub. Вторая — Becherplatz, ресторан в здании бывшей фабрики «Бехеровки». Травяной ликёр делали в этих подвалах с 1867 года, и гости сидят в тех самых подвальных залах. Кроме чешского разливного пива, здесь можно попробовать разные виды «Бехеровки»."
+        ],
+        "uk": [
+          "Перша зупинка — Craft & Grill Gastropub. Друга — Becherplatz, ресторан у будівлі колишньої фабрики «Бехерівки». Трав’яний лікер робили в цих підвалах із 1867 року, і гості сидять у тих самих підвальних залах. Крім чеського розливного пива, тут можна скуштувати різні види «Бехерівки»."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Kynsperk Brewery",
+        "cs": "Kynšperský pivovar",
+        "de": "Brauerei Kynšperk",
+        "ru": "Киншперкская пивоварня",
+        "uk": "Кіншперкська пивоварня"
+      },
+      "paragraphs": {
+        "en": [
+          "Beer has been brewed in Kynsperk nad Ohri since the 16th century. The brewery closed in the 1950s, and its buildings were restored from 2011 on. Today it makes unfiltered and unpasteurised beer: pale, amber and dark Czech lagers, wheat beer and hoppy ales."
+        ],
+        "cs": [
+          "V Kynšperku nad Ohří se pivo vařilo už v 16. století. V 50. letech minulého století pivovar zavřel a od roku 2011 se jeho areál obnovoval. Dnes tu vzniká nefiltrované a nepasterizované pivo: světlé, jantarové i tmavé ležáky, pšeničné pivo a chmelené ejly."
+        ],
+        "de": [
+          "In Kynšperk nad Ohří wurde schon im 16. Jahrhundert Bier gebraut. In den 1950er-Jahren schloss die Brauerei, ab 2011 wurde das Gelände erneuert. Heute entstehen hier unfiltrierte und nicht pasteurisierte Biere: helle, bernsteinfarbene und dunkle Lagerbiere, Weizenbier und hopfige Ales."
+        ],
+        "ru": [
+          "В Киншперке-над-Огржи пиво варили ещё в XVI веке. В 1950-х годах пивоварня закрылась, а с 2011 года её комплекс восстанавливали. Сегодня здесь варят нефильтрованное и непастеризованное пиво: светлые, янтарные и тёмные лагеры, пшеничное пиво и охмелённые эли."
+        ],
+        "uk": [
+          "У Кіншперку-над-Огржі пиво варили ще в XVI столітті. У 1950-х роках пивоварня закрилася, а з 2011 року її комплекс відновлювали. Сьогодні тут варять нефільтроване й непастеризоване пиво: світлі, бурштинові та темні лагери, пшеничне пиво й хмелені елі."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Chodovar and Its Rock Cellars",
+        "cs": "Chodovar a jeho skalní sklepy",
+        "de": "Chodovar und seine Felsenkeller",
+        "ru": "Chodovar и его скальные подвалы",
+        "uk": "Chodovar і його скельні підвали"
+      },
+      "paragraphs": {
+        "en": [
+          "Chodovar in Chodova Plana is a family brewery first mentioned in writing in 1573. It still makes its own malt, and the beer matures in cellars cut into the granite. Its restaurant Ve Skale (In the Rock) is in one part of these cellars, next to barrels, stone walls and a small brewery museum."
+        ],
+        "cs": [
+          "Chodovar v Chodové Plané je rodinný pivovar, o kterém pochází první písemná zmínka z roku 1573. Dodnes si vyrábí vlastní slad a pivo zraje ve sklepích vytesaných v žule. V části těchto sklepů je restaurace Ve Skále s malým pivovarským muzeem."
+        ],
+        "de": [
+          "Chodovar in Chodová Planá ist eine Familienbrauerei, die 1573 erstmals schriftlich erwähnt wurde. Sie stellt ihr Malz bis heute selbst her, und das Bier reift in Kellern, die in den Granit gehauen sind. In einem Teil dieser Keller liegt das Restaurant Ve Skále („Im Felsen“) mit einem kleinen Brauereimuseum."
+        ],
+        "ru": [
+          "Chodovar в посёлке Ходова-Плана — семейная пивоварня, первое письменное упоминание о которой относится к 1573 году. Здесь до сих пор делают собственный солод, а пиво созревает в подвалах, вырубленных в граните. В части этих подвалов работает ресторан Ve Skále («В скале») с небольшим музеем пивоварения."
+        ],
+        "uk": [
+          "Chodovar у містечку Ходова Плана — сімейна пивоварня, перша письмова згадка про яку датується 1573 роком. Тут і досі роблять власний солод, а пиво дозріває в підвалах, вирубаних у граніті. У частині цих підвалів працює ресторан Ve Skále («У скелі») з невеликим музеєм пивоваріння."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "Would you like to see how the beer is made? Kynsperk and Chodovar offer tours of their production, but not at every hour or on every day. Tell us when you book, so that we can ask the brewery in advance. Production areas are cold all year, so bring something warm. Alcohol is served only to guests aged 18 and over."
+        ],
+        "cs": [
+          "Chcete vidět, jak se pivo vaří? Kynšperský pivovar i Chodovar nabízejí exkurze do výroby, ale ne v každou hodinu a ne každý den. Napište nám to už při rezervaci, abychom se mohli v pivovaru předem zeptat. Ve výrobě je po celý rok chladno, vezměte si něco teplého. Alkohol se podává jen hostům od 18 let."
+        ],
+        "de": [
+          "Möchten Sie sehen, wie das Bier entsteht? Kynšperk und Chodovar bieten Führungen durch die Produktion an, aber nicht zu jeder Stunde und nicht an jedem Tag. Sagen Sie es uns bei der Buchung, damit wir vorher bei der Brauerei anfragen können. In der Produktion ist es das ganze Jahr über kühl, nehmen Sie etwas Warmes mit. Alkohol wird nur an Gäste ab 18 Jahren ausgeschenkt."
+        ],
+        "ru": [
+          "Хотите увидеть, как варят пиво? Киншперкская пивоварня и Chodovar проводят экскурсии по производству, но не в любое время и не каждый день. Сообщите нам об этом при бронировании, чтобы мы заранее узнали у пивоварни. В производственных помещениях прохладно круглый год, возьмите тёплую одежду. Алкоголь подают только гостям старше 18 лет."
+        ],
+        "uk": [
+          "Хочете побачити, як варять пиво? Кіншперкська пивоварня та Chodovar проводять екскурсії виробництвом, але не будь-коли й не щодня. Повідомте нам про це під час бронювання, щоб ми заздалегідь дізналися в пивоварні. У виробничих приміщеннях прохолодно цілий рік, візьміть теплий одяг. Алкоголь подають лише гостям від 18 років."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "durationMinutes": 0,
+      "title": {
+        "en": "Pickup at your hotel in Karlovy Vary",
+        "cs": "Vyzvednutí v hotelu v Karlových Varech",
+        "de": "Abholung an Ihrem Hotel in Karlsbad",
+        "ru": "Встреча у отеля в Карловых Варах",
+        "uk": "Зустріч біля готелю в Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "Your driver picks you up at your hotel or another address in Karlovy Vary, and the beer trip begins."
+        ],
+        "cs": [
+          "Řidič vás vyzvedne v hotelu nebo na jiné adrese v Karlových Varech a výlet za pivem může začít."
+        ],
+        "de": [
+          "Ihr Fahrer holt Sie an Ihrem Hotel oder einer anderen Adresse in Karlsbad ab, und die Brauereitour beginnt."
+        ],
+        "ru": [
+          "Водитель заберёт вас у отеля или по другому адресу в Карловых Варах, и пивной тур начнётся."
+        ],
+        "uk": [
+          "Водій забере вас біля готелю або за іншою адресою в Карлових Варах, і пивний тур розпочнеться."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Craft & Grill Gastropub",
+        "cs": "Craft & Grill Gastropub",
+        "de": "Craft & Grill Gastropub",
+        "ru": "Craft & Grill Gastropub",
+        "uk": "Craft & Grill Gastropub"
+      },
+      "description": {
+        "en": [
+          "The first stop is in Karlovy Vary itself: start with a tasting, or have a meal if you are hungry."
+        ],
+        "cs": [
+          "První zastávka je přímo v Karlových Varech: začněte ochutnávkou, nebo si dejte jídlo, pokud máte hlad."
+        ],
+        "de": [
+          "Die erste Station liegt in Karlsbad selbst: Beginnen Sie mit einer Verkostung oder essen Sie etwas, wenn Sie Hunger haben."
+        ],
+        "ru": [
+          "Первая остановка — в самих Карловых Варах: здесь можно начать дегустацию или поесть, если вы проголодались."
+        ],
+        "uk": [
+          "Перша зупинка — у самих Карлових Варах: тут можна почати дегустацію або поїсти, якщо ви зголодніли."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Becherplatz in Karlovy Vary",
+        "cs": "Becherplatz v Karlových Varech",
+        "de": "Becherplatz in Karlsbad",
+        "ru": "Becherplatz в Карловых Варах",
+        "uk": "Becherplatz у Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "The second stop is also in Karlovy Vary. In the cellars of the former Becherovka factory you can have a beer or a tasting set of Becherovka."
+        ],
+        "cs": [
+          "Druhá zastávka je také v Karlových Varech. Ve sklepích bývalé továrny na Becherovku si dáte pivo nebo degustační sadu Becherovky."
+        ],
+        "de": [
+          "Die zweite Station liegt ebenfalls in Karlsbad. In den Kellern der ehemaligen Becherovka-Fabrik bestellen Sie ein Bier oder ein Probierset Becherovka."
+        ],
+        "ru": [
+          "Вторая остановка тоже в Карловых Варах. В подвалах бывшей фабрики «Бехеровки» вы можете заказать пиво или дегустационный сет «Бехеровки»."
+        ],
+        "uk": [
+          "Друга зупинка теж у Карлових Варах. У підвалах колишньої фабрики «Бехерівки» ви можете замовити пиво або дегустаційний сет «Бехерівки»."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Kynsperk Brewery",
+        "cs": "Kynšperský pivovar",
+        "de": "Brauerei Kynšperk",
+        "ru": "Киншперкская пивоварня",
+        "uk": "Кіншперкська пивоварня"
+      },
+      "description": {
+        "en": [
+          "The drive to Kynsperk nad Ohri is about 33 km and takes around half an hour. At the brewery you taste its unfiltered beers. A production tour is possible if you asked for it when booking and the brewery confirmed it."
+        ],
+        "cs": [
+          "Cesta do Kynšperku nad Ohří měří asi 33 km a trvá přibližně půl hodiny. V pivovaru ochutnáte místní nefiltrovaná piva. Exkurze do výroby je možná, pokud jste o ni požádali při rezervaci a pivovar ji potvrdil."
+        ],
+        "de": [
+          "Die Fahrt nach Kynšperk nad Ohří ist etwa 33 km lang und dauert rund eine halbe Stunde. In der Brauerei probieren Sie die unfiltrierten Biere des Hauses. Eine Führung durch die Produktion ist möglich, wenn Sie bei der Buchung danach gefragt haben und die Brauerei sie bestätigt hat."
+        ],
+        "ru": [
+          "Дорога до Киншперка-над-Огржи составляет около 33 км и занимает примерно полчаса. На пивоварне вы попробуете местное нефильтрованное пиво. Экскурсия по производству возможна, если вы попросили о ней при бронировании и пивоварня её подтвердила."
+        ],
+        "uk": [
+          "Дорога до Кіншперка-над-Огржі становить близько 33 км і триває приблизно пів години. На пивоварні ви скуштуєте місцеве нефільтроване пиво. Екскурсія виробництвом можлива, якщо ви попросили про неї під час бронювання і пивоварня її підтвердила."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 95,
+      "title": {
+        "en": "Chodovar Brewery in Chodova Plana",
+        "cs": "Pivovar Chodovar v Chodové Plané",
+        "de": "Brauerei Chodovar in Chodová Planá",
+        "ru": "Пивоварня Chodovar в Ходова-Плане",
+        "uk": "Пивоварня Chodovar у Ходовій Плані"
+      },
+      "description": {
+        "en": [
+          "After about 34 km you reach Chodova Plana. You taste Chodovar beer in the restaurant Ve Skale, in the rock cellars of the brewery, where you can also have a meal. A production tour is possible here too, on the same condition."
+        ],
+        "cs": [
+          "Asi po 34 km dorazíte do Chodové Plané. Pivo Chodovar ochutnáte v restauraci Ve Skále, přímo ve skalních sklepích pivovaru, kde se můžete i najíst. Také tady je za stejných podmínek možná exkurze do výroby."
+        ],
+        "de": [
+          "Nach etwa 34 km erreichen Sie Chodová Planá. Chodovar-Bier probieren Sie im Restaurant Ve Skále in den Felsenkellern der Brauerei, wo Sie auch essen können. Auch hier ist unter denselben Bedingungen eine Führung durch die Produktion möglich."
+        ],
+        "ru": [
+          "Примерно через 34 км вы приедете в Ходова-Плану. Пиво Chodovar вы попробуете в ресторане Ve Skále, в скальных подвалах пивоварни, там же можно поесть. Экскурсия по производству здесь тоже возможна на тех же условиях."
+        ],
+        "uk": [
+          "Приблизно через 34 км ви приїдете до Ходової Плани. Пиво Chodovar ви скуштуєте в ресторані Ve Skále, у скельних підвалах пивоварні, там само можна поїсти. Екскурсія виробництвом тут теж можлива на тих самих умовах."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "durationMinutes": 55,
+      "title": {
+        "en": "Return to your hotel",
+        "cs": "Návrat do hotelu",
+        "de": "Rückfahrt zum Hotel",
+        "ru": "Возвращение в отель",
+        "uk": "Повернення до готелю"
+      },
+      "description": {
+        "en": [
+          "Your driver takes you back to your hotel in Karlovy Vary. The drive is about 62 km and takes a little under an hour. The whole trip takes about 6 hours."
+        ],
+        "cs": [
+          "Řidič vás odveze zpět do vašeho hotelu v Karlových Varech. Cesta měří asi 62 km a trvá necelou hodinu. Celý výlet trvá přibližně 6 hodin."
+        ],
+        "de": [
+          "Ihr Fahrer bringt Sie zurück zu Ihrem Hotel in Karlsbad. Die Fahrt ist etwa 62 km lang und dauert knapp eine Stunde. Der ganze Ausflug dauert etwa 6 Stunden."
+        ],
+        "ru": [
+          "Водитель отвезёт вас обратно в ваш отель в Карловых Варах. Дорога составляет около 62 км и занимает чуть меньше часа. Вся поездка занимает около 6 часов."
+        ],
+        "uk": [
+          "Водій відвезе вас назад до вашого готелю в Карлових Варах. Дорога становить близько 62 км і триває трохи менше години. Уся поїздка триває близько 6 годин."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to all four stops and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech na všechny čtyři zastávky a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad zu allen vier Stationen und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах ко всем четырём остановкам и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до всіх чотирьох зупинок і назад"
+      }
+    },
+    {
+      "title": {
+        "en": "About 1 hour at each stop",
+        "cs": "Asi hodina na každé zastávce",
+        "de": "Etwa 1 Stunde an jeder Station",
+        "ru": "Около часа на каждой остановке",
+        "uk": "Близько години на кожній зупинці"
+      },
+      "text": {
+        "en": "Time to taste and have a bite at all four places before you move on",
+        "cs": "Čas na ochutnávku i malé občerstvení na všech čtyřech místech, než pojedete dál",
+        "de": "Zeit zum Probieren und für einen Imbiss an allen vier Orten, bevor es weitergeht",
+        "ru": "Время на дегустацию и перекус в каждом из четырёх мест перед дорогой дальше",
+        "uk": "Час на дегустацію та перекус у кожному з чотирьох місць перед дорогою далі"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Tasting sets",
+        "cs": "Degustační sady",
+        "de": "Probiersets",
+        "ru": "Дегустационные сеты",
+        "uk": "Дегустаційні сети"
+      },
+      "text": {
+        "en": "About 10 EUR per person at each stop; you choose and pay for them yourself",
+        "cs": "Přibližně 10 EUR na osobu na každé zastávce, vyberete si je a zaplatíte sami",
+        "de": "Etwa 10 EUR pro Person an jeder Station, Sie wählen und bezahlen sie selbst",
+        "ru": "Около 10 EUR с человека на каждой остановке, вы выбираете и оплачиваете их сами",
+        "uk": "Близько 10 EUR з особи на кожній зупинці, ви обираєте й оплачуєте їх самі"
+      }
+    },
+    {
+      "title": {
+        "en": "Brewery production tours",
+        "cs": "Exkurze do výroby",
+        "de": "Führungen durch die Produktion",
+        "ru": "Экскурсии по производству",
+        "uk": "Екскурсії виробництвом"
+      },
+      "text": {
+        "en": "In Kynsperk and Chodovar, only on request when you book; the tour ticket is paid separately",
+        "cs": "V Kynšperku a Chodovaru, jen na vyžádání při rezervaci, vstupné se platí zvlášť",
+        "de": "In Kynšperk und Chodovar, nur auf Anfrage bei der Buchung, der Eintritt ist extra zu bezahlen",
+        "ru": "В Киншперке и Chodovar, только по запросу при бронировании, билет оплачивается отдельно",
+        "uk": "У Кіншперку та Chodovar, лише за запитом під час бронювання, квиток оплачується окремо"
+      }
+    },
+    {
+      "title": {
+        "en": "Food and other drinks",
+        "cs": "Jídlo a další nápoje",
+        "de": "Essen und weitere Getränke",
+        "ru": "Еда и другие напитки",
+        "uk": "Їжа та інші напої"
+      },
+      "text": {
+        "en": "You order and pay for them yourself in the restaurants",
+        "cs": "V restauracích si je objednáte a zaplatíte sami",
+        "de": "Sie bestellen und bezahlen sie in den Restaurants selbst",
+        "ru": "В ресторанах вы заказываете и оплачиваете их сами",
+        "uk": "У ресторанах ви замовляєте й оплачуєте їх самі"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-brewery-tour-beer-tasting-flight.jpg",
+      "shows": "Wooden tray with several different beers, garden terrace (generic, not taken at a stop)",
+      "alt": "Tasting flight of pale, amber and dark beers on a wooden tray on a garden terrace",
+      "source": "https://www.pexels.com/photo/a-wooden-tray-with-several-beers-on-it-27623559/",
+      "photographer": "Donovan Kelly",
+      "license": "Pexels License (Free)",
+      "size": "2128x1596"
+    },
+    {
+      "file": "02-brewery-tour-tasting-glasses-tray.jpg",
+      "shows": "Tray of small beer glasses from above (generic)",
+      "alt": "Small tasting glasses of pale and dark beer on a blue tray, seen from above",
+      "source": "https://www.pexels.com/photo/shot-glasses-placed-on-tabletop-1400255/",
+      "photographer": "Amanda Kevin",
+      "license": "Pexels License (Free)",
+      "size": "2128x1596"
+    },
+    {
+      "file": "03-brewery-tour-brass-beer-taps.jpg",
+      "shows": "Row of brass beer taps (generic)",
+      "alt": "Row of brass beer taps on a copper wall in warm light",
+      "source": "https://unsplash.com/photos/brass-beer-taps-on-copper-wall-XngdxxOl3Co",
+      "photographer": "Heng Chiu",
+      "license": "Unsplash License",
+      "size": "2128x1596"
+    },
+    {
+      "file": "04-brewery-tour-copper-brew-kettle.jpg",
+      "shows": "Copper brew kettle by a tall window (generic)",
+      "alt": "Copper brew kettle beside a tall stained-glass window in a tiled brewhouse",
+      "source": "https://www.pexels.com/photo/industrial-brewery-copper-vat-and-window-38336730/",
+      "photographer": "ravencrow BI",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "05-brewery-tour-dark-beer-samples.jpg",
+      "shows": "Wooden board with samples of dark beer (generic)",
+      "alt": "Samples of dark and amber beer in small glasses on a wooden board",
+      "source": "https://www.pexels.com/photo/selection-of-beers-in-glasses-but-in-a-wooden-tray-5282723/",
+      "photographer": "Morena Vw",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "06-karlovy-vary-park-colonnade-autumn.jpg",
+      "shows": "Park Colonnade in Karlovy Vary, autumn trees",
+      "alt": "Park Colonnade in Karlovy Vary with orange autumn trees",
+      "source": "https://unsplash.com/photos/ornate-colonnade-with-autumn-trees-and-historic-building-Kub835MO5Tg",
+      "photographer": "Raymond Petrik",
+      "license": "Unsplash License",
+      "size": "2128x1596"
+    }
+  ]
+}

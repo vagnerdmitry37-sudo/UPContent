@@ -1,0 +1,18 @@
+{
+  "type": "Booking",
+  "inputType": "Text",
+  "label": {
+    "en": "Brewery production tour",
+    "cs": "Exkurze do výroby piva",
+    "de": "Führung durch die Bierproduktion",
+    "ru": "Экскурсия на пивоваренное производство",
+    "uk": "Екскурсія на пивоварне виробництво"
+  },
+  "description": {
+    "en": "Would you like to see how the beer is made? Write Kynsperk, Chodovar or both, and we will ask the brewery about your date. The tour is paid separately. Leave empty if you don't need it.",
+    "cs": "Chcete vidět, jak se pivo vaří? Napište Kynšperk, Chodovar nebo oba pivovary a my se zeptáme na váš termín. Exkurze se platí zvlášť. Pokud o ni nemáte zájem, nechte pole prázdné.",
+    "de": "Möchten Sie sehen, wie das Bier entsteht? Schreiben Sie Kynšperk, Chodovar oder beide, und wir fragen bei der Brauerei für Ihren Termin an. Die Führung ist extra zu bezahlen. Wenn Sie keine wünschen, lassen Sie das Feld leer.",
+    "ru": "Хотите увидеть, как варят пиво? Напишите «Киншперк», «Chodovar» или «обе», и мы узнаем у пивоварни о вашей дате. Экскурсия оплачивается отдельно. Если она не нужна, оставьте поле пустым.",
+    "uk": "Хочете побачити, як варять пиво? Напишіть «Кіншперк», «Chodovar» або «обидві», і ми дізнаємося в пивоварні про вашу дату. Екскурсія оплачується окремо. Якщо вона не потрібна, залиште поле порожнім."
+  }
+}

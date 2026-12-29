@@ -19,25 +19,29 @@
     "en": "Venice and Milan tour from Karlovy Vary",
     "cs": "zájezd do Benátek a Milána z Karlových Varů",
     "de": "Reise nach Venedig und Mailand ab Karlsbad",
-    "ru": "экскурсия в Венецию и Милан из Карловых Вар"
+    "ru": "экскурсия в Венецию и Милан из Карловых Вар",
+    "uk": "екскурсія до Венеції та Мілана з Карлових Вар"
   },
   "name": {
     "en": "Venice & Milan Tour from Karlovy Vary: Weekend by Bus",
     "cs": "Benátky a Milán z Karlových Varů: víkend v Itálii",
     "de": "Venedig und Mailand ab Karlsbad: Wochenende mit dem Bus",
-    "ru": "Венеция и Милан из Карловых Вар: Италия за выходные"
+    "ru": "Венеция и Милан из Карловых Вар: Италия за выходные",
+    "uk": "Венеція та Мілан із Карлових Вар: Італія за вихідні"
   },
   "shortDescription": {
     "en": "Venice and Milan tour from Karlovy Vary by bus with a Russian-speaking guide: St Mark's Square and the Grand Canal on Saturday, the Duomo and the Galleria on Sunday, a hotel night between.",
     "cs": "Zájezd do Benátek a Milána z Karlových Varů autobusem s rusky mluvícím průvodcem: v sobotu náměstí sv. Marka a Canal Grande, v neděli Duomo a Galleria, mezi nimi noc v hotelu.",
     "de": "Venedig und Mailand ab Karlsbad mit Bus und russischsprachigem Guide: Markusplatz und Canal Grande am Samstag, Dom und Galleria am Sonntag, dazwischen eine Hotelnacht.",
-    "ru": "Экскурсия в Венецию и Милан из Карловых Вар на автобусе с русскоязычным гидом: в субботу площадь Сан-Марко и Гранд-канал, в воскресенье Дуомо и галерея, между ними ночь в отеле."
+    "ru": "Экскурсия в Венецию и Милан из Карловых Вар на автобусе с русскоязычным гидом: в субботу площадь Сан-Марко и Гранд-канал, в воскресенье Дуомо и галерея, между ними ночь в отеле.",
+    "uk": "Екскурсія до Венеції та Мілана з Карлових Вар автобусом із російськомовним гідом: у суботу площа Сан-Марко та Гранд-канал, у неділю Дуомо й галерея, між ними ніч у готелі."
   },
   "seoDescription": {
     "en": "Venice and Milan tour from Karlovy Vary: a weekend in Italy by bus with a guide, St Mark's Square, the Grand Canal, Milan Cathedral and a hotel night.",
     "cs": "Zájezd do Benátek a Milána z Karlových Varů: víkend v Itálii autobusem s průvodcem, náměstí sv. Marka, Canal Grande, milánský dóm a noc v hotelu.",
     "de": "Reise nach Venedig und Mailand ab Karlsbad: ein Wochenende in Italien mit Bus und Guide, Markusplatz, Canal Grande, Mailänder Dom und Hotelnacht.",
-    "ru": "Экскурсия в Венецию и Милан из Карловых Вар: выходные в Италии на автобусе с гидом, площадь Сан-Марко, Гранд-канал, Миланский собор и ночь в отеле."
+    "ru": "Экскурсия в Венецию и Милан из Карловых Вар: выходные в Италии на автобусе с гидом, площадь Сан-Марко, Гранд-канал, Миланский собор и ночь в отеле.",
+    "uk": "Екскурсія до Венеції та Мілана з Карлових Вар: вихідні в Італії автобусом із гідом, площа Сан-Марко, Гранд-канал, Міланський собор і ніч у готелі."
   },
   "description": [
     {
@@ -57,6 +61,10 @@
         "ru": [
           "Если вы отдыхаете в Карловых Варах, эта экскурсия на выходные отвезёт вас в Италию без перелёта. Автобус выезжает в пятницу вечером и едет ночью, пока вы спите, так что утром вы уже рядом с Венецией.",
           "Субботу вы проводите в Венеции, ночуете в отеле, а воскресенье проводите в Милане. В Карловы Вары автобус возвращается рано утром в понедельник."
+        ],
+        "uk": [
+          "Якщо ви відпочиваєте в Карлових Варах, ця екскурсія на вихідні відвезе вас до Італії без перельоту. Автобус виїжджає в п’ятницю ввечері та їде вночі, поки ви спите, тож уранці ви вже поруч із Венецією.",
+          "Суботу ви проводите у Венеції, ночуєте в готелі, а неділю проводите в Мілані. До Карлових Вар автобус повертається рано вранці в понеділок."
         ]
       }
     },
@@ -65,7 +73,8 @@
         "en": "Venice: St Mark's Square and the Grand Canal",
         "cs": "Benátky: náměstí svatého Marka a Canal Grande",
         "de": "Venedig: Markusplatz und Canal Grande",
-        "ru": "Венеция: площадь Сан-Марко и Гранд-канал"
+        "ru": "Венеция: площадь Сан-Марко и Гранд-канал",
+        "uk": "Венеція: площа Сан-Марко та Гранд-канал"
       },
       "paragraphs": {
         "en": [
@@ -83,6 +92,10 @@
         "ru": [
           "Венеция стоит более чем на сотне островов лагуны, соединённых мостами, и в историческом центре нет машин. Вместе с гидом вы пройдёте по историческому центру, по мостам и вдоль каналов к площади Сан-Марко с собором Святого Марка, его колокольней и Дворцом дожей.",
           "Гранд-канал - главная водная улица города. Он изгибается через Венецию в форме перевёрнутой буквы S мимо дворцов и под каменным мостом Риальто. После прогулки у вас будет свободное время в городе."
+        ],
+        "uk": [
+          "Венеція стоїть більш ніж на сотні островів лагуни, з’єднаних мостами, і в історичному центрі немає машин. Разом із гідом ви пройдете історичним центром, мостами та вздовж каналів до площі Сан-Марко із собором Святого Марка, його дзвіницею та Палацом дожів.",
+          "Гранд-канал - головна водна вулиця міста. Він вигинається через Венецію у формі перевернутої літери S повз палаци та під кам’яним мостом Ріальто. Після прогулянки у вас буде вільний час у місті."
         ]
       }
     },
@@ -91,7 +104,8 @@
         "en": "Milan: the Duomo and the Galleria",
         "cs": "Milán: Duomo a Galleria",
         "de": "Mailand: Dom und Galleria",
-        "ru": "Милан: Дуомо и галерея"
+        "ru": "Милан: Дуомо и галерея",
+        "uk": "Мілан: Дуомо та галерея"
       },
       "paragraphs": {
         "en": [
@@ -109,6 +123,10 @@
         "ru": [
           "В Милане гид покажет вам исторический центр, главные площади и самые известные здания. Сердце города - Соборная площадь (Piazza del Duomo) с Миланским собором Дуомо, готическим храмом из белого мрамора с лесом шпилей. Его начали строить в 1386 году, и стройка длилась веками.",
           "Рядом с собором находится галерея Виктора Эммануила II - торговый пассаж под крышей из стекла и железа с большим стеклянным куполом. Она ведёт с Соборной площади к площади перед оперным театром Ла Скала."
+        ],
+        "uk": [
+          "У Мілані гід покаже вам історичний центр, головні площі та найвідоміші будівлі. Серце міста - Соборна площа (Piazza del Duomo) з Міланським собором Дуомо, готичним храмом із білого мармуру з лісом шпилів. Його почали будувати 1386 року, і будівництво тривало віками.",
+          "Поруч із собором розташована галерея Віктора Еммануїла II - торговий пасаж під дахом зі скла й заліза з великим скляним куполом. Вона веде від Соборної площі до площі перед оперним театром Ла Скала."
         ]
       }
     },
@@ -117,7 +135,8 @@
         "en": "Good to Know",
         "cs": "Dobré vědět",
         "de": "Gut zu wissen",
-        "ru": "Полезно знать"
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
       },
       "paragraphs": {
         "en": [
@@ -131,6 +150,9 @@
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Две ночи вы проводите в автобусе, поэтому возьмите тёплую и удобную одежду, небольшую подушку и удобную обувь для прогулок. Время зависит от дорожной ситуации, а точные остановки мы подтвердим перед поездкой. Вы едете в Италию через Германию и Австрию, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Дві ночі ви проводите в автобусі, тому візьміть теплий і зручний одяг, невелику подушку та зручне взуття для прогулянок. Час залежить від дорожньої ситуації, а точні зупинки ми підтвердимо перед поїздкою. Ви їдете до Італії через Німеччину та Австрію, тому візьміть із собою паспорт, а громадянам ЄС достатньо посвідчення особи."
         ]
       }
     }
@@ -142,13 +164,15 @@
         "en": "Meeting for the weekend in Italy",
         "cs": "Sraz před víkendem v Itálii",
         "de": "Treffen für das Wochenende in Italien",
-        "ru": "Сбор перед выходными в Италии"
+        "ru": "Сбор перед выходными в Италии",
+        "uk": "Збір перед вихідними в Італії"
       },
       "description": {
         "en": ["Your guide meets the group at the meeting point in Karlovy Vary marked on the map, and the overnight journey to Venice begins."],
         "cs": ["Průvodce se se skupinou setká na místě setkání v Karlových Varech, které najdete na mapě, a začíná noční cesta do Benátek."],
         "de": ["Ihr Guide trifft die Gruppe an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist, und die Nachtfahrt nach Venedig beginnt."],
-        "ru": ["Гид встречает группу на месте встречи в Карловых Варах, отмеченном на карте, и начинается ночной переезд в Венецию."]
+        "ru": ["Гид встречает группу на месте встречи в Карловых Варах, отмеченном на карте, и начинается ночной переезд в Венецию."],
+        "uk": ["Гід зустрічає групу на місці зустрічі в Карлових Варах, позначеному на карті, і починається нічний переїзд до Венеції."]
       }
     },
     {
@@ -158,13 +182,15 @@
         "en": "Overnight bus journey to Venice",
         "cs": "Noční cesta autobusem do Benátek",
         "de": "Busfahrt nach Venedig über Nacht",
-        "ru": "Ночной переезд в Венецию"
+        "ru": "Ночной переезд в Венецию",
+        "uk": "Нічний переїзд до Венеції"
       },
       "description": {
         "en": ["You travel through the night with stops along the way and arrive in Venice in the morning."],
         "cs": ["Jedete přes noc s přestávkami cestou a do Benátek přijedete ráno."],
         "de": ["Sie fahren mit Pausen durch die Nacht und kommen am Morgen in Venedig an."],
-        "ru": ["Вы едете ночью с остановками по пути и утром прибываете в Венецию."]
+        "ru": ["Вы едете ночью с остановками по пути и утром прибываете в Венецию."],
+        "uk": ["Ви їдете вночі із зупинками дорогою та вранці прибуваєте до Венеції."]
       }
     },
     {
@@ -174,13 +200,15 @@
         "en": "Day 2: Venice with a guide and free time",
         "cs": "2. den: Benátky s průvodcem a volný čas",
         "de": "Tag 2: Venedig mit Guide und freie Zeit",
-        "ru": "День 2: Венеция с гидом и свободное время"
+        "ru": "День 2: Венеция с гидом и свободное время",
+        "uk": "День 2: Венеція з гідом і вільний час"
       },
       "description": {
         "en": ["With your guide you walk through the historic centre, over its bridges and along its canals to St Mark's Square, and see the Grand Canal. The sights are seen from outside. Then you have free time in the city."],
         "cs": ["S průvodcem projdete historické centrum přes mosty a podél kanálů až na náměstí svatého Marka a uvidíte Canal Grande. Památky si prohlédnete zvenčí. Pak máte ve městě volný čas."],
         "de": ["Mit Ihrem Guide gehen Sie durch das historische Zentrum, über Brücken und an Kanälen entlang bis zum Markusplatz und sehen den Canal Grande. Die Sehenswürdigkeiten sehen Sie von außen. Danach haben Sie freie Zeit in der Stadt."],
-        "ru": ["Вместе с гидом вы пройдёте по историческому центру, по мостам и вдоль каналов к площади Сан-Марко и увидите Гранд-канал. Достопримечательности осматриваются снаружи. Затем у вас свободное время в городе."]
+        "ru": ["Вместе с гидом вы пройдёте по историческому центру, по мостам и вдоль каналов к площади Сан-Марко и увидите Гранд-канал. Достопримечательности осматриваются снаружи. Затем у вас свободное время в городе."],
+        "uk": ["Разом із гідом ви пройдете історичним центром, мостами та вздовж каналів до площі Сан-Марко й побачите Гранд-канал. Визначні місця оглядають зовні. Потім у вас вільний час у місті."]
       }
     },
     {
@@ -190,13 +218,15 @@
         "en": "Bus journey to the hotel",
         "cs": "Cesta autobusem do hotelu",
         "de": "Busfahrt zum Hotel",
-        "ru": "Переезд в отель"
+        "ru": "Переезд в отель",
+        "uk": "Переїзд до готелю"
       },
       "description": {
         "en": ["In the evening the bus takes the group from Venice towards Milan, to the hotel."],
         "cs": ["Večer vás autobus odveze z Benátek směrem na Milán do hotelu."],
         "de": ["Am Abend bringt der Bus die Gruppe von Venedig in Richtung Mailand zum Hotel."],
-        "ru": ["Вечером автобус везёт группу из Венеции в сторону Милана, в отель."]
+        "ru": ["Вечером автобус везёт группу из Венеции в сторону Милана, в отель."],
+        "uk": ["Увечері автобус везе групу з Венеції в бік Мілана, до готелю."]
       }
     },
     {
@@ -206,13 +236,15 @@
         "en": "Night at the hotel",
         "cs": "Noc v hotelu",
         "de": "Nacht im Hotel",
-        "ru": "Ночь в отеле"
+        "ru": "Ночь в отеле",
+        "uk": "Ніч у готелі"
       },
       "description": {
         "en": ["You spend the night in a hotel. The bus picks the group up there in the morning."],
         "cs": ["Noc strávíte v hotelu. Ráno vás tam autobus vyzvedne."],
         "de": ["Sie übernachten in einem Hotel. Am Morgen holt der Bus die Gruppe dort ab."],
-        "ru": ["Вы ночуете в отеле. Утром автобус забирает группу оттуда."]
+        "ru": ["Вы ночуете в отеле. Утром автобус забирает группу оттуда."],
+        "uk": ["Ви ночуєте в готелі. Уранці автобус забирає групу звідти."]
       }
     },
     {
@@ -222,13 +254,15 @@
         "en": "Day 3: Milan with a guide and free time",
         "cs": "3. den: Milán s průvodcem a volný čas",
         "de": "Tag 3: Mailand mit Guide und freie Zeit",
-        "ru": "День 3: Милан с гидом и свободное время"
+        "ru": "День 3: Милан с гидом и свободное время",
+        "uk": "День 3: Мілан із гідом і вільний час"
       },
       "description": {
         "en": ["With your guide you see the historic centre of Milan: Piazza del Duomo with the cathedral and the Galleria Vittorio Emanuele II, seen from outside. Then you have free time in the city."],
         "cs": ["S průvodcem si prohlédnete historické centrum Milána: Piazza del Duomo s katedrálou a pasáž Galleria Vittorio Emanuele II zvenčí. Pak máte ve městě volný čas."],
         "de": ["Mit Ihrem Guide sehen Sie das historische Zentrum von Mailand: die Piazza del Duomo mit dem Dom und die Galleria Vittorio Emanuele II, von außen. Danach haben Sie freie Zeit in der Stadt."],
-        "ru": ["Вместе с гидом вы осмотрите исторический центр Милана: Соборную площадь с собором и галерею Виктора Эммануила II снаружи. Затем у вас свободное время в городе."]
+        "ru": ["Вместе с гидом вы осмотрите исторический центр Милана: Соборную площадь с собором и галерею Виктора Эммануила II снаружи. Затем у вас свободное время в городе."],
+        "uk": ["Разом із гідом ви оглянете історичний центр Мілана: Соборну площу із собором і галерею Віктора Еммануїла II зовні. Потім у вас вільний час у місті."]
       }
     },
     {
@@ -238,13 +272,15 @@
         "en": "Overnight bus journey to Karlovy Vary",
         "cs": "Noční cesta autobusem do Karlových Varů",
         "de": "Busfahrt nach Karlsbad über Nacht",
-        "ru": "Ночной переезд в Карловы Вары"
+        "ru": "Ночной переезд в Карловы Вары",
+        "uk": "Нічний переїзд до Карлових Вар"
       },
       "description": {
         "en": ["In the evening the bus leaves Milan and travels through the night, with stops along the way."],
         "cs": ["Večer autobus vyjíždí z Milána a jede přes noc s přestávkami cestou."],
         "de": ["Am Abend verlässt der Bus Mailand und fährt mit Pausen durch die Nacht."],
-        "ru": ["Вечером автобус выезжает из Милана и едет ночью с остановками по пути."]
+        "ru": ["Вечером автобус выезжает из Милана и едет ночью с остановками по пути."],
+        "uk": ["Увечері автобус виїжджає з Мілана та їде вночі із зупинками дорогою."]
       }
     },
     {
@@ -253,71 +289,79 @@
         "en": "Day 4: arrival in Karlovy Vary",
         "cs": "4. den: příjezd do Karlových Varů",
         "de": "Tag 4: Ankunft in Karlsbad",
-        "ru": "День 4: прибытие в Карловы Вары"
+        "ru": "День 4: прибытие в Карловы Вары",
+        "uk": "День 4: прибуття до Карлових Вар"
       },
       "description": {
         "en": ["The tour ends back at the meeting point early on Monday morning. The exact time depends on traffic."],
         "cs": ["Zájezd končí opět na místě setkání v pondělí brzy ráno. Přesný čas závisí na provozu."],
         "de": ["Die Reise endet am frühen Montagmorgen wieder am Treffpunkt. Die genaue Zeit hängt vom Verkehr ab."],
-        "ru": ["Экскурсия завершается на месте встречи, где и начиналась рано утром в понедельник. Точное время зависит от дорожной ситуации."]
+        "ru": ["Экскурсия завершается на месте встречи, где и начиналась рано утром в понедельник. Точное время зависит от дорожной ситуации."],
+        "uk": ["Екскурсія завершується рано вранці в понеділок на місці зустрічі, де й починалася. Точний час залежить від дорожньої ситуації."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Bus transport", "cs": "Doprava autobusem", "de": "Busfahrt", "ru": "Проезд на автобусе" },
+      "title": { "en": "Bus transport", "cs": "Doprava autobusem", "de": "Busfahrt", "ru": "Проезд на автобусе", "uk": "Проїзд автобусом" },
       "text": {
         "en": "From Karlovy Vary to Venice and Milan and back",
         "cs": "Z Karlových Varů do Benátek a Milána a zpět",
         "de": "Von Karlsbad nach Venedig und Mailand und zurück",
-        "ru": "Из Карловых Вар в Венецию и Милан и обратно"
+        "ru": "Из Карловых Вар в Венецию и Милан и обратно",
+        "uk": "З Карлових Вар до Венеції та Мілана й назад"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид", "uk": "Гід" },
       "text": {
         "en": "Russian-speaking guide for the whole tour",
         "cs": "Rusky mluvící průvodce po celou dobu zájezdu",
         "de": "Russischsprachiger Guide für die ganze Reise",
-        "ru": "Русскоязычный гид на протяжении всей поездки"
+        "ru": "Русскоязычный гид на протяжении всей поездки",
+        "uk": "Російськомовний гід протягом усієї поїздки"
       }
     },
     {
-      "title": { "en": "Hotel", "cs": "Hotel", "de": "Hotel", "ru": "Отель" },
+      "title": { "en": "Hotel", "cs": "Hotel", "de": "Hotel", "ru": "Отель", "uk": "Готель" },
       "text": {
         "en": "One night between Venice and Milan",
         "cs": "Jedna noc mezi Benátkami a Milánem",
         "de": "Eine Nacht zwischen Venedig und Mailand",
-        "ru": "Одна ночь между Венецией и Миланом"
+        "ru": "Одна ночь между Венецией и Миланом",
+        "uk": "Одна ніч між Венецією та Міланом"
       }
     },
     {
-      "title": { "en": "City walks", "cs": "Prohlídky měst", "de": "Stadtrundgänge", "ru": "Обзорные экскурсии" },
+      "title": { "en": "City walks", "cs": "Prohlídky měst", "de": "Stadtrundgänge", "ru": "Обзорные экскурсии", "uk": "Оглядові екскурсії" },
       "text": {
         "en": "Venice on day 2 and Milan on day 3, with your guide",
         "cs": "Benátky 2. den a Milán 3. den s průvodcem",
         "de": "Venedig am Tag 2 und Mailand am Tag 3, mit Ihrem Guide",
-        "ru": "Венеция во второй день и Милан в третий, с гидом"
+        "ru": "Венеция во второй день и Милан в третий, с гидом",
+        "uk": "Венеція на другий день і Мілан на третій, із гідом"
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "de": "Eintrittskarten", "ru": "Входные билеты" },
+      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "de": "Eintrittskarten", "ru": "Входные билеты", "uk": "Вхідні квитки" },
       "text": {
         "en": "Basilica, palace, cathedral and other paid sights. During the walks you see the buildings from outside.",
         "cs": "Bazilika, palác, katedrála a další placené památky. Při procházkách vidíte stavby zvenčí.",
         "de": "Markusdom, Dogenpalast, Mailänder Dom und andere kostenpflichtige Sehenswürdigkeiten. Während der Rundgänge sehen Sie die Gebäude von außen.",
-        "ru": "Базилика, дворец, собор и другие платные достопримечательности. Во время прогулок здания осматриваются снаружи."
+        "ru": "Базилика, дворец, собор и другие платные достопримечательности. Во время прогулок здания осматриваются снаружи.",
+        "uk": "Базиліка, палац, собор та інші платні визначні місця. Під час прогулянок будівлі оглядають зовні."
       }
     },
     {
-      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "de": "Essen und Getränke", "ru": "Питание и напитки" },
+      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "de": "Essen und Getränke", "ru": "Питание и напитки", "uk": "Харчування та напої" },
       "text": {
         "en": "Bring water and a snack for the journey.",
         "cs": "Na cestu si vezměte vodu a svačinu.",
         "de": "Nehmen Sie Wasser und einen Snack für die Fahrt mit.",
-        "ru": "Возьмите в дорогу воду и перекус."
+        "ru": "Возьмите в дорогу воду и перекус.",
+        "uk": "Візьміть у дорогу воду та перекус."
       }
     }
   ],

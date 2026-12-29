@@ -3,13 +3,15 @@
     "en": "Milan",
     "cs": "Milán",
     "de": "Mailand",
-    "ru": "Милан"
+    "ru": "Милан",
+    "uk": "Мілан"
   },
   "description": {
     "en": "The capital of Lombardy in northern Italy, known for its Gothic cathedral (Duomo) with a forest of marble spires, the Galleria Vittorio Emanuele II and the La Scala opera house.",
     "cs": "Hlavní město Lombardie na severu Itálie, proslulé gotickou katedrálou (Duomo) s lesem mramorových věžiček, pasáží Galleria Vittorio Emanuele II a operou La Scala.",
     "de": "Die Hauptstadt der Lombardei in Norditalien, bekannt für den gotischen Dom mit seinen vielen Marmortürmchen, die Galleria Vittorio Emanuele II und das Opernhaus La Scala.",
-    "ru": "Столица Ломбардии на севере Италии, известная готическим собором Дуомо с лесом мраморных шпилей, галереей Виктора Эммануила II и оперным театром Ла Скала."
+    "ru": "Столица Ломбардии на севере Италии, известная готическим собором Дуомо с лесом мраморных шпилей, галереей Виктора Эммануила II и оперным театром Ла Скала.",
+    "uk": "Столиця Ломбардії на півночі Італії, відома готичним собором Дуомо з лісом мармурових шпилів, галереєю Віктора Еммануїла II та оперним театром Ла Скала."
   },
   "images": [
     {

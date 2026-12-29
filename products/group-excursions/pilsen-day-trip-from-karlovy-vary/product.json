@@ -20,25 +20,29 @@
     "en": "Pilsen day trip from Karlovy Vary",
     "cs": "výlet do Plzně z Karlových Varů",
     "de": "Ausflug nach Pilsen ab Karlsbad",
-    "ru": "экскурсия в Пльзень из Карловых Вар"
+    "ru": "экскурсия в Пльзень из Карловых Вар",
+    "uk": "екскурсія до Пльзеня з Карлових Вар"
   },
   "name": {
     "en": "Pilsen Day Trip from Karlovy Vary: Old Town & Brewery",
     "cs": "Výlet do Plzně z Karlových Varů: centrum a pivovar",
     "de": "Ausflug nach Pilsen ab Karlsbad: Altstadt und Brauerei",
-    "ru": "Экскурсия в Пльзень из Карловых Вар: город и пивоварня"
+    "ru": "Экскурсия в Пльзень из Карловых Вар: город и пивоварня",
+    "uk": "Екскурсія до Пльзеня з Карлових Вар: місто та пивоварня"
   },
   "shortDescription": {
     "en": "Pilsen day trip from Karlovy Vary with a Russian-speaking guide: a walk round the old town and a tour of the Pilsner Urquell brewery, ending with beer from an oak barrel in its cellars.",
     "cs": "Výlet do Plzně z Karlových Varů s rusky mluvícím průvodcem: procházka historickým centrem a prohlídka pivovaru Plzeňský Prazdroj s ochutnávkou piva z dubového sudu ve sklepích.",
     "de": "Ausflug von Karlsbad nach Pilsen mit russischsprachigem Guide: Rundgang durch die Altstadt und Führung durch die Brauerei Pilsner Urquell, am Ende Bier vom Eichenfass im Keller.",
-    "ru": "Экскурсия в Пльзень из Карловых Вар с русскоязычным гидом: прогулка по старому городу и экскурсия на пивоварню Pilsner Urquell с дегустацией пива из дубовой бочки в подвалах."
+    "ru": "Экскурсия в Пльзень из Карловых Вар с русскоязычным гидом: прогулка по старому городу и экскурсия на пивоварню Pilsner Urquell с дегустацией пива из дубовой бочки в подвалах.",
+    "uk": "Екскурсія до Пльзеня з Карлових Вар із російськомовним гідом: прогулянка старим містом та екскурсія на пивоварню Pilsner Urquell із дегустацією пива з дубової бочки в підвалах."
   },
   "seoDescription": {
     "en": "Pilsen day trip from Karlovy Vary: the old town with St Bartholomew's Cathedral and the Pilsner Urquell brewery tour with a tasting in its cellars.",
     "cs": "Výlet do Plzně z Karlových Varů: historické centrum s katedrálou sv. Bartoloměje a prohlídka pivovaru Plzeňský Prazdroj s ochutnávkou ve sklepích.",
     "de": "Ausflug nach Pilsen ab Karlsbad: Altstadt mit St.-Bartholomäus-Kathedrale und Führung durch die Brauerei Pilsner Urquell mit Verkostung im Keller.",
-    "ru": "Экскурсия в Пльзень из Карловых Вар: старый город с собором Святого Варфоломея и пивоварня Pilsner Urquell с дегустацией в подвалах."
+    "ru": "Экскурсия в Пльзень из Карловых Вар: старый город с собором Святого Варфоломея и пивоварня Pilsner Urquell с дегустацией в подвалах.",
+    "uk": "Екскурсія до Пльзеня з Карлових Вар: старе місто із собором Святого Варфоломія та пивоварня Pilsner Urquell із дегустацією в підвалах."
   },
   "description": [
     {
@@ -58,6 +62,10 @@
         "ru": [
           "Экскурсия в Пльзень из Карловых Вар знакомит с главным городом Западной Чехии, по имени которого назван целый стиль пива - пильзнер.",
           "За одну вторую половину дня вы с гидом погуляете по старому городу, а затем отправитесь на экскурсию по пивоварне Pilsner Urquell, где сварили первый в мире золотистый лагер."
+        ],
+        "uk": [
+          "Екскурсія до Пльзеня з Карлових Вар знайомить із головним містом Західної Чехії, на честь якого названо цілий стиль пива - пільзнер.",
+          "За одне пообіддя ви з гідом погуляєте старим містом, а потім вирушите на екскурсію пивоварнею Pilsner Urquell, де зварили перший у світі золотистий лагер."
         ]
       }
     },
@@ -66,7 +74,8 @@
         "en": "The Old Town of Pilsen",
         "cs": "Historické centrum Plzně",
         "de": "Die Altstadt von Pilsen",
-        "ru": "Старый город Пльзеня"
+        "ru": "Старый город Пльзеня",
+        "uk": "Старе місто Пльзеня"
       },
       "paragraphs": {
         "en": [
@@ -88,6 +97,11 @@
           "Сердце города - площадь Республики, окружённая домами эпохи Ренессанса и барокко и ренессансной ратушей.",
           "В центре площади стоит готический собор Святого Варфоломея. Высота его башни - 103 метра, это самая высокая церковная башня в Чехии.",
           "В нескольких кварталах от площади находится Большая синагога с двумя башнями и красными куполами, достроенная в 1893 году. Это вторая по величине синагога в Европе."
+        ],
+        "uk": [
+          "Серце міста - площа Республіки, оточена будинками епох Ренесансу та бароко й ренесансною ратушею.",
+          "У центрі площі стоїть готичний собор Святого Варфоломія. Висота його вежі - 103 метри, це найвища церковна вежа в Чехії.",
+          "За кілька кварталів від площі розташована Велика синагога з двома вежами та червоними куполами, добудована 1893 року. Це друга за величиною синагога в Європі."
         ]
       }
     },
@@ -96,7 +110,8 @@
         "en": "The Pilsner Urquell Brewery",
         "cs": "Pivovar Plzeňský Prazdroj",
         "de": "Die Brauerei Pilsner Urquell",
-        "ru": "Пивоварня Pilsner Urquell"
+        "ru": "Пивоварня Pilsner Urquell",
+        "uk": "Пивоварня Pilsner Urquell"
       },
       "paragraphs": {
         "en": [
@@ -114,6 +129,10 @@
         "ru": [
           "В 1842 году пивовар Йозеф Грол сварил здесь первый золотистый лагер. Пиво этого типа, названное по городу пильзнером, сегодня варят по всему миру.",
           "Экскурсия проходит через историческую варню с медными котлами 1931 года и современную варню 2004 года. Она завершается в пивных подвалах длиной 9 километров, где взрослые пробуют нефильтрованный и непастеризованный Pilsner Urquell прямо из дубовой бочки."
+        ],
+        "uk": [
+          "1842 року пивовар Йозеф Грол зварив тут перший золотистий лагер. Пиво цього типу, назване на честь міста пільзнером, сьогодні варять у всьому світі.",
+          "Екскурсія проходить через історичну варильню з мідними котлами 1931 року та сучасну варильню 2004 року. Вона завершується в пивних підвалах завдовжки 9 кілометрів, де дорослі куштують нефільтрований і непастеризований Pilsner Urquell просто з дубової бочки."
         ]
       }
     },
@@ -122,7 +141,8 @@
         "en": "Good to Know",
         "cs": "Dobré vědět",
         "de": "Gut zu wissen",
-        "ru": "Полезно знать"
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
       },
       "paragraphs": {
         "en": [
@@ -136,6 +156,9 @@
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Для пивных подвалов наденьте закрытую обувь. Дегустация пива - только для гостей старше 18 лет."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Для пивних підвалів взуйте закрите взуття. Дегустація пива - лише для гостей, старших за 18 років."
         ]
       }
     }
@@ -147,13 +170,15 @@
         "en": "Meeting for Pilsen",
         "cs": "Sraz před výletem do Plzně",
         "de": "Treffen für Pilsen",
-        "ru": "Сбор перед поездкой в Пльзень"
+        "ru": "Сбор перед поездкой в Пльзень",
+        "uk": "Збір перед поїздкою до Пльзеня"
       },
       "description": {
         "en": ["The trip to the home of Pilsner starts at the meeting point in Karlovy Vary shown on the map."],
         "cs": ["Výlet do rodiště plzeňského ležáku začíná na místě setkání v Karlových Varech, které je vyznačeno na mapě."],
         "de": ["Die Fahrt in die Heimat des Pils beginnt an dem Treffpunkt in Karlsbad, der auf der Karte zu sehen ist."],
-        "ru": ["Поездка на родину пльзенского пива начинается на месте встречи в Карловых Варах, отмеченном на карте."]
+        "ru": ["Поездка на родину пльзенского пива начинается на месте встречи в Карловых Варах, отмеченном на карте."],
+        "uk": ["Поїздка на батьківщину пльзенського пива починається на місці зустрічі в Карлових Варах, позначеному на карті."]
       }
     },
     {
@@ -163,13 +188,15 @@
         "en": "Drive to Pilsen",
         "cs": "Cesta do Plzně",
         "de": "Fahrt nach Pilsen",
-        "ru": "Дорога в Пльзень"
+        "ru": "Дорога в Пльзень",
+        "uk": "Дорога до Пльзеня"
       },
       "description": {
         "en": ["You travel with the group. The drive takes about an hour and a quarter."],
         "cs": ["Jedete s celou skupinou. Cesta trvá asi hodinu a čtvrt."],
         "de": ["Sie fahren mit der Gruppe. Die Fahrt dauert etwa eineinviertel Stunden."],
-        "ru": ["Вы едете вместе с группой. Дорога занимает около часа с четвертью."]
+        "ru": ["Вы едете вместе с группой. Дорога занимает около часа с четвертью."],
+        "uk": ["Ви їдете разом із групою. Дорога триває близько години з чвертю."]
       }
     },
     {
@@ -179,13 +206,15 @@
         "en": "Old town walk and Pilsner Urquell brewery",
         "cs": "Procházka centrem a pivovar Plzeňský Prazdroj",
         "de": "Altstadtrundgang und Brauerei Pilsner Urquell",
-        "ru": "Прогулка по городу и пивоварня Pilsner Urquell"
+        "ru": "Прогулка по городу и пивоварня Pilsner Urquell",
+        "uk": "Прогулянка містом і пивоварня Pilsner Urquell"
       },
       "description": {
         "en": ["With your guide you walk round the old town: Republic Square, the Cathedral of St Bartholomew, the Town Hall and the Great Synagogue, seen from outside. Then you tour the Pilsner Urquell brewery, which ends with a beer tasting in its cellars. You pay for the brewery ticket separately."],
         "cs": ["S průvodcem si projdete historické centrum: náměstí Republiky, katedrálu sv. Bartoloměje, radnici a Velkou synagogu zvenčí. Pak vás čeká prohlídka pivovaru Plzeňský Prazdroj, která končí ochutnávkou piva ve sklepích. Vstupenku do pivovaru platíte zvlášť."],
         "de": ["Mit Ihrem Guide gehen Sie durch die Altstadt: Platz der Republik, St.-Bartholomäus-Kathedrale, Rathaus und Große Synagoge, die Sie von außen sehen. Danach machen Sie eine Führung durch die Brauerei Pilsner Urquell, die mit einer Bierverkostung in den Kellern endet. Die Eintrittskarte für die Brauerei bezahlen Sie extra."],
-        "ru": ["Вместе с гидом вы погуляете по старому городу: площадь Республики, собор Святого Варфоломея, ратуша и Большая синагога снаружи. Затем вас ждёт экскурсия по пивоварне Pilsner Urquell, которая завершается дегустацией пива в подвалах. Билет на пивоварню оплачивается отдельно."]
+        "ru": ["Вместе с гидом вы погуляете по старому городу: площадь Республики, собор Святого Варфоломея, ратуша и Большая синагога снаружи. Затем вас ждёт экскурсия по пивоварне Pilsner Urquell, которая завершается дегустацией пива в подвалах. Билет на пивоварню оплачивается отдельно."],
+        "uk": ["Разом із гідом ви погуляєте старим містом: площа Республіки, собор Святого Варфоломія, ратуша та Велика синагога зовні. Потім на вас чекає екскурсія пивоварнею Pilsner Urquell, яка завершується дегустацією пива в підвалах. Квиток до пивоварні оплачується окремо."]
       }
     },
     {
@@ -195,13 +224,15 @@
         "en": "Drive to Karlovy Vary",
         "cs": "Cesta do Karlových Varů",
         "de": "Fahrt nach Karlsbad",
-        "ru": "Дорога в Карловы Вары"
+        "ru": "Дорога в Карловы Вары",
+        "uk": "Дорога до Карлових Вар"
       },
       "description": {
         "en": ["You travel back with the group. The drive takes about an hour and a quarter."],
         "cs": ["Zpět jedete společně se skupinou. Cesta trvá asi hodinu a čtvrt."],
         "de": ["Sie fahren mit der Gruppe zurück. Die Fahrt dauert etwa eineinviertel Stunden."],
-        "ru": ["Вы возвращаетесь вместе с группой. Дорога занимает около часа с четвертью."]
+        "ru": ["Вы возвращаетесь вместе с группой. Дорога занимает около часа с четвертью."],
+        "uk": ["Ви повертаєтеся разом із групою. Дорога триває близько години з чвертю."]
       }
     },
     {
@@ -210,53 +241,59 @@
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
         "de": "Ankunft in Karlsbad",
-        "ru": "Прибытие в Карловы Вары"
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
       },
       "description": {
         "en": ["The day trip ends back at the meeting point, about seven hours after departure."],
         "cs": ["Výlet končí opět na místě setkání, asi sedm hodin po odjezdu."],
         "de": ["Der Ausflug endet wieder am Treffpunkt, etwa sieben Stunden nach der Abfahrt."],
-        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через семь часов после выезда."]
+        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через семь часов после выезда."],
+        "uk": ["Екскурсія завершується на місці зустрічі, де й починалася, приблизно через сім годин після виїзду."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер" },
+      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер", "uk": "Трансфер" },
       "text": {
         "en": "From Karlovy Vary to Pilsen and back",
         "cs": "Z Karlových Varů do Plzně a zpět",
         "de": "Von Karlsbad nach Pilsen und zurück",
-        "ru": "Из Карловых Вар в Пльзень и обратно"
+        "ru": "Из Карловых Вар в Пльзень и обратно",
+        "uk": "З Карлових Вар до Пльзеня й назад"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид", "uk": "Гід" },
       "text": {
         "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Pilsen; by coach, the guide travels with the group and leads the tour on arrival.",
         "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Plzni, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
         "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Pilsen, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
-        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Пльзене, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Пльзене, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
+        "uk": "Сертифікований російськомовний гід. Під час поїздки мінівеном гід зустрічає групу в Пльзені, а під час поїздки туристичним автобусом супроводжує її в дорозі та проводить екскурсію після прибуття."
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Brewery tour ticket", "cs": "Vstupenka do pivovaru", "de": "Eintrittskarte für die Brauereiführung", "ru": "Билет на пивоварню" },
+      "title": { "en": "Brewery tour ticket", "cs": "Vstupenka do pivovaru", "de": "Eintrittskarte für die Brauereiführung", "ru": "Билет на пивоварню", "uk": "Квиток до пивоварні" },
       "text": {
         "en": "380 CZK per person, paid separately. It includes the beer tasting.",
         "cs": "380 Kč za osobu, platí se zvlášť. Ochutnávka piva je v ceně vstupenky.",
         "de": "380 CZK pro Person, extra zu bezahlen. Die Bierverkostung ist darin enthalten.",
-        "ru": "380 крон с человека, оплачивается отдельно. Дегустация пива входит в стоимость билета."
+        "ru": "380 крон с человека, оплачивается отдельно. Дегустация пива входит в стоимость билета.",
+        "uk": "380 крон з особи, оплачується окремо. Дегустація пива входить у вартість квитка."
       }
     },
     {
-      "title": { "en": "Warm clothing", "cs": "Teplé oblečení", "de": "Warme Kleidung", "ru": "Тёплая одежда" },
+      "title": { "en": "Warm clothing", "cs": "Teplé oblečení", "de": "Warme Kleidung", "ru": "Тёплая одежда", "uk": "Теплий одяг" },
       "text": {
         "en": "The brewery cellars are about 5 degrees. Bring a warm jacket.",
         "cs": "V pivovarských sklepích je asi 5 stupňů. Vezměte si teplou bundu.",
         "de": "In den Brauereikellern sind es etwa 5 Grad. Nehmen Sie eine warme Jacke mit.",
-        "ru": "В пивных подвалах около 5 градусов. Возьмите тёплую куртку."
+        "ru": "В пивных подвалах около 5 градусов. Возьмите тёплую куртку.",
+        "uk": "У пивних підвалах близько 5 градусів. Візьміть теплу куртку."
       }
     }
   ],

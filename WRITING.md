@@ -6,7 +6,7 @@ When the user approves or corrects a wording, add the general rule here, not onl
 
 ## 1. Write each language natively
 
-Write English, Czech, German and Russian from the same facts, not word for word. Read each version as a local editor would: if a phrase only makes sense when you know the original, rewrite it. A correction in one language changes the others only when the facts change or they have the same fault.
+Write English, Czech, German, Russian and Ukrainian from the same facts, not word for word. Read each version as a local editor would: if a phrase only makes sense when you know the original, rewrite it. A correction in one language changes the others only when the facts change or they have the same fault.
 
 ## 2. Say it plainly
 
@@ -53,18 +53,21 @@ Write English, Czech, German and Russian from the same facts, not word for word.
 | DE | "Guide" for the guide, "Reisebus" and "Kleinbus" for Coach and Minivan, "extra zu bezahlen" for paid separately | "Reiseführer" (also a book) |
 | DE | "Mühlbrunnkolonnade", "Marktkolonnade", "Sprudel (Vřídlo)", "Altstädter Ring", "Veitsdom", "Moldau" | word-for-word names such as "Mühlenkolonnade" |
 | RU | "Пражские куранты" for the Prague Astronomical Clock | "часы Орлой" |
+| UK | "екскурсія" for the tour, "перебування" for the stay, "до" for a destination ("екскурсія до Праги") | "поїздка" for either, "в Прагу" |
+| UK | "Карлові Вари", "Маріанські Лазні", "Франтішкові Лазні", "Празький Град", "Карлів міст", "Староміська площа", "Празькі куранти", "Млинська колонада", "Ринкова колонада", "Вржидло" | Russian forms of the names |
+| UK | "мінівен" and "туристичний автобус" for Minivan and Coach, "за доплату", "просто до" for direct | "мікроавтобус" as the vehicle name, "прямо до" |
 
 The shared labels ("Skupinový výlet", "Group tour") also cover day trips, so don't change them to suit one product.
 
 ## 6. Letters
 
-English uses plain letters only (A-Z) and a normal hyphen. The one exception is meeting points: the official local name and the street address keep their accents, so travellers can match them to signs and maps. Czech, German and Russian use their full spelling (ä, ö, ü, ß), and German quotes are „...“.
+English uses plain letters only (A-Z) and a normal hyphen. The one exception is meeting points: the official local name and the street address keep their accents, so travellers can match them to signs and maps. Czech, German, Russian and Ukrainian use their full spelling (ä, ö, ü, ß; і, ї, є, ґ), German quotes are „...“, and the Ukrainian apostrophe is ’.
 
 ## 7. Check before saving
 
 - [ ] Read each language aloud: does anything sound translated?
 - [ ] Can a first-time visitor tell where it starts, where it ends and what to bring?
-- [ ] Is each practical fact said once, and the same in all four languages?
+- [ ] Is each practical fact said once, and the same in all five languages?
 - [ ] Is every promise confirmed, and every open point in `notes.md`?
 - [ ] Do the Plan, description, lists and meeting point use the same names for the same things?
 - [ ] Do the description and the Plan give the same order of the day, including the free time?

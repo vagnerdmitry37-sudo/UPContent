@@ -3,13 +3,15 @@
     "en": "Venice",
     "cs": "Benátky",
     "de": "Venedig",
-    "ru": "Венеция"
+    "ru": "Венеция",
+    "uk": "Венеція"
   },
   "description": {
     "en": "A city in north-eastern Italy built on islands in a lagoon, with the Grand Canal, St Mark's Square and hundreds of bridges instead of streets for cars.",
     "cs": "Město na severovýchodě Itálie postavené na ostrovech v laguně, s Canal Grande, náměstím svatého Marka a stovkami mostů místo ulic pro auta.",
     "de": "Stadt im Nordosten Italiens, auf Inseln in einer Lagune erbaut, mit dem Canal Grande, dem Markusplatz und Hunderten Brücken statt Autostraßen.",
-    "ru": "Город на северо-востоке Италии, построенный на островах лагуны, с Гранд-каналом, площадью Сан-Марко и сотнями мостов вместо улиц для машин."
+    "ru": "Город на северо-востоке Италии, построенный на островах лагуны, с Гранд-каналом, площадью Сан-Марко и сотнями мостов вместо улиц для машин.",
+    "uk": "Місто на північному сході Італії, збудоване на островах лагуни, з Гранд-каналом, площею Сан-Марко та сотнями мостів замість вулиць для машин."
   },
   "images": [
     {

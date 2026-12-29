@@ -3,13 +3,15 @@
     "en": "Karlovy Vary",
     "cs": "Karlovy Vary",
     "de": "Karlsbad",
-    "ru": "Карловы Вары"
+    "ru": "Карловы Вары",
+    "uk": "Карлові Вари"
   },
   "description": {
     "en": "A spa town in West Bohemia, known for its hot springs, colonnades and the Teplá river.",
     "cs": "Lázeňské město v západních Čechách, známé horkými prameny, kolonádami a řekou Teplou.",
     "de": "Kurstadt in Westböhmen (tschechisch Karlovy Vary), bekannt für ihre heißen Quellen, die Kolonnaden und den Fluss Teplá.",
-    "ru": "Курортный город в Западной Чехии, известный горячими источниками, колоннадами и рекой Теплой."
+    "ru": "Курортный город в Западной Чехии, известный горячими источниками, колоннадами и рекой Теплой.",
+    "uk": "Курортне місто в Західній Чехії, відоме гарячими джерелами, колонадами та річкою Тепла."
   },
   "images": [
     {

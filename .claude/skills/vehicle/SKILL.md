@@ -1,6 +1,6 @@
 ---
 name: vehicle
-description: Create or improve a vehicle class (the kind of car, van or coach a transfer or excursion uses, e.g. Standard Car, Minivan, Coach) with its name, description, passenger and luggage capacity and photo, in English, Czech, German and Russian, and save it to the database. Use when the user asks to create, check, review, translate or add a photo to a vehicle.
+description: Create or improve a vehicle class (the kind of car, van or coach a transfer or excursion uses, e.g. Standard Car, Minivan, Coach) with its name, description, passenger and luggage capacity and photo, in English, Czech, German, Russian and Ukrainian, and save it to the database. Use when the user asks to create, check, review, translate or add a photo to a vehicle.
 ---
 
 # Vehicle
@@ -50,20 +50,20 @@ One short paragraph, 2-3 sentences, about 150-300 characters (the API allows 200
 3. Always end with "The exact model depends on availability."
 
 - When the class has no example models (a hired coach), name none and describe the class only.
-- Write model names exactly as the maker does: `Škoda` with the háček in Czech, German and Russian (Russian keeps model names in Latin letters), `Skoda` in English; `Mercedes-Benz Vito`.
+- Write model names exactly as the maker does: `Škoda` with the háček in Czech, German, Russian and Ukrainian (Russian and Ukrainian keep model names in Latin letters), `Skoda` in English; `Mercedes-Benz Vito`.
 
 Example:
 > A comfortable four-door car such as a Skoda Octavia, Volkswagen Passat or Skoda Superb, or a similar model. A good choice for solo travellers, couples and small families. The exact model depends on availability.
 
 ## 5. Languages
 
-Always English (`en`, the default language), Czech (`cs`), German (`de`) and Russian (`ru`). Translate the final English text; the meaning must be identical in all four.
+Always English (`en`, the default language), Czech (`cs`), German (`de`), Russian (`ru`) and Ukrainian (`uk`). Translate the final English text; the meaning must be identical in all five.
 
-| English | Czech | German | Russian |
-|---|---|---|---|
-| or a similar model | případně podobný model | oder ein ähnliches Modell | либо аналогичная модель |
-| The exact model depends on availability. | Konkrétní model závisí na dostupnosti. | Das genaue Modell hängt von der Verfügbarkeit ab. | Конкретная модель зависит от наличия. |
-| luggage compartment | zavazadlový prostor | Gepäckraum | багажный отсек |
+| English | Czech | German | Russian | Ukrainian |
+|---|---|---|---|---|
+| or a similar model | případně podobný model | oder ein ähnliches Modell | либо аналогичная модель | чи аналогічна модель |
+| The exact model depends on availability. | Konkrétní model závisí na dostupnosti. | Das genaue Modell hängt von der Verfügbarkeit ab. | Конкретная модель зависит от наличия. | Конкретна модель залежить від наявності. |
+| luggage compartment | zavazadlový prostor | Gepäckraum | багажный отсек | багажний відсік |
 
 ## 6. Photos
 
@@ -107,6 +107,6 @@ Products link to vehicles by slug in `vehicles` of their `product.json`, sent by
 - [ ] The name is a class, not a model, and matches the names in use.
 - [ ] Capacity comes from the user, or is listed under `verify` as a proposal.
 - [ ] The description has no numbers, no `TBD` promises and ends with "The exact model depends on availability."
-- [ ] EN, CS, DE and RU say the same thing.
+- [ ] EN, CS, DE, RU and UK say the same thing.
 - [ ] Photos have no readable plate or logo and come from an approved site or the user.
 - [ ] Report the `verify` items to the user.

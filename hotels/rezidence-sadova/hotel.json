@@ -12,19 +12,22 @@
     "en": "Rezidence Sadová",
     "cs": "Rezidence Sadová",
     "de": "Rezidence Sadová",
-    "ru": "Резиденция Садова"
+    "ru": "Резиденция Садова",
+    "uk": "Резиденція Садова"
   },
   "shortDescription": {
     "en": "Apart-hotel on Sadová street in Karlovy Vary, next to the Orthodox Church of St Peter and Paul. Some apartments with a kitchenette, free WiFi and parking.",
     "cs": "Aparthotel v Sadové ulici v Karlových Varech, vedle pravoslavného kostela sv. Petra a Pavla. Některé apartmány s kuchyňkou, Wi-Fi zdarma a parkování.",
     "de": "Aparthotel in der Straße Sadová in Karlsbad, neben der orthodoxen Kirche St. Peter und Paul. Einige Apartments mit Küchenzeile, WLAN und Parkplatz kostenlos.",
-    "ru": "Апарт-отель на улице Садова в Карловых Варах, рядом с православным храмом Святых Петра и Павла. Часть апартаментов с кухней, бесплатный Wi-Fi и парковка."
+    "ru": "Апарт-отель на улице Садова в Карловых Варах, рядом с православным храмом Святых Петра и Павла. Часть апартаментов с кухней, бесплатный Wi-Fi и парковка.",
+    "uk": "Апартготель на вулиці Садова в Карлових Варах, поруч із православним храмом Святих Петра і Павла. Частина апартаментів із кухнею, безкоштовний Wi-Fi та парковка."
   },
   "seoDescription": {
     "en": "Rezidence Sadová, Karlovy Vary: apart-hotel, some apartments with kitchenettes, free WiFi and parking, next to the Orthodox Church of St Peter and Paul.",
     "cs": "Rezidence Sadová, Karlovy Vary: aparthotel, část apartmánů s kuchyňkou, Wi-Fi zdarma a parkováním, vedle pravoslavného kostela sv. Petra a Pavla.",
     "de": "Rezidence Sadová in Karlsbad: Aparthotel neben der orthodoxen Kirche St. Peter und Paul, teils mit Küchenzeile, WLAN und Parkplatz kostenlos.",
-    "ru": "Резиденция Садова, Карловы Вары: апарт-отель, часть апартаментов с кухней, бесплатный Wi-Fi и парковка рядом с храмом Святых Петра и Павла."
+    "ru": "Резиденция Садова, Карловы Вары: апарт-отель, часть апартаментов с кухней, бесплатный Wi-Fi и парковка рядом с храмом Святых Петра и Павла.",
+    "uk": "Резиденція Садова, Карлові Вари: апартготель, частина апартаментів із кухнею, безкоштовний Wi-Fi та парковка поруч із храмом Святих Петра і Павла."
   },
   "description": [
     {
@@ -40,6 +43,9 @@
         ],
         "ru": [
           "Резиденция Садова — апарт-отель на улице Садова, 43/45, в Карловых Варах. Вместо гостиничных номеров здесь апартаменты, и в некоторых из них есть своя кухня."
+        ],
+        "uk": [
+          "Резиденція Садова — апартготель на вулиці Садова, 43/45, у Карлових Варах. Замість готельних номерів тут апартаменти, і в деяких із них є власна кухня."
         ]
       }
     },
@@ -48,7 +54,8 @@
         "en": "Apartments",
         "cs": "Apartmány",
         "de": "Apartments",
-        "ru": "Апартаменты"
+        "ru": "Апартаменты",
+        "uk": "Апартаменти"
       },
       "paragraphs": {
         "en": [
@@ -62,6 +69,9 @@
         ],
         "ru": [
           "В апартаментах — кровать king-size, телевизор с плоским экраном и спутниковыми каналами и ванная комната с тропическим душем. Окна спален выходят в тихий внутренний двор."
+        ],
+        "uk": [
+          "В апартаментах — ліжко king-size, телевізор із пласким екраном і супутниковими каналами та ванна кімната з тропічним душем. Вікна спалень виходять у тихий внутрішній двір."
         ]
       }
     },
@@ -70,7 +80,8 @@
         "en": "In the building",
         "cs": "V budově",
         "de": "Im Haus",
-        "ru": "В здании"
+        "ru": "В здании",
+        "uk": "У будівлі"
       },
       "paragraphs": {
         "en": [
@@ -84,6 +95,9 @@
         ],
         "ru": [
           "Для гостей — бесплатный Wi-Fi, парковка и двор с грилем. Курить в здании нельзя, с домашними животными не принимают."
+        ],
+        "uk": [
+          "Для гостей — безкоштовний Wi-Fi, парковка та двір із грилем. Курити в будівлі не можна, із домашніми тваринами не приймають."
         ]
       }
     },
@@ -92,7 +106,8 @@
         "en": "Location",
         "cs": "Poloha",
         "de": "Lage",
-        "ru": "Расположение"
+        "ru": "Расположение",
+        "uk": "Розташування"
       },
       "paragraphs": {
         "en": [
@@ -106,6 +121,9 @@
         ],
         "ru": [
           "Православный храм Святых Петра и Павла — примерно в 70 м, автобусная остановка «Краля Йиржиго» — примерно в 8 минутах ходьбы. Продуктовые магазины и рестораны — в пределах 5 минут пешком."
+        ],
+        "uk": [
+          "Православний храм Святих Петра і Павла — приблизно за 70 м, автобусна зупинка «Краля Їржиго» — приблизно за 8 хвилин ходьби. Продуктові магазини та ресторани — у межах 5 хвилин пішки."
         ]
       }
     }
@@ -117,13 +135,15 @@
         "en": "4 minutes to the springs",
         "cs": "4 minuty k pramenům",
         "de": "4 Minuten bis zu den Quellen",
-        "ru": "4 минуты до источников"
+        "ru": "4 минуты до источников",
+        "uk": "4 хвилини до джерел"
       },
       "text": {
         "en": "The hotel is just a 4-minute walk (or 30 seconds, if you’re Usain Bolt) from the Snake Spring and the Mill Colonnade, where you’ll find famous springs led by the Mill Spring, No. 6.",
         "cs": "Hotel je jen 4 minuty chůze (nebo 30 sekund, pokud jste Usain Bolt) od Hadího pramene a Mlýnské kolonády, kde najdete slavné prameny v čele s Mlýnským pramenem č. 6.",
         "de": "Vom Hotel sind es nur 4 Minuten zu Fuß (oder 30 Sekunden, falls Sie Usain Bolt sind) bis zur Schlangenquelle und zur Mühlbrunnkolonnade mit ihren berühmten Quellen, allen voran dem Mühlbrunnen, Nr. 6.",
-        "ru": "Всего 4 минуты пешком от отеля (или 30 секунд, если вы Усэйн Болт) до Змеиного источника и Мельничной колоннады, где бьют знаменитые источники во главе с Мельничным, № 6."
+        "ru": "Всего 4 минуты пешком от отеля (или 30 секунд, если вы Усэйн Болт) до Змеиного источника и Мельничной колоннады, где бьют знаменитые источники во главе с Мельничным, № 6.",
+        "uk": "Лише 4 хвилини пішки від готелю (або 30 секунд, якщо ви Усейн Болт) до Зміїного джерела та Млинської колонади, де б’ють знамениті джерела на чолі з Млинським, № 6."
       }
     },
     {
@@ -132,13 +152,15 @@
         "en": "One of the most beautiful streets in town",
         "cs": "Jedna z nejkrásnějších ulic ve městě",
         "de": "Eine der schönsten Straßen der Stadt",
-        "ru": "Одна из самых красивых улиц города"
+        "ru": "Одна из самых красивых улиц города",
+        "uk": "Одна з найкрасивіших вулиць міста"
       },
       "text": {
         "en": "Sadová is, in our opinion, one of the most beautiful streets in Karlovy Vary: old spa villas on both sides and the Orthodox Church of St Peter and Paul with its golden domes just 70 m away. Even a walk to the shop feels like sightseeing.",
         "cs": "Sadová je podle nás jedna z nejkrásnějších ulic v Karlových Varech: po obou stranách staré lázeňské vily a jen 70 m odtud pravoslavný kostel sv. Petra a Pavla se zlatými kopulemi. I cesta do obchodu tu působí jako prohlídka města.",
         "de": "Die Sadová ist für uns eine der schönsten Straßen in Karlsbad: alte Kurvillen auf beiden Seiten und nur 70 m weiter die orthodoxe Kirche St. Peter und Paul mit ihren goldenen Kuppeln. Selbst der Weg zum Einkaufen fühlt sich wie ein Stadtrundgang an.",
-        "ru": "Садова, на наш взгляд, одна из самых красивых улиц Карловых Вар: по обе стороны старинные курортные виллы, а всего в 70 м православный храм Святых Петра и Павла с золотыми куполами. Даже поход в магазин здесь похож на экскурсию."
+        "ru": "Садова, на наш взгляд, одна из самых красивых улиц Карловых Вар: по обе стороны старинные курортные виллы, а всего в 70 м православный храм Святых Петра и Павла с золотыми куполами. Даже поход в магазин здесь похож на экскурсию.",
+        "uk": "Садова, на нашу думку, одна з найкрасивіших вулиць Карлових Вар: обабіч старовинні курортні вілли, а лише за 70 м православний храм Святих Петра і Павла із золотими куполами. Навіть похід до магазину тут схожий на екскурсію."
       }
     },
     {
@@ -147,13 +169,15 @@
         "en": "No breakfast: time to be your own chef",
         "cs": "Bez snídaně: buďte sami sobě šéfkuchařem",
         "de": "Kein Frühstück: Hier kochen Sie selbst",
-        "ru": "Без завтраков: время стать шеф-поваром"
+        "ru": "Без завтраков: время стать шеф-поваром",
+        "uk": "Без сніданків: час стати шеф-кухарем"
       },
       "text": {
         "en": "There's no breakfast or dinner at Rezidence Sadová, and no restaurant on site. The good news: some apartments come with their own kitchenette, so you can cook whatever you're craving (assuming you know your way around a kitchen). Not much of a chef? No worries: grocery stores and restaurants are less than a 5-minute walk away.",
         "cs": "Se snídaní ani večeří tu nepočítejte, Rezidence Sadová nemá vlastní restauraci. Některé apartmány ale mají kuchyňku, takže si můžete uvařit přesně to, na co máte chuť (pokud tedy vaření patří mezi vaše silné stránky). A jestli ne, žádná tragédie: obchody s potravinami i restaurace jsou do 5 minut chůze.",
         "de": "In der Rezidence Sadová gibt es weder Frühstück noch Abendessen und kein Restaurant im Haus. Die gute Nachricht: Einige Apartments haben eine eigene Küchenzeile, Sie können also kochen, worauf Sie Lust haben (vorausgesetzt, Sie kennen sich in einer Küche aus). Kochen ist nicht Ihr Ding? Kein Problem: Lebensmittelläden und Restaurants sind keine 5 Gehminuten entfernt.",
-        "ru": "В Rezidence Sadová не подают ни завтраки, ни ужины, да и собственного ресторана здесь нет. Зато в некоторых апартаментах есть кухня, где можно приготовить всё, что душе угодно (если, конечно, вы умеете готовить). Не дружите с плитой? Не беда: продуктовые магазины и рестораны всего в пяти минутах ходьбы."
+        "ru": "В Rezidence Sadová не подают ни завтраки, ни ужины, да и собственного ресторана здесь нет. Зато в некоторых апартаментах есть кухня, где можно приготовить всё, что душе угодно (если, конечно, вы умеете готовить). Не дружите с плитой? Не беда: продуктовые магазины и рестораны всего в пяти минутах ходьбы.",
+        "uk": "У Rezidence Sadová не подають ні сніданків, ні вечерь, та й власного ресторану тут немає. Зате в деяких апартаментах є кухня, де можна приготувати все, чого душа забажає (якщо, звісно, ви вмієте готувати). Не дружите з плитою? Не біда: продуктові магазини та ресторани лише за п’ять хвилин ходьби."
       }
     }
   ],

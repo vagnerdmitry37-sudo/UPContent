@@ -1,6 +1,6 @@
 ---
 name: meeting-point
-description: Create or improve a meeting point (the reusable place where a driver or guide meets the traveller, e.g. an airport arrivals hall or a hotel lobby) with its name, description, coordinates and photo, in English, Czech, German and Russian, and save it to the database. Use when the user asks to create, check, review, translate or add a photo to a meeting point.
+description: Create or improve a meeting point (the reusable place where a driver or guide meets the traveller, e.g. an airport arrivals hall or a hotel lobby) with its name, description, coordinates and photo, in English, Czech, German, Russian and Ukrainian, and save it to the database. Use when the user asks to create, check, review, translate or add a photo to a meeting point.
 ---
 
 # Meeting point
@@ -55,16 +55,16 @@ Example (airport):
 
 ## 5. Languages
 
-Always English (`en`, the default language), Czech (`cs`), German (`de`) and Russian (`ru`). Translate the final English text; the meaning must be identical in all four.
+Always English (`en`, the default language), Czech (`cs`), German (`de`), Russian (`ru`) and Ukrainian (`uk`). Translate the final English text; the meaning must be identical in all five.
 
-| Item | English | Czech | German | Russian |
-|---|---|---|---|---|
-| Prague Airport | Prague Airport | Letiště Praha | Flughafen Prag | Аэропорт Праги |
-| Terminal 1 | Terminal 1 | Terminál 1 | Terminal 1 | Терминал 1 |
-| Arrivals hall | arrivals hall | příletová hala | Ankunftshalle | зал прилёта |
-| Sign with your name | a sign with your name | cedulka s vaším jménem | ein Schild mit Ihrem Namen | табличка с вашим именем |
+| Item | English | Czech | German | Russian | Ukrainian |
+|---|---|---|---|---|---|
+| Prague Airport | Prague Airport | Letiště Praha | Flughafen Prag | Аэропорт Праги | Аеропорт Праги |
+| Terminal 1 | Terminal 1 | Terminál 1 | Terminal 1 | Терминал 1 | Термінал 1 |
+| Arrivals hall | arrivals hall | příletová hala | Ankunftshalle | зал прилёта | зал прильоту |
+| Sign with your name | a sign with your name | cedulka s vaším jménem | ein Schild mit Ihrem Namen | табличка с вашим именем | табличка з вашим ім’ям |
 
-- Keep brand and venue names in Latin letters (`Mattoni Bar`). Czech declines them naturally (`u Mattoni Baru`); Russian keeps them undeclined (`у Mattoni Bar`).
+- Keep brand and venue names in Latin letters (`Mattoni Bar`). Czech declines them naturally (`u Mattoni Baru`); Russian and Ukrainian keep them undeclined (`у Mattoni Bar`, `біля Mattoni Bar`).
 - Sign texts stay as on the sign (usually English) in every language.
 
 ## 6. Coordinates
@@ -109,7 +109,7 @@ Save with `node tools/publish-meeting-point.cjs meeting-points/<slug> [--env loc
 
 - [ ] The name, the description's final spot and the map pin are the same landmark.
 - [ ] The steps are in walking order and the final spot is named once.
-- [ ] EN, CS, DE and RU say the same thing. Sign texts are identical in all four.
+- [ ] EN, CS, DE, RU and UK say the same thing. Sign texts are identical in all five.
 - [ ] No `TBD` promises, times, prices or phone numbers.
 - [ ] Photos show the exact spot and come from an approved site or the user.
 - [ ] Report "Please verify" items and any useful facts left out (for example another terminal) to the user.

@@ -3,13 +3,15 @@
     "en": "Bayreuth",
     "cs": "Bayreuth",
     "de": "Bayreuth",
-    "ru": "Байройт"
+    "ru": "Байройт",
+    "uk": "Байройт"
   },
   "description": {
     "en": "A town in Upper Franconia, Bavaria, known for the Richard Wagner Festival and the Margravial Opera House, a UNESCO World Heritage Site.",
     "cs": "Město v Horních Francích v Bavorsku, známé Wagnerovým festivalem a Markraběcí operou zapsanou na seznam UNESCO.",
     "de": "Stadt in Oberfranken, Bayern, bekannt für die Richard-Wagner-Festspiele und das Markgräfliche Opernhaus, ein UNESCO-Welterbe.",
-    "ru": "Город в Верхней Франконии в Баварии, известный Вагнеровским фестивалем и Маркграфским оперным театром из списка ЮНЕСКО."
+    "ru": "Город в Верхней Франконии в Баварии, известный Вагнеровским фестивалем и Маркграфским оперным театром из списка ЮНЕСКО.",
+    "uk": "Місто у Верхній Франконії в Баварії, відоме Вагнерівським фестивалем і Маркграфським оперним театром зі списку ЮНЕСКО."
   },
   "images": [
     {

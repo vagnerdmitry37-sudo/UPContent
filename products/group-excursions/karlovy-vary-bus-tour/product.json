@@ -18,25 +18,29 @@
     "en": "Karlovy Vary bus tour",
     "cs": "prohlídka Karlových Varů autobusem",
     "de": "Karlsbad Stadtrundfahrt",
-    "ru": "автобусная экскурсия по Карловым Варам"
+    "ru": "автобусная экскурсия по Карловым Варам",
+    "uk": "автобусна екскурсія Карловими Варами"
   },
   "name": {
     "en": "Karlovy Vary Bus Tour: City Sightseeing with a Guide",
     "cs": "Prohlídka Karlových Varů autobusem s průvodcem",
     "de": "Karlsbad Stadtrundfahrt: Sightseeing im Bus mit Guide",
-    "ru": "Автобусная экскурсия по Карловым Варам с гидом"
+    "ru": "Автобусная экскурсия по Карловым Варам с гидом",
+    "uk": "Автобусна екскурсія Карловими Варами з гідом"
   },
   "shortDescription": {
     "en": "Karlovy Vary bus tour with a Russian-speaking guide: two hours of sightseeing around the famous spa town and its history, without a long walk between the sights.",
     "cs": "Prohlídka Karlových Varů autobusem s rusky mluvícím průvodcem: dvě hodiny po slavném lázeňském městě a jeho historii, bez dlouhého přecházení mezi památkami.",
     "de": "Stadtrundfahrt durch Karlsbad mit russischsprachigem Guide: zwei Stunden durch die berühmte Kurstadt und ihre Geschichte, ohne lange Fußwege zwischen den Sehenswürdigkeiten.",
-    "ru": "Автобусная экскурсия по Карловым Варам с русскоязычным гидом: два часа знакомства со знаменитым курортом и его историей без долгих пеших переходов."
+    "ru": "Автобусная экскурсия по Карловым Варам с русскоязычным гидом: два часа знакомства со знаменитым курортом и его историей без долгих пеших переходов.",
+    "uk": "Автобусна екскурсія Карловими Варами з російськомовним гідом: дві години знайомства зі знаменитим курортом і його історією без довгих піших переходів."
   },
   "seoDescription": {
     "en": "Karlovy Vary bus tour in Russian: see the UNESCO-listed spa town in two hours by coach, with a guide who tells you about its history. Book your place.",
     "cs": "Prohlídka Karlových Varů autobusem v ruštině: lázeňské město ze seznamu UNESCO za dvě hodiny, s výkladem průvodce. Rezervujte si místo.",
     "de": "Karlsbad Stadtrundfahrt auf Russisch: die UNESCO-Kurstadt in zwei Stunden im Reisebus, mit einem Guide, der ihre Geschichte erzählt. Jetzt Platz buchen.",
-    "ru": "Автобусная экскурсия по Карловым Варам на русском языке: курорт из списка ЮНЕСКО за два часа, с рассказом гида об истории города. Забронируйте место."
+    "ru": "Автобусная экскурсия по Карловым Варам на русском языке: курорт из списка ЮНЕСКО за два часа, с рассказом гида об истории города. Забронируйте место.",
+    "uk": "Автобусна екскурсія Карловими Варами російською мовою: курорт зі списку ЮНЕСКО за дві години, з розповіддю гіда про історію міста. Забронюйте місце."
   },
   "description": [
     {
@@ -56,6 +60,10 @@
         "ru": [
           "Автобусная экскурсия по Карловым Варам за два часа познакомит вас с курортом. С вами едет русскоязычный гид, который рассказывает о городе и его истории.",
           "Карловы Вары лежат в узкой долине, и многие известные здания стоят на склонах над колоннадами. В 2021 году город вошёл в список Всемирного наследия ЮНЕСКО как один из одиннадцати знаменитых курортов Европы. Вот некоторые из зданий, которыми он известен."
+        ],
+        "uk": [
+          "Автобусна екскурсія Карловими Варами за дві години познайомить вас із курортом. З вами їде російськомовний гід, який розповідає про місто та його історію.",
+          "Карлові Вари лежать у вузькій долині, і багато відомих будівель стоять на схилах над колонадами. 2021 року місто увійшло до списку Світової спадщини ЮНЕСКО як один з одинадцяти знаменитих курортів Європи. Ось деякі з будівель, якими воно відоме."
         ]
       }
     },
@@ -64,7 +72,8 @@
         "en": "Church of St Peter and Paul",
         "cs": "Kostel svatých Petra a Pavla",
         "de": "Kirche St. Peter und Paul",
-        "ru": "Храм Петра и Павла"
+        "ru": "Храм Петра и Павла",
+        "uk": "Храм Петра і Павла"
       },
       "paragraphs": {
         "en": [
@@ -78,6 +87,9 @@
         ],
         "ru": [
           "Золотые купола православного храма поднимаются над виллами района Вестенд. Его построили в 1893–1898 годах в византийском стиле по проекту архитектора Густава Видермана."
+        ],
+        "uk": [
+          "Золоті куполи православного храму здіймаються над віллами району Вестенд. Його збудували в 1893–1898 роках у візантійському стилі за проєктом архітектора Густава Відермана."
         ]
       }
     },
@@ -86,7 +98,8 @@
         "en": "Hotel Imperial",
         "cs": "Hotel Imperial",
         "de": "Hotel Imperial",
-        "ru": "Отель «Империал»"
+        "ru": "Отель «Империал»",
+        "uk": "Готель «Імперіал»"
       },
       "paragraphs": {
         "en": [
@@ -100,6 +113,9 @@
         ],
         "ru": [
           "Длинное здание с красными крышами на склоне над городом — отель «Империал». Он открылся в июне 1912 года после двух лет строительства и хорошо виден из многих точек долины."
+        ],
+        "uk": [
+          "Довга будівля з червоними дахами на схилі над містом — готель «Імперіал». Він відкрився в червні 1912 року після двох років будівництва, і його добре видно з багатьох точок долини."
         ]
       }
     },
@@ -108,7 +124,8 @@
         "en": "Imperial Spa",
         "cs": "Císařské lázně",
         "de": "Kaiserbad",
-        "ru": "Императорские ванны"
+        "ru": "Императорские ванны",
+        "uk": "Імператорські ванни"
       },
       "paragraphs": {
         "en": [
@@ -122,6 +139,9 @@
         ],
         "ru": [
           "Императорские ванны (Císařské lázně) открылись в 1895 году. Их спроектировали венские архитекторы Фельнер и Гельмер, авторы Городского театра и Рыночной колоннады. После большой реставрации здание снова открыли для посетителей в 2023 году."
+        ],
+        "uk": [
+          "Імператорські ванни (Císařské lázně) відкрилися 1895 року. Їх спроєктували віденські архітектори Фельнер і Гельмер, автори Міського театру та Ринкової колонади. Після великої реставрації будівлю знову відкрили для відвідувачів 2023 року."
         ]
       }
     },
@@ -130,7 +150,8 @@
         "en": "Hotel Thermal and the Film Festival",
         "cs": "Hotel Thermal a filmový festival",
         "de": "Hotel Thermal und das Filmfestival",
-        "ru": "Отель «Термал» и кинофестиваль"
+        "ru": "Отель «Термал» и кинофестиваль",
+        "uk": "Готель «Термал» і кінофестиваль"
       },
       "paragraphs": {
         "en": [
@@ -144,6 +165,9 @@
         ],
         "ru": [
           "Бетонная башня отеля «Термал» совсем не похожа на остальной курортный центр. Вера Махонинова и Владимир Махонин спроектировали его как фестивальный дворец, и в 1977 году отель открылся. Международный кинофестиваль в Карловых Варах проходит здесь до сих пор."
+        ],
+        "uk": [
+          "Бетонна вежа готелю «Термал» зовсім не схожа на решту курортного центру. Вєра Махонінова та Владімір Махонін спроєктували його як фестивальний палац, і 1977 року готель відкрився. Міжнародний кінофестиваль у Карлових Варах проходить тут досі."
         ]
       }
     },
@@ -152,7 +176,8 @@
         "en": "Good to Know",
         "cs": "Dobré vědět",
         "de": "Gut zu wissen",
-        "ru": "Полезно знать"
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
       },
       "paragraphs": {
         "en": [
@@ -166,6 +191,9 @@
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Рекомендуем посетить её в начале пребывания: после неё вы будете знать, куда в городе хочется вернуться."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Радимо відвідати її на початку перебування: після неї ви знатимете, куди в місті хочеться повернутися."
         ]
       }
     }
@@ -177,13 +205,15 @@
         "en": "Meeting your guide",
         "cs": "Setkání s průvodcem",
         "de": "Treffen mit dem Guide",
-        "ru": "Встреча с гидом"
+        "ru": "Встреча с гидом",
+        "uk": "Зустріч із гідом"
       },
       "description": {
         "en": ["Your guide meets the group at the meeting point shown on the map, and the bus tour of Karlovy Vary starts from there."],
         "cs": ["Průvodce se se skupinou setká na místě setkání vyznačeném na mapě, odkud začíná prohlídka Karlových Varů autobusem."],
         "de": ["Ihr Guide trifft die Gruppe an dem Treffpunkt, der auf der Karte zu sehen ist. Dort beginnt die Stadtrundfahrt durch Karlsbad."],
-        "ru": ["Гид встречает группу на месте встречи, отмеченном на карте, и оттуда начинается автобусная экскурсия по Карловым Варам."]
+        "ru": ["Гид встречает группу на месте встречи, отмеченном на карте, и оттуда начинается автобусная экскурсия по Карловым Варам."],
+        "uk": ["Гід зустрічає групу на місці зустрічі, позначеному на карті, і звідти починається автобусна екскурсія Карловими Варами."]
       }
     },
     {
@@ -193,13 +223,15 @@
         "en": "Sightseeing tour by coach",
         "cs": "Prohlídka města autobusem",
         "de": "Rundfahrt im Reisebus",
-        "ru": "Обзорная экскурсия на автобусе"
+        "ru": "Обзорная экскурсия на автобусе",
+        "uk": "Оглядова екскурсія автобусом"
       },
       "description": {
         "en": ["You travel around Karlovy Vary by coach, and your guide tells you about the town, its buildings and its history."],
         "cs": ["Autobusem projíždíte Karlovy Vary a průvodce vypráví o městě, jeho stavbách a historii."],
         "de": ["Sie fahren im Reisebus durch Karlsbad, und Ihr Guide erzählt Ihnen von der Stadt, ihren Gebäuden und ihrer Geschichte."],
-        "ru": ["Вы едете на автобусе по Карловым Варам, а гид рассказывает о городе, его зданиях и истории."]
+        "ru": ["Вы едете на автобусе по Карловым Варам, а гид рассказывает о городе, его зданиях и истории."],
+        "uk": ["Ви їдете автобусом по Карлових Варах, а гід розповідає про місто, його будівлі та історію."]
       }
     },
     {
@@ -208,33 +240,37 @@
         "en": "Back at the meeting point",
         "cs": "Konec prohlídky na místě setkání",
         "de": "Zurück am Treffpunkt",
-        "ru": "Окончание на месте встречи"
+        "ru": "Окончание на месте встречи",
+        "uk": "Завершення на місці зустрічі"
       },
       "description": {
         "en": ["The tour ends back at the meeting point."],
         "cs": ["Prohlídka končí opět na místě setkání."],
         "de": ["Die Tour endet wieder am Treffpunkt."],
-        "ru": ["Экскурсия завершается на месте встречи, где и начиналась."]
+        "ru": ["Экскурсия завершается на месте встречи, где и начиналась."],
+        "uk": ["Екскурсія завершується на місці зустрічі, де й починалася."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Транспорт" },
+      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Транспорт", "uk": "Транспорт" },
       "text": {
         "en": "Coach for the whole tour",
         "cs": "Autobus po celou dobu prohlídky",
         "de": "Reisebus für die ganze Tour",
-        "ru": "Автобус на протяжении всей экскурсии"
+        "ru": "Автобус на протяжении всей экскурсии",
+        "uk": "Автобус протягом усієї екскурсії"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид", "uk": "Гід" },
       "text": {
         "en": "Certified Russian-speaking guide",
         "cs": "Certifikovaný rusky mluvící průvodce",
         "de": "Zertifizierter russischsprachiger Guide",
-        "ru": "Сертифицированный русскоязычный гид"
+        "ru": "Сертифицированный русскоязычный гид",
+        "uk": "Сертифікований російськомовний гід"
       }
     }
   ],

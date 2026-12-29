@@ -3,13 +3,15 @@
     "en": "Prague Airport",
     "cs": "Letiště Praha",
     "de": "Flughafen Prag",
-    "ru": "Аэропорт Праги"
+    "ru": "Аэропорт Праги",
+    "uk": "Аеропорт Праги"
   },
   "description": {
     "en": "Václav Havel Airport Prague, the main international airport of the Czech Republic, on the western edge of Prague.",
     "cs": "Letiště Václava Havla Praha, hlavní mezinárodní letiště České republiky, na západním okraji Prahy.",
     "de": "Der Václav-Havel-Flughafen Prag, der wichtigste internationale Flughafen Tschechiens, am westlichen Stadtrand von Prag.",
-    "ru": "Аэропорт имени Вацлава Гавела, главный международный аэропорт Чехии, на западной окраине Праги."
+    "ru": "Аэропорт имени Вацлава Гавела, главный международный аэропорт Чехии, на западной окраине Праги.",
+    "uk": "Аеропорт імені Вацлава Гавела, головний міжнародний аеропорт Чехії, на західній околиці Праги."
   },
   "images": [
     {

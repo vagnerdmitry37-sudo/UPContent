@@ -1,6 +1,6 @@
 ---
 name: individual-transfer-plan
-description: Write the Plan text (the step-by-step "how your transfer works" section, saved to the product's Plan field) for an individual (private) transfer, in English, Czech, German and Russian. Use when the user asks for a plan, transfer plan, "how it works" or steps for an individual or private transfer product. Not for excursions or group transfers, and not for what's included (use transfer-inclusions).
+description: Write the Plan text (the step-by-step "how your transfer works" section, saved to the product's Plan field) for an individual (private) transfer, in English, Czech, German, Russian and Ukrainian. Use when the user asks for a plan, transfer plan, "how it works" or steps for an individual or private transfer product. Not for excursions or group transfers, and not for what's included (use transfer-inclusions).
 ---
 
 # Individual transfer Plan
@@ -78,7 +78,7 @@ If research isn't possible, leave the route facts out and say "no web research p
 - No hype or clichés ("hassle-free", "seamless", "unforgettable", "VIP experience").
 - Don't repeat the short description word for word.
 - **English: plain letters only (A-Z).** Use "Vaclav Havel Airport", a normal hyphen "-", and no en dash. Check the text for non-ASCII characters before showing it.
-- **Czech, German and Russian**: write them natively, with full diacritics in Czech, not word for word. Use the established local place names (Letiště Václava Havla Praha, Karlovy Vary; Václav-Havel-Flughafen Prag, Karlsbad; аэропорт Праги имени Вацлава Гавела, Карловы Вары). Keep the same blocks and the same facts as the English text, and add nothing.
+- **Czech, German, Russian and Ukrainian**: write them natively, with full diacritics in Czech, not word for word. Use the established local place names (Letiště Václava Havla Praha, Karlovy Vary; Václav-Havel-Flughafen Prag, Karlsbad; аэропорт Праги имени Вацлава Гавела, Карловы Вары; аеропорт Праги імені Вацлава Гавела, Карлові Вари). Keep the same blocks and the same facts as the English text, and add nothing.
 
 ## 6. Storage format
 
@@ -111,11 +111,11 @@ Write the Plan into the `plan` list of `product.json`, all languages side by sid
 3. Write the English Plan and measure it. Don't estimate. Save the text to a file in the scratchpad and run:
    `(Get-Content -Raw '<file>' -Encoding UTF8 | Measure-Object -Word).Words`
 4. Self-check: is every promise backed by a `confirmed` row or by the user? Is every route fact sourced? No price or cancellation terms? Only ASCII in the English text?
-5. Write the Czech, German and Russian versions and measure them the same way.
+5. Write the Czech, German, Russian and Ukrainian versions and measure them the same way.
 6. Save the steps in `product.json`, add the notes to `To verify` in `notes.md`, and show the user the English Plan plus the notes:
-   - Words: EN / CS / DE / RU (measured)
+   - Words: EN / CS / DE / RU / UK (measured)
    - Variant used
    - Left out because TBD: <rows from service-standards.md>
    - Sources: <links>
 
-See [examples.md](examples.md) for the approved reference Plan in English, Czech, German and Russian.
+See [examples.md](examples.md) for the approved reference Plan in English, Czech, German, Russian and Ukrainian.

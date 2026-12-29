@@ -20,25 +20,29 @@
     "en": "Bayreuth shopping trip from Karlovy Vary",
     "cs": "nákupní výlet do Bayreuthu z Karlových Varů",
     "de": "Shoppingausflug nach Bayreuth ab Karlsbad",
-    "ru": "шопинг-тур в Байройт из Карловых Вар"
+    "ru": "шопинг-тур в Байройт из Карловых Вар",
+    "uk": "шопінг-тур до Байройта з Карлових Вар"
   },
   "name": {
     "en": "Bayreuth Shopping Day Trip from Karlovy Vary",
     "cs": "Nákupní výlet do Bayreuthu z Karlových Varů",
     "de": "Shoppingausflug nach Bayreuth ab Karlsbad",
-    "ru": "Шопинг-тур в Байройт из Карловых Вар"
+    "ru": "Шопинг-тур в Байройт из Карловых Вар",
+    "uk": "Шопінг-тур до Байройта з Карлових Вар"
   },
   "shortDescription": {
     "en": "Bayreuth shopping trip from Karlovy Vary to Germany: three and a half hours for the Rotmain-Center, the shops of the old town and a walk past the UNESCO-listed opera house.",
     "cs": "Nákupní výlet do Bayreuthu z Karlových Varů: tři a půl hodiny na obchodní centrum Rotmain-Center, obchody ve starém městě a procházku kolem opery zapsané v UNESCO.",
     "de": "Shoppingausflug von Karlsbad nach Bayreuth: dreieinhalb Stunden für das Rotmain-Center, die Geschäfte der Altstadt und einen Spaziergang vorbei am UNESCO-Opernhaus.",
-    "ru": "Шопинг-тур в Байройт из Карловых Вар: три с половиной часа на торговый центр Rotmain-Center, магазины старого города и прогулку к оперному театру из списка ЮНЕСКО."
+    "ru": "Шопинг-тур в Байройт из Карловых Вар: три с половиной часа на торговый центр Rotmain-Center, магазины старого города и прогулку к оперному театру из списка ЮНЕСКО.",
+    "uk": "Шопінг-тур до Байройта з Карлових Вар: три з половиною години на торговий центр Rotmain-Center, магазини старого міста та прогулянку до оперного театру зі списку ЮНЕСКО."
   },
   "seoDescription": {
     "en": "Bayreuth shopping trip from Karlovy Vary: transport to Germany and back, with three and a half hours for the Rotmain-Center and the old town shops.",
     "cs": "Nákupní výlet do Bayreuthu z Karlových Varů: doprava do Německa a zpět a tři a půl hodiny na Rotmain-Center i obchody ve starém městě.",
     "de": "Shoppingausflug nach Bayreuth ab Karlsbad: Hin- und Rückfahrt und dreieinhalb Stunden für das Rotmain-Center und die Geschäfte der Altstadt.",
-    "ru": "Шопинг-тур в Байройт из Карловых Вар: дорога в Германию и обратно, три с половиной часа на Rotmain-Center и магазины старого города."
+    "ru": "Шопинг-тур в Байройт из Карловых Вар: дорога в Германию и обратно, три с половиной часа на Rotmain-Center и магазины старого города.",
+    "uk": "Шопінг-тур до Байройта з Карлових Вар: дорога до Німеччини й назад, три з половиною години на Rotmain-Center і магазини старого міста."
   },
   "description": [
     {
@@ -58,6 +62,10 @@
         "ru": [
           "Шопинг-тур в Байройт из Карловых Вар - это поездка через границу в город в Верхней Франконии, в Баварии. На покупки и прогулку у вас будет около трёх с половиной часов свободного времени, а вечером группа вместе возвращается обратно.",
           "Поездка подойдёт тем, кто ищет немецкие бренды, обувь, косметику или подарки, а заодно хочет увидеть во время пребывания ещё один город Германии."
+        ],
+        "uk": [
+          "Шопінг-тур до Байройта з Карлових Вар - це поїздка через кордон до міста у Верхній Франконії, у Баварії. На покупки та прогулянку у вас буде близько трьох з половиною годин вільного часу, а ввечері група разом повертається назад.",
+          "Поїздка підійде тим, хто шукає німецькі бренди, взуття, косметику чи подарунки, а заразом хоче побачити під час перебування ще одне місто Німеччини."
         ]
       }
     },
@@ -66,7 +74,8 @@
         "en": "Rotmain-Center and Maximilianstrasse",
         "cs": "Rotmain-Center a Maximilianstraße",
         "de": "Rotmain-Center und Maximilianstraße",
-        "ru": "Rotmain-Center и Максимилианштрассе"
+        "ru": "Rotmain-Center и Максимилианштрассе",
+        "uk": "Rotmain-Center і Максиміліанштрасе"
       },
       "paragraphs": {
         "en": [
@@ -84,6 +93,10 @@
         "ru": [
           "Rotmain-Center - большой торговый центр города: одежда, обувь, косметика, аптека и товары для дома под одной крышей.",
           "В нескольких минутах ходьбы - Максимилианштрассе, старая рыночная улица в самом сердце Байройта, с универмагами, магазинами и кафе."
+        ],
+        "uk": [
+          "Rotmain-Center - великий торговий центр міста: одяг, взуття, косметика, аптека та товари для дому під одним дахом.",
+          "За кілька хвилин ходьби - Максиміліанштрасе, стара ринкова вулиця в самому серці Байройта, з універмагами, магазинами та кафе."
         ]
       }
     },
@@ -92,7 +105,8 @@
         "en": "More Than Shopping",
         "cs": "Nejen nákupy",
         "de": "Mehr als Einkaufen",
-        "ru": "Не только покупки"
+        "ru": "Не только покупки",
+        "uk": "Не лише покупки"
       },
       "paragraphs": {
         "en": [
@@ -110,6 +124,10 @@
         "ru": [
           "Байройт был резиденцией маркграфов Бранденбург-Байройтских. Маркграфиня Вильгельмина, сестра Фридриха Великого, оставила городу Маркграфский оперный театр - один из немногих театров XVIII века, сохранившихся почти в первоначальном виде. С 2012 года он входит в список Всемирного наследия ЮНЕСКО.",
           "Город известен на весь мир и Вагнеровским фестивалем, который каждое лето проходит в Фестшпильхаусе на Зелёном холме. В свободное время можно пройти мимо оперного театра, Нового дворца и его сада или посидеть в кафе в старом городе."
+        ],
+        "uk": [
+          "Байройт був резиденцією маркграфів Бранденбург-Байройтських. Маркграфиня Вільгельміна, сестра Фрідріха Великого, залишила місту Маркграфський оперний театр - один із небагатьох театрів XVIII століття, що збереглися майже в первісному вигляді. З 2012 року він входить до списку Світової спадщини ЮНЕСКО.",
+          "Місто відоме на весь світ і Вагнерівським фестивалем, який щоліта проходить у Фестшпільгаусі на Зеленому пагорбі. У вільний час можна пройтися повз оперний театр, Новий палац і його сад або посидіти в кафе у старому місті."
         ]
       }
     },
@@ -118,7 +136,8 @@
         "en": "Good to Know",
         "cs": "Dobré vědět",
         "de": "Gut zu wissen",
-        "ru": "Полезно знать"
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
       },
       "paragraphs": {
         "en": [
@@ -132,6 +151,9 @@
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Поездка ведёт в Германию, поэтому возьмите с собой паспорт. В немецких магазинах платят евро, в большинстве из них можно расплатиться и картой."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Поїздка веде до Німеччини, тому візьміть із собою паспорт. У німецьких магазинах платять євро, у більшості з них можна розрахуватися й карткою."
         ]
       }
     }
@@ -143,13 +165,15 @@
         "en": "Meeting for the Bayreuth trip",
         "cs": "Sraz před výletem do Bayreuthu",
         "de": "Treffen für die Fahrt nach Bayreuth",
-        "ru": "Сбор перед поездкой в Байройт"
+        "ru": "Сбор перед поездкой в Байройт",
+        "uk": "Збір перед поїздкою до Байройта"
       },
       "description": {
         "en": ["The shopping day starts at the meeting point in Karlovy Vary shown on the map, where the group gathers before crossing into Germany."],
         "cs": ["Nákupní den začíná na místě setkání v Karlových Varech, které je vyznačeno na mapě. Odtud skupina vyráží do Německa."],
         "de": ["Der Einkaufstag beginnt an dem Treffpunkt in Karlsbad, der auf der Karte zu sehen ist. Dort trifft sich die Gruppe vor der Fahrt nach Deutschland."],
-        "ru": ["День шопинга начинается на месте встречи в Карловых Варах, отмеченном на карте. Отсюда группа отправляется в Германию."]
+        "ru": ["День шопинга начинается на месте встречи в Карловых Варах, отмеченном на карте. Отсюда группа отправляется в Германию."],
+        "uk": ["День шопінгу починається на місці зустрічі в Карлових Варах, позначеному на карті. Звідси група вирушає до Німеччини."]
       }
     },
     {
@@ -159,13 +183,15 @@
         "en": "Drive to Bayreuth",
         "cs": "Cesta do Bayreuthu",
         "de": "Fahrt nach Bayreuth",
-        "ru": "Дорога в Байройт"
+        "ru": "Дорога в Байройт",
+        "uk": "Дорога до Байройта"
       },
       "description": {
         "en": ["You travel with the group across the border into Germany. The drive takes about two hours."],
         "cs": ["Jedete se skupinou přes hranici do Německa. Cesta trvá asi dvě hodiny."],
         "de": ["Sie fahren mit der Gruppe über die Grenze nach Deutschland. Die Fahrt dauert etwa zwei Stunden."],
-        "ru": ["Вы едете вместе с группой через границу в Германию. Дорога занимает около двух часов."]
+        "ru": ["Вы едете вместе с группой через границу в Германию. Дорога занимает около двух часов."],
+        "uk": ["Ви їдете разом із групою через кордон до Німеччини. Дорога триває близько двох годин."]
       }
     },
     {
@@ -175,13 +201,15 @@
         "en": "Free time for shopping in Bayreuth",
         "cs": "Volný čas na nákupy v Bayreuthu",
         "de": "Freie Zeit zum Einkaufen in Bayreuth",
-        "ru": "Свободное время для шопинга в Байройте"
+        "ru": "Свободное время для шопинга в Байройте",
+        "uk": "Вільний час для шопінгу в Байройті"
       },
       "description": {
         "en": ["About three and a half hours on your own for the Rotmain-Center and the shops and cafes around Maximilianstrasse. Before you set off, you are told where and when the group meets for the journey back."],
         "cs": ["Asi tři a půl hodiny volného času na Rotmain-Center a obchody a kavárny kolem Maximilianstraße. Předem se dozvíte, kde a kdy se skupina sejde na cestu zpět."],
         "de": ["Etwa dreieinhalb Stunden auf eigene Faust für das Rotmain-Center und die Geschäfte und Cafés rund um die Maximilianstraße. Bevor Sie losgehen, erfahren Sie, wann und wo sich die Gruppe zur Rückfahrt trifft."],
-        "ru": ["Около трёх с половиной часов свободного времени на Rotmain-Center, магазины и кафе вокруг Максимилианштрассе. Заранее вам скажут, где и когда группа встречается для обратной дороги."]
+        "ru": ["Около трёх с половиной часов свободного времени на Rotmain-Center, магазины и кафе вокруг Максимилианштрассе. Заранее вам скажут, где и когда группа встречается для обратной дороги."],
+        "uk": ["Близько трьох з половиною годин вільного часу на Rotmain-Center, магазини та кафе навколо Максиміліанштрасе. Заздалегідь вам скажуть, де й коли група зустрічається для зворотної дороги."]
       }
     },
     {
@@ -191,13 +219,15 @@
         "en": "Drive to Karlovy Vary",
         "cs": "Cesta do Karlových Varů",
         "de": "Fahrt nach Karlsbad",
-        "ru": "Дорога в Карловы Вары"
+        "ru": "Дорога в Карловы Вары",
+        "uk": "Дорога до Карлових Вар"
       },
       "description": {
         "en": ["You travel back with the group. The drive takes about an hour and a half."],
         "cs": ["Zpět jedete společně se skupinou. Cesta trvá asi hodinu a půl."],
         "de": ["Sie fahren mit der Gruppe zurück. Die Fahrt dauert etwa anderthalb Stunden."],
-        "ru": ["Вы возвращаетесь вместе с группой. Дорога занимает около полутора часов."]
+        "ru": ["Вы возвращаетесь вместе с группой. Дорога занимает около полутора часов."],
+        "uk": ["Ви повертаєтеся разом із групою. Дорога триває близько півтори години."]
       }
     },
     {
@@ -206,35 +236,39 @@
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
         "de": "Ankunft in Karlsbad",
-        "ru": "Прибытие в Карловы Вары"
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
       },
       "description": {
         "en": ["The day trip ends back at the meeting point, about seven hours after departure."],
         "cs": ["Výlet končí opět na místě setkání, asi sedm hodin po odjezdu."],
         "de": ["Der Tagesausflug endet wieder am Treffpunkt, etwa sieben Stunden nach der Abfahrt."],
-        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через семь часов после выезда."]
+        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через семь часов после выезда."],
+        "uk": ["Екскурсія завершується на місці зустрічі, де й починалася, приблизно через сім годин після виїзду."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер" },
+      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер", "uk": "Трансфер" },
       "text": {
         "en": "From Karlovy Vary to Bayreuth and back",
         "cs": "Z Karlových Varů do Bayreuthu a zpět",
         "de": "Von Karlsbad nach Bayreuth und zurück",
-        "ru": "Из Карловых Вар в Байройт и обратно"
+        "ru": "Из Карловых Вар в Байройт и обратно",
+        "uk": "З Карлових Вар до Байройта й назад"
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Food and drinks", "cs": "Jídlo a pití", "de": "Essen und Getränke", "ru": "Еда и напитки" },
+      "title": { "en": "Food and drinks", "cs": "Jídlo a pití", "de": "Essen und Getränke", "ru": "Еда и напитки", "uk": "Їжа та напої" },
       "text": {
         "en": "You pay for them yourself during your free time.",
         "cs": "Platíte si je sami během volného času.",
         "de": "Sie bezahlen sie in Ihrer freien Zeit selbst.",
-        "ru": "Оплачиваются самостоятельно во время свободного времени."
+        "ru": "Оплачиваются самостоятельно во время свободного времени.",
+        "uk": "Оплачуються самостійно під час вільного часу."
       }
     }
   ],

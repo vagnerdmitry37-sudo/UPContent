@@ -34,25 +34,29 @@
     "en": "private transfer from Prague Airport to Karlovy Vary",
     "cs": "transfer z letiště Praha do Karlových Varů",
     "de": "Privattransfer vom Flughafen Prag nach Karlsbad",
-    "ru": "трансфер из аэропорта Праги в Карловы Вары"
+    "ru": "трансфер из аэропорта Праги в Карловы Вары",
+    "uk": "трансфер з аеропорту Праги до Карлових Вар"
   },
   "name": {
     "en": "Private Transfer from Prague Airport to Karlovy Vary",
     "cs": "Soukromý transfer z letiště Praha do Karlových Varů",
     "de": "Privattransfer vom Flughafen Prag nach Karlsbad",
-    "ru": "Индивидуальный трансфер из аэропорта Праги в Карловы Вары"
+    "ru": "Индивидуальный трансфер из аэропорта Праги в Карловы Вары",
+    "uk": "Індивідуальний трансфер з аеропорту Праги до Карлових Вар"
   },
   "shortDescription": {
     "en": "Private transfer from Prague Airport to Karlovy Vary in a car only for your party. Your driver meets you in the arrivals hall with a name sign and takes you to your hotel or another address.",
     "cs": "Soukromý transfer z letiště Praha do Karlových Varů vozem jen pro vás a vaše spolucestující. Řidič vás přivítá v příletové hale s cedulkou a odveze k hotelu nebo na jinou adresu.",
     "de": "Privattransfer vom Flughafen Prag nach Karlsbad im Auto nur für Sie. Ihr Fahrer erwartet Sie in der Ankunftshalle mit Namensschild und bringt Sie zum Hotel oder zu einer anderen Adresse.",
-    "ru": "Индивидуальный трансфер из аэропорта Праги в Карловы Вары на автомобиле только для вас и ваших спутников. Водитель встретит вас с табличкой в зале прилёта и довезёт до отеля или другого адреса."
+    "ru": "Индивидуальный трансфер из аэропорта Праги в Карловы Вары на автомобиле только для вас и ваших спутников. Водитель встретит вас с табличкой в зале прилёта и довезёт до отеля или другого адреса.",
+    "uk": "Індивідуальний трансфер з аеропорту Праги до Карлових Вар автомобілем лише для вас і ваших супутників. Водій зустріне вас із табличкою в залі прильоту й довезе до готелю або іншої адреси."
   },
   "seoDescription": {
     "en": "Private transfer from Prague Airport to Karlovy Vary: meet your driver in the arrivals hall, with flight monitoring and hotel drop-off. Book your transfer.",
     "cs": "Soukromý transfer z letiště Praha do Karlových Varů: řidič s cedulkou v příletové hale, sledování letu a odvoz až k hotelu. Rezervujte si transfer.",
     "de": "Privattransfer vom Flughafen Prag nach Karlsbad: Empfang in der Ankunftshalle, Blick auf Ihre Flugzeiten und Fahrt bis zum Hotel. Jetzt Transfer buchen.",
-    "ru": "Трансфер из аэропорта Праги в Карловы Вары: встреча с табличкой в зале прилёта, отслеживание рейса и поездка прямо до отеля. Забронируйте трансфер."
+    "ru": "Трансфер из аэропорта Праги в Карловы Вары: встреча с табличкой в зале прилёта, отслеживание рейса и поездка прямо до отеля. Забронируйте трансфер.",
+    "uk": "Трансфер з аеропорту Праги до Карлових Вар: зустріч із табличкою в залі прильоту, відстеження рейсу та поїздка просто до готелю. Забронюйте трансфер."
   },
   "description": [
     {
@@ -80,6 +84,12 @@
           "Укажите номер рейса при бронировании, и мы будем за ним следить. Если самолёт прилетит раньше или позже, мы изменим время встречи по фактическому прилёту. Если вы едете с детьми, попросите детские кресла: они бесплатные.",
           "Маршрут проходит в основном по автомагистрали D6 и обычно занимает около 1,5 часа в зависимости от дорожной ситуации. После перелёта не нужно стоять в очереди на такси или ждать рейсовый автобус с чемоданами.",
           "Забронируйте индивидуальный трансфер из аэропорта в Карловы Вары заранее, и водитель будет ждать вас к прилёту."
+        ],
+        "uk": [
+          "Наш трансфер з аеропорту Праги до Карлових Вар — це індивідуальний автомобіль із водієм, який відвезе вас з аеропорту імені Вацлава Гавела (PRG) до готелю, санаторію або за іншою адресою в місті. В автомобілі будете лише ви та ваші супутники: це зручно і сім’ям, і парам, і тим, хто їде у справах.",
+          "Вкажіть номер рейсу під час бронювання, і ми за ним стежитимемо. Якщо літак прилетить раніше або пізніше, ми змінимо час зустрічі за фактичним прильотом. Якщо ви їдете з дітьми, попросіть дитячі крісла: вони безкоштовні.",
+          "Маршрут пролягає переважно автомагістраллю D6 і зазвичай триває близько 1,5 години залежно від дорожньої ситуації. Після перельоту не потрібно стояти в черзі на таксі або чекати рейсового автобуса з валізами.",
+          "Забронюйте індивідуальний трансфер з аеропорту до Карлових Вар заздалегідь, і водій чекатиме на вас до прильоту."
         ]
       }
     }
@@ -91,7 +101,8 @@
         "en": "Meeting your driver at Prague Airport",
         "cs": "Setkání s řidičem na letišti Praha",
         "de": "Treffen mit dem Fahrer am Flughafen Prag",
-        "ru": "Встреча с водителем в аэропорту Праги"
+        "ru": "Встреча с водителем в аэропорту Праги",
+        "uk": "Зустріч із водієм в аеропорту Праги"
       },
       "description": {
         "en": [
@@ -105,6 +116,9 @@
         ],
         "ru": [
           "Ваш индивидуальный трансфер из аэропорта Праги в Карловы Вары начинается в зале прилёта вашего терминала: Терминал 1 — для рейсов из стран вне Шенгенской зоны, Терминал 2 — для рейсов из стран Шенгена. При бронировании выберите место встречи в своём терминале. Водитель будет ждать вас там с табличкой с вашим именем."
+        ],
+        "uk": [
+          "Ваш індивідуальний трансфер з аеропорту Праги до Карлових Вар починається в залі прильоту вашого термінала: Термінал 1 — для рейсів із країн поза Шенгенською зоною, Термінал 2 — для рейсів із країн Шенгену. Під час бронювання виберіть місце зустрічі у своєму терміналі. Водій чекатиме на вас там із табличкою з вашим ім’ям."
         ]
       }
     },
@@ -114,7 +128,8 @@
         "en": "Flight monitoring",
         "cs": "Sledování letu",
         "de": "Wir verfolgen Ihren Flug",
-        "ru": "Отслеживание рейса"
+        "ru": "Отслеживание рейса",
+        "uk": "Відстеження рейсу"
       },
       "description": {
         "en": [
@@ -128,6 +143,9 @@
         ],
         "ru": [
           "Мы проверяем время прибытия вашего рейса в Прагу. Если вы прилетите раньше или рейс задержится, мы соответственно перенесём время встречи."
+        ],
+        "uk": [
+          "Ми перевіряємо час прибуття вашого рейсу до Праги. Якщо ви прилетите раніше або рейс затримається, ми відповідно перенесемо час зустрічі."
         ]
       }
     },
@@ -137,7 +155,8 @@
         "en": "Help with your luggage",
         "cs": "Pomoc se zavazadly",
         "de": "Hilfe mit dem Gepäck",
-        "ru": "Помощь с багажом"
+        "ru": "Помощь с багажом",
+        "uk": "Допомога з багажем"
       },
       "description": {
         "en": [
@@ -151,6 +170,9 @@
         ],
         "ru": [
           "Водитель поприветствует вас, поможет с багажом и проводит к автомобилю."
+        ],
+        "uk": [
+          "Водій привітає вас, допоможе з багажем і проведе до автомобіля."
         ]
       }
     },
@@ -161,7 +183,8 @@
         "en": "Your private journey",
         "cs": "Vaše soukromá cesta",
         "de": "Ihre private Fahrt",
-        "ru": "Ваша индивидуальная поездка"
+        "ru": "Ваша индивидуальная поездка",
+        "uk": "Ваша індивідуальна поїздка"
       },
       "description": {
         "en": [
@@ -175,6 +198,9 @@
         ],
         "ru": [
           "Вы едете из аэропорта Праги прямо в Карловы Вары, в основном по автомагистрали D6, без других пассажиров и без остановок ради них. Точное время в пути зависит от дорожной ситуации."
+        ],
+        "uk": [
+          "Ви їдете з аеропорту Праги просто до Карлових Вар, переважно автомагістраллю D6, без інших пасажирів і без зупинок заради них. Точний час у дорозі залежить від дорожньої ситуації."
         ]
       }
     },
@@ -184,7 +210,8 @@
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
         "de": "Ankunft in Karlsbad",
-        "ru": "Прибытие в Карловы Вары"
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
       },
       "description": {
         "en": [
@@ -198,6 +225,9 @@
         ],
         "ru": [
           "Трансфер «от двери до двери» заканчивается у вашего отеля, санатория или по другому адресу в Карловых Варах, который вы укажете. По прибытии водитель поможет с багажом."
+        ],
+        "uk": [
+          "Трансфер «від дверей до дверей» закінчується біля вашого готелю, санаторію або за іншою адресою в Карлових Варах, яку ви вкажете. Після прибуття водій допоможе з багажем."
         ]
       }
     }
@@ -208,13 +238,15 @@
         "en": "Private car",
         "cs": "Soukromý vůz",
         "de": "Privates Auto",
-        "ru": "Индивидуальный автомобиль"
+        "ru": "Индивидуальный автомобиль",
+        "uk": "Індивідуальний автомобіль"
       },
       "text": {
         "en": "Car and driver only for you and your travel companions",
         "cs": "Vůz s řidičem pouze pro vás a vaše spolucestující",
         "de": "Auto und Fahrer nur für Sie und Ihre Mitreisenden",
-        "ru": "Автомобиль с водителем только для вас и ваших спутников"
+        "ru": "Автомобиль с водителем только для вас и ваших спутников",
+        "uk": "Автомобіль із водієм лише для вас і ваших супутників"
       }
     },
     {
@@ -222,13 +254,15 @@
         "en": "Meet and greet",
         "cs": "Uvítání na letišti",
         "de": "Empfang am Flughafen",
-        "ru": "Встреча с табличкой"
+        "ru": "Встреча с табличкой",
+        "uk": "Зустріч із табличкою"
       },
       "text": {
         "en": "In the arrivals hall at Prague Airport (PRG), with a sign showing your name",
         "cs": "V příletové hale letiště Praha (PRG), s cedulkou s vaším jménem",
         "de": "In der Ankunftshalle am Flughafen Prag (PRG), mit einem Schild mit Ihrem Namen",
-        "ru": "В зале прилёта аэропорта Праги (PRG), с табличкой с вашим именем"
+        "ru": "В зале прилёта аэропорта Праги (PRG), с табличкой с вашим именем",
+        "uk": "У залі прильоту аеропорту Праги (PRG), з табличкою з вашим ім’ям"
       }
     },
     {
@@ -236,13 +270,15 @@
         "en": "Flight monitoring",
         "cs": "Sledování letu",
         "de": "Anpassung an Ihren Flug",
-        "ru": "Отслеживание рейса"
+        "ru": "Отслеживание рейса",
+        "uk": "Відстеження рейсу"
       },
       "text": {
         "en": "Pickup time adjusted if your flight lands early or late",
         "cs": "Čas vyzvednutí upravíme, pokud přiletíte dříve nebo později",
         "de": "Andere Abholzeit, wenn Ihr Flug früher oder später landet",
-        "ru": "Время встречи корректируется при раннем или позднем прилёте"
+        "ru": "Время встречи корректируется при раннем или позднем прилёте",
+        "uk": "Час зустрічі коригується в разі раннього або пізнього прильоту"
       }
     },
     {
@@ -250,13 +286,15 @@
         "en": "Luggage help",
         "cs": "Pomoc se zavazadly",
         "de": "Hilfe mit dem Gepäck",
-        "ru": "Помощь с багажом"
+        "ru": "Помощь с багажом",
+        "uk": "Допомога з багажем"
       },
       "text": {
         "en": "At Prague Airport and on arrival in Karlovy Vary",
         "cs": "Na letišti Praha i po příjezdu do Karlových Varů",
         "de": "Am Flughafen Prag und bei der Ankunft in Karlsbad",
-        "ru": "В аэропорту Праги и по прибытии в Карловы Вары"
+        "ru": "В аэропорту Праги и по прибытии в Карловы Вары",
+        "uk": "В аеропорту Праги та після прибуття до Карлових Вар"
       }
     },
     {
@@ -264,13 +302,15 @@
         "en": "Door-to-door drop-off",
         "cs": "Ode dveří ke dveřím",
         "de": "Fahrt bis vor die Tür",
-        "ru": "От двери до двери"
+        "ru": "От двери до двери",
+        "uk": "Від дверей до дверей"
       },
       "text": {
         "en": "At your hotel or any other address in Karlovy Vary",
         "cs": "Až k vašemu hotelu nebo na jinou adresu v Karlových Varech",
         "de": "Zu Ihrem Hotel oder jeder anderen Adresse in Karlsbad",
-        "ru": "До вашего отеля или другого адреса в Карловых Варах"
+        "ru": "До вашего отеля или другого адреса в Карловых Варах",
+        "uk": "До вашого готелю або іншої адреси в Карлових Варах"
       }
     },
     {
@@ -278,13 +318,15 @@
         "en": "Fuel, tolls and parking",
         "cs": "Palivo, mýtné a parkování",
         "de": "Kraftstoff, Maut und Parken",
-        "ru": "Топливо, дороги и парковка"
+        "ru": "Топливо, дороги и парковка",
+        "uk": "Пальне, дороги та парковка"
       },
       "text": {
         "en": "Motorway tolls and airport parking are in the price",
         "cs": "Dálniční poplatky i parkování na letišti jsou v ceně",
         "de": "Autobahngebühren und Parken am Flughafen sind im Preis enthalten",
-        "ru": "Платные дороги и парковка в аэропорту входят в цену"
+        "ru": "Платные дороги и парковка в аэропорту входят в цену",
+        "uk": "Платні дороги та парковка в аеропорту входять у ціну"
       }
     },
     {
@@ -292,13 +334,15 @@
         "en": "Child seats",
         "cs": "Dětské sedačky",
         "de": "Kindersitze",
-        "ru": "Детские кресла"
+        "ru": "Детские кресла",
+        "uk": "Дитячі крісла"
       },
       "text": {
         "en": "Free of charge, on request",
         "cs": "Zdarma, na vyžádání",
         "de": "Kostenlos, auf Anfrage",
-        "ru": "Бесплатно, по запросу"
+        "ru": "Бесплатно, по запросу",
+        "uk": "Безкоштовно, на запит"
       }
     }
   ],
@@ -308,13 +352,15 @@
         "en": "Route changes",
         "cs": "Změny trasy",
         "de": "Änderungen der Strecke",
-        "ru": "Изменение маршрута"
+        "ru": "Изменение маршрута",
+        "uk": "Зміна маршруту"
       },
       "text": {
         "en": "Contact us first to agree a detour or new destination and its extra cost",
         "cs": "Zajížďku nebo jiný cíl během cesty nejprve domluvte s námi, včetně příplatku",
         "de": "Sprechen Sie einen Umweg oder ein neues Ziel und die Mehrkosten vorher mit uns ab",
-        "ru": "Заезд по пути или новый пункт назначения сначала согласуйте с нами, включая доплату"
+        "ru": "Заезд по пути или новый пункт назначения сначала согласуйте с нами, включая доплату",
+        "uk": "Заїзд дорогою або новий пункт призначення спочатку узгодьте з нами, включно з доплатою"
       }
     },
     {
@@ -322,13 +368,15 @@
         "en": "Tips",
         "cs": "Spropitné",
         "de": "Trinkgeld",
-        "ru": "Чаевые"
+        "ru": "Чаевые",
+        "uk": "Чайові"
       },
       "text": {
         "en": "For your driver, optional and up to you",
         "cs": "Pro řidiče, dobrovolné a podle vašeho uvážení",
         "de": "Für Ihren Fahrer, freiwillig und nach Ihrem Ermessen",
-        "ru": "Для водителя, по вашему желанию"
+        "ru": "Для водителя, по вашему желанию",
+        "uk": "Для водія, за вашим бажанням"
       }
     }
   ],

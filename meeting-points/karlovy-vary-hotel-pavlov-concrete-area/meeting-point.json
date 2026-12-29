@@ -3,13 +3,15 @@
     "en": "Karlovy Vary, Hotel Pavlov – Concrete Area near the Hotel",
     "cs": "Karlovy Vary, hotel Pavlov – betonová plocha u hotelu",
     "de": "Karlsbad, Hotel Pavlov – Betonfläche in der Nähe des Hotels",
-    "ru": "Карловы Вары, отель Pavlov – бетонная площадка рядом с отелем"
+    "ru": "Карловы Вары, отель Pavlov – бетонная площадка рядом с отелем",
+    "uk": "Карлові Вари, готель Pavlov – бетонний майданчик поруч із готелем"
   },
   "description": {
     "en": "The meeting point is in Karlovy Vary, a short walk from Hotel Pavlov towards Hotel Thermal, not at the hotel entrance. Please wait outside on the small concrete area by the road at the agreed departure time, where your guide or driver will meet the group.",
     "cs": "Místo setkání je v Karlových Varech, kousek od hotelu Pavlov směrem k hotelu Thermal, ne přímo u vchodu do hotelu. V dohodnutý čas odjezdu prosím čekejte venku na malé betonové ploše u silnice, kde se s vámi setká průvodce nebo řidič.",
     "de": "Der Treffpunkt liegt in Karlsbad (Karlovy Vary), wenige Schritte vom Hotel Pavlov in Richtung Hotel Thermal, nicht am Hoteleingang. Bitte warten Sie zur vereinbarten Abfahrtszeit draußen auf der kleinen Betonfläche an der Straße. Dort trifft Ihr Guide oder Fahrer die Gruppe.",
-    "ru": "Место встречи находится в Карловых Варах, недалеко от отеля Pavlov в сторону отеля Thermal, а не у входа в отель. В согласованное время отправления, пожалуйста, ожидайте на улице, на небольшой бетонной площадке у дороги, где вас встретит гид или водитель."
+    "ru": "Место встречи находится в Карловых Варах, недалеко от отеля Pavlov в сторону отеля Thermal, а не у входа в отель. В согласованное время отправления, пожалуйста, ожидайте на улице, на небольшой бетонной площадке у дороги, где вас встретит гид или водитель.",
+    "uk": "Місце зустрічі розташоване в Карлових Варах, неподалік від готелю Pavlov у бік готелю Thermal, а не біля входу до готелю. В узгоджений час відправлення, будь ласка, чекайте надворі, на невеликому бетонному майданчику біля дороги, де вас зустріне гід або водій."
   },
   "latitude": 50.228526,
   "longitude": 12.878347,

@@ -18,25 +18,29 @@
     "en": "Loket Castle tour from Karlovy Vary",
     "cs": "výlet na hrad Loket z Karlových Varů",
     "de": "Ausflug zur Burg Loket ab Karlsbad",
-    "ru": "экскурсия в замок Локет из Карловых Вар"
+    "ru": "экскурсия в замок Локет из Карловых Вар",
+    "uk": "екскурсія до замку Локет із Карлових Вар"
   },
   "name": {
     "en": "Loket Castle Tour from Karlovy Vary: Prison & Meteorite",
     "cs": "Výlet na hrad Loket z Karlových Varů: vězení a meteorit",
     "de": "Burg Loket ab Karlsbad: Ausflug zu Verlies und Meteorit",
-    "ru": "Экскурсия в замок Локет из Карловых Вар: темница и метеорит"
+    "ru": "Экскурсия в замок Локет из Карловых Вар: темница и метеорит",
+    "uk": "Екскурсія до замку Локет із Карлових Вар: темниця та метеорит"
   },
   "shortDescription": {
     "en": "Loket Castle tour from Karlovy Vary with a Russian-speaking guide: a royal castle above the Ohre river, its old prison cells, a dragon and a piece of a famous meteorite.",
     "cs": "Výlet na hrad Loket z Karlových Varů s rusky mluvícím průvodcem: královský hrad nad Ohří, staré vězeňské kobky, drak Šarkan a kus slavného meteoritu.",
     "de": "Ausflug von Karlsbad zur Burg Loket mit russischsprachigem Guide: eine königliche Burg über der Eger, ihr altes Gefängnis, ein Drache und ein Stück eines berühmten Meteoriten.",
-    "ru": "Экскурсия в замок Локет из Карловых Вар с русскоязычным гидом: королевский замок над рекой Огрже, старая тюрьма, дракон Шаркан и часть знаменитого метеорита."
+    "ru": "Экскурсия в замок Локет из Карловых Вар с русскоязычным гидом: королевский замок над рекой Огрже, старая тюрьма, дракон Шаркан и часть знаменитого метеорита.",
+    "uk": "Екскурсія до замку Локет із Карлових Вар із російськомовним гідом: королівський замок над річкою Огрже, стара в’язниця, дракон Шаркан і частина знаменитого метеорита."
   },
   "seoDescription": {
     "en": "Loket Castle tour from Karlovy Vary: three hours with a guide and transport, a medieval royal castle, its prison and the Casino Royale town. Book your place.",
     "cs": "Výlet na hrad Loket z Karlových Varů: tři hodiny s průvodcem a dopravou, královský hrad, vězení a město z filmu Casino Royale. Rezervujte si místo.",
     "de": "Ausflug zur Burg Loket ab Karlsbad: drei Stunden mit Guide und Fahrt, königliche Burg, altes Gefängnis und die Stadt aus „Casino Royale“. Jetzt buchen.",
-    "ru": "Экскурсия в замок Локет из Карловых Вар: 3 часа с гидом и трансфером, королевский замок, темница и город из «Казино Рояль». Забронируйте место."
+    "ru": "Экскурсия в замок Локет из Карловых Вар: 3 часа с гидом и трансфером, королевский замок, темница и город из «Казино Рояль». Забронируйте место.",
+    "uk": "Екскурсія до замку Локет із Карлових Вар: 3 години з гідом і трансфером, королівський замок, темниця та місто з «Казино Рояль». Забронюйте місце."
   },
   "description": [
     {
@@ -56,6 +60,10 @@
         "ru": [
           "Экскурсия в замок Локет из Карловых Вар знакомит со средневековым королевским замком примерно в 12 км от курорта. Вместе с дорогой туда и обратно она занимает три часа, то есть одну половину дня.",
           "Замок стоит на гранитной скале, которую огибает река Огрже. Её изгиб похож на согнутую руку, отсюда и название: «локет» по-чешски значит «локоть»."
+        ],
+        "uk": [
+          "Екскурсія до замку Локет із Карлових Вар знайомить із середньовічним королівським замком приблизно за 12 км від курорту. Разом із дорогою туди й назад вона триває три години, тобто одну половину дня.",
+          "Замок стоїть на гранітній скелі, яку огинає річка Огрже. Її вигин схожий на зігнуту руку, звідси й назва: «локет» чеською означає «лікоть»."
         ]
       }
     },
@@ -64,7 +72,8 @@
         "en": "A Royal Castle",
         "cs": "Královský hrad",
         "de": "Eine königliche Burg",
-        "ru": "Королевский замок"
+        "ru": "Королевский замок",
+        "uk": "Королівський замок"
       },
       "paragraphs": {
         "en": [
@@ -78,6 +87,9 @@
         ],
         "ru": [
           "Локет основали на рубеже XI и XII веков, вероятно, как пограничную крепость, а позже он стал убежищем королевской семьи. В 1319 году, во время волнений против короля Иоанна Люксембургского, здесь держали под стражей его трёхлетнего сына, будущего императора Карла IV. Став взрослым, он всё равно любил сюда приезжать."
+        ],
+        "uk": [
+          "Локет заснували на межі XI і XII століть, імовірно, як прикордонну фортецю, а згодом він став притулком королівської родини. 1319 року, під час заворушень проти короля Іоанна Люксембурзького, тут тримали під вартою його трирічного сина, майбутнього імператора Карла IV. Ставши дорослим, він однаково любив сюди приїжджати."
         ]
       }
     },
@@ -86,7 +98,8 @@
         "en": "The Meteorite and the Dragon",
         "cs": "Meteorit a drak Šarkan",
         "de": "Der Meteorit und der Drache",
-        "ru": "Метеорит и дракон Шаркан"
+        "ru": "Метеорит и дракон Шаркан",
+        "uk": "Метеорит і дракон Шаркан"
       },
       "paragraphs": {
         "en": [
@@ -104,6 +117,10 @@
         "ru": [
           "В музее замка выставлена подлинная часть Локетского метеорита, одной из древнейших находок такого рода в мире. По легенде, это бургграф, которого проклятие превратило в железо. Метеоритом интересовался и Гёте. Самый большой фрагмент сейчас хранится в Музее естествознания в Вене.",
           "Высота романской башни — 26 метров, с неё открывается широкий вид на окрестности. В башне живёт и Шаркан, добродушный локетский дракон."
+        ],
+        "uk": [
+          "У музеї замку виставлено справжню частину Локетського метеорита, однієї з найдавніших знахідок такого роду у світі. За легендою, це бургграф, якого прокляття перетворило на залізо. Метеоритом цікавився і Ґете. Найбільший фрагмент зараз зберігається в Музеї природознавства у Відні.",
+          "Висота романської вежі — 26 метрів, з неї відкривається широкий краєвид на околиці. У вежі живе й Шаркан, добродушний локетський дракон."
         ]
       }
     },
@@ -112,7 +129,8 @@
         "en": "The Castle Prison",
         "cs": "Hradní vězení",
         "de": "Das Burggefängnis",
-        "ru": "Тюрьма в замке"
+        "ru": "Тюрьма в замке",
+        "uk": "В’язниця в замку"
       },
       "paragraphs": {
         "en": [
@@ -126,6 +144,9 @@
         ],
         "ru": [
           "В XIX веке замок перестроили в городскую тюрьму, которая работала до 1948 года. Несколько этажей холодных и сырых камер сохранились в прежнем виде. Сейчас в них экспозиция средневековых пыток с движущимися фигурами в человеческий рост и звуком."
+        ],
+        "uk": [
+          "У XIX столітті замок перебудували на міську в’язницю, яка діяла до 1948 року. Кілька поверхів холодних і вогких камер збереглися в колишньому вигляді. Зараз у них експозиція середньовічних тортур із рухомими фігурами на людський зріст і звуком."
         ]
       }
     },
@@ -134,7 +155,8 @@
         "en": "Goethe and James Bond in Loket",
         "cs": "Goethe a James Bond v Lokti",
         "de": "Goethe und James Bond in Loket",
-        "ru": "Гёте и Джеймс Бонд в Локете"
+        "ru": "Гёте и Джеймс Бонд в Локете",
+        "uk": "Ґете і Джеймс Бонд у Локеті"
       },
       "paragraphs": {
         "en": [
@@ -148,6 +170,9 @@
         ],
         "ru": [
           "В 1823 году Гёте отпраздновал в Локете своё 74-летие. А поклонники Джеймса Бонда могут узнать город по фильму «Казино Рояль» (2006), где его улицы изображают город в Черногории."
+        ],
+        "uk": [
+          "1823 року Ґете відсвяткував у Локеті своє 74-річчя. А шанувальники Джеймса Бонда можуть упізнати місто за фільмом «Казино Рояль» (2006), де його вулиці зображують місто в Чорногорії."
         ]
       }
     },
@@ -156,7 +181,8 @@
         "en": "Good to Know",
         "cs": "Dobré vědět",
         "de": "Gut zu wissen",
-        "ru": "Полезно знать"
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
       },
       "paragraphs": {
         "en": [
@@ -174,6 +200,10 @@
         "ru": [
           "Экскурсия проходит на русском языке и подходит детям от 6 лет. Экспозицию пыток рекомендуем детям от 10 лет. С домашними животными в замок не пускают.",
           "В замке идёт ремонт, поэтому некоторые большие залы могут быть закрыты до конца февраля 2027 года."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою та підходить дітям від 6 років. Експозицію тортур радимо дітям від 10 років. Із домашніми тваринами до замку не пускають.",
+          "У замку триває ремонт, тому деякі великі зали можуть бути зачинені до кінця лютого 2027 року."
         ]
       }
     }
@@ -185,13 +215,15 @@
         "en": "Meeting for the Loket Castle tour",
         "cs": "Sraz před výletem na hrad Loket",
         "de": "Treffen für die Fahrt zur Burg Loket",
-        "ru": "Сбор перед экскурсией в замок Локет"
+        "ru": "Сбор перед экскурсией в замок Локет",
+        "uk": "Збір перед екскурсією до замку Локет"
       },
       "description": {
         "en": ["The tour starts at the meeting point in Karlovy Vary shown on the map. Loket is only about 12 km away."],
         "cs": ["Výlet začíná na místě setkání v Karlových Varech, které je vyznačeno na mapě. Loket je odtud jen asi 12 km."],
         "de": ["Die Tour beginnt an dem Treffpunkt in Karlsbad, der auf der Karte zu sehen ist. Loket ist nur etwa 12 km entfernt."],
-        "ru": ["Экскурсия начинается на месте встречи в Карловых Варах, отмеченном на карте. До Локета отсюда всего около 12 км."]
+        "ru": ["Экскурсия начинается на месте встречи в Карловых Варах, отмеченном на карте. До Локета отсюда всего около 12 км."],
+        "uk": ["Екскурсія починається на місці зустрічі в Карлових Варах, позначеному на карті. До Локета звідси лише близько 12 км."]
       }
     },
     {
@@ -201,13 +233,15 @@
         "en": "Drive to Loket",
         "cs": "Cesta do Lokte",
         "de": "Fahrt nach Loket",
-        "ru": "Дорога в Локет"
+        "ru": "Дорога в Локет",
+        "uk": "Дорога до Локета"
       },
       "description": {
         "en": ["The drive takes about 15 to 20 minutes."],
         "cs": ["Cesta trvá asi 15 až 20 minut."],
         "de": ["Die Fahrt dauert etwa 15 bis 20 Minuten."],
-        "ru": ["Дорога занимает около 15-20 минут."]
+        "ru": ["Дорога занимает около 15-20 минут."],
+        "uk": ["Дорога триває близько 15-20 хвилин."]
       }
     },
     {
@@ -217,13 +251,15 @@
         "en": "Loket Castle with a guide",
         "cs": "Hrad Loket s průvodcem",
         "de": "Burg Loket mit Guide",
-        "ru": "Замок Локет с гидом"
+        "ru": "Замок Локет с гидом",
+        "uk": "Замок Локет із гідом"
       },
       "description": {
         "en": ["You go inside the castle with your guide and see its historic rooms, the piece of the meteorite, the dragon and the old prison with the torture exhibition. You buy the castle ticket on the spot."],
         "cs": ["S průvodcem si hrad prohlédnete uvnitř: historické místnosti, část meteoritu, draka Šarkana a staré vězení s expozicí útrpného práva. Vstupenku si koupíte na místě."],
         "de": ["Sie gehen mit Ihrem Guide in die Burg und sehen die historischen Räume, das Stück des Meteoriten, den Drachen und das alte Gefängnis mit der Folterausstellung. Die Eintrittskarte kaufen Sie vor Ort."],
-        "ru": ["Вместе с гидом вы осмотрите замок внутри: исторические помещения, часть метеорита, дракона Шаркана и старую тюрьму с экспозицией пыток. Входной билет покупается на месте."]
+        "ru": ["Вместе с гидом вы осмотрите замок внутри: исторические помещения, часть метеорита, дракона Шаркана и старую тюрьму с экспозицией пыток. Входной билет покупается на месте."],
+        "uk": ["Разом із гідом ви оглянете замок усередині: історичні приміщення, частину метеорита, дракона Шаркана та стару в’язницю з експозицією тортур. Вхідний квиток купують на місці."]
       }
     },
     {
@@ -233,13 +269,15 @@
         "en": "Drive to Karlovy Vary",
         "cs": "Cesta do Karlových Varů",
         "de": "Fahrt nach Karlsbad",
-        "ru": "Дорога в Карловы Вары"
+        "ru": "Дорога в Карловы Вары",
+        "uk": "Дорога до Карлових Вар"
       },
       "description": {
         "en": ["You travel back with the group."],
         "cs": ["Zpět jedete společně se skupinou."],
         "de": ["Sie fahren mit der Gruppe zurück."],
-        "ru": ["Вы возвращаетесь вместе с группой."]
+        "ru": ["Вы возвращаетесь вместе с группой."],
+        "uk": ["Ви повертаєтеся разом із групою."]
       }
     },
     {
@@ -248,53 +286,59 @@
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
         "de": "Ankunft in Karlsbad",
-        "ru": "Прибытие в Карловы Вары"
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
       },
       "description": {
         "en": ["The tour ends back at the meeting point, about three hours after departure."],
         "cs": ["Výlet končí opět na místě setkání, asi tři hodiny po odjezdu."],
         "de": ["Die Tour endet wieder am Treffpunkt, etwa drei Stunden nach der Abfahrt."],
-        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через три часа после выезда."]
+        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через три часа после выезда."],
+        "uk": ["Екскурсія завершується на місці зустрічі, де й починалася, приблизно через три години після виїзду."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер" },
+      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер", "uk": "Трансфер" },
       "text": {
         "en": "From Karlovy Vary to Loket and back",
         "cs": "Z Karlových Varů do Lokte a zpět",
         "de": "Von Karlsbad nach Loket und zurück",
-        "ru": "Из Карловых Вар в Локет и обратно"
+        "ru": "Из Карловых Вар в Локет и обратно",
+        "uk": "З Карлових Вар до Локета й назад"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид", "uk": "Гід" },
       "text": {
         "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Loket; by coach, the guide travels with the group and leads the tour on arrival.",
         "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Lokti, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
         "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Loket, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
-        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Локте, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Локте, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
+        "uk": "Сертифікований російськомовний гід. Під час поїздки мінівеном гід зустрічає групу в Локеті, а під час поїздки туристичним автобусом супроводжує її в дорозі та проводить екскурсію після прибуття."
       }
     },
     {
-      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "de": "Audioempfänger und Ohrhörer", "ru": "Аудиооборудование" },
+      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "de": "Audioempfänger und Ohrhörer", "ru": "Аудиооборудование", "uk": "Аудіообладнання" },
       "text": {
         "en": "So you can hear the guide clearly in the group",
         "cs": "Abyste průvodce ve skupině dobře slyšeli",
         "de": "Damit Sie den Guide in der Gruppe gut hören",
-        "ru": "Чтобы хорошо слышать гида в группе"
+        "ru": "Чтобы хорошо слышать гида в группе",
+        "uk": "Щоб добре чути гіда в групі"
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Castle ticket", "cs": "Vstupenka na hrad", "de": "Eintritt in die Burg", "ru": "Входной билет в замок" },
+      "title": { "en": "Castle ticket", "cs": "Vstupenka na hrad", "de": "Eintritt in die Burg", "ru": "Входной билет в замок", "uk": "Вхідний квиток до замку" },
       "text": {
         "en": "You need one to go inside. Buy it on the spot: adults 220 CZK (10 EUR), children, students and seniors 190 CZK (8 EUR).",
         "cs": "Budete ji potřebovat ke vstupu na hrad. Koupíte si ji na místě: dospělí 220 Kč (10 €), děti, studenti a senioři 190 Kč (8 €).",
         "de": "Sie brauchen eine Eintrittskarte. Kaufen Sie sie vor Ort: Erwachsene 220 CZK (10 EUR), Kinder, Studierende und Senioren 190 CZK (8 EUR).",
-        "ru": "Нужен для входа в замок. Оплачивается на месте: взрослые - 220 крон (10 €), дети, студенты и пенсионеры - 190 крон (8 €)."
+        "ru": "Нужен для входа в замок. Оплачивается на месте: взрослые - 220 крон (10 €), дети, студенты и пенсионеры - 190 крон (8 €).",
+        "uk": "Потрібен для входу до замку. Оплачується на місці: дорослі - 220 крон (10 €), діти, студенти та пенсіонери - 190 крон (8 €)."
       }
     }
   ],

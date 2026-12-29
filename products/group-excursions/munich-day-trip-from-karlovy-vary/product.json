@@ -21,25 +21,29 @@
     "en": "Munich day trip from Karlovy Vary",
     "cs": "výlet do Mnichova z Karlových Varů",
     "de": "Tagesausflug nach München ab Karlsbad",
-    "ru": "экскурсия в Мюнхен из Карловых Вар"
+    "ru": "экскурсия в Мюнхен из Карловых Вар",
+    "uk": "екскурсія до Мюнхена з Карлових Вар"
   },
   "name": {
     "en": "Munich Day Trip from Karlovy Vary: Marienplatz & Old Town",
     "cs": "Výlet do Mnichova z Karlových Varů: Marienplatz a centrum",
     "de": "Tagesausflug nach München ab Karlsbad: Altstadt mit Guide",
-    "ru": "Экскурсия в Мюнхен из Карловых Вар: столица Баварии"
+    "ru": "Экскурсия в Мюнхен из Карловых Вар: столица Баварии",
+    "uk": "Екскурсія до Мюнхена з Карлових Вар: столиця Баварії"
   },
   "shortDescription": {
     "en": "Munich day trip from Karlovy Vary with a Russian-speaking guide: Marienplatz, the Frauenkirche, the Viktualienmarkt and the Residenz, then almost three hours of free time.",
     "cs": "Výlet do Mnichova z Karlových Varů s rusky mluvícím průvodcem: Marienplatz, kostel Frauenkirche, trh Viktualienmarkt a Rezidence, potom téměř tři hodiny volna.",
     "de": "Tagesausflug von Karlsbad nach München mit russischsprachigem Guide: Marienplatz, Frauenkirche, Viktualienmarkt und Residenz, danach fast drei Stunden freie Zeit.",
-    "ru": "Экскурсия в Мюнхен из Карловых Вар с русскоязычным гидом: Мариенплац, Фрауэнкирхе, рынок Виктуалиенмаркт и Резиденция, а затем почти три часа свободного времени."
+    "ru": "Экскурсия в Мюнхен из Карловых Вар с русскоязычным гидом: Мариенплац, Фрауэнкирхе, рынок Виктуалиенмаркт и Резиденция, а затем почти три часа свободного времени.",
+    "uk": "Екскурсія до Мюнхена з Карлових Вар із російськомовним гідом: Марієнплац, Фрауенкірхе, ринок Віктуалієнмаркт і Резиденція, а потім майже три години вільного часу."
   },
   "seoDescription": {
     "en": "Munich day trip from Karlovy Vary: a two-hour guided walk from Marienplatz to Odeonsplatz, free time for Bavarian food and transport both ways. Book your place.",
     "cs": "Výlet do Mnichova z Karlových Varů: dvě hodiny s průvodcem po centru, volný čas na bavorskou kuchyni a doprava tam i zpět. Rezervujte si místo.",
     "de": "Tagesausflug nach München ab Karlsbad: zweistündiger Rundgang vom Marienplatz zum Odeonsplatz, freie Zeit und Hin- und Rückfahrt. Jetzt Platz buchen.",
-    "ru": "Экскурсия в Мюнхен из Карловых Вар: 2 часа с гидом по центру, свободное время для баварской кухни и дорога туда и обратно. Забронируйте место."
+    "ru": "Экскурсия в Мюнхен из Карловых Вар: 2 часа с гидом по центру, свободное время для баварской кухни и дорога туда и обратно. Забронируйте место.",
+    "uk": "Екскурсія до Мюнхена з Карлових Вар: 2 години з гідом центром, вільний час для баварської кухні та дорога туди й назад. Забронюйте місце."
   },
   "description": [
     {
@@ -59,6 +63,10 @@
         "ru": [
           "Экскурсия в Мюнхен из Карловых Вар знакомит со столицей Баварии за один день. Вы выезжаете рано утром, осматриваете с гидом главные места центра, а потом гуляете самостоятельно.",
           "Более 700 лет, с 1180 по 1918 год, Баварией правила одна династия — Виттельсбахи. Их дворец, церкви и площади до сих пор определяют облик центра Мюнхена, и гид расскажет вам их историю."
+        ],
+        "uk": [
+          "Екскурсія до Мюнхена з Карлових Вар знайомить зі столицею Баварії за один день. Ви виїжджаєте рано вранці, оглядаєте з гідом головні місця центру, а потім гуляєте самостійно.",
+          "Понад 700 років, з 1180 до 1918 року, Баварією правила одна династія — Віттельсбахи. Їхній палац, церкви та площі досі визначають вигляд центру Мюнхена, і гід розповість вам їхню історію."
         ]
       }
     },
@@ -67,7 +75,8 @@
         "en": "Marienplatz and the New Town Hall",
         "cs": "Marienplatz a Nová radnice",
         "de": "Marienplatz und Neues Rathaus",
-        "ru": "Мариенплац и Новая ратуша"
+        "ru": "Мариенплац и Новая ратуша",
+        "uk": "Марієнплац і Нова ратуша"
       },
       "paragraphs": {
         "en": [
@@ -81,6 +90,9 @@
         ],
         "ru": [
           "Мариенплац — главная площадь Мюнхена с 1158 года. Новая ратуша выглядит средневековой, но строить её начали только в 1867 году. Каждый день в 11 и 12 часов на её башне под звон колоколов движутся фигуры: они изображают герцогскую свадьбу 1568 года и танец бочаров."
+        ],
+        "uk": [
+          "Марієнплац — головна площа Мюнхена з 1158 року. Нова ратуша має середньовічний вигляд, але будувати її почали лише 1867 року. Щодня об 11 і 12 годині на її вежі під дзвін рухаються фігури: вони зображують герцогське весілля 1568 року й танець бондарів."
         ]
       }
     },
@@ -89,7 +101,8 @@
         "en": "Frauenkirche and the Devil's Footprint",
         "cs": "Frauenkirche a čertova stopa",
         "de": "Frauenkirche und Teufelstritt",
-        "ru": "Фрауэнкирхе и след дьявола"
+        "ru": "Фрауэнкирхе и след дьявола",
+        "uk": "Фрауенкірхе та слід диявола"
       },
       "paragraphs": {
         "en": [
@@ -103,6 +116,9 @@
         ],
         "ru": [
           "Две башни Фрауэнкирхе высотой почти 99 метров — символ города. Готическую церковь из кирпича начали строить в 1468 году и закончили всего за 20 лет. След ноги у входа, по легенде, оставил сам дьявол."
+        ],
+        "uk": [
+          "Дві вежі Фрауенкірхе заввишки майже 99 метрів — символ міста. Готичну церкву з цегли почали будувати 1468 року й завершили лише за 20 років. Слід ноги біля входу, за легендою, залишив сам диявол."
         ]
       }
     },
@@ -111,7 +127,8 @@
         "en": "Residenz and Odeonsplatz",
         "cs": "Rezidence a Odeonsplatz",
         "de": "Residenz und Odeonsplatz",
-        "ru": "Резиденция и Одеонсплац"
+        "ru": "Резиденция и Одеонсплац",
+        "uk": "Резиденція та Одеонсплац"
       },
       "paragraphs": {
         "en": [
@@ -125,6 +142,9 @@
         ],
         "ru": [
           "Резиденция была дворцом баварских правителей до 1918 года, это самый большой городской дворец Германии. Рядом находится площадь Одеонсплац, похожая на итальянскую: образцом для Фельдхеррнхалле стала лоджия во Флоренции, а жёлтая Театинеркирхе построена в стиле итальянского барокко."
+        ],
+        "uk": [
+          "Резиденція була палацом баварських правителів до 1918 року, це найбільший міський палац Німеччини. Поруч розташована площа Одеонсплац, схожа на італійську: взірцем для Фельдхеррнгалле стала лоджія у Флоренції, а жовту Театинеркірхе збудовано в стилі італійського бароко."
         ]
       }
     },
@@ -133,7 +153,8 @@
         "en": "Bavarian Food and Beer",
         "cs": "Bavorská kuchyně a pivo",
         "de": "Bayerisches Essen und Bier",
-        "ru": "Баварская кухня и пиво"
+        "ru": "Баварская кухня и пиво",
+        "uk": "Баварська кухня та пиво"
       },
       "paragraphs": {
         "en": [
@@ -147,6 +168,9 @@
         ],
         "ru": [
           "Продуктовый рынок Виктуалиенмаркт работает с 1807 года, здесь продают хлеб, сыры и колбасы. В свободное время можно попробовать белые колбаски или баварское пиво. Гид подскажет, где поесть, например в пивной «Хофбройхаус», основанной в 1589 году как герцогская пивоварня."
+        ],
+        "uk": [
+          "Продуктовий ринок Віктуалієнмаркт працює з 1807 року, тут продають хліб, сири та ковбаси. У вільний час можна скуштувати білі ковбаски або баварське пиво. Гід підкаже, де поїсти, наприклад у пивній «Гофбройгаус», заснованій 1589 року як герцогська пивоварня."
         ]
       }
     },
@@ -155,7 +179,8 @@
         "en": "Good to Know",
         "cs": "Dobré vědět",
         "de": "Gut zu wissen",
-        "ru": "Полезно знать"
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
       },
       "paragraphs": {
         "en": [
@@ -169,6 +194,9 @@
         ],
         "ru": [
           "Экскурсия проходит на русском языке. День будет долгим: дорога занимает около четырёх часов в одну сторону, а время зависит от ситуации на дороге. Для прогулки наденьте удобную обувь. Вы пересекаете границу Германии, поэтому не забудьте паспорт (гражданам ЕС достаточно удостоверения личности)."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. День буде довгим: дорога триває близько чотирьох годин в один бік, а час залежить від ситуації на дорозі. Для прогулянки взуйте зручне взуття. Ви перетинаєте кордон Німеччини, тому не забудьте паспорт (громадянам ЄС достатньо посвідчення особи)."
         ]
       }
     }
@@ -180,13 +208,15 @@
         "en": "Early meeting for Munich",
         "cs": "Ranní sraz před cestou do Mnichova",
         "de": "Frühes Treffen für München",
-        "ru": "Утренний сбор перед поездкой в Мюнхен"
+        "ru": "Утренний сбор перед поездкой в Мюнхен",
+        "uk": "Ранковий збір перед поїздкою до Мюнхена"
       },
       "description": {
         "en": ["The long day in Bavaria starts early in the morning at the meeting point in Karlovy Vary shown on the map."],
         "cs": ["Dlouhý den v Bavorsku začíná brzy ráno na místě setkání v Karlových Varech, které je vyznačeno na mapě."],
         "de": ["Der lange Tag in Bayern beginnt früh am Morgen an dem Treffpunkt in Karlsbad, der auf der Karte zu sehen ist."],
-        "ru": ["Долгий день в Баварии начинается рано утром на месте встречи в Карловых Варах, отмеченном на карте."]
+        "ru": ["Долгий день в Баварии начинается рано утром на месте встречи в Карловых Варах, отмеченном на карте."],
+        "uk": ["Довгий день у Баварії починається рано вранці на місці зустрічі в Карлових Варах, позначеному на карті."]
       }
     },
     {
@@ -196,13 +226,15 @@
         "en": "Journey to Munich",
         "cs": "Cesta do Mnichova",
         "de": "Fahrt nach München",
-        "ru": "Дорога в Мюнхен"
+        "ru": "Дорога в Мюнхен",
+        "uk": "Дорога до Мюнхена"
       },
       "description": {
         "en": ["The journey takes about four hours."],
         "cs": ["Cesta trvá asi čtyři hodiny."],
         "de": ["Die Fahrt dauert etwa vier Stunden."],
-        "ru": ["Дорога занимает около четырёх часов."]
+        "ru": ["Дорога занимает около четырёх часов."],
+        "uk": ["Дорога триває близько чотирьох годин."]
       }
     },
     {
@@ -212,13 +244,15 @@
         "en": "Guided walk through Munich",
         "cs": "Prohlídka Mnichova s průvodcem",
         "de": "Rundgang mit Guide durch München",
-        "ru": "Прогулка по Мюнхену с гидом"
+        "ru": "Прогулка по Мюнхену с гидом",
+        "uk": "Прогулянка Мюнхеном із гідом"
       },
       "description": {
         "en": ["In about two hours you see Marienplatz with the New Town Hall, the Viktualienmarkt, the Frauenkirche, the Residenz and Odeonsplatz."],
         "cs": ["Asi za dvě hodiny uvidíte Marienplatz s Novou radnicí, trh Viktualienmarkt, kostel Frauenkirche, Rezidenci a náměstí Odeonsplatz."],
         "de": ["In etwa zwei Stunden sehen Sie den Marienplatz mit dem Neuen Rathaus, den Viktualienmarkt, die Frauenkirche, die Residenz und den Odeonsplatz."],
-        "ru": ["Примерно за два часа вы увидите Мариенплац с Новой ратушей, рынок Виктуалиенмаркт, церковь Фрауэнкирхе, Резиденцию и площадь Одеонсплац."]
+        "ru": ["Примерно за два часа вы увидите Мариенплац с Новой ратушей, рынок Виктуалиенмаркт, церковь Фрауэнкирхе, Резиденцию и площадь Одеонсплац."],
+        "uk": ["Приблизно за дві години ви побачите Марієнплац із Новою ратушею, ринок Віктуалієнмаркт, церкву Фрауенкірхе, Резиденцію та площу Одеонсплац."]
       }
     },
     {
@@ -228,13 +262,15 @@
         "en": "Free time in Munich",
         "cs": "Volný čas v Mnichově",
         "de": "Freie Zeit in München",
-        "ru": "Свободное время в Мюнхене"
+        "ru": "Свободное время в Мюнхене",
+        "uk": "Вільний час у Мюнхені"
       },
       "description": {
         "en": ["You have almost three hours to yourself for a meal, a stroll or shopping. Your guide recommends places with Bavarian food."],
         "cs": ["Máte téměř tři hodiny pro sebe na jídlo, procházku nebo nákupy. Průvodce vám doporučí podniky s bavorskou kuchyní."],
         "de": ["Sie haben fast drei Stunden für sich, zum Essen, Bummeln oder Einkaufen. Ihr Guide empfiehlt Lokale mit bayerischer Küche."],
-        "ru": ["У вас есть почти три часа, чтобы поесть, погулять или сделать покупки. Гид подскажет места с баварской кухней."]
+        "ru": ["У вас есть почти три часа, чтобы поесть, погулять или сделать покупки. Гид подскажет места с баварской кухней."],
+        "uk": ["У вас є майже три години, щоб поїсти, погуляти або зробити покупки. Гід підкаже місця з баварською кухнею."]
       }
     },
     {
@@ -244,13 +280,15 @@
         "en": "Return to Karlovy Vary",
         "cs": "Návrat do Karlových Varů",
         "de": "Rückfahrt nach Karlsbad",
-        "ru": "Возвращение в Карловы Вары"
+        "ru": "Возвращение в Карловы Вары",
+        "uk": "Повернення до Карлових Вар"
       },
       "description": {
         "en": ["The group gathers after the free time and sets off. The journey takes about four hours."],
         "cs": ["Po volném čase se skupina sejde a vydá se na cestu zpět. Cesta trvá asi čtyři hodiny."],
         "de": ["Nach der freien Zeit trifft sich die Gruppe und fährt los. Die Fahrt dauert etwa vier Stunden."],
-        "ru": ["После свободного времени группа собирается и отправляется обратно. Дорога занимает около четырёх часов."]
+        "ru": ["После свободного времени группа собирается и отправляется обратно. Дорога занимает около четырёх часов."],
+        "uk": ["Після вільного часу група збирається й вирушає назад. Дорога триває близько чотирьох годин."]
       }
     },
     {
@@ -259,53 +297,59 @@
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
         "de": "Ankunft in Karlsbad",
-        "ru": "Прибытие в Карловы Вары"
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
       },
       "description": {
         "en": ["The day trip ends back at the meeting point, about thirteen and a half hours after departure."],
         "cs": ["Výlet končí opět na místě setkání, asi třináct a půl hodiny po odjezdu."],
         "de": ["Der Tagesausflug endet wieder am Treffpunkt, etwa dreizehneinhalb Stunden nach der Abfahrt."],
-        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через тринадцать с половиной часов после выезда."]
+        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через тринадцать с половиной часов после выезда."],
+        "uk": ["Екскурсія завершується на місці зустрічі, де й починалася, приблизно через тринадцять з половиною годин після виїзду."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер" },
+      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер", "uk": "Трансфер" },
       "text": {
         "en": "From Karlovy Vary to Munich and back",
         "cs": "Z Karlových Varů do Mnichova a zpět",
         "de": "Von Karlsbad nach München und zurück",
-        "ru": "Из Карловых Вар в Мюнхен и обратно"
+        "ru": "Из Карловых Вар в Мюнхен и обратно",
+        "uk": "З Карлових Вар до Мюнхена й назад"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид", "uk": "Гід" },
       "text": {
         "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Munich; by coach, the guide travels with the group and leads the tour on arrival.",
         "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Mnichově, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
         "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in München, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
-        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Мюнхене, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Мюнхене, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
+        "uk": "Сертифікований російськомовний гід. Під час поїздки мінівеном гід зустрічає групу в Мюнхені, а під час поїздки туристичним автобусом супроводжує її в дорозі та проводить екскурсію після прибуття."
       }
     },
     {
-      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "de": "Audioempfänger und Ohrhörer", "ru": "Аудиооборудование" },
+      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "de": "Audioempfänger und Ohrhörer", "ru": "Аудиооборудование", "uk": "Аудіообладнання" },
       "text": {
         "en": "So you can hear the guide clearly in the group",
         "cs": "Abyste průvodce ve skupině dobře slyšeli",
         "de": "Damit Sie den Guide in der Gruppe gut hören",
-        "ru": "Чтобы хорошо слышать гида в группе"
+        "ru": "Чтобы хорошо слышать гида в группе",
+        "uk": "Щоб добре чути гіда в групі"
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Food and drinks", "cs": "Jídlo a nápoje", "de": "Essen und Getränke", "ru": "Еда и напитки" },
+      "title": { "en": "Food and drinks", "cs": "Jídlo a nápoje", "de": "Essen und Getränke", "ru": "Еда и напитки", "uk": "Їжа та напої" },
       "text": {
         "en": "You choose and pay for your meal yourself during the free time.",
         "cs": "Jídlo si ve volném čase vybíráte a platíte sami.",
         "de": "Sie wählen und bezahlen Ihr Essen in der freien Zeit selbst.",
-        "ru": "В свободное время вы сами выбираете, где поесть, и оплачиваете заказ."
+        "ru": "В свободное время вы сами выбираете, где поесть, и оплачиваете заказ.",
+        "uk": "У вільний час ви самі вибираєте, де поїсти, і оплачуєте замовлення."
       }
     }
   ],

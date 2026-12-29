@@ -23,25 +23,29 @@
     "en": "Karlovy Vary walking tour",
     "cs": "pěší prohlídka Karlových Varů",
     "de": "Karlsbad Stadtrundgang",
-    "ru": "пешеходная экскурсия по Карловым Варам"
+    "ru": "пешеходная экскурсия по Карловым Варам",
+    "uk": "пішохідна екскурсія Карловими Варами"
   },
   "name": {
     "en": "Karlovy Vary Walking Tour: Colonnades & Hot Springs",
     "cs": "Pěší prohlídka Karlových Varů: kolonády a minerální prameny",
     "de": "Karlsbad Stadtrundgang: Kolonnaden und heiße Quellen",
-    "ru": "Пешеходная экскурсия по Карловым Варам: колоннады и источники"
+    "ru": "Пешеходная экскурсия по Карловым Варам: колоннады и источники",
+    "uk": "Пішохідна екскурсія Карловими Варами: колонади та джерела"
   },
   "shortDescription": {
     "en": "Karlovy Vary walking tour with a Russian-speaking guide: taste the mineral springs, see the Market and Mill Colonnades and the Hot Spring (Vridlo), and finish at Grandhotel Pupp.",
     "cs": "Pěší prohlídka Karlových Varů s rusky mluvícím průvodcem: ochutnávka minerálních pramenů, Tržní a Mlýnská kolonáda, gejzír Vřídlo a závěr u Grandhotelu Pupp.",
     "de": "Stadtrundgang durch Karlsbad mit russischsprachigem Guide: Mineralquellen probieren, Marktkolonnade, Mühlbrunnkolonnade und Sprudel sehen, Ende am Grandhotel Pupp.",
-    "ru": "Прогулка по курортному центру Карловых Вар с русскоязычным гидом: дегустация минеральной воды, Рыночная и Мельничная колоннады, гейзер Вржидло и Гранд-отель Пупп."
+    "ru": "Прогулка по курортному центру Карловых Вар с русскоязычным гидом: дегустация минеральной воды, Рыночная и Мельничная колоннады, гейзер Вржидло и Гранд-отель Пупп.",
+    "uk": "Прогулянка курортним центром Карлових Вар із російськомовним гідом: дегустація мінеральної води, Ринкова та Млинська колонади, гейзер Вржидло й Гранд-готель Пупп."
   },
   "seoDescription": {
     "en": "Karlovy Vary walking tour in Russian: 1.5 hours among the spa colonnades, with mineral water tasting, the Hot Spring (Vridlo) and Grandhotel Pupp. Book a place.",
     "cs": "Pěší prohlídka Karlových Varů v ruštině: 1,5 hodiny mezi kolonádami, ochutnávka minerální vody, gejzír Vřídlo a Grandhotel Pupp. Rezervujte si místo.",
     "de": "Karlsbad Stadtrundgang auf Russisch: 1,5 Stunden zwischen den Kolonnaden, mit Mineralwasser-Verkostung, Sprudel und Grandhotel Pupp. Jetzt Tour buchen.",
-    "ru": "Пешеходная экскурсия по Карловым Варам на русском языке: 1,5 часа, главные колоннады, дегустация воды, гейзер и Гранд-отель Пупп. Забронируйте место."
+    "ru": "Пешеходная экскурсия по Карловым Варам на русском языке: 1,5 часа, главные колоннады, дегустация воды, гейзер и Гранд-отель Пупп. Забронируйте место.",
+    "uk": "Пішохідна екскурсія Карловими Варами російською мовою: 1,5 години, головні колонади, дегустація води, гейзер і Гранд-готель Пупп. Забронюйте місце."
   },
   "description": [
     {
@@ -61,6 +65,10 @@
         "ru": [
           "Пешеходная экскурсия по Карловым Варам за полтора часа познакомит вас с курортом. Её ведёт русскоязычный гид, который живёт в этом городе. Вы пройдёте от Городского театра до Гранд-отеля Пупп мимо главных колоннад и по дороге попробуете минеральную воду из нескольких источников.",
           "Начало маршрута выбрано не случайно. Театр открылся в 1886 году, а построили его по проекту венских архитекторов Фельнера и Гельмера — авторов Рыночной колоннады."
+        ],
+        "uk": [
+          "Пішохідна екскурсія Карловими Варами за півтори години познайомить вас із курортом. Її проводить російськомовний гід, який живе в цьому місті. Ви пройдете від Міського театру до Гранд-готелю Пупп повз головні колонади й дорогою скуштуєте мінеральну воду з кількох джерел.",
+          "Початок маршруту вибрано не випадково. Театр відкрився 1886 року, а збудували його за проєктом віденських архітекторів Фельнера і Гельмера — авторів Ринкової колонади."
         ]
       }
     },
@@ -69,7 +77,8 @@
         "en": "Market Colonnade and the First Tasting",
         "cs": "Tržní kolonáda a první ochutnávka",
         "de": "Marktkolonnade und der erste Schluck",
-        "ru": "Рыночная колоннада и первая дегустация"
+        "ru": "Рыночная колоннада и первая дегустация",
+        "uk": "Ринкова колонада та перша дегустація"
       },
       "paragraphs": {
         "en": [
@@ -83,6 +92,9 @@
         ],
         "ru": [
           "Рыночная колоннада — белая деревянная постройка в швейцарском стиле, законченная в 1883 году, с резьбой, похожей на кружево. Здесь находятся источник Карла IV и Рыночный источник, и с них начинается дегустация. Гид расскажет, что содержится в воде и зачем местным кружкам носик."
+        ],
+        "uk": [
+          "Ринкова колонада — біла дерев’яна споруда у швейцарському стилі, завершена 1883 року, з різьбленням, схожим на мереживо. Тут розташовані джерело Карла IV і Ринкове джерело, і з них починається дегустація. Гід розповість, що містить вода і навіщо місцевим кухликам носик."
         ]
       }
     },
@@ -91,7 +103,8 @@
         "en": "Mill Colonnade",
         "cs": "Mlýnská kolonáda",
         "de": "Mühlbrunnkolonnade",
-        "ru": "Мельничная колоннада"
+        "ru": "Мельничная колоннада",
+        "uk": "Млинська колонада"
       },
       "paragraphs": {
         "en": [
@@ -105,6 +118,9 @@
         ],
         "ru": [
           "Самую большую колоннаду Карловых Вар построили в 1871–1881 годах по проекту Йозефа Зитека, архитектора Национального театра в Праге. Под её каменными сводами бьют пять источников. Здесь гид рассказывает о знаменитых гостях города — от Петра I до Гёте, Бетховена и Шопена."
+        ],
+        "uk": [
+          "Найбільшу колонаду Карлових Вар збудували в 1871–1881 роках за проєктом Йозефа Зітека, архітектора Національного театру в Празі. Під її кам’яними склепіннями б’ють п’ять джерел. Тут гід розповідає про знаменитих гостей міста — від Петра I до Ґете, Бетховена та Шопена."
         ]
       }
     },
@@ -113,7 +129,8 @@
         "en": "Hot Spring (Vridlo)",
         "cs": "Gejzír Vřídlo",
         "de": "Sprudel (Vřídlo)",
-        "ru": "Гейзер Вржидло"
+        "ru": "Гейзер Вржидло",
+        "uk": "Гейзер Вржидло"
       },
       "paragraphs": {
         "en": [
@@ -127,6 +144,9 @@
         ],
         "ru": [
           "Вржидло — самый известный источник Карловых Вар. Его горячая вода (более 70 °C) бьёт фонтаном на высоту до 12 метров. Колоннада из стекла и бетона вокруг него построена в 1975 году и совсем не похожа на своих нарядных соседок."
+        ],
+        "uk": [
+          "Вржидло — найвідоміше джерело Карлових Вар. Його гаряча вода (понад 70 °C) б’є фонтаном на висоту до 12 метрів. Колонаду зі скла й бетону навколо нього збудовано 1975 року, і вона зовсім не схожа на своїх ошатних сусідок."
         ]
       }
     },
@@ -135,7 +155,8 @@
         "en": "Moser Glass and Grandhotel Pupp",
         "cs": "Sklo Moser a Grandhotel Pupp",
         "de": "Moser-Glas und Grandhotel Pupp",
-        "ru": "Стекло Moser и Гранд-отель Пупп"
+        "ru": "Стекло Moser и Гранд-отель Пупп",
+        "uk": "Скло Moser і Гранд-готель Пупп"
       },
       "paragraphs": {
         "en": [
@@ -149,6 +170,9 @@
         ],
         "ru": [
           "По пути к последней остановке вы увидите бутик Moser и узнаете историю этой стекольной компании, основанной в Карловых Варах в 1857 году. Прогулка заканчивается у Гранд-отеля Пупп, история которого началась в 1701 году. Поклонники Джеймса Бонда узнают в нём отель «Сплендид» из фильма «Казино Рояль»."
+        ],
+        "uk": [
+          "Дорогою до останньої зупинки ви побачите бутик Moser і дізнаєтеся історію цієї скляної компанії, заснованої в Карлових Варах 1857 року. Прогулянка закінчується біля Гранд-готелю Пупп, історія якого почалася 1701 року. Шанувальники Джеймса Бонда впізнають у ньому готель «Сплендід» із фільму «Казино Рояль»."
         ]
       }
     },
@@ -157,7 +181,8 @@
         "en": "Good to Know",
         "cs": "Dobré vědět",
         "de": "Gut zu wissen",
-        "ru": "Полезно знать"
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
       },
       "paragraphs": {
         "en": [
@@ -171,6 +196,9 @@
         ],
         "ru": [
           "Экскурсия проходит на русском языке, в группе до 18 человек, и подходит детям от 6 лет. Весь маршрут пеший, поэтому наденьте удобную обувь. Рекомендуем посетить экскурсию в начале вашего пребывания в Карловых Варах: после неё вы будете лучше ориентироваться среди колоннад и источников города."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою, у групі до 18 осіб, і підходить дітям від 6 років. Увесь маршрут піший, тому взуйте зручне взуття. Радимо відвідати екскурсію на початку вашого перебування в Карлових Варах: після неї ви краще орієнтуватиметеся серед колонад і джерел міста."
         ]
       }
     }
@@ -182,13 +210,15 @@
         "en": "Start of the walk",
         "cs": "Začátek prohlídky",
         "de": "Beginn des Rundgangs",
-        "ru": "Начало прогулки"
+        "ru": "Начало прогулки",
+        "uk": "Початок прогулянки"
       },
       "description": {
         "en": ["Your guide meets the group at the meeting point shown on the map, and the walk through Karlovy Vary starts there."],
         "cs": ["Průvodce se se skupinou setká na místě setkání vyznačeném na mapě a odtud začíná procházka Karlovými Vary."],
         "de": ["Ihr Guide trifft die Gruppe an dem Treffpunkt, der auf der Karte zu sehen ist. Dort beginnt der Rundgang durch Karlsbad."],
-        "ru": ["Гид встречает группу на месте встречи, отмеченном на карте, и оттуда начинается прогулка по Карловым Варам."]
+        "ru": ["Гид встречает группу на месте встречи, отмеченном на карте, и оттуда начинается прогулка по Карловым Варам."],
+        "uk": ["Гід зустрічає групу на місці зустрічі, позначеному на карті, і звідти починається прогулянка Карловими Варами."]
       }
     },
     {
@@ -198,13 +228,15 @@
         "en": "Guided walk with water tasting",
         "cs": "Procházka s průvodcem a ochutnávkou vody",
         "de": "Rundgang mit Wasserverkostung",
-        "ru": "Прогулка с гидом и дегустация воды"
+        "ru": "Прогулка с гидом и дегустация воды",
+        "uk": "Прогулянка з гідом і дегустація води"
       },
       "description": {
         "en": ["In about an hour and a half you see the Market Colonnade, the Mill Colonnade, the Hot Spring (Vridlo) and the Moser boutique from outside. You taste the mineral water at several springs along the way."],
         "cs": ["Asi za hodinu a půl uvidíte Tržní kolonádu, Mlýnskou kolonádu, gejzír Vřídlo a zvenku butik Moser. Cestou ochutnáte minerální vodu z několika pramenů."],
         "de": ["In etwa anderthalb Stunden sehen Sie die Marktkolonnade, die Mühlbrunnkolonnade, den Sprudel (Vřídlo) und die Moser-Boutique von außen. Unterwegs probieren Sie das Mineralwasser mehrerer Quellen."],
-        "ru": ["Примерно за полтора часа вы увидите Рыночную и Мельничную колоннады, гейзер Вржидло и фасад бутика Moser. По дороге вы попробуете минеральную воду из нескольких источников."]
+        "ru": ["Примерно за полтора часа вы увидите Рыночную и Мельничную колоннады, гейзер Вржидло и фасад бутика Moser. По дороге вы попробуете минеральную воду из нескольких источников."],
+        "uk": ["Приблизно за півтори години ви побачите Ринкову та Млинську колонади, гейзер Вржидло і фасад бутика Moser. Дорогою ви скуштуєте мінеральну воду з кількох джерел."]
       }
     },
     {
@@ -213,62 +245,69 @@
         "en": "End at Grandhotel Pupp",
         "cs": "Konec prohlídky u Grandhotelu Pupp",
         "de": "Ende am Grandhotel Pupp",
-        "ru": "Окончание у Гранд-отеля Пупп"
+        "ru": "Окончание у Гранд-отеля Пупп",
+        "uk": "Завершення біля Гранд-готелю Пупп"
       },
       "description": {
         "en": ["The tour ends at the main entrance of Grandhotel Pupp, where your guide tells you about the hotel and its role in the James Bond film Casino Royale. The group does not return to the meeting point."],
         "cs": ["Prohlídka končí u hlavního vchodu do Grandhotelu Pupp, kde vám průvodce poví o hotelu a o natáčení filmu Casino Royale. Skupina se na místo setkání nevrací."],
         "de": ["Die Tour endet am Haupteingang des Grandhotels Pupp. Ihr Guide erzählt dort von dem Hotel und seiner Rolle im James-Bond-Film „Casino Royale“. Die Gruppe kehrt nicht zum Treffpunkt zurück."],
-        "ru": ["Экскурсия завершается у главного входа в Гранд-отель Пупп, где гид расскажет об отеле и о съёмках фильма «Казино Рояль». Возвращение к месту встречи не предусмотрено."]
+        "ru": ["Экскурсия завершается у главного входа в Гранд-отель Пупп, где гид расскажет об отеле и о съёмках фильма «Казино Рояль». Возвращение к месту встречи не предусмотрено."],
+        "uk": ["Екскурсія завершується біля головного входу до Гранд-готелю Пупп, де гід розповість про готель і про зйомки фільму «Казино Рояль». Повернення до місця зустрічі не передбачено."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид", "uk": "Гід" },
       "text": {
         "en": "Certified Russian-speaking guide who lives in Karlovy Vary",
         "cs": "Certifikovaný rusky mluvící průvodce, který žije v Karlových Varech",
         "de": "Zertifizierter russischsprachiger Guide, der in Karlsbad lebt",
-        "ru": "Сертифицированный русскоязычный гид, живущий в Карловых Варах"
+        "ru": "Сертифицированный русскоязычный гид, живущий в Карловых Варах",
+        "uk": "Сертифікований російськомовний гід, який живе в Карлових Варах"
       }
     },
     {
-      "title": { "en": "Mineral water tasting", "cs": "Ochutnávka minerální vody", "de": "Mineralwasser-Verkostung", "ru": "Дегустация минеральной воды" },
+      "title": { "en": "Mineral water tasting", "cs": "Ochutnávka minerální vody", "de": "Mineralwasser-Verkostung", "ru": "Дегустация минеральной воды", "uk": "Дегустація мінеральної води" },
       "text": {
         "en": "You taste the water at several springs along the route.",
         "cs": "Během prohlídky ochutnáte vodu z několika pramenů.",
         "de": "Sie probieren unterwegs das Wasser mehrerer Quellen.",
-        "ru": "Во время экскурсии вы попробуете воду из нескольких источников."
+        "ru": "Во время экскурсии вы попробуете воду из нескольких источников.",
+        "uk": "Під час екскурсії ви скуштуєте воду з кількох джерел."
       }
     },
     {
-      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "de": "Audioempfänger und Ohrhörer", "ru": "Аудиооборудование" },
+      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "de": "Audioempfänger und Ohrhörer", "ru": "Аудиооборудование", "uk": "Аудіообладнання" },
       "text": {
         "en": "So you can hear the guide clearly in the group",
         "cs": "Abyste průvodce ve skupině dobře slyšeli",
         "de": "Damit Sie den Guide in der Gruppe gut hören",
-        "ru": "Чтобы хорошо слышать гида в группе"
+        "ru": "Чтобы хорошо слышать гида в группе",
+        "uk": "Щоб добре чути гіда в групі"
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Spa cup", "cs": "Lázeňský pohárek", "de": "Trinkbecher", "ru": "Курортная кружка" },
+      "title": { "en": "Spa cup", "cs": "Lázeňský pohárek", "de": "Trinkbecher", "ru": "Курортная кружка", "uk": "Курортний кухлик" },
       "text": {
         "en": "You need one for the water tasting. Bring your own or buy one yourself.",
         "cs": "Budete ho potřebovat k ochutnávce vody. Vezměte si vlastní, nebo si ho kupte.",
         "de": "Sie brauchen einen für die Wasserverkostung. Bringen Sie Ihren eigenen mit oder kaufen Sie sich einen.",
-        "ru": "Понадобится для дегустации воды. Рекомендуем взять свою или приобрести её самостоятельно."
+        "ru": "Понадобится для дегустации воды. Рекомендуем взять свою или приобрести её самостоятельно.",
+        "uk": "Знадобиться для дегустації води. Радимо взяти свій або придбати його самостійно."
       }
     },
     {
-      "title": { "en": "Personal expenses", "cs": "Osobní výdaje", "de": "Persönliche Ausgaben", "ru": "Личные расходы" },
+      "title": { "en": "Personal expenses", "cs": "Osobní výdaje", "de": "Persönliche Ausgaben", "ru": "Личные расходы", "uk": "Особисті витрати" },
       "text": {
         "en": "Other drinks, snacks and souvenirs",
         "cs": "Ostatní nápoje, občerstvení a suvenýry",
         "de": "Andere Getränke, Snacks und Souvenirs",
-        "ru": "Другие напитки, закуски и сувениры"
+        "ru": "Другие напитки, закуски и сувениры",
+        "uk": "Інші напої, закуски та сувеніри"
       }
     }
   ],

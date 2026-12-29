@@ -3,13 +3,15 @@
     "en": "Karlovy Vary, City Theatre – Main Entrance",
     "cs": "Karlovy Vary, Městské divadlo – hlavní vchod",
     "de": "Karlsbad, Stadttheater – Haupteingang",
-    "ru": "Карловы Вары, Городской театр – главный вход"
+    "ru": "Карловы Вары, Городской театр – главный вход",
+    "uk": "Карлові Вари, Міський театр – головний вхід"
   },
   "description": {
     "en": "The meeting point is in front of the main entrance of the Karlovy Vary City Theatre (Karlovarské městské divadlo), Divadelní náměstí 21. Please wait for your guide outside the building, by the entrance.",
     "cs": "Místo setkání je před hlavním vchodem do Karlovarského městského divadla, Divadelní náměstí 21. Na průvodce prosím čekejte venku před budovou, u vchodu.",
     "de": "Der Treffpunkt ist vor dem Haupteingang des Karlsbader Stadttheaters (Karlovarské městské divadlo), Divadelní náměstí 21. Bitte warten Sie draußen vor dem Gebäude, am Eingang, auf Ihren Guide.",
-    "ru": "Место встречи — перед главным входом в Городской театр Карловых Вар (Karlovarské městské divadlo), Divadelní náměstí 21. Пожалуйста, ожидайте гида снаружи, у входа в здание."
+    "ru": "Место встречи — перед главным входом в Городской театр Карловых Вар (Karlovarské městské divadlo), Divadelní náměstí 21. Пожалуйста, ожидайте гида снаружи, у входа в здание.",
+    "uk": "Місце зустрічі — перед головним входом до Міського театру Карлових Вар (Karlovarské městské divadlo), Divadelní náměstí 21. Будь ласка, чекайте на гіда надворі, біля входу до будівлі."
   },
   "latitude": 50.221188,
   "longitude": 12.881477,

@@ -20,25 +20,29 @@
     "en": "Chyse Castle day trip from Karlovy Vary",
     "cs": "výlet na zámek Chyše z Karlových Varů",
     "de": "Ausflug zum Schloss Chyše ab Karlsbad",
-    "ru": "экскурсия в замок Хише из Карловых Вар"
+    "ru": "экскурсия в замок Хише из Карловых Вар",
+    "uk": "екскурсія до замку Хише з Карлових Вар"
   },
   "name": {
     "en": "Chyse Castle Day Trip from Karlovy Vary: Capek & Brewery",
     "cs": "Výlet na zámek Chyše z Karlových Varů: Čapek a pivovar",
     "de": "Schloss Chyše ab Karlsbad: Ausflug mit Brauerei und Čapek",
-    "ru": "Экскурсия в замок Хише из Карловых Вар: Чапек и пивоварня"
+    "ru": "Экскурсия в замок Хише из Карловых Вар: Чапек и пивоварня",
+    "uk": "Екскурсія до замку Хише з Карлових Вар: Чапек і пивоварня"
   },
   "shortDescription": {
     "en": "Chyse Castle day trip from Karlovy Vary with a Russian-speaking guide: Baroque halls, the Karel Capek exhibition, a 9-hectare park and a brewery that has made beer since 1580.",
     "cs": "Výlet na zámek Chyše z Karlových Varů s rusky mluvícím průvodcem: barokní sály, expozice Karla Čapka, devítihektarový park a pivovar, který vaří pivo od roku 1580.",
     "de": "Ausflug von Karlsbad zum Schloss Chyše mit russischsprachigem Guide: barocke Säle, Ausstellung über Karel Čapek, 9 Hektar Park und eine Brauerei mit Biertradition seit 1580.",
-    "ru": "Экскурсия в замок Хише из Карловых Вар с русскоязычным гидом: барочные залы, экспозиция Карела Чапека, парк площадью 9 гектаров и пивоварня, где варят пиво с 1580 года."
+    "ru": "Экскурсия в замок Хише из Карловых Вар с русскоязычным гидом: барочные залы, экспозиция Карела Чапека, парк площадью 9 гектаров и пивоварня, где варят пиво с 1580 года.",
+    "uk": "Екскурсія до замку Хише з Карлових Вар із російськомовним гідом: барокові зали, експозиція Карела Чапека, парк площею 9 гектарів і пивоварня, де варять пиво з 1580 року."
   },
   "seoDescription": {
     "en": "Chyse Castle day trip from Karlovy Vary: six hours with a guide and transport, Baroque interiors, Karel Capek's summer of 1917 and the castle brewery.",
     "cs": "Výlet na zámek Chyše z Karlových Varů: šest hodin s průvodcem a dopravou, barokní interiéry, Čapkovo léto 1917 a zámecký pivovar. Rezervujte si místo.",
     "de": "Ausflug zum Schloss Chyše ab Karlsbad: sechs Stunden mit Guide und Fahrt, barocke Säle, Karel Čapeks Sommer 1917 und die Schlossbrauerei.",
-    "ru": "Экскурсия в замок Хише из Карловых Вар: 6 часов с гидом и трансфером, барочные интерьеры, лето Карела Чапека 1917 года и замковая пивоварня."
+    "ru": "Экскурсия в замок Хише из Карловых Вар: 6 часов с гидом и трансфером, барочные интерьеры, лето Карела Чапека 1917 года и замковая пивоварня.",
+    "uk": "Екскурсія до замку Хише з Карлових Вар: 6 годин із гідом і трансфером, барокові інтер’єри, літо Карела Чапека 1917 року та замкова пивоварня."
   },
   "description": [
     {
@@ -58,6 +62,10 @@
         "ru": [
           "Экскурсия в замок Хише из Карловых Вар знакомит с замком примерно в 35 км от курорта. Туристов здесь гораздо меньше, чем в больших замках края, а сам замок до сих пор принадлежит роду, который прожил в нём почти два столетия.",
           "За одну вторую половину дня вы с гидом осмотрите замок, погуляете по парку и побываете в замковой пивоварне."
+        ],
+        "uk": [
+          "Екскурсія до замку Хише з Карлових Вар знайомить із замком приблизно за 35 км від курорту. Туристів тут набагато менше, ніж у великих замках краю, а сам замок досі належить роду, який прожив у ньому майже два століття.",
+          "За одне пообіддя ви з гідом оглянете замок, погуляєте парком і побуваєте в замковій пивоварні."
         ]
       }
     },
@@ -66,7 +74,8 @@
         "en": "A Castle of Many Eras",
         "cs": "Zámek mnoha epoch",
         "de": "Ein Schloss aus vielen Epochen",
-        "ru": "Замок разных эпох"
+        "ru": "Замок разных эпох",
+        "uk": "Замок різних епох"
       },
       "paragraphs": {
         "en": [
@@ -84,6 +93,10 @@
         "ru": [
           "Хише начинался как средневековая крепость. Потом здесь появился готический замок, в 1578 году Лобковицы перестроили его в ренессансный дворец, а позже он стал барочной резиденцией. Нынешний облик в стиле английской тюдоровской готики замок получил при перестройке 1856-1858 годов.",
           "Род Лажанских купил имение в 1766 году и владел им до 1945 года, когда его забрало государство. В 1996 году потомки рода выкупили замок и с тех пор его восстанавливают."
+        ],
+        "uk": [
+          "Хише починався як середньовічна фортеця. Потім тут з’явився готичний замок, 1578 року Лобковиці перебудували його на ренесансний палац, а згодом він став бароковою резиденцією. Нинішнього вигляду в стилі англійської тюдорівської готики замок набув під час перебудови 1856-1858 років.",
+          "Рід Лажанських купив маєток 1766 року й володів ним до 1945 року, коли його забрала держава. 1996 року нащадки роду викупили замок і відтоді його відновлюють."
         ]
       }
     },
@@ -92,7 +105,8 @@
         "en": "Petr Brandl's Ceiling Painting",
         "cs": "Strop s malbou Petra Brandla",
         "de": "Das Deckengemälde von Petr Brandl",
-        "ru": "Плафон Петра Брандла"
+        "ru": "Плафон Петра Брандла",
+        "uk": "Плафон Петра Брандла"
       },
       "paragraphs": {
         "en": [
@@ -106,6 +120,9 @@
         ],
         "ru": [
           "Главное художественное сокровище замка - потолочная роспись 1699 года работы Петра Брандла, одного из крупнейших художников чешского барокко. Это подлинник, а не копия."
+        ],
+        "uk": [
+          "Головний мистецький скарб замку - стельовий розпис 1699 року роботи Петра Брандла, одного з найвидатніших художників чеського бароко. Це оригінал, а не копія."
         ]
       }
     },
@@ -114,7 +131,8 @@
         "en": "Karel Capek at Chyse",
         "cs": "Karel Čapek v Chyších",
         "de": "Karel Čapek in Chyše",
-        "ru": "Карел Чапек в Хише"
+        "ru": "Карел Чапек в Хише",
+        "uk": "Карел Чапек у Хише"
       },
       "paragraphs": {
         "en": [
@@ -132,6 +150,10 @@
         "ru": [
           "С мая по сентябрь 1917 года здесь работал воспитателем графского сына Прокопа молодой Карел Чапек, чья пьеса «R.U.R.» позже подарила миру слово «робот». Прокопом зовут и героя его романа «Кракатит».",
           "Замковая легенда рассказывает о старой даме, которая выпила эликсир молодости и до сих пор бродит по комнате в башне. Её связывают с пьесой Чапека «Средство Макропулоса». Пребыванию писателя в замке посвящена постоянная экспозиция."
+        ],
+        "uk": [
+          "З травня до вересня 1917 року тут працював вихователем графського сина Прокопа молодий Карел Чапек, чия п’єса «R.U.R.» згодом подарувала світові слово «робот». Прокопом звуть і героя його роману «Кракатит».",
+          "Замкова легенда розповідає про стару даму, яка випила еліксир молодості й досі блукає кімнатою у вежі. Її пов’язують із п’єсою Чапека «Засіб Макропулоса». Перебуванню письменника в замку присвячено постійну експозицію."
         ]
       }
     },
@@ -140,7 +162,8 @@
         "en": "The Park and the Castle Brewery",
         "cs": "Park a zámecký pivovar",
         "de": "Park und Schlossbrauerei",
-        "ru": "Парк и замковая пивоварня"
+        "ru": "Парк и замковая пивоварня",
+        "uk": "Парк і замкова пивоварня"
       },
       "paragraphs": {
         "en": [
@@ -158,6 +181,10 @@
         "ru": [
           "Замковый парк занимает 9 гектаров, в нём есть пруд и липа возрастом более 400 лет.",
           "Пиво в Хише варят с 1580 года. Нынешнее здание пивоварни построено в 1839-1841 годах, а в 2006 году, после перерыва в 74 года, здесь снова начали варить непастеризованное пиво."
+        ],
+        "uk": [
+          "Замковий парк займає 9 гектарів, у ньому є ставок і липа, якій понад 400 років.",
+          "Пиво в Хише варять з 1580 року. Нинішню будівлю пивоварні зведено в 1839-1841 роках, а 2006 року, після перерви в 74 роки, тут знову почали варити непастеризоване пиво."
         ]
       }
     },
@@ -166,7 +193,8 @@
         "en": "Good to Know",
         "cs": "Dobré vědět",
         "de": "Gut zu wissen",
-        "ru": "Полезно знать"
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
       },
       "paragraphs": {
         "en": [
@@ -180,6 +208,9 @@
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Она занимает около шести часов, а в конце у вас будет около часа свободного времени в пивоварне и её ресторане."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Вона триває близько шести годин, а наприкінці у вас буде близько години вільного часу в пивоварні та її ресторані."
         ]
       }
     }
@@ -191,13 +222,15 @@
         "en": "Meeting for Chyse Castle",
         "cs": "Sraz před výletem na zámek Chyše",
         "de": "Treffen für Schloss Chyše",
-        "ru": "Сбор перед поездкой в замок Хише"
+        "ru": "Сбор перед поездкой в замок Хише",
+        "uk": "Збір перед поїздкою до замку Хише"
       },
       "description": {
         "en": ["The group gathers at the meeting point in Karlovy Vary marked on the map, and from there it is a short drive to the castle."],
         "cs": ["Skupina se schází na místě setkání v Karlových Varech, které najdete na mapě. Odtud je to na zámek kousek."],
         "de": ["Die Gruppe trifft sich an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist. Von dort ist es nur eine kurze Fahrt zum Schloss."],
-        "ru": ["Группа собирается на месте встречи в Карловых Варах, отмеченном на карте. Оттуда до замка совсем недалеко."]
+        "ru": ["Группа собирается на месте встречи в Карловых Варах, отмеченном на карте. Оттуда до замка совсем недалеко."],
+        "uk": ["Група збирається на місці зустрічі в Карлових Варах, позначеному на карті. Звідти до замку зовсім недалеко."]
       }
     },
     {
@@ -207,13 +240,15 @@
         "en": "Drive to Chyse",
         "cs": "Cesta do Chyší",
         "de": "Fahrt nach Chyše",
-        "ru": "Дорога в Хише"
+        "ru": "Дорога в Хише",
+        "uk": "Дорога до Хише"
       },
       "description": {
         "en": ["You travel with the group. The drive takes about 35 minutes."],
         "cs": ["Jedete s celou skupinou. Cesta trvá asi 35 minut."],
         "de": ["Sie fahren mit der Gruppe. Die Fahrt dauert etwa 35 Minuten."],
-        "ru": ["Вы едете вместе с группой. Дорога занимает около 35 минут."]
+        "ru": ["Вы едете вместе с группой. Дорога занимает около 35 минут."],
+        "uk": ["Ви їдете разом із групою. Дорога триває близько 35 хвилин."]
       }
     },
     {
@@ -223,13 +258,15 @@
         "en": "Chyse Castle, park and brewery",
         "cs": "Zámek Chyše, park a pivovar",
         "de": "Schloss Chyše, Park und Brauerei",
-        "ru": "Замок Хише, парк и пивоварня"
+        "ru": "Замок Хише, парк и пивоварня",
+        "uk": "Замок Хише, парк і пивоварня"
       },
       "description": {
         "en": ["With your guide you go inside the castle and see its Baroque halls with Brandl's ceiling painting and the Karel Capek exhibition. Then you walk through the park and visit the castle brewery, where you can taste its beers. You pay for the castle ticket and the tasting on the spot."],
         "cs": ["S průvodcem si prohlédnete zámek uvnitř: barokní sály s Brandlovou stropní malbou a expozici Karla Čapka. Pak se projdete parkem a navštívíte zámecký pivovar, kde můžete ochutnat jeho piva. Vstupenku na zámek i degustaci zaplatíte na místě."],
         "de": ["Mit Ihrem Guide gehen Sie ins Schloss und sehen die barocken Säle mit Brandls Deckengemälde und die Ausstellung über Karel Čapek. Danach spazieren Sie durch den Park und besuchen die Schlossbrauerei, wo Sie die Biere probieren können. Den Eintritt ins Schloss und die Verkostung bezahlen Sie vor Ort."],
-        "ru": ["Вместе с гидом вы осмотрите замок внутри: барочные залы с плафоном Брандла и экспозицию Карела Чапека. Потом вы погуляете по парку и побываете в замковой пивоварне, где можно попробовать её сорта пива. Входной билет в замок и дегустация оплачиваются на месте."]
+        "ru": ["Вместе с гидом вы осмотрите замок внутри: барочные залы с плафоном Брандла и экспозицию Карела Чапека. Потом вы погуляете по парку и побываете в замковой пивоварне, где можно попробовать её сорта пива. Входной билет в замок и дегустация оплачиваются на месте."],
+        "uk": ["Разом із гідом ви оглянете замок усередині: барокові зали з плафоном Брандла та експозицію Карела Чапека. Потім ви погуляєте парком і побуваєте в замковій пивоварні, де можна скуштувати її сорти пива. Вхідний квиток до замку та дегустація оплачуються на місці."]
       }
     },
     {
@@ -239,13 +276,15 @@
         "en": "Free time at the brewery",
         "cs": "Volný čas v pivovaru",
         "de": "Freie Zeit in der Brauerei",
-        "ru": "Свободное время в пивоварне"
+        "ru": "Свободное время в пивоварне",
+        "uk": "Вільний час у пивоварні"
       },
       "description": {
         "en": ["About an hour of free time at the brewery and its restaurant. You order and pay for food and drinks yourself."],
         "cs": ["Asi hodina volného času v pivovaru a jeho restauraci. Jídlo a pití si objednáte a zaplatíte sami."],
         "de": ["Etwa eine Stunde freie Zeit in der Brauerei und ihrem Restaurant. Essen und Getränke bestellen und bezahlen Sie selbst."],
-        "ru": ["Около часа свободного времени в пивоварне и её ресторане. Еду и напитки вы заказываете и оплачиваете сами."]
+        "ru": ["Около часа свободного времени в пивоварне и её ресторане. Еду и напитки вы заказываете и оплачиваете сами."],
+        "uk": ["Близько години вільного часу в пивоварні та її ресторані. Їжу та напої ви замовляєте й оплачуєте самі."]
       }
     },
     {
@@ -255,13 +294,15 @@
         "en": "Drive to Karlovy Vary",
         "cs": "Cesta do Karlových Varů",
         "de": "Fahrt nach Karlsbad",
-        "ru": "Дорога в Карловы Вары"
+        "ru": "Дорога в Карловы Вары",
+        "uk": "Дорога до Карлових Вар"
       },
       "description": {
         "en": ["You travel back with the group. The drive takes about 35 minutes."],
         "cs": ["Zpět jedete společně se skupinou. Cesta trvá asi 35 minut."],
         "de": ["Sie fahren mit der Gruppe zurück. Die Fahrt dauert etwa 35 Minuten."],
-        "ru": ["Вы возвращаетесь вместе с группой. Дорога занимает около 35 минут."]
+        "ru": ["Вы возвращаетесь вместе с группой. Дорога занимает около 35 минут."],
+        "uk": ["Ви повертаєтеся разом із групою. Дорога триває близько 35 хвилин."]
       }
     },
     {
@@ -270,71 +311,79 @@
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
         "de": "Ankunft in Karlsbad",
-        "ru": "Прибытие в Карловы Вары"
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
       },
       "description": {
         "en": ["The day trip ends back at the meeting point, about six hours after departure."],
         "cs": ["Výlet končí opět na místě setkání, asi šest hodin po odjezdu."],
         "de": ["Der Ausflug endet wieder am Treffpunkt, etwa sechs Stunden nach der Abfahrt."],
-        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через шесть часов после выезда."]
+        "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через шесть часов после выезда."],
+        "uk": ["Екскурсія завершується на місці зустрічі, де й починалася, приблизно через шість годин після виїзду."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер" },
+      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер", "uk": "Трансфер" },
       "text": {
         "en": "From Karlovy Vary to Chyse and back",
         "cs": "Z Karlových Varů do Chyší a zpět",
         "de": "Von Karlsbad nach Chyše und zurück",
-        "ru": "Из Карловых Вар в Хише и обратно"
+        "ru": "Из Карловых Вар в Хише и обратно",
+        "uk": "З Карлових Вар до Хише й назад"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид", "uk": "Гід" },
       "text": {
         "en": "Certified Russian-speaking guide. By minivan, your guide meets the group at Chyse Castle; by coach, the guide travels with the group and leads the tour on arrival.",
         "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká na zámku Chyše, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
         "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe am Schloss Chyše, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
-        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в замке Хише, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в замке Хише, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
+        "uk": "Сертифікований російськомовний гід. Під час поїздки мінівеном гід зустрічає групу в замку Хише, а під час поїздки туристичним автобусом супроводжує її в дорозі та проводить екскурсію після прибуття."
       }
     },
     {
-      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "de": "Audioempfänger und Ohrhörer", "ru": "Аудиооборудование" },
+      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "de": "Audioempfänger und Ohrhörer", "ru": "Аудиооборудование", "uk": "Аудіообладнання" },
       "text": {
         "en": "So you can hear the guide clearly in the group",
         "cs": "Abyste průvodce ve skupině dobře slyšeli",
         "de": "Damit Sie den Guide in der Gruppe gut hören",
-        "ru": "Чтобы хорошо слышать гида в группе"
+        "ru": "Чтобы хорошо слышать гида в группе",
+        "uk": "Щоб добре чути гіда в групі"
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Castle ticket", "cs": "Vstupenka na zámek", "de": "Eintritt ins Schloss", "ru": "Входной билет в замок" },
+      "title": { "en": "Castle ticket", "cs": "Vstupenka na zámek", "de": "Eintritt ins Schloss", "ru": "Входной билет в замок", "uk": "Вхідний квиток до замку" },
       "text": {
         "en": "You need one to go inside. Buy it on the spot: adults 350 CZK, children 120 CZK.",
         "cs": "Budete ji potřebovat ke vstupu na zámek. Koupíte si ji na místě: dospělí 350 Kč, děti 120 Kč.",
         "de": "Sie brauchen eine Eintrittskarte. Kaufen Sie sie vor Ort: Erwachsene 350 CZK, Kinder 120 CZK.",
-        "ru": "Нужен для входа в замок. Оплачивается на месте: взрослые - 350 крон, дети - 120 крон."
+        "ru": "Нужен для входа в замок. Оплачивается на месте: взрослые - 350 крон, дети - 120 крон.",
+        "uk": "Потрібен для входу до замку. Оплачується на місці: дорослі - 350 крон, діти - 120 крон."
       }
     },
     {
-      "title": { "en": "Beer tasting", "cs": "Degustace piva", "de": "Bierverkostung", "ru": "Дегустация пива" },
+      "title": { "en": "Beer tasting", "cs": "Degustace piva", "de": "Bierverkostung", "ru": "Дегустация пива", "uk": "Дегустація пива" },
       "text": {
         "en": "You pay for it yourself at the brewery.",
         "cs": "Zaplatíte si ji sami v pivovaru.",
         "de": "Sie bezahlen sie selbst in der Brauerei.",
-        "ru": "Оплачивается самостоятельно в пивоварне."
+        "ru": "Оплачивается самостоятельно в пивоварне.",
+        "uk": "Оплачується самостійно в пивоварні."
       }
     },
     {
-      "title": { "en": "Food and drinks", "cs": "Jídlo a pití", "de": "Essen und Getränke", "ru": "Еда и напитки" },
+      "title": { "en": "Food and drinks", "cs": "Jídlo a pití", "de": "Essen und Getränke", "ru": "Еда и напитки", "uk": "Їжа та напої" },
       "text": {
         "en": "You order and pay for them yourself at the brewery restaurant.",
         "cs": "Objednáte a zaplatíte si je sami v pivovarské restauraci.",
         "de": "Sie bestellen und bezahlen sie selbst im Brauereirestaurant.",
-        "ru": "Вы заказываете и оплачиваете их сами в ресторане пивоварни."
+        "ru": "Вы заказываете и оплачиваете их сами в ресторане пивоварни.",
+        "uk": "Ви замовляєте й оплачуєте їх самі в ресторані пивоварні."
       }
     }
   ],

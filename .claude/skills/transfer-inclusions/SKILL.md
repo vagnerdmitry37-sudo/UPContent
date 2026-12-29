@@ -1,6 +1,6 @@
 ---
 name: transfer-inclusions
-description: Write the Included and Not included lists (the "What's included" and "What's not included" product fields) for an individual (private) transfer, in English, Czech, German and Russian, and save them for publishing. Use when the user asks for what's included, what's not included, inclusions, exclusions or "included in the price" for a transfer product. Not for the step-by-step Plan (use individual-transfer-plan).
+description: Write the Included and Not included lists (the "What's included" and "What's not included" product fields) for an individual (private) transfer, in English, Czech, German, Russian and Ukrainian, and save them for publishing. Use when the user asks for what's included, what's not included, inclusions, exclusions or "included in the price" for a transfer product. Not for the step-by-step Plan (use individual-transfer-plan).
 ---
 
 # Transfer inclusions
@@ -38,7 +38,7 @@ Optional extras the customer can buy at booking (vehicle upgrade, child seat, ex
   - No bullet characters and no "Yes/No".
 - Make it product-specific where the fact allows: name the start airport with its IATA code and the destination ("Meeting in the arrivals hall at Prague Airport (PRG) with a name sign"). Don't copy another product's lines word for word.
 - Don't repeat the Plan's sentences. The lists are a quick checklist, while the Plan tells the story.
-- English uses plain letters only (A-Z), as in `individual-transfer-plan`. Czech, German and Russian are written natively, with the same items in the same order and nothing added.
+- English uses plain letters only (A-Z), as in `individual-transfer-plan`. Czech, German, Russian and Ukrainian are written natively, with the same items in the same order and nothing added.
 
 ## 4. Storage format
 
@@ -67,6 +67,6 @@ Write the lists into `included` and `notIncluded` in `product.json`, all languag
 
 1. Read the product files and `service-standards.md`.
 2. Sort the `confirmed` rows into Included and Not included, and list the TBD rows that block items.
-3. Write the English lists and check them for non-ASCII characters. Then write the Czech, German and Russian lists.
+3. Write the English lists and check them for non-ASCII characters. Then write the Czech, German, Russian and Ukrainian lists.
 4. Save the lists, then add to `To verify` in `notes.md`: the rows used, and the TBD rows that would add items.
 5. Show the user the English lists plus those notes. Publish with `node tools/publish-product.cjs <productDir>`, running `--dry-run` first.

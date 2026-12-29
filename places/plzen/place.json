@@ -3,13 +3,15 @@
     "en": "Pilsen",
     "cs": "Plzeň",
     "de": "Pilsen",
-    "ru": "Пльзень"
+    "ru": "Пльзень",
+    "uk": "Пльзень"
   },
   "description": {
     "en": "The capital of West Bohemia, about 85 km from Karlovy Vary, home of the Pilsner Urquell brewery, with the tallest church tower in the Czech Republic and the Great Synagogue.",
     "cs": "Metropole západních Čech asi 85 km od Karlových Varů, domov pivovaru Plzeňský Prazdroj, s nejvyšší kostelní věží v Česku a Velkou synagogou.",
     "de": "Die Hauptstadt Westböhmens (tschechisch Plzeň), etwa 85 km von Karlsbad entfernt, Heimat der Brauerei Pilsner Urquell, mit dem höchsten Kirchturm Tschechiens und der Großen Synagoge.",
-    "ru": "Главный город Западной Чехии примерно в 85 км от Карловых Вар, родина пивоварни Pilsner Urquell, с самой высокой церковной башней в Чехии и Большой синагогой."
+    "ru": "Главный город Западной Чехии примерно в 85 км от Карловых Вар, родина пивоварни Pilsner Urquell, с самой высокой церковной башней в Чехии и Большой синагогой.",
+    "uk": "Головне місто Західної Чехії приблизно за 85 км від Карлових Вар, батьківщина пивоварні Pilsner Urquell, з найвищою церковною вежею в Чехії та Великою синагогою."
   },
   "images": [
     {

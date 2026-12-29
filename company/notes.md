@@ -4,12 +4,15 @@ Not for publication. The texts (EN, CS, RU) are in [legal-texts.json](legal-text
 
 ## Confirmed by the user
 
+- We run the transfers ourselves. Tours are run by other companies and we only resell them (2026-12-29). The terms were rewritten for this on the same day.
 - Customers pay in cash only, when they meet the driver or guide (2026-12-21).
 - Elena Aleynicheva (IČO 01160991) is not a VAT payer (2026-12-21).
 - Trade register extract of 2026-12-21: registered office U Koupaliště 839/2, 360 05 Karlovy Vary - Rybáře; trade licensing office Magistrát města Karlovy Vary. Two licences: the general unqualified trade (since 15 October 2012) and road motor transport (since 15 April 2026), which includes passenger vehicles for more than 9 people including the driver. No travel agency licence (cestovní kancelář) is listed.
 
 ## Decide first
 
+- **Organisers.** The terms say that each tour's page and booking confirmation name the organiser. Neither does today. Collect the name and IČO of each organiser and add them before publishing the terms.
+- **Privacy policy.** The published version does not list the tour organisers among those who receive customer data. Add them if they get names or phone numbers.
 - **Paris tours.** Bus transport plus a hotel night sold for one price is most likely a package (zájezd). A package needs a travel agency licence (cestovní kancelář), insolvency insurance and its own contract documents. These terms do not cover it, and the trade register extract lists no such licence. Ask the lawyer before publishing those tours.
 - **Late cancellation and no-show.** Customers pay at the meeting, so nobody has paid yet. The cancellation terms say "the price is not refunded", which has no effect then. Decide whether such a customer owes the price.
 - **Currency of the cash payment.** The terms say the confirmation states it. Decide which currencies are accepted.
@@ -26,6 +29,7 @@ Not for publication. The texts (EN, CS, RU) are in [legal-texts.json](legal-text
 
 ## For the lawyer
 
+- Reselling: is the contract for a tour really concluded with the organiser, which licence do we need to resell, and what must we show the customer before booking, above all for tours with a hotel night? Does our agreement with each organiser allow our prices, cash payment and free cancellation up to 72 hours before? Who is responsible for a custom trip that combines a transfer and a tour?
 1. Is the contract concluded at our confirmation, and is the information given before the request is sent enough (§§ 1811, 1820 and 1826a of the Civil Code)?
 2. Everything listed under "To verify" in [the cancellation terms notes](../cancellation-terms/notes.md).
 3. Passenger transport by bus is licensed. Do the licences also cover selling and guiding the day trips, and which fields of the general trade are registered (cestovní agentura, průvodcovská činnost)? The extract does not show them.

@@ -54,23 +54,23 @@
     {
       "paragraphs": {
         "en": [
-          "This private Prague day trip from Karlovy Vary takes you from the spa town to the Czech capital in a car reserved only for you and your travel companions. Your driver picks you up at your hotel, and in Prague you have about six hours to see the city and its three best-known sights: Prague Castle, Charles Bridge and Old Town Square.",
+          "This private Prague day trip from Karlovy Vary takes you from the spa town to the Czech capital in a car reserved only for you and your travel companions. Your driver picks you up at your hotel, and in Prague you have six hours to see the city and its three best-known sights: Prague Castle, Charles Bridge and Old Town Square.",
           "You can explore on your own or, at extra cost, add a private guide for a three-hour walk. At the end of the day you are driven back to your hotel, about 9 hours after you set off."
         ],
         "cs": [
-          "Soukromý výlet do Prahy z Karlových Varů vás z lázeňského města doveze do hlavního města vozem, který je rezervován jen pro vás a vaše spolucestující. Řidič vás vyzvedne v hotelu a v Praze máte asi šest hodin na prohlídku města a jeho tří nejznámějších památek: Pražského hradu, Karlova mostu a Staroměstského náměstí.",
+          "Soukromý výlet do Prahy z Karlových Varů vás z lázeňského města doveze do hlavního města vozem, který je rezervován jen pro vás a vaše spolucestující. Řidič vás vyzvedne v hotelu a v Praze máte šest hodin na prohlídku města a jeho tří nejznámějších památek: Pražského hradu, Karlova mostu a Staroměstského náměstí.",
           "Můžete se vydat sami, nebo si za příplatek přibrat soukromého průvodce na tříhodinovou procházku. Na konci dne vás řidič odveze zpět do hotelu, přibližně 9 hodin po odjezdu."
         ],
         "de": [
-          "Dieser private Tagesausflug nach Prag ab Karlsbad (Karlovy Vary) bringt Sie in die tschechische Hauptstadt, in einem Auto nur für Sie und Ihre Mitreisenden. Ihr Fahrer holt Sie am Hotel ab, und in Prag haben Sie etwa sechs Stunden Zeit für die Stadt und ihre drei bekanntesten Sehenswürdigkeiten: Prager Burg, Karlsbrücke und Altstädter Ring.",
+          "Dieser private Tagesausflug nach Prag ab Karlsbad (Karlovy Vary) bringt Sie in die tschechische Hauptstadt, in einem Auto nur für Sie und Ihre Mitreisenden. Ihr Fahrer holt Sie am Hotel ab, und in Prag haben Sie sechs Stunden Zeit für die Stadt und ihre drei bekanntesten Sehenswürdigkeiten: Prager Burg, Karlsbrücke und Altstädter Ring.",
           "Sie können Prag auf eigene Faust entdecken oder gegen Aufpreis einen privaten Guide für einen dreistündigen Rundgang dazubuchen. Am Ende des Tages werden Sie zurück zum Hotel gefahren, etwa 9 Stunden nach der Abfahrt."
         ],
         "ru": [
-          "Индивидуальная экскурсия в Прагу из Карловых Вар отвезёт вас из курортного города в столицу Чехии на автомобиле, который забронирован только для вас и ваших спутников. Водитель заберёт вас из отеля, а в Праге у вас будет около шести часов, чтобы осмотреть город и три его самые известные достопримечательности: Пражский Град, Карлов мост и Староместскую площадь.",
+          "Индивидуальная экскурсия в Прагу из Карловых Вар отвезёт вас из курортного города в столицу Чехии на автомобиле, который забронирован только для вас и ваших спутников. Водитель заберёт вас из отеля, а в Праге у вас будет шесть часов, чтобы осмотреть город и три его самые известные достопримечательности: Пражский Град, Карлов мост и Староместскую площадь.",
           "Вы можете гулять самостоятельно или за доплату взять личного гида на трёхчасовую экскурсию. В конце дня вас отвезут обратно в отель, примерно через 9 часов после отъезда."
         ],
         "uk": [
-          "Індивідуальна екскурсія до Праги з Карлових Вар відвезе вас із курортного міста до столиці Чехії автомобілем, заброньованим лише для вас і ваших супутників. Водій забере вас із готелю, а в Празі у вас буде близько шести годин, щоб оглянути місто та три його найвідоміші визначні місця: Празький Град, Карлів міст і Староміську площу.",
+          "Індивідуальна екскурсія до Праги з Карлових Вар відвезе вас із курортного міста до столиці Чехії автомобілем, заброньованим лише для вас і ваших супутників. Водій забере вас із готелю, а в Празі у вас буде шість годин, щоб оглянути місто та три його найвідоміші визначні місця: Празький Град, Карлів міст і Староміську площу.",
           "Ви можете гуляти самостійно або за доплату взяти особистого гіда на тригодинну екскурсію. Наприкінці дня вас відвезуть назад до готелю, приблизно через 9 годин після від’їзду."
         ]
       }
@@ -297,50 +297,34 @@
   "included": [
     {
       "title": {
-        "en": "Private car",
-        "cs": "Soukromý vůz",
-        "de": "Privates Auto",
-        "ru": "Индивидуальный автомобиль",
-        "uk": "Індивідуальний автомобіль"
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
       },
       "text": {
-        "en": "Car and driver only for you and your travel companions, all day",
-        "cs": "Vůz s řidičem jen pro vás a vaše spolucestující, po celý den",
-        "de": "Auto und Fahrer den ganzen Tag nur für Sie und Ihre Mitreisenden",
-        "ru": "Автомобиль с водителем только для вас и ваших спутников на весь день",
-        "uk": "Автомобіль із водієм лише для вас і ваших супутників на весь день"
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to Prague and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech do Prahy a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad nach Prag und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах до Праги и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до Праги й назад"
       }
     },
     {
       "title": {
-        "en": "Hotel pickup",
-        "cs": "Vyzvednutí v hotelu",
-        "de": "Abholung am Hotel",
-        "ru": "Трансфер от отеля",
-        "uk": "Трансфер від готелю"
+        "en": "6 hours in Prague",
+        "cs": "6 hodin v Praze",
+        "de": "6 Stunden in Prag",
+        "ru": "6 часов в Праге",
+        "uk": "6 годин у Празі"
       },
       "text": {
-        "en": "At your hotel or another address in Karlovy Vary",
-        "cs": "U vašeho hotelu nebo na jiné adrese v Karlových Varech",
-        "de": "An Ihrem Hotel oder einer anderen Adresse in Karlsbad",
-        "ru": "От вашего отеля или другого адреса в Карловых Варах",
-        "uk": "Від вашого готелю або іншої адреси в Карлових Варах"
-      }
-    },
-    {
-      "title": {
-        "en": "Return drop-off",
-        "cs": "Návrat do hotelu",
-        "de": "Rückfahrt zum Hotel",
-        "ru": "Обратный трансфер",
-        "uk": "Зворотний трансфер"
-      },
-      "text": {
-        "en": "Back at your hotel in Karlovy Vary at the end of the day",
-        "cs": "Zpět k vašemu hotelu v Karlových Varech na konci dne",
-        "de": "Am Ende des Tages zurück zu Ihrem Hotel in Karlsbad",
-        "ru": "До вашего отеля в Карловых Варах в конце дня",
-        "uk": "До вашого готелю в Карлових Варах наприкінці дня"
+        "en": "Time to see the city at your own pace before the drive back",
+        "cs": "Čas na prohlídku města vlastním tempem před cestou zpět",
+        "de": "Zeit, die Stadt vor der Rückfahrt in Ihrem eigenen Tempo zu erkunden",
+        "ru": "Время, чтобы осмотреть город в своём темпе перед обратной дорогой",
+        "uk": "Час, щоб оглянути місто у своєму темпі перед зворотною дорогою"
       }
     }
   ],
@@ -359,6 +343,38 @@
         "de": "Dreistündiger Rundgang in Prag nur für Ihre Gruppe, gegen Aufpreis",
         "ru": "Трёхчасовая пешая экскурсия по Праге только для вашей компании, за доплату",
         "uk": "Тригодинна піша екскурсія Прагою лише для вашої компанії, за доплату"
+      }
+    },
+    {
+      "title": {
+        "en": "Entrance tickets",
+        "cs": "Vstupenky",
+        "de": "Eintrittskarten",
+        "ru": "Входные билеты",
+        "uk": "Вхідні квитки"
+      },
+      "text": {
+        "en": "For the interiors of Prague Castle, St Vitus Cathedral and other paid sights",
+        "cs": "Do interiérů Pražského hradu, katedrály svatého Víta a dalších placených památek",
+        "de": "Für die Innenräume der Prager Burg, den Veitsdom und andere kostenpflichtige Sehenswürdigkeiten",
+        "ru": "Во внутренние помещения Пражского Града, собор Святого Вита и другие платные достопримечательности",
+        "uk": "До внутрішніх приміщень Празького Граду, собору Святого Віта та інших платних пам’яток"
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a nápoje",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You choose and pay for your meal yourself in Prague",
+        "cs": "Jídlo si v Praze vyberete a zaplatíte sami",
+        "de": "Sie wählen und bezahlen Ihr Essen in Prag selbst",
+        "ru": "В Праге вы сами выбираете, где поесть, и платите за себя",
+        "uk": "У Празі ви самі обираєте, де поїсти, і платите за себе"
       }
     }
   ],

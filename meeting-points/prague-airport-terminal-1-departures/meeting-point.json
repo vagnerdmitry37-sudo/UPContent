@@ -2,11 +2,13 @@
   "name": {
     "en": "Prague Airport Terminal 1 – Departures",
     "cs": "Letiště Praha, Terminál 1 – odlety",
+    "de": "Flughafen Prag, Terminal 1 – Abflug",
     "ru": "Аэропорт Праги, Терминал 1 – вылет"
   },
   "description": {
     "en": "Terminal 1 is for flights outside the Schengen area. Your driver will drop you off at the departures level of the terminal.",
     "cs": "Terminál 1 slouží pro lety mimo schengenský prostor. Řidič vás vysadí u odletové haly terminálu.",
+    "de": "Terminal 1 ist für Flüge außerhalb des Schengen-Raums. Ihr Fahrer setzt Sie am Abflugbereich des Terminals ab.",
     "ru": "Терминал 1 предназначен для рейсов за пределы Шенгенской зоны. Водитель высадит вас у зоны вылета терминала."
   },
   "latitude": 50.1079882,

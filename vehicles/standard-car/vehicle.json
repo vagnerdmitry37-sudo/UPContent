@@ -2,11 +2,13 @@
   "name": {
     "en": "Standard Car",
     "cs": "Osobní vůz",
+    "de": "Pkw",
     "ru": "Легковой автомобиль"
   },
   "description": {
     "en": "A comfortable four-door car such as a Skoda Octavia, Volkswagen Passat or Skoda Superb, or a similar model. A good choice for solo travellers, couples and small families. The exact model depends on availability.",
     "cs": "Pohodlný čtyřdveřový vůz, například Škoda Octavia, Volkswagen Passat nebo Škoda Superb, případně podobný model. Ideální volba pro cestující jednotlivce, páry a malé rodiny. Konkrétní model závisí na dostupnosti.",
+    "de": "Ein bequemer viertüriger Pkw wie Škoda Octavia, Volkswagen Passat oder Škoda Superb oder ein ähnliches Modell. Eine gute Wahl für Alleinreisende, Paare und kleine Familien. Das genaue Modell hängt von der Verfügbarkeit ab.",
     "ru": "Комфортный четырёхдверный автомобиль, например Škoda Octavia, Volkswagen Passat или Škoda Superb, либо аналогичная модель. Хороший выбор для путешествующих в одиночку, пар и небольших семей. Конкретная модель зависит от наличия."
   },
   "passengerCapacity": 3,

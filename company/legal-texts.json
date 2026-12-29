@@ -1,7 +1,7 @@
 {
   "privacyPolicy": [
     {
-      "title": { "en": "Who is responsible for your data", "cs": "Kdo za vaše údaje odpovídá", "ru": "Кто отвечает за ваши данные" },
+      "title": { "en": "Who is responsible for your data", "cs": "Kdo za vaše údaje odpovídá", "de": "Wer für Ihre Daten verantwortlich ist", "ru": "Кто отвечает за ваши данные" },
       "paragraphs": {
         "en": [
           "The controller of your personal data is Elena Aleynicheva, a sole trader, company ID 01160991. The address, email and phone number are at the end of this page.",
@@ -11,6 +11,10 @@
           "Správcem vašich osobních údajů je Elena Aleynicheva, podnikající fyzická osoba, IČO 01160991. Adresu, e-mail a telefon najdete na konci této stránky.",
           "Máte-li k údajům dotaz nebo chcete uplatnit některé ze svých práv, napište na tento e-mail."
         ],
+        "de": [
+          "Verantwortliche für Ihre personenbezogenen Daten ist Elena Aleynicheva, Einzelunternehmerin, Identifikationsnummer 01160991. Adresse, E-Mail und Telefonnummer finden Sie am Ende dieser Seite.",
+          "Wenn Sie eine Frage zu Ihren Daten haben oder eines Ihrer Rechte nutzen möchten, schreiben Sie an diese E-Mail-Adresse."
+        ],
         "ru": [
           "Ваши персональные данные обрабатывает Elena Aleynicheva, индивидуальный предприниматель, регистрационный номер (IČO) 01160991. Адрес, электронная почта и телефон указаны в конце этой страницы.",
           "Если у вас есть вопрос о данных или вы хотите воспользоваться своими правами, напишите на этот адрес электронной почты."
@@ -18,7 +22,7 @@
       }
     },
     {
-      "title": { "en": "What data we use", "cs": "Jaké údaje používáme", "ru": "Какие данные мы используем" },
+      "title": { "en": "What data we use", "cs": "Jaké údaje používáme", "de": "Welche Daten wir verwenden", "ru": "Какие данные мы используем" },
       "paragraphs": {
         "en": [
           "When you send a booking request or ask for your own trip, we receive:\n- your name, email address and phone number\n- the trip, date, time and number of passengers\n- the pickup and drop-off address, if the trip needs one\n- your answers to questions about the trip, such as the flight number\n- anything you write in the notes",
@@ -34,6 +38,13 @@
           "Při návštěvě webu naše servery zpracovávají vaši IP adresu a technické údaje o požadavku. Díky tomu web funguje a je chráněn před zneužitím.",
           "Kontaktní údaje a údaje o cestě potřebujeme k jejímu zajištění. Bez nich rezervaci nemůžeme přijmout."
         ],
+        "de": [
+          "Wenn Sie eine Buchungsanfrage senden oder eine eigene Reise anfragen, erhalten wir:\n- Ihren Namen, Ihre E-Mail-Adresse und Telefonnummer\n- die Reise, das Datum, die Uhrzeit und die Zahl der Personen\n- die Abhol- und Zieladresse, wenn sie für die Reise nötig sind\n- Ihre Antworten auf Fragen zur Reise, zum Beispiel die Flugnummer\n- alles, was Sie in die Anmerkungen schreiben",
+          "Wir bewahren auch die Nachrichten zu Ihrer Buchung und einen Nachweis der Zahlung auf.",
+          "Bitte schreiben Sie keine sensiblen Angaben, zum Beispiel zu Ihrer Gesundheit, in die Anmerkungen, außer wir brauchen sie für Ihre Reise.",
+          "Wenn Sie die Website besuchen, verarbeiten unsere Server Ihre IP-Adresse und technische Angaben zur Anfrage. So funktioniert die Website und ist vor Missbrauch geschützt.",
+          "Wir brauchen Ihre Kontaktdaten und die Angaben zur Reise, um die Reise zu organisieren. Ohne sie können wir keine Buchung annehmen."
+        ],
         "ru": [
           "Когда вы отправляете заявку на бронирование или на собственную поездку, мы получаем:\n- ваше имя, адрес электронной почты и телефон\n- выбранную поездку, дату, время и число пассажиров\n- адреса, откуда вас забрать и куда отвезти, если они нужны\n- ваши ответы на вопросы о поездке, например номер рейса\n- всё, что вы напишете в примечании",
           "Мы также храним нашу переписку о бронировании и запись об оплате.",
@@ -44,7 +55,7 @@
       }
     },
     {
-      "title": { "en": "Why we use it", "cs": "Proč údaje používáme", "ru": "Зачем мы используем данные" },
+      "title": { "en": "Why we use it", "cs": "Proč údaje používáme", "de": "Wofür wir die Daten verwenden", "ru": "Зачем мы используем данные" },
       "paragraphs": {
         "en": [
           "To answer your request, confirm the booking and run the trip. The legal basis is the contract with you and the steps you ask for before it is concluded.",
@@ -58,6 +69,12 @@
           "Abychom chránili web, vyřizovali reklamace a hájili své právní nároky. Právním základem je náš oprávněný zájem.",
           "Vaše údaje nepoužíváme k reklamě, neprodáváme je a nerozhodujeme o vás pouze automatizovaně."
         ],
+        "de": [
+          "Um Ihre Anfrage zu beantworten, die Buchung zu bestätigen und die Reise durchzuführen. Rechtsgrundlage ist der Vertrag mit Ihnen und die Schritte, um die Sie vor seinem Abschluss bitten.",
+          "Um die gesetzlich vorgeschriebenen Buchhaltungs- und Steuerunterlagen zu führen. Rechtsgrundlage ist unsere gesetzliche Pflicht.",
+          "Um die Website zu schützen, Beschwerden zu bearbeiten und unsere rechtlichen Ansprüche zu verteidigen. Rechtsgrundlage ist unser berechtigtes Interesse.",
+          "Wir verwenden Ihre Daten nicht für Werbung, wir verkaufen sie nicht, und keine Entscheidung über Sie wird allein von einem Computer getroffen."
+        ],
         "ru": [
           "Чтобы ответить на вашу заявку, подтвердить бронирование и провести поездку. Правовое основание — договор с вами и действия до его заключения, о которых вы попросили.",
           "Чтобы вести бухгалтерский и налоговый учёт, которого требует закон. Правовое основание — наша обязанность по закону.",
@@ -67,7 +84,7 @@
       }
     },
     {
-      "title": { "en": "Search with AI", "cs": "Vyhledávání s AI", "ru": "Поиск с ИИ" },
+      "title": { "en": "Search with AI", "cs": "Vyhledávání s AI", "de": "Suche mit KI", "ru": "Поиск с ИИ" },
       "paragraphs": {
         "en": [
           "If you use the AI search, your message is sent to Google (the Gemini service), which turns it into search filters. We do not store your messages. Google processes them under its own terms.",
@@ -79,6 +96,11 @@
           "Nepište tam prosím osobní údaje. Všechny výlety a transfery najdete i v běžném vyhledávání bez AI.",
           "Právním základem je náš oprávněný zájem nabídnout vám jednoduché vyhledávání, jehož použití je na vás."
         ],
+        "de": [
+          "Wenn Sie die KI-Suche nutzen, wird Ihre Nachricht an Google (den Dienst Gemini) gesendet, der daraus Suchfilter macht. Wir speichern Ihre Nachrichten nicht. Google verarbeitet sie nach seinen eigenen Bedingungen.",
+          "Bitte schreiben Sie dort keine persönlichen Daten. Sie finden alle Angebote auch mit der normalen Suche, ohne KI.",
+          "Rechtsgrundlage ist unser berechtigtes Interesse, Ihnen eine einfache Suche anzubieten, deren Nutzung Sie selbst wählen."
+        ],
         "ru": [
           "Если вы пользуетесь поиском с ИИ, ваше сообщение отправляется компании Google (сервис Gemini), которая превращает его в фильтры поиска. Мы не храним ваши сообщения. Google обрабатывает их по своим правилам.",
           "Пожалуйста, не указывайте там личные данные. Все поездки можно найти и через обычный поиск, без ИИ.",
@@ -87,7 +109,7 @@
       }
     },
     {
-      "title": { "en": "Who receives your data", "cs": "Komu údaje předáváme", "ru": "Кому мы передаём данные" },
+      "title": { "en": "Who receives your data", "cs": "Komu údaje předáváme", "de": "Wer Ihre Daten erhält", "ru": "Кому мы передаём данные" },
       "paragraphs": {
         "en": [
           "We share only what each recipient needs:\n- the driver or guide of your trip: your name, phone number and trip details\n- Microsoft (Azure): runs the website and stores the data on servers in Poland\n- Cloudflare: delivers the pictures on the website and receives your IP address\n- Google: processes AI search messages\n- our email and phone providers: carry our messages with you\n- public authorities, when the law requires it",
@@ -97,6 +119,10 @@
           "Každý příjemce dostane jen to, co potřebuje:\n- řidič nebo průvodce vaší cesty: jméno, telefon a údaje o cestě\n- Microsoft (Azure): provozuje web a ukládá data na serverech v Polsku\n- Cloudflare: doručuje obrázky na webu a získává vaši IP adresu\n- Google: zpracovává zprávy z vyhledávání s AI\n- poskytovatelé našeho e-mailu a telefonu: přenášejí naši komunikaci s vámi\n- orgány veřejné moci, pokud to vyžaduje zákon",
           "Některé z těchto společností sídlí ve Spojených státech. Pokud údaje zpracovávají mimo Evropský hospodářský prostor, předání se opírá o rozhodnutí Evropské komise o odpovídající ochraně nebo o standardní smluvní doložky."
         ],
+        "de": [
+          "Wir geben nur weiter, was der jeweilige Empfänger braucht:\n- der Fahrer oder Guide Ihrer Reise: Ihr Name, Ihre Telefonnummer und die Angaben zur Reise\n- Microsoft (Azure): betreibt die Website und speichert die Daten auf Servern in Polen\n- Cloudflare: liefert die Bilder der Website aus und erhält Ihre IP-Adresse\n- Google: verarbeitet die Nachrichten der KI-Suche\n- unsere E-Mail- und Telefonanbieter: übermitteln unsere Nachrichten mit Ihnen\n- Behörden, wenn das Gesetz es verlangt",
+          "Einige dieser Unternehmen haben ihren Sitz in den USA. Wenn sie Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, stützt sich die Übermittlung auf einen Angemessenheitsbeschluss der Europäischen Kommission oder auf Standardvertragsklauseln."
+        ],
         "ru": [
           "Каждый получатель видит только то, что ему нужно:\n- водитель или гид вашей поездки: имя, телефон и данные о поездке\n- Microsoft (Azure): обеспечивает работу сайта и хранит данные на серверах в Польше\n- Cloudflare: загружает изображения на сайте и получает ваш IP-адрес\n- Google: обрабатывает сообщения из поиска с ИИ\n- поставщики нашей электронной почты и телефонной связи: передают нашу переписку и звонки\n- государственные органы, если этого требует закон",
           "Некоторые из этих компаний находятся в США. Если они обрабатывают данные за пределами Европейской экономической зоны, передача основана на решении Европейской комиссии о достаточном уровне защиты или на стандартных договорных условиях."
@@ -104,7 +130,7 @@
       }
     },
     {
-      "title": { "en": "How long we keep it", "cs": "Jak dlouho údaje uchováváme", "ru": "Как долго мы храним данные" },
+      "title": { "en": "How long we keep it", "cs": "Jak dlouho údaje uchováváme", "de": "Wie lange wir die Daten aufbewahren", "ru": "Как долго мы храним данные" },
       "paragraphs": {
         "en": [
           "- Bookings that took place and their payment records: 5 years from the end of the year of the trip.\n- Requests that did not become a trip: 1 year from the request.\n- Technical records of the website: 30 days.\n- Database backups: up to 30 days after the data is deleted.",
@@ -114,6 +140,10 @@
           "- Uskutečněné rezervace a záznamy o jejich platbě: 5 let od konce roku, ve kterém se cesta konala.\n- Žádosti, ze kterých cesta nevznikla: 1 rok od odeslání.\n- Technické záznamy webu: 30 dní.\n- Zálohy databáze: nejvýše 30 dní po smazání údajů.",
           "Pokud probíhá reklamace nebo právní spor, uchováváme související údaje do jejich vyřešení."
         ],
+        "de": [
+          "- Buchungen, die stattgefunden haben, und ihre Zahlungsnachweise: 5 Jahre ab dem Ende des Jahres der Reise.\n- Anfragen, aus denen keine Reise wurde: 1 Jahr ab der Anfrage.\n- Technische Protokolle der Website: 30 Tage.\n- Datenbanksicherungen: bis zu 30 Tage nach der Löschung der Daten.",
+          "Wenn eine Beschwerde oder ein Rechtsstreit offen ist, bewahren wir die betroffenen Daten bis zum Abschluss auf."
+        ],
         "ru": [
           "- Состоявшиеся поездки и записи об их оплате: 5 лет с конца года, в котором прошла поездка.\n- Заявки, по которым поездка не состоялась: 1 год с момента отправки.\n- Технические записи сайта: 30 дней.\n- Резервные копии базы данных: до 30 дней после удаления данных.",
           "Если идёт рассмотрение претензии или судебный спор, мы храним связанные с ним данные до его завершения."
@@ -121,7 +151,7 @@
       }
     },
     {
-      "title": { "en": "Cookies and browser storage", "cs": "Cookies a úložiště prohlížeče", "ru": "Файлы cookie и хранилище браузера" },
+      "title": { "en": "Cookies and browser storage", "cs": "Cookies a úložiště prohlížeče", "de": "Cookies und Browserspeicher", "ru": "Файлы cookie и хранилище браузера" },
       "paragraphs": {
         "en": [
           "We use only what the website needs to do what you ask of it:\n- site-language (cookie, 1 year): the language you chose\n- site-currency (cookie, 1 year): the currency you chose\n- cart (browser storage): the trips in your cart, until you send the booking or remove them\n- theme (browser storage): light or dark mode",
@@ -133,6 +163,11 @@
           "Nepoužíváme analytické, reklamní ani sledovací cookies, proto vás nežádáme o souhlas. Vše můžete smazat v nastavení prohlížeče. Web pak zapomene vaše volby i košík.",
           "Odkazy na Mapy Google otevírají web společnosti Google, kde platí její pravidla."
         ],
+        "de": [
+          "Wir verwenden nur, was die Website für die von Ihnen gewünschten Funktionen braucht:\n- site-language (Cookie, 1 Jahr): die gewählte Sprache\n- site-currency (Cookie, 1 Jahr): die gewählte Währung\n- cart (Browserspeicher): die Reisen in Ihrem Warenkorb, bis Sie die Buchung senden oder sie entfernen\n- theme (Browserspeicher): heller oder dunkler Modus",
+          "Wir verwenden keine Analyse-, Werbe- oder Tracking-Cookies und bitten Sie deshalb nicht um Ihre Einwilligung. Sie können alles in den Einstellungen Ihres Browsers löschen. Die Website vergisst dann Ihre Auswahl und Ihren Warenkorb.",
+          "Links zu Google Maps öffnen die Website von Google. Dort gelten die Regeln von Google."
+        ],
         "ru": [
           "Мы используем только то, что нужно сайту для выполнения ваших действий:\n- site-language (cookie, 1 год): выбранный вами язык\n- site-currency (cookie, 1 год): выбранная вами валюта\n- корзина (хранилище браузера): поездки в корзине, пока вы не отправите заявку или не удалите их\n- тема (хранилище браузера): светлый или тёмный режим",
           "Мы не используем аналитические, рекламные и отслеживающие файлы cookie, поэтому не просим вашего согласия. Всё это можно удалить в настройках браузера. Тогда сайт забудет ваш выбор и корзину.",
@@ -141,7 +176,7 @@
       }
     },
     {
-      "title": { "en": "Your rights", "cs": "Vaše práva", "ru": "Ваши права" },
+      "title": { "en": "Your rights", "cs": "Vaše práva", "de": "Ihre Rechte", "ru": "Ваши права" },
       "paragraphs": {
         "en": [
           "You can ask us to:\n- tell you what data we have about you and give you a copy\n- correct wrong data\n- delete data we no longer need\n- limit how we use it\n- send the data you gave us to you or to another company in a common format",
@@ -155,6 +190,12 @@
           "Napište na e-mail uvedený níže. Je to zdarma a odpovíme do jednoho měsíce. Předtím vás můžeme požádat o ověření totožnosti.",
           "Můžete také podat stížnost u Úřadu pro ochranu osobních údajů, Pplk. Sochora 27, 170 00 Praha 7, uoou.gov.cz, nebo u dozorového úřadu v zemi EU, kde žijete."
         ],
+        "de": [
+          "Sie können von uns verlangen, dass wir:\n- Ihnen mitteilen, welche Daten wir über Sie haben, und Ihnen eine Kopie geben\n- falsche Daten berichtigen\n- Daten löschen, die wir nicht mehr brauchen\n- die Verwendung Ihrer Daten einschränken\n- die Daten, die Sie uns gegeben haben, in einem gängigen Format an Sie oder ein anderes Unternehmen senden",
+          "Sie haben das Recht, der Verwendung Ihrer Daten, die auf unserem berechtigten Interesse beruht, jederzeit zu widersprechen.",
+          "Schreiben Sie an die unten angegebene E-Mail-Adresse. Das ist kostenlos, und wir antworten innerhalb eines Monats. Es kann sein, dass wir Sie zuerst bitten, Ihre Identität zu bestätigen.",
+          "Sie können sich auch beim tschechischen Amt für den Schutz personenbezogener Daten (ÚOOÚ), Pplk. Sochora 27, 170 00 Praha 7, uoou.gov.cz, oder bei der Datenschutzbehörde des EU-Landes beschweren, in dem Sie leben."
+        ],
         "ru": [
           "Вы можете попросить нас:\n- сообщить, какие данные о вас у нас есть, и дать их копию\n- исправить неверные данные\n- удалить данные, которые нам больше не нужны\n- ограничить их использование\n- передать данные, которые вы нам предоставили, вам или другой компании в распространённом формате",
           "Вы вправе в любой момент возразить против использования данных, которое основано на нашем законном интересе.",
@@ -164,17 +205,18 @@
       }
     },
     {
-      "title": { "en": "Changes to this policy", "cs": "Změny těchto zásad", "ru": "Изменения этой политики" },
+      "title": { "en": "Changes to this policy", "cs": "Změny těchto zásad", "de": "Änderungen dieser Erklärung", "ru": "Изменения этой политики" },
       "paragraphs": {
         "en": ["If we change how we use your data, we update this page. The current version is always here."],
         "cs": ["Pokud změníme způsob, jakým s údaji pracujeme, tuto stránku upravíme. Aktuální znění je vždy zde."],
+        "de": ["Wenn wir Ihre Daten anders verwenden, aktualisieren wir diese Seite. Die aktuelle Fassung finden Sie immer hier."],
         "ru": ["Если мы изменим порядок использования данных, мы обновим эту страницу. Здесь всегда опубликована действующая версия."]
       }
     }
   ],
   "termsAndConditions": [
     {
-      "title": { "en": "Who we are", "cs": "Kdo jsme", "ru": "Кто мы" },
+      "title": { "en": "Who we are", "cs": "Kdo jsme", "de": "Wer wir sind", "ru": "Кто мы" },
       "paragraphs": {
         "en": [
           "The tours and transfers on this website are sold by Elena Aleynicheva, a sole trader, company ID 01160991, entered in the Czech Trade Register. She is not a VAT payer. The address, email and phone number are at the end of this page.",
@@ -184,6 +226,10 @@
           "Výlety, prohlídky a transfery na tomto webu prodává Elena Aleynicheva, podnikající fyzická osoba zapsaná v živnostenském rejstříku, IČO 01160991. Není plátcem DPH. Adresu, e-mail a telefon najdete na konci této stránky.",
           "Tyto podmínky platí pro každou rezervaci provedenou přes tento web. Rozhodující je znění zveřejněné zde v okamžiku, kdy žádost odešlete."
         ],
+        "de": [
+          "Die Touren und Transfers auf dieser Website verkauft Elena Aleynicheva, Einzelunternehmerin, Identifikationsnummer 01160991, eingetragen im tschechischen Gewerberegister. Sie ist nicht umsatzsteuerpflichtig. Adresse, E-Mail und Telefonnummer finden Sie am Ende dieser Seite.",
+          "Diese Bedingungen gelten für jede Buchung über diese Website. Es gilt die Fassung, die hier veröffentlicht ist, wenn Sie Ihre Anfrage senden."
+        ],
         "ru": [
           "Экскурсии и трансферы на этом сайте продаёт Elena Aleynicheva, индивидуальный предприниматель, регистрационный номер (IČO) 01160991, запись в реестре предпринимателей Чехии. Плательщиком НДС не является. Адрес, электронная почта и телефон указаны в конце этой страницы.",
           "Эти условия действуют для каждого бронирования через этот сайт. Применяется та версия, которая опубликована здесь в момент отправки заявки."
@@ -191,7 +237,7 @@
       }
     },
     {
-      "title": { "en": "How booking works", "cs": "Jak rezervace probíhá", "ru": "Как проходит бронирование" },
+      "title": { "en": "How booking works", "cs": "Jak rezervace probíhá", "de": "So läuft die Buchung ab", "ru": "Как проходит бронирование" },
       "paragraphs": {
         "en": [
           "1. You choose a trip, date and time and send a booking request. The request is not a booking yet.\n2. We check that the trip is available and contact you.\n3. We send you a booking confirmation by email. The contract between us is concluded at that moment.",
@@ -207,6 +253,13 @@
           "Potvrzení si prosím zkontrolujte. Pokud nesouhlasí datum, čas, adresa nebo počet cestujících, hned nám to napište.",
           "Smlouvy uzavíráme v češtině, angličtině a ruštině a rezervaci uchováváme. Na požádání vám pošleme kopii."
         ],
+        "de": [
+          "1. Sie wählen Reise, Datum und Uhrzeit und senden eine Buchungsanfrage. Die Anfrage ist noch keine Buchung.\n2. Wir prüfen, ob die Reise verfügbar ist, und melden uns bei Ihnen.\n3. Wir senden Ihnen eine Buchungsbestätigung per E-Mail. In diesem Moment kommt der Vertrag zwischen uns zustande.",
+          "Wenn wir die Reise nicht anbieten können, sagen wir Ihnen Bescheid, und es kommt kein Vertrag zustande. Sie zahlen nichts.",
+          "Bis wir die Buchung bestätigen, können Sie Ihre Anfrage jederzeit kostenlos zurückziehen.",
+          "Bitte prüfen Sie die Bestätigung. Wenn Datum, Uhrzeit, Adresse oder Personenzahl nicht stimmen, sagen Sie uns sofort Bescheid.",
+          "Wir schließen Verträge auf Englisch, Tschechisch und Russisch und bewahren die Buchung auf. Sie können uns um eine Kopie bitten."
+        ],
         "ru": [
           "1. Вы выбираете поездку, дату и время и отправляете заявку на бронирование. Заявка ещё не является бронированием.\n2. Мы проверяем, есть ли места, и связываемся с вами.\n3. Мы отправляем вам подтверждение бронирования по электронной почте. В этот момент между нами заключён договор.",
           "Если мы не можем предложить поездку, мы сообщим об этом, и договор не заключается. Вы ничего не платите.",
@@ -217,15 +270,16 @@
       }
     },
     {
-      "title": { "en": "Your own trip", "cs": "Výlet na přání", "ru": "Поездка по вашему плану" },
+      "title": { "en": "Your own trip", "cs": "Výlet na přání", "de": "Ihre eigene Reise", "ru": "Поездка по вашему плану" },
       "paragraphs": {
         "en": ["If you ask for your own trip, we prepare a plan and a price and send them to you. The contract is concluded only when you accept them and we confirm the booking."],
         "cs": ["Pokud nás požádáte o vlastní výlet, připravíme program a cenu a pošleme vám je. Smlouva vznikne, až když je přijmete a my rezervaci potvrdíme."],
+        "de": ["Wenn Sie eine eigene Reise anfragen, erstellen wir einen Plan und einen Preis und senden Ihnen beides. Der Vertrag kommt erst zustande, wenn Sie beides annehmen und wir die Buchung bestätigen."],
         "ru": ["Если вы просите организовать собственную поездку, мы подготовим план и цену и отправим их вам. Договор заключается только после того, как вы их примете и мы подтвердим бронирование."]
       }
     },
     {
-      "title": { "en": "Price and payment", "cs": "Cena a platba", "ru": "Цена и оплата" },
+      "title": { "en": "Price and payment", "cs": "Cena a platba", "de": "Preis und Bezahlung", "ru": "Цена и оплата" },
       "paragraphs": {
         "en": [
           "The website shows the full price before you send the request, either per person or for the whole group. What the price includes and what you pay extra is listed on the page of each trip.",
@@ -239,6 +293,12 @@
           "Konečnou cenu a měnu, ve které zaplatíte, uvádí potvrzení rezervace. Po potvrzení cenu neměníme, pokud se s vámi nedohodneme na změně cesty.",
           "Na požádání vám vystavíme doklad o zaplacení."
         ],
+        "de": [
+          "Die Website zeigt den vollen Preis, bevor Sie die Anfrage senden, entweder pro Person oder für die ganze Gruppe. Was im Preis enthalten ist und was Sie zusätzlich bezahlen, steht auf der Seite der jeweiligen Reise.",
+          "Online zahlen Sie nichts. Sie zahlen bar beim Treffen mit dem Fahrer oder Guide, bevor die Reise beginnt. Karten akzeptieren wir nicht.",
+          "In der Buchungsbestätigung stehen der endgültige Preis und die Währung, in der Sie bezahlen. Nach der Bestätigung ändern wir den Preis nicht, außer wir vereinbaren mit Ihnen eine Änderung der Reise.",
+          "Auf Wunsch erhalten Sie eine Quittung."
+        ],
         "ru": [
           "Полную цену вы видите на сайте до отправки заявки: за человека или за всю группу. Что входит в цену, а что оплачивается отдельно, указано на странице каждой поездки.",
           "На сайте вы ничего не платите. Вы платите наличными при встрече с водителем или гидом, до начала поездки. Карты мы не принимаем.",
@@ -248,7 +308,7 @@
       }
     },
     {
-      "title": { "en": "Changes and cancellation by you", "cs": "Změna a zrušení z vaší strany", "ru": "Изменение и отмена с вашей стороны" },
+      "title": { "en": "Changes and cancellation by you", "cs": "Změna a zrušení z vaší strany", "de": "Änderung und Stornierung durch Sie", "ru": "Изменение и отмена с вашей стороны" },
       "paragraphs": {
         "en": [
           "You can cancel free of charge:\n- a transfer: at least 24 hours before departure\n- a tour or day trip: at least 72 hours before the start",
@@ -262,6 +322,12 @@
           "Chcete-li rezervaci změnit, odpovězte na e-mail s jejím potvrzením. Změna platí, jakmile ji potvrdíme.",
           "Právo odstoupit do 14 dnů od smlouvy uzavřené online se nevztahuje na přepravu osob (§ 1840 písm. h) občanského zákoníku) ani na služby pro volný čas poskytované v určitém termínu (§ 1837 písm. j) občanského zákoníku)."
         ],
+        "de": [
+          "Kostenlos stornieren können Sie:\n- einen Transfer: bis spätestens 24 Stunden vor der Abfahrt\n- eine Tour oder einen Tagesausflug: bis spätestens 72 Stunden vor Beginn",
+          "Die vollständigen Stornobedingungen stehen auf der Seite der jeweiligen Reise und sind Teil dieser Bedingungen.",
+          "Wenn Sie eine Buchung ändern möchten, antworten Sie auf Ihre Bestätigungs-E-Mail. Die Änderung gilt, sobald wir sie bestätigen.",
+          "Das 14-tägige Recht, von einem online geschlossenen Vertrag zurückzutreten, gilt nicht für die Personenbeförderung (§ 1840 Buchst. h des tschechischen Bürgerlichen Gesetzbuchs) und nicht für Freizeitleistungen, die an einem bestimmten Termin erbracht werden (§ 1837 Buchst. j)."
+        ],
         "ru": [
           "Бесплатно можно отменить:\n- трансфер: не позднее чем за 24 часа до отправления\n- экскурсию: не позднее чем за 72 часа до начала",
           "Полные условия отмены указаны на странице каждой поездки и являются частью этих условий.",
@@ -271,7 +337,7 @@
       }
     },
     {
-      "title": { "en": "Changes and cancellation by us", "cs": "Změna a zrušení z naší strany", "ru": "Изменение и отмена с нашей стороны" },
+      "title": { "en": "Changes and cancellation by us", "cs": "Změna a zrušení z naší strany", "de": "Änderung und Absage durch uns", "ru": "Изменение и отмена с нашей стороны" },
       "paragraphs": {
         "en": [
           "If we have to cancel your trip, we tell you as soon as we can. You pay nothing, and we refund everything you have already paid.",
@@ -283,6 +349,11 @@
           "Řidič nebo průvodce může upravit trasu nebo pořadí zastávek, vyžaduje-li to doprava, počasí, uzavírka nebo bezpečnost. Pokud musíme změnit důležitou část cesty, například datum nebo hlavní cíl, nejdříve se vás zeptáme. Nebudete-li souhlasit, můžete ji zdarma zrušit.",
           "Doby jízdy jsou orientační. Pokud na cestu navazuje let, vlak nebo jiný pevný program, nechte si dostatečnou rezervu."
         ],
+        "de": [
+          "Wenn wir Ihre Reise absagen müssen, sagen wir Ihnen so früh wie möglich Bescheid. Sie zahlen nichts, und bereits gezahlte Beträge erstatten wir vollständig.",
+          "Der Fahrer oder Guide darf die Route oder die Reihenfolge der Stopps anpassen, wenn Verkehr, Wetter, eine Sperrung oder die Sicherheit es erfordern. Wenn wir einen wichtigen Teil der Reise ändern müssen, zum Beispiel das Datum oder das Hauptziel, fragen wir Sie vorher. Wenn Sie nicht einverstanden sind, können Sie kostenlos stornieren.",
+          "Fahrzeiten sind Schätzungen. Wenn Sie nach der Reise einen Flug, Zug oder anderen festen Termin haben, planen Sie genug Zeit ein."
+        ],
         "ru": [
           "Если нам придётся отменить поездку, мы сообщим вам как можно скорее. Вы ничего не платите, а всё уже оплаченное мы вернём.",
           "Водитель или гид может изменить маршрут или порядок остановок, если этого требуют движение, погода, закрытие дорог или объектов либо безопасность. Если нужно изменить важную часть поездки, например дату или главное место назначения, мы сначала спросим вас. Если вы не согласны, вы можете отменить поездку бесплатно.",
@@ -291,7 +362,7 @@
       }
     },
     {
-      "title": { "en": "What we ask of you", "cs": "O co vás prosíme", "ru": "О чём мы вас просим" },
+      "title": { "en": "What we ask of you", "cs": "O co vás prosíme", "de": "Worum wir Sie bitten", "ru": "О чём мы вас просим" },
       "paragraphs": {
         "en": [
           "- Give us correct contact details and a phone number that works during the trip.\n- Come to the agreed place on time. If you are going to be late, call us at the number below. A group trip may leave at the agreed time without you.\n- Tell us in the notes if you travel with children who need a child seat.\n- Wear a seat belt and follow the safety instructions of the driver or guide.\n- Carry valid travel documents, and a visa if you need one, for any trip that crosses a border.",
@@ -301,6 +372,10 @@
           "- Uveďte správné kontaktní údaje a telefon, na kterém budete během cesty k zastižení.\n- Přijďte na domluvené místo včas. Pokud se zpozdíte, zavolejte na číslo uvedené níže. Skupinový výlet nebo transfer může v domluvený čas odjet bez vás.\n- Pokud cestujete s dětmi, které potřebují dětskou sedačku, napište to do poznámky.\n- Používejte bezpečnostní pás a dodržujte bezpečnostní pokyny řidiče nebo průvodce.\n- Na cesty přes hranice si vezměte platné cestovní doklady a vízum, pokud ho potřebujete.",
           "Řidič nebo průvodce může odmítnout cestujícího, který ohrožuje ostatní."
         ],
+        "de": [
+          "- Geben Sie uns richtige Kontaktdaten und eine Telefonnummer, unter der Sie während der Reise erreichbar sind.\n- Kommen Sie pünktlich zum vereinbarten Ort. Wenn Sie sich verspäten, rufen Sie uns unter der unten angegebenen Nummer an. Eine Gruppenreise kann zur vereinbarten Zeit ohne Sie abfahren.\n- Schreiben Sie uns in die Anmerkungen, wenn Sie mit Kindern reisen, die einen Kindersitz brauchen.\n- Schnallen Sie sich an und befolgen Sie die Sicherheitshinweise des Fahrers oder Guides.\n- Nehmen Sie auf jede Reise über eine Grenze gültige Reisedokumente mit und, falls nötig, ein Visum.",
+          "Der Fahrer oder Guide kann es ablehnen, Fahrgäste mitzunehmen, die andere gefährden."
+        ],
         "ru": [
           "- Укажите верные контактные данные и телефон, по которому вы будете доступны во время поездки.\n- Приходите в назначенное место вовремя. Если вы опаздываете, позвоните по номеру, указанному ниже. Групповая поездка может начаться в назначенное время без вас.\n- Если с вами едут дети, которым нужно детское кресло, напишите об этом в примечании.\n- Пристёгивайтесь и соблюдайте указания водителя или гида по безопасности.\n- Для поездок за границу возьмите действующие документы и визу, если она вам нужна.",
           "Водитель или гид может отказать пассажиру, который создаёт опасность для других."
@@ -308,7 +383,7 @@
       }
     },
     {
-      "title": { "en": "If something goes wrong", "cs": "Když něco není v pořádku", "ru": "Если что-то пошло не так" },
+      "title": { "en": "If something goes wrong", "cs": "Když něco není v pořádku", "de": "Wenn etwas schiefgeht", "ru": "Если что-то пошло не так" },
       "paragraphs": {
         "en": [
           "We are responsible for providing the trip as agreed. If there is a problem, tell the driver or guide straight away so that we can fix it on the spot.",
@@ -322,6 +397,12 @@
           "Je-li reklamace oprávněná, máte práva, která vám dává zákon, například na přiměřenou slevu z ceny.",
           "Nic v těchto podmínkách neomezuje vaše spotřebitelská práva ani naši odpovědnost tam, kde ji podle zákona omezit nelze."
         ],
+        "de": [
+          "Wir sind dafür verantwortlich, dass die Reise wie vereinbart stattfindet. Wenn es ein Problem gibt, sagen Sie es sofort dem Fahrer oder Guide, damit wir es vor Ort lösen können.",
+          "Sie können auch eine Reklamation an die unten angegebene E-Mail-Adresse senden. Nennen Sie Ihre Buchungsnummer, was schiefgegangen ist und was Sie von uns erwarten. Wir bestätigen den Eingang und erledigen die Reklamation innerhalb von 30 Tagen, außer wir vereinbaren mit Ihnen eine längere Frist.",
+          "Wenn Ihre Reklamation berechtigt ist, haben Sie die gesetzlichen Rechte, zum Beispiel auf eine angemessene Preisminderung.",
+          "Nichts in diesen Bedingungen beschränkt Ihre Rechte als Verbraucher oder unsere Haftung, soweit das Gesetz eine Beschränkung nicht erlaubt."
+        ],
         "ru": [
           "Мы отвечаем за то, чтобы поездка прошла так, как договорились. Если возникла проблема, сразу скажите об этом водителю или гиду, чтобы мы могли решить её на месте.",
           "Вы также можете отправить претензию на адрес электронной почты, указанный ниже. Укажите номер бронирования, что было не так и какого решения вы хотите. Мы подтвердим получение и рассмотрим претензию в течение 30 дней, если не договоримся с вами о более долгом сроке.",
@@ -331,7 +412,7 @@
       }
     },
     {
-      "title": { "en": "Disputes", "cs": "Řešení sporů", "ru": "Разрешение споров" },
+      "title": { "en": "Disputes", "cs": "Řešení sporů", "de": "Streitigkeiten", "ru": "Разрешение споров" },
       "paragraphs": {
         "en": [
           "If we cannot agree, a consumer can ask the Czech Trade Inspection Authority (COI) to settle the dispute out of court: Gorazdova 1969/24, 120 00 Praha 2, coi.gov.cz. The procedure is free. You must apply within 1 year of first making your claim to us.",
@@ -343,6 +424,11 @@
           "Můžete se také obrátit na soud.",
           "Smlouva se řídí českým právem. Žijete-li v jiné zemi, zůstává vám ochrana spotřebitele, kterou vám dává právo vaší země a které vás smlouva nemůže zbavit."
         ],
+        "de": [
+          "Wenn wir uns nicht einigen können, können Verbraucher die Tschechische Handelsinspektion (ČOI) um eine außergerichtliche Beilegung des Streits bitten: Gorazdova 1969/24, 120 00 Praha 2, coi.gov.cz. Das Verfahren ist kostenlos. Der Antrag muss innerhalb eines Jahres gestellt werden, nachdem Sie Ihren Anspruch zum ersten Mal bei uns geltend gemacht haben.",
+          "Sie können sich auch an ein Gericht wenden.",
+          "Der Vertrag unterliegt tschechischem Recht. Wenn Sie in einem anderen Land leben, behalten Sie den Verbraucherschutz, den Ihnen das Recht Ihres Landes gibt und den ein Vertrag Ihnen nicht nehmen kann."
+        ],
         "ru": [
           "Если мы не сможем договориться, потребитель может обратиться в Чешскую торговую инспекцию (Česká obchodní inspekce) за внесудебным решением спора: Gorazdova 1969/24, 120 00 Praha 2, coi.gov.cz. Процедура бесплатная. Заявление нужно подать в течение 1 года с того дня, когда вы впервые предъявили нам требование.",
           "Вы также можете обратиться в суд.",
@@ -351,10 +437,11 @@
       }
     },
     {
-      "title": { "en": "Personal data", "cs": "Osobní údaje", "ru": "Персональные данные" },
+      "title": { "en": "Personal data", "cs": "Osobní údaje", "de": "Personenbezogene Daten", "ru": "Персональные данные" },
       "paragraphs": {
         "en": ["How we use your personal data is explained in the privacy policy on this website."],
         "cs": ["Jak pracujeme s vašimi osobními údaji, popisují zásady ochrany osobních údajů na tomto webu."],
+        "de": ["Wie wir Ihre personenbezogenen Daten verwenden, erklärt die Datenschutzerklärung auf dieser Website."],
         "ru": ["Как мы используем ваши персональные данные, описано в политике конфиденциальности на этом сайте."]
       }
     }

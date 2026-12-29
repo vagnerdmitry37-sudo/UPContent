@@ -2,11 +2,13 @@
   "name": {
     "en": "Cheb",
     "cs": "Cheb",
+    "de": "Eger (Cheb)",
     "ru": "Хеб"
   },
   "description": {
     "en": "A historic town in West Bohemia near the German border, with a medieval castle and a market square of colourful old houses.",
     "cs": "Historické město v západních Čechách u hranic s Německem se středověkým hradem a náměstím plným barevných starých domů.",
+    "de": "Historische Stadt in Westböhmen nahe der deutschen Grenze, mit einer mittelalterlichen Burg und einem Marktplatz mit farbenfrohen alten Häusern.",
     "ru": "Исторический город в Западной Чехии у границы с Германией со средневековым замком и площадью, окружённой яркими старинными домами."
   },
   "images": [

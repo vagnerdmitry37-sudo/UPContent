@@ -2,11 +2,13 @@
   "name": {
     "en": "Nuremberg",
     "cs": "Norimberk",
+    "de": "Nürnberg",
     "ru": "Нюрнберг"
   },
   "description": {
     "en": "A historic city in Franconia, northern Bavaria, known for its Imperial Castle, the Gothic churches of its old town and its gingerbread.",
     "cs": "Historické město ve Francích na severu Bavorska, známé císařským hradem, gotickými kostely ve starém městě a perníkem.",
+    "de": "Historische Stadt in Franken im Norden Bayerns, bekannt für die Kaiserburg, die gotischen Kirchen der Altstadt und ihre Lebkuchen.",
     "ru": "Исторический город во Франконии на севере Баварии, известный Императорской крепостью, готическими церквями Старого города и пряниками."
   },
   "images": [

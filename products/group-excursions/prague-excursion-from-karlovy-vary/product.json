@@ -35,21 +35,25 @@
   "mainKeyword": {
     "en": "Prague day trip from Karlovy Vary",
     "cs": "výlet do Prahy z Karlových Varů",
+    "de": "Tagesausflug nach Prag ab Karlsbad",
     "ru": "экскурсия в Прагу из Карловых Вар"
   },
   "name": {
     "en": "Guided Prague Day Trip from Karlovy Vary: Castle & Old Town",
     "cs": "Výlet do Prahy z Karlových Varů s průvodcem: hrad a Staré Město",
+    "de": "Geführter Prag-Tagesausflug ab Karlsbad: Burg und Altstadt",
     "ru": "Экскурсия в Прагу из Карловых Вар: Град и Старый город"
   },
   "shortDescription": {
     "en": "Prague day trip from Karlovy Vary by bus with a guide: Prague Castle and St Vitus Cathedral, Charles Bridge and the Astronomical Clock, plus two hours of free time in the city.",
     "cs": "Výlet do Prahy z Karlových Varů autobusem s průvodcem: Pražský hrad a katedrála sv. Víta, Karlův most, Staroměstské náměstí s orlojem a dvě hodiny volna ve městě.",
+    "de": "Tagesausflug nach Prag ab Karlsbad mit Bus und Guide: Prager Burg und Veitsdom, Karlsbrücke und Astronomische Uhr, dazu zwei Stunden freie Zeit in der Stadt.",
     "ru": "Экскурсия в Прагу из Карловых Вар на автобусе с гидом: Пражский Град и собор Святого Вита, Карлов мост, Пражские куранты и два часа свободного времени в городе."
   },
   "seoDescription": {
     "en": "Prague day trip from Karlovy Vary by bus: a five-hour guided walk from Prague Castle over Charles Bridge to Old Town Square, plus free time. Book your place.",
     "cs": "Výlet do Prahy z Karlových Varů autobusem: pět hodin s průvodcem od Pražského hradu přes Karlův most k orloji a volný čas ve městě. Rezervujte si místo.",
+    "de": "Tagesausflug nach Prag ab Karlsbad mit dem Bus: fünfstündiger Rundgang von der Prager Burg über die Karlsbrücke zum Altstädter Ring, dazu freie Zeit.",
     "ru": "Экскурсия в Прагу из Карловых Вар на автобусе: 5 часов с гидом от Пражского Града через Карлов мост до Пражских курантов и свободное время. Забронируйте место."
   },
   "description": [
@@ -63,6 +67,10 @@
           "Na tomto výletu do Prahy z Karlových Varů dojedete do hlavního města autobusem a s průvodcem poznáte jeho nejslavnější památky během jedné procházky. Trasa vede od Pražského hradu přes Karlův most na Staroměstské náměstí, celá v historickém centru, které je od roku 1992 na seznamu UNESCO.",
           "Prohlídka s průvodcem trvá asi pět hodin. Po ní máte asi dvě hodiny pro sebe, což stačí na jídlo nebo procházku."
         ],
+        "de": [
+          "Dieser Tagesausflug bringt Sie mit dem Bus von Karlsbad (Karlovy Vary) in die tschechische Hauptstadt und zeigt Ihnen auf einem Rundgang mit Guide die bekanntesten Sehenswürdigkeiten. Der Weg führt von der Prager Burg über die Karlsbrücke zum Altstädter Ring, immer durch das historische Zentrum, das seit 1992 zum UNESCO-Welterbe gehört.",
+          "Der Rundgang dauert etwa fünf Stunden. Danach haben Sie etwa zwei Stunden für sich, genug für ein Essen oder einen Bummel."
+        ],
         "ru": [
           "Экскурсия в Прагу из Карловых Вар — это дорога на автобусе и пешая прогулка с гидом по самым известным местам чешской столицы. Маршрут ведёт от Пражского Града через Карлов мост к Староместской площади и целиком проходит по историческому центру, который с 1992 года входит в список ЮНЕСКО.",
           "Прогулка с гидом длится около пяти часов. После неё у вас будет около двух часов свободного времени: можно поесть или погулять по городу."
@@ -73,6 +81,7 @@
       "title": {
         "en": "Prague Castle and St Vitus Cathedral",
         "cs": "Pražský hrad a katedrála svatého Víta",
+        "de": "Prager Burg und Veitsdom",
         "ru": "Пражский Град и собор Святого Вита"
       },
       "paragraphs": {
@@ -84,6 +93,10 @@
           "Pražský hrad je malé město samo pro sebe, s nádvořími, paláci a kostely na kopci nad Vltavou. Čeští panovníci tu sídlili od raného středověku a dnes je sídlem prezidenta.",
           "Nad vším se tyčí katedrála svatého Víta. Stavět se začala v roce 1344 a dokončena byla až v roce 1929, téměř o 600 let později. Je v ní pohřbena řada českých králů."
         ],
+        "de": [
+          "Die Prager Burg ist eine kleine Stadt für sich, mit Höfen, Palästen und Kirchen auf einem Hügel über der Moldau. Seit mehr als tausend Jahren haben hier die Herrscher des Landes ihren Sitz, heute ist es der Präsident.",
+          "Über allem erhebt sich der Veitsdom. Der Bau begann 1344 und wurde erst 1929 vollendet, fast 600 Jahre später. Viele böhmische Könige sind hier begraben."
+        ],
         "ru": [
           "Пражский Град похож на отдельный городок: дворы, дворцы и храмы на холме над Влтавой. Чешские правители жили здесь с раннего Средневековья, а сегодня это резиденция президента.",
           "Над Градом возвышается собор Святого Вита. Строить его начали в 1344 году, а закончили только в 1929-м, почти 600 лет спустя. В соборе похоронены многие чешские короли."
@@ -94,6 +107,7 @@
       "title": {
         "en": "Old Royal Palace and St George's Basilica",
         "cs": "Starý královský palác a bazilika svatého Jiří",
+        "de": "Alter Königspalast und St.-Georgs-Basilika",
         "ru": "Старый королевский дворец и базилика Святого Георгия"
       },
       "paragraphs": {
@@ -102,6 +116,9 @@
         ],
         "cs": [
           "Starý královský palác proslavil Vladislavský sál, ve své době největší světský klenutý sál v Evropě, a také události roku 1618. Protestantští šlechtici tehdy vyhodili z okna paláce dva královské místodržící a začala třicetiletá válka. Nedaleko stojí bazilika svatého Jiří, jeden z nejstarších pražských kostelů, se dvěma bílými románskými věžemi."
+        ],
+        "de": [
+          "Der Alte Königspalast ist bekannt für den Wladislawsaal, zu seiner Zeit der größte weltliche Gewölbesaal Europas, und für die Ereignisse von 1618. Damals warfen protestantische Adlige zwei königliche Statthalter aus einem Fenster des Palasts, und der Dreißigjährige Krieg folgte. Ganz in der Nähe steht die St.-Georgs-Basilika, eine der ältesten Kirchen Prags, mit zwei hellen romanischen Türmen."
         ],
         "ru": [
           "Старый королевский дворец известен Владиславским залом, в своё время самым большим светским сводчатым залом Европы, и событиями 1618 года. Тогда протестантские дворяне выбросили из окна дворца двух королевских наместников, и началась Тридцатилетняя война. Рядом стоит базилика Святого Георгия, один из старейших храмов Праги, с двумя светлыми романскими башнями."
@@ -112,6 +129,7 @@
       "title": {
         "en": "Charles Bridge",
         "cs": "Karlův most",
+        "de": "Karlsbrücke",
         "ru": "Карлов мост"
       },
       "paragraphs": {
@@ -120,6 +138,9 @@
         ],
         "cs": [
           "Stavba mostu začala v roce 1357 za Karla IV. a skončila v roce 1402. Po stranách stojí třicet soch a sousoší. Z poloviny mostu uvidíte za sebou hrad na kopci a před sebou věže Starého Města."
+        ],
+        "de": [
+          "Karl IV. ließ den Bau der Brücke 1357 beginnen, 1402 war sie fertig. An den Seiten stehen dreißig Heiligenfiguren und Figurengruppen. Von der Mitte aus sehen Sie hinter sich die Burg auf dem Hügel und vor sich die Türme der Altstadt."
         ],
         "ru": [
           "Мост начали строить в 1357 году при Карле IV и закончили в 1402-м. По его сторонам стоят тридцать статуй и скульптурных групп. С середины моста видны Град на холме позади и башни Старого города впереди."
@@ -130,6 +151,7 @@
       "title": {
         "en": "Old Town Square and the Astronomical Clock",
         "cs": "Staroměstské náměstí a orloj",
+        "de": "Altstädter Ring und Astronomische Uhr",
         "ru": "Староместская площадь и Пражские куранты"
       },
       "paragraphs": {
@@ -138,6 +160,9 @@
         ],
         "cs": [
           "Prohlídka končí na Staroměstském náměstí pod dvojicí věží Týnského chrámu. Orloj na Staroměstské radnici pochází z roku 1410. Každou hodinu od 8 do 23 hodin se v jeho okénkách objeví dvanáct apoštolů."
+        ],
+        "de": [
+          "Der Rundgang endet am Altstädter Ring, unterhalb der beiden Türme der Teynkirche. Die Astronomische Uhr am Altstädter Rathaus wurde 1410 gebaut. Zu jeder vollen Stunde von 8 bis 23 Uhr erscheinen in ihren Fenstern die Figuren der zwölf Apostel."
         ],
         "ru": [
           "Прогулка завершается на Староместской площади, над которой поднимаются две башни Тынского храма. Пражские куранты на Староместской ратуше созданы в 1410 году. Каждый час с 8 до 23 часов в их окошках появляются фигуры двенадцати апостолов."
@@ -148,6 +173,7 @@
       "title": {
         "en": "Good to Know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -156,6 +182,9 @@
         ],
         "cs": [
           "Prohlídka je v ruštině. Celý den trvá asi 10 hodin. V Praze budete většinu času na nohou, vezměte si proto pohodlné boty. Při vstupu na Pražský hrad může proběhnout bezpečnostní kontrola, velká zavazadla proto nechte v hotelu."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Der ganze Tag dauert etwa 10 Stunden. In Prag sind Sie die meiste Zeit zu Fuß unterwegs, tragen Sie also bequeme Schuhe. Am Eingang zur Prager Burg kann es Kontrollen geben, lassen Sie große Taschen deshalb im Hotel."
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Весь день занимает около 10 часов. В Праге вы будете много ходить, поэтому наденьте удобную обувь. На входе в Пражский Град возможен досмотр, поэтому большие сумки лучше оставить в отеле."
@@ -169,6 +198,7 @@
       "title": {
         "en": "Meeting your guide for Prague",
         "cs": "Setkání s průvodcem před výletem do Prahy",
+        "de": "Treffen mit dem Guide für Prag",
         "ru": "Встреча с гидом перед поездкой в Прагу"
       },
       "description": {
@@ -177,6 +207,9 @@
         ],
         "cs": [
           "Den v české metropoli začíná na místě setkání v Karlových Varech, které je vyznačeno na mapě. Tam se s vámi setká průvodce."
+        ],
+        "de": [
+          "Der Tag in der tschechischen Hauptstadt beginnt an dem Treffpunkt in Karlsbad, der auf der Karte zu sehen ist. Dort trifft Ihr Guide die Gruppe."
         ],
         "ru": [
           "День в чешской столице начинается на месте встречи в Карловых Варах, отмеченном на карте, где группу встречает гид."
@@ -189,6 +222,7 @@
       "title": {
         "en": "Bus journey to Prague",
         "cs": "Cesta autobusem do Prahy",
+        "de": "Busfahrt nach Prag",
         "ru": "Дорога в Прагу на автобусе"
       },
       "description": {
@@ -197,6 +231,9 @@
         ],
         "cs": [
           "Do Prahy jedete s průvodcem a celou skupinou. Cesta trvá asi hodinu a půl."
+        ],
+        "de": [
+          "Sie fahren mit Ihrem Guide und der Gruppe nach Prag. Die Fahrt dauert etwa anderthalb Stunden."
         ],
         "ru": [
           "Вы едете в Прагу вместе с гидом и группой. Дорога занимает около полутора часов."
@@ -209,6 +246,7 @@
       "title": {
         "en": "Guided walk through Prague",
         "cs": "Prohlídka Prahy s průvodcem",
+        "de": "Rundgang mit Guide durch Prag",
         "ru": "Прогулка по Праге с гидом"
       },
       "description": {
@@ -217,6 +255,9 @@
         ],
         "cs": [
           "Asi za pět hodin uvidíte Pražský hrad s katedrálou svatého Víta, Starým královským palácem a bazilikou svatého Jiří a přejdete Karlův most. Hradní budovy si prohlédnete zvenku. Prohlídka končí na Staroměstském náměstí u orloje."
+        ],
+        "de": [
+          "In etwa fünf Stunden sehen Sie die Prager Burg mit dem Veitsdom, dem Alten Königspalast und der St.-Georgs-Basilika und gehen dann über die Karlsbrücke. Die Gebäude der Burg sehen Sie von außen. Der Rundgang endet am Altstädter Ring an der Astronomischen Uhr."
         ],
         "ru": [
           "Примерно за пять часов вы увидите Пражский Град с собором Святого Вита, Старым королевским дворцом и базиликой Святого Георгия и пройдёте по Карлову мосту. Здания Града вы осматриваете снаружи. Прогулка завершается на Староместской площади у Пражских курантов."
@@ -229,6 +270,7 @@
       "title": {
         "en": "Free time in Prague",
         "cs": "Volný čas v Praze",
+        "de": "Freie Zeit in Prag",
         "ru": "Свободное время в Праге"
       },
       "description": {
@@ -237,6 +279,9 @@
         ],
         "cs": [
           "Po prohlídce máte asi dvě hodiny pro sebe na jídlo, procházku nebo nákupy."
+        ],
+        "de": [
+          "Nach dem Rundgang haben Sie etwa zwei Stunden für sich, zum Essen, Bummeln oder Einkaufen."
         ],
         "ru": [
           "После экскурсии у вас есть около двух часов, чтобы поесть, погулять или сделать покупки."
@@ -249,6 +294,7 @@
       "title": {
         "en": "Bus journey to Karlovy Vary",
         "cs": "Cesta autobusem do Karlových Varů",
+        "de": "Busfahrt nach Karlsbad",
         "ru": "Дорога в Карловы Вары на автобусе"
       },
       "description": {
@@ -257,6 +303,9 @@
         ],
         "cs": [
           "Autobus odveze skupinu zpět. Cesta trvá asi hodinu a půl."
+        ],
+        "de": [
+          "Der Bus bringt die Gruppe zurück. Die Fahrt dauert etwa anderthalb Stunden."
         ],
         "ru": [
           "Автобус везёт группу обратно. Дорога занимает около полутора часов."
@@ -268,6 +317,7 @@
       "title": {
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
         "ru": "Прибытие в Карловы Вары"
       },
       "description": {
@@ -276,6 +326,9 @@
         ],
         "cs": [
           "Výlet končí opět na místě setkání, asi 10 hodin po odjezdu."
+        ],
+        "de": [
+          "Der Tagesausflug endet wieder am Treffpunkt, etwa 10 Stunden nach der Abfahrt."
         ],
         "ru": [
           "Экскурсия завершается на месте встречи, где и начиналась, примерно через 10 часов после выезда."
@@ -288,11 +341,13 @@
       "title": {
         "en": "Bus transport",
         "cs": "Doprava autobusem",
+        "de": "Busfahrt",
         "ru": "Проезд на автобусе"
       },
       "text": {
         "en": "From Karlovy Vary to Prague and back",
         "cs": "Z Karlových Varů do Prahy a zpět",
+        "de": "Von Karlsbad nach Prag und zurück",
         "ru": "Из Карловых Вар в Прагу и обратно"
       }
     },
@@ -300,11 +355,13 @@
       "title": {
         "en": "Guide",
         "cs": "Průvodce",
+        "de": "Guide",
         "ru": "Гид"
       },
       "text": {
         "en": "Russian-speaking guide for the walk from Prague Castle to Old Town Square",
         "cs": "Rusky mluvící průvodce na prohlídce od Pražského hradu na Staroměstské náměstí",
+        "de": "Russischsprachiger Guide für den Rundgang von der Prager Burg bis zum Altstädter Ring",
         "ru": "Русскоязычный гид на прогулке от Пражского Града до Староместской площади"
       }
     }
@@ -314,11 +371,13 @@
       "title": {
         "en": "Castle tickets",
         "cs": "Vstupenky na Pražský hrad",
+        "de": "Eintrittskarten für die Burg",
         "ru": "Билеты в Пражский Град"
       },
       "text": {
         "en": "The tour does not go inside the cathedral, the palace or the basilica.",
         "cs": "Do katedrály, paláce ani baziliky se během prohlídky nevstupuje.",
+        "de": "Die Tour führt nicht in den Dom, den Palast und die Basilika.",
         "ru": "Посещение собора, дворца и базилики внутри не входит в экскурсию."
       }
     }

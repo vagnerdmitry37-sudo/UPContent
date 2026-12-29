@@ -2,10 +2,10 @@ const fs = require("fs");
 const path = require("path");
 const { idsFile, readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone } = require("./environment.cjs");
 const { imageProblems, imagesSummary, uploadMissingImages } = require("./images.cjs");
+const { LANGUAGES } = require("./languages.cjs");
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
-const LANGUAGES = ["en", "cs", "ru"];
 
 const vehicleDir = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--env");
 if (!vehicleDir) {

@@ -4,11 +4,13 @@
   "label": {
     "en": "Flight number",
     "cs": "Číslo letu",
+    "de": "Flugnummer",
     "ru": "Номер рейса"
   },
   "description": {
     "en": "For example, OK 123. You can find it on your ticket or booking confirmation.",
     "cs": "Například OK 123. Najdete ho na letence nebo v potvrzení rezervace.",
+    "de": "Zum Beispiel OK 123. Sie finden sie auf Ihrem Ticket oder in der Buchungsbestätigung.",
     "ru": "Например, OK 123. Он указан в билете или в подтверждении бронирования."
   }
 }

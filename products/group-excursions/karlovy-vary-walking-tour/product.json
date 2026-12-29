@@ -22,21 +22,25 @@
   "mainKeyword": {
     "en": "Karlovy Vary walking tour",
     "cs": "pěší prohlídka Karlových Varů",
+    "de": "Karlsbad Stadtrundgang",
     "ru": "пешеходная экскурсия по Карловым Варам"
   },
   "name": {
     "en": "Karlovy Vary Walking Tour: Colonnades & Hot Springs",
     "cs": "Pěší prohlídka Karlových Varů: kolonády a minerální prameny",
+    "de": "Karlsbad Stadtrundgang: Kolonnaden und heiße Quellen",
     "ru": "Пешеходная экскурсия по Карловым Варам: колоннады и источники"
   },
   "shortDescription": {
     "en": "Karlovy Vary walking tour with a Russian-speaking guide: taste the mineral springs, see the Market and Mill Colonnades and the Hot Spring (Vridlo), and finish at Grandhotel Pupp.",
     "cs": "Pěší prohlídka Karlových Varů s rusky mluvícím průvodcem: ochutnávka minerálních pramenů, Tržní a Mlýnská kolonáda, gejzír Vřídlo a závěr u Grandhotelu Pupp.",
+    "de": "Stadtrundgang durch Karlsbad mit russischsprachigem Guide: Mineralquellen probieren, Marktkolonnade, Mühlbrunnkolonnade und Sprudel sehen, Ende am Grandhotel Pupp.",
     "ru": "Прогулка по курортному центру Карловых Вар с русскоязычным гидом: дегустация минеральной воды, Рыночная и Мельничная колоннады, гейзер Вржидло и Гранд-отель Пупп."
   },
   "seoDescription": {
     "en": "Karlovy Vary walking tour in Russian: 1.5 hours among the spa colonnades, with mineral water tasting, the Hot Spring (Vridlo) and Grandhotel Pupp. Book a place.",
     "cs": "Pěší prohlídka Karlových Varů v ruštině: 1,5 hodiny mezi kolonádami, ochutnávka minerální vody, gejzír Vřídlo a Grandhotel Pupp. Rezervujte si místo.",
+    "de": "Karlsbad Stadtrundgang auf Russisch: 1,5 Stunden zwischen den Kolonnaden, mit Mineralwasser-Verkostung, Sprudel und Grandhotel Pupp. Jetzt Tour buchen.",
     "ru": "Пешеходная экскурсия по Карловым Варам на русском языке: 1,5 часа, главные колоннады, дегустация воды, гейзер и Гранд-отель Пупп. Забронируйте место."
   },
   "description": [
@@ -50,6 +54,10 @@
           "Pěší prohlídka Karlových Varů vás za hodinu a půl seznámí s lázeňským městem. Vede ji rusky mluvící průvodce, který tu žije. Projdete se od Městského divadla ke Grandhotelu Pupp kolem hlavních kolonád a cestou ochutnáte minerální vodu z několika pramenů.",
           "Už samotné místo setkání stojí za pozornost. Divadlo bylo otevřeno v roce 1886 a navrhli ho vídeňští architekti Fellner a Helmer, autoři karlovarské Tržní kolonády."
         ],
+        "de": [
+          "Auf diesem anderthalbstündigen Stadtrundgang lernen Sie die Kurstadt Karlsbad (Karlovy Vary) kennen, mit einem russischsprachigen Guide, der hier lebt. Sie gehen vom Stadttheater bis zum Grandhotel Pupp, vorbei an den wichtigsten Kolonnaden, und probieren unterwegs das Mineralwasser mehrerer Quellen.",
+          "Die Tour beginnt am Stadttheater, das 1886 eröffnet wurde. Entworfen haben es die Wiener Architekten Fellner und Helmer, von denen auch die Marktkolonnade stammt."
+        ],
         "ru": [
           "Пешеходная экскурсия по Карловым Варам за полтора часа познакомит вас с курортом. Её ведёт русскоязычный гид, который живёт в этом городе. Вы пройдёте от Городского театра до Гранд-отеля Пупп мимо главных колоннад и по дороге попробуете минеральную воду из нескольких источников.",
           "Начало маршрута выбрано не случайно. Театр открылся в 1886 году, а построили его по проекту венских архитекторов Фельнера и Гельмера — авторов Рыночной колоннады."
@@ -60,6 +68,7 @@
       "title": {
         "en": "Market Colonnade and the First Tasting",
         "cs": "Tržní kolonáda a první ochutnávka",
+        "de": "Marktkolonnade und der erste Schluck",
         "ru": "Рыночная колоннада и первая дегустация"
       },
       "paragraphs": {
@@ -68,6 +77,9 @@
         ],
         "cs": [
           "Tržní kolonáda je bílá dřevěná stavba ve švýcarském stylu, dokončená v roce 1883, s jemnou řezbářskou výzdobou připomínající krajku. Vyvěrá tu pramen Karla IV. a Tržní pramen a právě zde vodu poprvé ochutnáte. Průvodce vysvětlí, co voda obsahuje a proč mají zdejší pohárky náustek."
+        ],
+        "de": [
+          "Die Marktkolonnade ist ein weißer Holzbau im Schweizer Stil, 1883 fertiggestellt, mit Schnitzereien so fein wie Spitze. Hier entspringen die Quelle Karls IV. und der Marktbrunnen, und hier nehmen Sie den ersten Schluck. Ihr Guide erklärt, was im Wasser steckt und warum die Karlsbader Becher einen Schnabel haben."
         ],
         "ru": [
           "Рыночная колоннада — белая деревянная постройка в швейцарском стиле, законченная в 1883 году, с резьбой, похожей на кружево. Здесь находятся источник Карла IV и Рыночный источник, и с них начинается дегустация. Гид расскажет, что содержится в воде и зачем местным кружкам носик."
@@ -78,6 +90,7 @@
       "title": {
         "en": "Mill Colonnade",
         "cs": "Mlýnská kolonáda",
+        "de": "Mühlbrunnkolonnade",
         "ru": "Мельничная колоннада"
       },
       "paragraphs": {
@@ -86,6 +99,9 @@
         ],
         "cs": [
           "Největší karlovarská kolonáda vznikla v letech 1871 až 1881 podle návrhu Josefa Zítka, architekta Národního divadla v Praze. Pod jejím kamenným sloupořadím vyvěrá pět pramenů. Průvodce tu vypráví o slavných návštěvnících města, od Petra Velikého po Goetha, Beethovena a Chopina."
+        ],
+        "de": [
+          "Die größte Kolonnade von Karlsbad wurde zwischen 1871 und 1881 nach einem Entwurf von Josef Zítek gebaut, dem Architekten des Nationaltheaters in Prag. Unter ihren Steinsäulen fließen fünf Quellen. Hier erzählt Ihr Guide von den berühmten Gästen der Stadt, von Peter dem Großen bis zu Goethe, Beethoven und Chopin."
         ],
         "ru": [
           "Самую большую колоннаду Карловых Вар построили в 1871–1881 годах по проекту Йозефа Зитека, архитектора Национального театра в Праге. Под её каменными сводами бьют пять источников. Здесь гид рассказывает о знаменитых гостях города — от Петра I до Гёте, Бетховена и Шопена."
@@ -96,6 +112,7 @@
       "title": {
         "en": "Hot Spring (Vridlo)",
         "cs": "Gejzír Vřídlo",
+        "de": "Sprudel (Vřídlo)",
         "ru": "Гейзер Вржидло"
       },
       "paragraphs": {
@@ -104,6 +121,9 @@
         ],
         "cs": [
           "Vřídlo je nejznámější pramen ve městě. Jeho voda má přes 70 °C a tryská až do výšky 12 metrů. Kolonáda ze skla a betonu, která ho obklopuje, pochází z roku 1975 a od svých elegantních sousedek se na první pohled liší."
+        ],
+        "de": [
+          "Der Sprudel ist ein natürlicher Geysir und die bekannteste Quelle der Stadt. Sein Wasser ist mehr als 70 Grad heiß und schießt bis zu 12 Meter hoch in die Luft. Die Kolonnade aus Glas und Beton um ihn herum stammt von 1975 und sieht ganz anders aus als ihre eleganten Nachbarn."
         ],
         "ru": [
           "Вржидло — самый известный источник Карловых Вар. Его горячая вода (более 70 °C) бьёт фонтаном на высоту до 12 метров. Колоннада из стекла и бетона вокруг него построена в 1975 году и совсем не похожа на своих нарядных соседок."
@@ -114,6 +134,7 @@
       "title": {
         "en": "Moser Glass and Grandhotel Pupp",
         "cs": "Sklo Moser a Grandhotel Pupp",
+        "de": "Moser-Glas und Grandhotel Pupp",
         "ru": "Стекло Moser и Гранд-отель Пупп"
       },
       "paragraphs": {
@@ -122,6 +143,9 @@
         ],
         "cs": [
           "Cestou k poslední zastávce minete butik Moser a dozvíte se o sklárně založené v Karlových Varech v roce 1857. Prohlídka končí před Grandhotelem Pupp, jehož historie sahá do roku 1701. Filmoví fanoušci v něm možná poznají hotel Splendide z bondovky Casino Royale."
+        ],
+        "de": [
+          "Auf dem Weg zur letzten Station kommen Sie an der Moser-Boutique vorbei und hören von der Glasmanufaktur, die 1857 in Karlsbad gegründet wurde. Der Rundgang endet vor dem Grandhotel Pupp, dessen Geschichte bis 1701 zurückreicht. Filmfans erkennen es vielleicht als Hotel Splendide aus dem James-Bond-Film „Casino Royale“."
         ],
         "ru": [
           "По пути к последней остановке вы увидите бутик Moser и узнаете историю этой стекольной компании, основанной в Карловых Варах в 1857 году. Прогулка заканчивается у Гранд-отеля Пупп, история которого началась в 1701 году. Поклонники Джеймса Бонда узнают в нём отель «Сплендид» из фильма «Казино Рояль»."
@@ -132,6 +156,7 @@
       "title": {
         "en": "Good to Know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -140,6 +165,9 @@
         ],
         "cs": [
           "Prohlídka je v ruštině, pro skupiny do 18 osob, a je vhodná také pro děti od 6 let. Celá trasa se jde pěšky, vezměte si proto pohodlné boty. Doporučujeme ji hned na první den pobytu: při dalších procházkách už budete vědět, který pramen je který."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch, für Gruppen von bis zu 18 Personen, und auch für Kinder ab 6 Jahren geeignet. Sie sind die ganze Zeit zu Fuß unterwegs, tragen Sie also bequeme Schuhe. Am besten passt die Tour an Ihren ersten Tag: Danach kennen Sie die Quellen, wenn Sie auf eigene Faust losziehen."
         ],
         "ru": [
           "Экскурсия проходит на русском языке, в группе до 18 человек, и подходит детям от 6 лет. Весь маршрут пеший, поэтому наденьте удобную обувь. Рекомендуем посетить экскурсию в начале вашего пребывания в Карловых Варах: после неё вы будете лучше ориентироваться среди колоннад и источников города."
@@ -153,11 +181,13 @@
       "title": {
         "en": "Start of the walk",
         "cs": "Začátek prohlídky",
+        "de": "Beginn des Rundgangs",
         "ru": "Начало прогулки"
       },
       "description": {
         "en": ["Your guide meets the group at the meeting point shown on the map, and the walk through Karlovy Vary starts there."],
         "cs": ["Průvodce se se skupinou setká na místě setkání vyznačeném na mapě a odtud začíná procházka Karlovými Vary."],
+        "de": ["Ihr Guide trifft die Gruppe an dem Treffpunkt, der auf der Karte zu sehen ist. Dort beginnt der Rundgang durch Karlsbad."],
         "ru": ["Гид встречает группу на месте встречи, отмеченном на карте, и оттуда начинается прогулка по Карловым Варам."]
       }
     },
@@ -167,11 +197,13 @@
       "title": {
         "en": "Guided walk with water tasting",
         "cs": "Procházka s průvodcem a ochutnávkou vody",
+        "de": "Rundgang mit Wasserverkostung",
         "ru": "Прогулка с гидом и дегустация воды"
       },
       "description": {
         "en": ["In about an hour and a half you see the Market Colonnade, the Mill Colonnade, the Hot Spring (Vridlo) and the Moser boutique from outside. You taste the mineral water at several springs along the way."],
         "cs": ["Asi za hodinu a půl uvidíte Tržní kolonádu, Mlýnskou kolonádu, gejzír Vřídlo a zvenku butik Moser. Cestou ochutnáte minerální vodu z několika pramenů."],
+        "de": ["In etwa anderthalb Stunden sehen Sie die Marktkolonnade, die Mühlbrunnkolonnade, den Sprudel (Vřídlo) und die Moser-Boutique von außen. Unterwegs probieren Sie das Mineralwasser mehrerer Quellen."],
         "ru": ["Примерно за полтора часа вы увидите Рыночную и Мельничную колоннады, гейзер Вржидло и фасад бутика Moser. По дороге вы попробуете минеральную воду из нескольких источников."]
       }
     },
@@ -180,55 +212,62 @@
       "title": {
         "en": "End at Grandhotel Pupp",
         "cs": "Konec prohlídky u Grandhotelu Pupp",
+        "de": "Ende am Grandhotel Pupp",
         "ru": "Окончание у Гранд-отеля Пупп"
       },
       "description": {
         "en": ["The tour ends at the main entrance of Grandhotel Pupp, where your guide tells you about the hotel and its role in the James Bond film Casino Royale. The group does not return to the meeting point."],
         "cs": ["Prohlídka končí u hlavního vchodu do Grandhotelu Pupp, kde vám průvodce poví o hotelu a o natáčení filmu Casino Royale. Skupina se na místo setkání nevrací."],
+        "de": ["Die Tour endet am Haupteingang des Grandhotels Pupp. Ihr Guide erzählt dort von dem Hotel und seiner Rolle im James-Bond-Film „Casino Royale“. Die Gruppe kehrt nicht zum Treffpunkt zurück."],
         "ru": ["Экскурсия завершается у главного входа в Гранд-отель Пупп, где гид расскажет об отеле и о съёмках фильма «Казино Рояль». Возвращение к месту встречи не предусмотрено."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
       "text": {
         "en": "Certified Russian-speaking guide who lives in Karlovy Vary",
         "cs": "Certifikovaný rusky mluvící průvodce, který žije v Karlových Varech",
+        "de": "Zertifizierter russischsprachiger Guide, der in Karlsbad lebt",
         "ru": "Сертифицированный русскоязычный гид, живущий в Карловых Варах"
       }
     },
     {
-      "title": { "en": "Mineral water tasting", "cs": "Ochutnávka minerální vody", "ru": "Дегустация минеральной воды" },
+      "title": { "en": "Mineral water tasting", "cs": "Ochutnávka minerální vody", "de": "Mineralwasser-Verkostung", "ru": "Дегустация минеральной воды" },
       "text": {
         "en": "You taste the water at several springs along the route.",
         "cs": "Během prohlídky ochutnáte vodu z několika pramenů.",
+        "de": "Sie probieren unterwegs das Wasser mehrerer Quellen.",
         "ru": "Во время экскурсии вы попробуете воду из нескольких источников."
       }
     },
     {
-      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "ru": "Аудиооборудование" },
+      "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "de": "Audioempfänger und Ohrhörer", "ru": "Аудиооборудование" },
       "text": {
         "en": "So you can hear the guide clearly in the group",
         "cs": "Abyste průvodce ve skupině dobře slyšeli",
+        "de": "Damit Sie den Guide in der Gruppe gut hören",
         "ru": "Чтобы хорошо слышать гида в группе"
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Spa cup", "cs": "Lázeňský pohárek", "ru": "Курортная кружка" },
+      "title": { "en": "Spa cup", "cs": "Lázeňský pohárek", "de": "Trinkbecher", "ru": "Курортная кружка" },
       "text": {
         "en": "You need one for the water tasting. Bring your own or buy one yourself.",
         "cs": "Budete ho potřebovat k ochutnávce vody. Vezměte si vlastní, nebo si ho kupte.",
+        "de": "Sie brauchen einen für die Wasserverkostung. Bringen Sie Ihren eigenen mit oder kaufen Sie sich einen.",
         "ru": "Понадобится для дегустации воды. Рекомендуем взять свою или приобрести её самостоятельно."
       }
     },
     {
-      "title": { "en": "Personal expenses", "cs": "Osobní výdaje", "ru": "Личные расходы" },
+      "title": { "en": "Personal expenses", "cs": "Osobní výdaje", "de": "Persönliche Ausgaben", "ru": "Личные расходы" },
       "text": {
         "en": "Other drinks, snacks and souvenirs",
         "cs": "Ostatní nápoje, občerstvení a suvenýry",
+        "de": "Andere Getränke, Snacks und Souvenirs",
         "ru": "Другие напитки, закуски и сувениры"
       }
     }

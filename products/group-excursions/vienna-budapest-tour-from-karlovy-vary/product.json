@@ -18,21 +18,25 @@
   "mainKeyword": {
     "en": "Vienna and Budapest tour from Karlovy Vary",
     "cs": "zájezd do Vídně a Budapešti z Karlových Varů",
+    "de": "Reise nach Wien und Budapest ab Karlsbad",
     "ru": "экскурсия в Вену и Будапешт из Карловых Вар"
   },
   "name": {
     "en": "Vienna & Budapest 2-Day Tour from Karlovy Vary",
     "cs": "Vídeň a Budapešť z Karlových Varů: dvoudenní zájezd",
+    "de": "Wien und Budapest: 2-Tage-Reise ab Karlsbad",
     "ru": "Вена и Будапешт из Карловых Вар: экскурсия на 2 дня"
   },
   "shortDescription": {
     "en": "Vienna and Budapest tour from Karlovy Vary with a Russian-speaking guide: the centre of Vienna on Saturday, a hotel night with breakfast, then Budapest on both banks of the Danube.",
     "cs": "Zájezd do Vídně a Budapešti z Karlových Varů s rusky mluvícím průvodcem: v sobotu Vídeň, noc v hotelu se snídaní a v neděli Budapešť na obou březích Dunaje.",
+    "de": "Wien und Budapest ab Karlsbad mit russischsprachigem Guide: am Samstag das Zentrum von Wien, eine Hotelnacht mit Frühstück, dann Budapest auf beiden Seiten der Donau.",
     "ru": "Экскурсия в Вену и Будапешт из Карловых Вар с русскоязычным гидом: в субботу Вена, ночь в отеле с завтраком, а в воскресенье Будапешт на обоих берегах Дуная."
   },
   "seoDescription": {
     "en": "Vienna and Budapest tour from Karlovy Vary: two days with a guide and transport, St Stephen's Cathedral, the Opera, Budapest Parliament and a hotel night.",
     "cs": "Zájezd do Vídně a Budapešti z Karlových Varů: dva dny s průvodcem a dopravou, katedrála sv. Štěpána, opera, budapešťský parlament a noc v hotelu.",
+    "de": "Reise nach Wien und Budapest ab Karlsbad: zwei Tage mit Guide und Fahrt, Stephansdom, Staatsoper, Parlament in Budapest und eine Hotelnacht.",
     "ru": "Экскурсия в Вену и Будапешт из Карловых Вар: два дня с гидом и трансфером, собор Святого Стефана, Венская опера, Парламент Будапешта и ночь в отеле."
   },
   "description": [
@@ -46,6 +50,10 @@
           "Zájezd do Vídně a Budapešti z Karlových Varů vám za jeden víkend ukáže dvě metropole na Dunaji. V sobotu brzy ráno vyjedete, odpoledne strávíte ve Vídni a noc v hotelu nedaleko Budapešti.",
           "V neděli po snídani vám průvodce ukáže Budapešť a odpoledne se vracíte do Karlových Varů."
         ],
+        "de": [
+          "Diese Reise ab Karlsbad (Karlovy Vary) zeigt Ihnen an einem Wochenende zwei Hauptstädte an der Donau. Sie fahren am Samstag früh los, verbringen den Nachmittag in Wien und die Nacht in einem Hotel bei Budapest.",
+          "Am Sonntag zeigt Ihnen Ihr Guide nach dem Frühstück Budapest, und am Nachmittag fahren Sie zurück nach Karlsbad."
+        ],
         "ru": [
           "Экскурсия в Вену и Будапешт из Карловых Вар знакомит с двумя столицами на Дунае за одни выходные. Вы выезжаете рано утром в субботу, вторую половину дня проводите в Вене, а ночь - в отеле под Будапештом.",
           "В воскресенье после завтрака гид покажет вам Будапешт, а во второй половине дня вы возвращаетесь в Карловы Вары."
@@ -56,6 +64,7 @@
       "title": {
         "en": "Vienna: the Habsburg Capital",
         "cs": "Vídeň: město Habsburků",
+        "de": "Wien: die Stadt der Habsburger",
         "ru": "Вена: столица Габсбургов"
       },
       "paragraphs": {
@@ -67,6 +76,10 @@
           "Vídeň byla po staletí sídlem Habsburků a tvořili tu Mozart, Beethoven i Strauss. Průvodce vám ukáže katedrálu sv. Štěpána, symbol města, Státní operu, parlament a radnici, Muzejní náměstí a Hofburg, zimní sídlo Habsburků.",
           "Projdete se také pěšími ulicemi Kohlmarkt, Graben a Kärntner Straße. Po prohlídce máte volný čas na procházku, nákupy nebo kávu v některé ze slavných vídeňských kaváren."
         ],
+        "de": [
+          "Jahrhundertelang war Wien Sitz der Habsburger, und Mozart, Beethoven und Strauss arbeiteten hier. Ihr Guide zeigt Ihnen den Stephansdom, das Wahrzeichen der Stadt, die Staatsoper, das Parlament und das Rathaus, den Museumsplatz und die Hofburg, die Winterresidenz der Habsburger.",
+          "Sie gehen auch durch die Fußgängerstraßen Kohlmarkt, Graben und Kärntner Straße. Nach der Tour haben Sie freie Zeit für einen Spaziergang, zum Einkaufen oder für einen Kaffee in einem der berühmten Wiener Kaffeehäuser."
+        ],
         "ru": [
           "Веками Вена была резиденцией Габсбургов, здесь творили Моцарт, Бетховен и Штраус. Гид покажет вам собор Святого Стефана - символ города, Венскую государственную оперу, Парламент и ратушу, Музейную площадь и Хофбург - зимнюю резиденцию Габсбургов.",
           "Вы также пройдёте по пешеходным улицам Кольмаркт, Грабен и Кертнерштрассе. После экскурсии у вас будет свободное время для прогулки, покупок или чашки кофе в одной из знаменитых венских кофеен."
@@ -77,6 +90,7 @@
       "title": {
         "en": "Budapest: Buda and Pest on the Danube",
         "cs": "Budapešť: Buda a Pešť na Dunaji",
+        "de": "Budapest: Buda und Pest an der Donau",
         "ru": "Будапешт: Буда и Пешт на Дунае"
       },
       "paragraphs": {
@@ -88,6 +102,10 @@
           "Dunaj dělí Budapešť na kopcovitou Budu a rovinatou Pešť. Průvodce vám ukáže parlament, nejznámější stavbu Maďarska, baziliku sv. Štěpána, Řetězový most a Andrássyho třídu.",
           "Na budínské straně uvidíte Královský palác a Rybářskou baštu se sochou sv. Štěpána. V Pešti uvidíte náměstí Hrdinů s Pomníkem tisíciletí, postaveným k 1000. výročí maďarského státu, hrad Vajdahunyad a Széchenyiho lázně. Prohlídka vede také kolem Wallenbergova památníku s kovovým stromem a tureckých lázní Rudas a končí procházkou po ulici Váci, nejživější ulici centra."
         ],
+        "de": [
+          "Die Donau teilt Budapest in das hügelige Buda und das flache Pest. Ihr Guide zeigt Ihnen das Parlament, das bekannteste Gebäude Ungarns, die St.-Stephans-Basilika, die Kettenbrücke und die Andrássy-Straße.",
+          "In Buda sehen Sie den Burgpalast und die Fischerbastei mit der Statue des heiligen Stephan. In Pest sehen Sie den Heldenplatz mit dem Millenniumsdenkmal, das zum 1000. Jubiläum des ungarischen Staates errichtet wurde, die Burg Vajdahunyad und das Széchenyi-Bad. Die Tour führt auch am Wallenberg-Denkmal mit seinem Baum aus Metall und am Rudas-Bad aus osmanischer Zeit vorbei und endet mit einem Bummel durch die Váci utca, die belebteste Straße im Zentrum."
+        ],
         "ru": [
           "Дунай делит Будапешт на холмистую Буду и равнинный Пешт. Гид покажет вам Парламент - главный символ Венгрии, базилику Святого Иштвана, Цепной мост и проспект Андраши.",
           "На стороне Буды вы увидите Королевский дворец и Рыбацкий бастион с памятником Святому Иштвану. В Пеште - площадь Героев с памятником 1000-летию венгерского государства, замок Вайдахуняд и купальни Сечени. Экскурсия проходит также мимо мемориала Валленберга с металлическим деревом и турецких бань Рудаш и завершается прогулкой по улице Ваци, самой оживлённой улице центра."
@@ -98,6 +116,7 @@
       "title": {
         "en": "Good to Know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -106,6 +125,9 @@
         ],
         "cs": [
           "Zájezd je v ruštině. Dny jsou dlouhé a časy závisí na provozu. Na procházky si vezměte pohodlné boty. Projíždíte Rakouskem a Maďarskem, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Die Tage sind lang, und die Zeiten hängen vom Verkehr ab. Tragen Sie für die Rundgänge bequeme Schuhe. Sie fahren durch Österreich und Ungarn, nehmen Sie also Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis."
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Дни долгие, а время зависит от дорожной ситуации. Для прогулок наденьте удобную обувь. Вы проезжаете Австрию и Венгрию, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
@@ -119,11 +141,13 @@
       "title": {
         "en": "Meeting for Vienna and Budapest",
         "cs": "Sraz před zájezdem do Vídně a Budapešti",
+        "de": "Treffen für Wien und Budapest",
         "ru": "Сбор перед поездкой в Вену и Будапешт"
       },
       "description": {
         "en": ["The two-day tour starts on Saturday at the meeting point in Karlovy Vary shown on the map."],
         "cs": ["Dvoudenní zájezd začíná v sobotu na místě setkání v Karlových Varech, které je vyznačeno na mapě."],
+        "de": ["Die zweitägige Reise beginnt am Samstag an dem Treffpunkt in Karlsbad, der auf der Karte zu sehen ist."],
         "ru": ["Двухдневная экскурсия начинается в субботу на месте встречи в Карловых Варах, отмеченном на карте."]
       }
     },
@@ -133,11 +157,13 @@
       "title": {
         "en": "Drive to Vienna",
         "cs": "Cesta do Vídně",
+        "de": "Fahrt nach Wien",
         "ru": "Дорога в Вену"
       },
       "description": {
         "en": ["You travel with the group, with stops along the way, and arrive in Vienna at lunchtime."],
         "cs": ["Jedete s celou skupinou, s přestávkami cestou, a do Vídně přijedete kolem poledne."],
+        "de": ["Sie fahren mit der Gruppe, mit Pausen unterwegs, und kommen mittags in Wien an."],
         "ru": ["Вы едете вместе с группой, с остановками по пути, и прибываете в Вену к обеду."]
       }
     },
@@ -147,11 +173,13 @@
       "title": {
         "en": "Day 1: Vienna with a guide and free time",
         "cs": "1. den: Vídeň s průvodcem a volný čas",
+        "de": "Tag 1: Wien mit Guide und freie Zeit",
         "ru": "День 1: Вена с гидом и свободное время"
       },
       "description": {
         "en": ["Your guide shows you the centre of Vienna: St Stephen's Cathedral, the State Opera, the Parliament and the City Hall, the Museum Square, the Hofburg and the pedestrian streets Kohlmarkt, Graben and Karntner Strasse. The sights are seen from outside. Then you have free time."],
         "cs": ["Průvodce vám ukáže centrum Vídně: katedrálu sv. Štěpána, Státní operu, parlament a radnici, Muzejní náměstí, Hofburg a pěší ulice Kohlmarkt, Graben a Kärntner Straße. Památky si prohlédnete zvenčí. Pak máte volný čas."],
+        "de": ["Ihr Guide zeigt Ihnen das Zentrum von Wien: den Stephansdom, die Staatsoper, das Parlament und das Rathaus, den Museumsplatz, die Hofburg und die Fußgängerstraßen Kohlmarkt, Graben und Kärntner Straße. Die Sehenswürdigkeiten sehen Sie von außen. Danach haben Sie freie Zeit."],
         "ru": ["Гид покажет вам центр Вены: собор Святого Стефана, Венскую оперу, Парламент и ратушу, Музейную площадь, Хофбург и пешеходные улицы Кольмаркт, Грабен и Кертнерштрассе. Достопримечательности осматриваются снаружи. Затем у вас свободное время."]
       }
     },
@@ -161,11 +189,13 @@
       "title": {
         "en": "Evening drive to Budapest",
         "cs": "Večerní cesta do Budapešti",
+        "de": "Abendfahrt nach Budapest",
         "ru": "Вечерний переезд в Будапешт"
       },
       "description": {
         "en": ["In the evening you travel from Vienna to the hotel near Budapest."],
         "cs": ["Večer jedete z Vídně do hotelu nedaleko Budapešti."],
+        "de": ["Am Abend fahren Sie von Wien zum Hotel bei Budapest."],
         "ru": ["Вечером вы едете из Вены в отель под Будапештом."]
       }
     },
@@ -175,11 +205,13 @@
       "title": {
         "en": "Night at the hotel and breakfast",
         "cs": "Noc v hotelu a snídaně",
+        "de": "Nacht im Hotel und Frühstück",
         "ru": "Ночь в отеле и завтрак"
       },
       "description": {
         "en": ["You check in and spend the night at the hotel. In the morning you have breakfast there, and then the group checks out."],
         "cs": ["Ubytujete se a strávíte noc v hotelu. Ráno tam posnídáte a pak se skupina odhlásí z hotelu."],
+        "de": ["Sie checken ein und übernachten im Hotel. Am Morgen frühstücken Sie dort, danach checkt die Gruppe aus."],
         "ru": ["Вы заселяетесь в отель и ночуете там. Утром завтракаете в отеле, а затем группа выселяется."]
       }
     },
@@ -189,11 +221,13 @@
       "title": {
         "en": "Day 2: Budapest with a guide",
         "cs": "2. den: Budapešť s průvodcem",
+        "de": "Tag 2: Budapest mit Guide",
         "ru": "День 2: Будапешт с гидом"
       },
       "description": {
         "en": ["Your guide shows you Budapest on both banks of the Danube: the Parliament, St Stephen's Basilica, the Chain Bridge, the Royal Palace, the Fisherman's Bastion, Heroes' Square, Vajdahunyad Castle and the Szechenyi Baths. The sights are seen from outside. The tour ends with a walk along Vaci Street and some time on your own."],
         "cs": ["Průvodce vám ukáže Budapešť na obou březích Dunaje: parlament, baziliku sv. Štěpána, Řetězový most, Královský palác, Rybářskou baštu, náměstí Hrdinů, hrad Vajdahunyad a Széchenyiho lázně. Památky si prohlédnete zvenčí. Prohlídka končí procházkou po ulici Váci a chvílí volného času."],
+        "de": ["Ihr Guide zeigt Ihnen Budapest auf beiden Seiten der Donau: das Parlament, die St.-Stephans-Basilika, die Kettenbrücke, den Burgpalast, die Fischerbastei, den Heldenplatz, die Burg Vajdahunyad und das Széchenyi-Bad. Die Sehenswürdigkeiten sehen Sie von außen. Die Tour endet mit einem Bummel durch die Váci utca und etwas Zeit für Sie allein."],
         "ru": ["Гид покажет вам Будапешт на обоих берегах Дуная: Парламент, базилику Святого Иштвана, Цепной мост, Королевский дворец, Рыбацкий бастион, площадь Героев, замок Вайдахуняд и купальни Сечени. Достопримечательности осматриваются снаружи. Экскурсия завершается прогулкой по улице Ваци и небольшим свободным временем."]
       }
     },
@@ -203,11 +237,13 @@
       "title": {
         "en": "Drive to Karlovy Vary",
         "cs": "Cesta do Karlových Varů",
+        "de": "Fahrt nach Karlsbad",
         "ru": "Дорога в Карловы Вары"
       },
       "description": {
         "en": ["In the afternoon you leave Budapest and travel back with the group, with stops along the way."],
         "cs": ["Odpoledne z Budapešti vyjíždíte a vracíte se se skupinou, s přestávkami cestou."],
+        "de": ["Am Nachmittag verlassen Sie Budapest und fahren mit der Gruppe zurück, mit Pausen unterwegs."],
         "ru": ["Во второй половине дня вы выезжаете из Будапешта и возвращаетесь вместе с группой, с остановками по пути."]
       }
     },
@@ -216,55 +252,62 @@
       "title": {
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
         "ru": "Прибытие в Карловы Вары"
       },
       "description": {
         "en": ["The tour ends back at the meeting point late on Sunday evening. The exact time depends on traffic."],
         "cs": ["Zájezd končí opět na místě setkání v neděli pozdě večer. Přesný čas závisí na provozu."],
+        "de": ["Die Reise endet am späten Sonntagabend wieder am Treffpunkt. Die genaue Zeit hängt vom Verkehr ab."],
         "ru": ["Экскурсия завершается на месте встречи, где и начиналась поздно вечером в воскресенье. Точное время зависит от дорожной ситуации."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Transport", "cs": "Doprava", "ru": "Трансфер" },
+      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер" },
       "text": {
         "en": "From Karlovy Vary to Vienna and Budapest and back",
         "cs": "Z Karlových Varů do Vídně a Budapešti a zpět",
+        "de": "Von Karlsbad nach Wien und Budapest und zurück",
         "ru": "Из Карловых Вар в Вену и Будапешт и обратно"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
       "text": {
         "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Vienna and in Budapest; by coach, the guide travels with the group and leads the tours on arrival.",
         "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká ve Vídni i v Budapešti, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídky.",
+        "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Wien und in Budapest, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Rundgänge nach der Ankunft.",
         "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Вене и в Будапеште, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсии по прибытии."
       }
     },
     {
-      "title": { "en": "Hotel and breakfast", "cs": "Hotel a snídaně", "ru": "Отель и завтрак" },
+      "title": { "en": "Hotel and breakfast", "cs": "Hotel a snídaně", "de": "Hotel und Frühstück", "ru": "Отель и завтрак" },
       "text": {
         "en": "One night in a hotel near Budapest, with breakfast",
         "cs": "Jedna noc v hotelu nedaleko Budapešti se snídaní",
+        "de": "Eine Nacht in einem Hotel bei Budapest, mit Frühstück",
         "ru": "Одна ночь в отеле под Будапештом с завтраком"
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "ru": "Входные билеты" },
+      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "de": "Eintrittskarten", "ru": "Входные билеты" },
       "text": {
         "en": "Palaces, churches, baths and other paid sights. During the tours you see the buildings from outside.",
         "cs": "Paláce, kostely, lázně a další placené památky. Při prohlídkách vidíte stavby zvenčí.",
+        "de": "Paläste, Kirchen, Bäder und andere kostenpflichtige Sehenswürdigkeiten. Während der Rundgänge sehen Sie die Gebäude von außen.",
         "ru": "Дворцы, храмы, купальни и другие платные достопримечательности. Во время экскурсий здания осматриваются снаружи."
       }
     },
     {
-      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "ru": "Питание и напитки" },
+      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "de": "Essen und Getränke", "ru": "Питание и напитки" },
       "text": {
         "en": "Except breakfast at the hotel. Bring water and a snack for the journey.",
         "cs": "Kromě snídaně v hotelu. Na cestu si vezměte vodu a svačinu.",
+        "de": "Außer dem Frühstück im Hotel. Nehmen Sie Wasser und einen Snack für die Fahrt mit.",
         "ru": "Кроме завтрака в отеле. Возьмите в дорогу воду и перекус."
       }
     }

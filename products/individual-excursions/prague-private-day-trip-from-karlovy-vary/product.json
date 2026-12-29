@@ -25,21 +25,25 @@
   "mainKeyword": {
     "en": "Prague day trip from Karlovy Vary",
     "cs": "výlet do Prahy z Karlových Varů",
+    "de": "Tagesausflug von Karlsbad nach Prag",
     "ru": "экскурсия в Прагу из Карловых Вар"
   },
   "name": {
     "en": "Prague Day Trip from Karlovy Vary: Private Car & Driver",
     "cs": "Výlet do Prahy z Karlových Varů: soukromý vůz s řidičem",
+    "de": "Prag-Tagesausflug ab Karlsbad: Privatauto mit Fahrer",
     "ru": "Экскурсия в Прагу из Карловых Вар: личный автомобиль с водителем"
   },
   "shortDescription": {
     "en": "Private day trip from Karlovy Vary to Prague with hotel pickup. See Prague Castle, Charles Bridge and Old Town Square on your own, or add a private guide at extra cost.",
     "cs": "Soukromý výlet z Karlových Varů do Prahy s vyzvednutím v hotelu. Pražský hrad, Karlův most a Staroměstské náměstí si prohlédnete sami, nebo s průvodcem za příplatek.",
+    "de": "Privater Tagesausflug von Karlsbad nach Prag mit Abholung am Hotel. Entdecken Sie Prager Burg, Karlsbrücke und Altstädter Ring auf eigene Faust oder gegen Aufpreis mit Guide.",
     "ru": "Индивидуальная поездка из Карловых Вар в Прагу с трансфером от отеля. Осмотрите Пражский Град, Карлов мост и Староместскую площадь сами или с личным гидом за доплату."
   },
   "seoDescription": {
     "en": "Prague day trip from Karlovy Vary in a private car with hotel pickup: Prague Castle, Charles Bridge, Old Town Square and an optional guide. Book your day.",
     "cs": "Výlet do Prahy z Karlových Varů soukromým vozem: Pražský hrad, Karlův most a Staroměstské náměstí, vyzvednutí v hotelu, průvodce za příplatek. Rezervujte.",
+    "de": "Tagesausflug von Karlsbad nach Prag im Privatauto mit Abholung am Hotel: Prager Burg, Karlsbrücke, Altstädter Ring, auf Wunsch mit Guide. Jetzt buchen.",
     "ru": "Экскурсия в Прагу из Карловых Вар на личном автомобиле: Пражский Град, Карлов мост и Староместская площадь, личный гид за доплату. Забронируйте поездку."
   },
   "description": [
@@ -51,6 +55,9 @@
         "cs": [
           "Soukromý výlet do Prahy z Karlových Varů vás z lázeňského města doveze do hlavního města vozem, který je rezervován jen pro vás a vaše spolucestující. Řidič vás vyzvedne v hotelu a v Praze máte asi šest hodin na prohlídku města a jeho tří nejznámějších památek: Pražského hradu, Karlova mostu a Staroměstského náměstí. Můžete se vydat sami, nebo si za příplatek přibrat soukromého průvodce na tříhodinovou procházku. Na konci dne vás řidič odveze zpět do hotelu, přibližně 9 hodin po odjezdu."
         ],
+        "de": [
+          "Dieser private Tagesausflug bringt Sie von Karlsbad (Karlovy Vary) in die tschechische Hauptstadt, in einem Auto nur für Sie und Ihre Mitreisenden. Ihr Fahrer holt Sie am Hotel ab, und in Prag haben Sie etwa sechs Stunden Zeit für die Stadt und ihre drei bekanntesten Sehenswürdigkeiten: Prager Burg, Karlsbrücke und Altstädter Ring. Sie können Prag auf eigene Faust entdecken oder gegen Aufpreis einen privaten Guide für einen dreistündigen Rundgang dazubuchen. Am Ende des Tages werden Sie zurück zum Hotel gefahren, etwa 9 Stunden nach der Abfahrt."
+        ],
         "ru": [
           "Индивидуальная экскурсия в Прагу из Карловых Вар отвезёт вас из курортного города в столицу Чехии на автомобиле, который забронирован только для вас и ваших спутников. Водитель заберёт вас из отеля, а в Праге у вас будет около шести часов, чтобы осмотреть город и три его самые известные достопримечательности: Пражский Град, Карлов мост и Староместскую площадь. Вы можете гулять самостоятельно или за доплату взять личного гида на трёхчасовую экскурсию. В конце дня вас отвезут обратно в отель, примерно через 9 часов после отъезда."
         ]
@@ -60,6 +67,7 @@
       "title": {
         "en": "Prague Castle",
         "cs": "Pražský hrad",
+        "de": "Prager Burg",
         "ru": "Пражский Град"
       },
       "paragraphs": {
@@ -68,6 +76,9 @@
         ],
         "cs": [
           "Pražský hrad se tyčí vysoko nad Vltavou a už více než tisíc let je sídlem českých králů a prezidentů. Podle Guinnessovy knihy rekordů je největším souvislým hradním komplexem na světě, s rozlohou téměř 70 000 metrů čtverečních. V jeho středu stojí gotická katedrála svatého Víta, kde byli korunováni čeští králové."
+        ],
+        "de": [
+          "Hoch über der Moldau ist die Prager Burg seit mehr als tausend Jahren Sitz der böhmischen Könige und der Präsidenten des Landes. Guinness World Records führt sie als größte zusammenhängende Burganlage der Welt, mit fast 70.000 Quadratmetern. In ihrer Mitte erhebt sich der Veitsdom, die gotische Kirche, in der Böhmens Könige gekrönt wurden."
         ],
         "ru": [
           "Пражский Град возвышается над Влтавой и уже более тысячи лет служит резиденцией чешских королей и президентов. По данным Книги рекордов Гиннесса, это крупнейший единый замковый комплекс в мире площадью почти 70 000 квадратных метров. В его центре стоит готический собор Святого Вита, где короновали чешских королей."
@@ -78,6 +89,7 @@
       "title": {
         "en": "Charles Bridge",
         "cs": "Karlův most",
+        "de": "Karlsbrücke",
         "ru": "Карлов мост"
       },
       "paragraphs": {
@@ -86,6 +98,9 @@
         ],
         "cs": [
           "Karlův most spojuje Malou Stranu se Starým Městem od 14. století. Kamenný most postavený za vlády Karla IV. zdobí barokní sochy světců a na obou koncích jej střeží gotické věže, nad řekou za ním se zvedá hrad."
+        ],
+        "de": [
+          "Die Karlsbrücke verbindet seit dem 14. Jahrhundert die Kleinseite mit der Altstadt. Sie wurde unter Karl IV. aus Stein gebaut, barocke Heiligenfiguren säumen sie, und an beiden Enden stehen gotische Türme. Dahinter erhebt sich die Burg über dem Fluss."
         ],
         "ru": [
           "Карлов мост соединяет Малую Страну со Старым Местом с XIV века. Каменный мост, построенный в правление Карла IV, украшен барочными статуями святых, а на обоих его концах стоят готические башни. За рекой над мостом поднимается Град."
@@ -96,6 +111,7 @@
       "title": {
         "en": "Old Town Square",
         "cs": "Staroměstské náměstí",
+        "de": "Altstädter Ring",
         "ru": "Староместская площадь"
       },
       "paragraphs": {
@@ -104,6 +120,9 @@
         ],
         "cs": [
           "Staroměstské náměstí je srdcem Starého Města, lemované barevnými fasádami a dvěma věžemi Týnského chrámu. Na věži Staroměstské radnice je orloj, který ukazuje čas od roku 1410 a patří k nejstarším stále fungujícím astronomickým hodinám na světě."
+        ],
+        "de": [
+          "Der Altstädter Ring ist das Herz der Altstadt, umgeben von farbenfrohen Fassaden und den beiden Türmen der Teynkirche. Am Turm des Altstädter Rathauses befindet sich die Astronomische Uhr. Sie zeigt seit 1410 die Zeit an und ist eine der ältesten noch funktionierenden astronomischen Uhren der Welt."
         ],
         "ru": [
           "Староместская площадь — сердце Старого Места, окружённое яркими фасадами и двумя шпилями Тынского храма. На башне Староместской ратуши находятся Пражские куранты, которые показывают время с 1410 года и входят в число старейших действующих астрономических часов в мире."
@@ -114,6 +133,7 @@
       "title": {
         "en": "Why Visit Prague from Karlovy Vary",
         "cs": "Proč navštívit Prahu z Karlových Varů",
+        "de": "Warum von Karlsbad nach Prag?",
         "ru": "Почему стоит поехать в Прагу из Карловых Вар"
       },
       "paragraphs": {
@@ -124,6 +144,10 @@
         "cs": [
           "Historické centrum Prahy je od roku 1992 zapsáno na Seznam světového dědictví UNESCO. Po kolonádách a horkých pramenech Karlových Varů vám Praha ukáže jinou tvář Čech: hlavní město s deseti stoletími kostelů, paláců a mostů podél řeky. Se soukromým vozem trávíte den jen s lidmi, se kterými cestujete, a tempo nikdo jiný neurčuje.",
           "Opusťte na jeden den lázeňské město a podívejte se na hrad, most a orloj, které proslavily Prahu."
+        ],
+        "de": [
+          "Das historische Zentrum von Prag gehört seit 1992 zum UNESCO-Welterbe. Nach den Kolonnaden und heißen Quellen von Karlsbad lernen Sie in Prag die andere Seite Böhmens kennen: eine Hauptstadt mit Kirchen, Palästen und Brücken aus zehn Jahrhunderten. Im privaten Auto verbringen Sie den Tag nur mit den Menschen, mit denen Sie reisen, und niemand sonst bestimmt das Tempo.",
+          "Verlassen Sie die Kurstadt für einen Tag und sehen Sie die Burg, die Brücke und die Uhr, für die Prag berühmt ist."
         ],
         "ru": [
           "Исторический центр Праги с 1992 года входит в список Всемирного наследия ЮНЕСКО. После колоннад и горячих источников Карловых Вар Прага покажет вам другую сторону Богемии: столицу, где вдоль реки стоят церкви, дворцы и мосты десяти веков. С личным автомобилем вы проводите день только с теми, с кем путешествуете, и темп никто другой не задаёт.",
@@ -139,6 +163,7 @@
       "title": {
         "en": "Pickup at your hotel in Karlovy Vary",
         "cs": "Vyzvednutí v hotelu v Karlových Varech",
+        "de": "Abholung an Ihrem Hotel in Karlsbad",
         "ru": "Встреча у отеля в Карловых Варах"
       },
       "description": {
@@ -147,6 +172,9 @@
         ],
         "cs": [
           "Váš soukromý výlet do Prahy začíná u vašeho hotelu nebo na jiné adrese v Karlových Varech, kde vás vyzvedne řidič."
+        ],
+        "de": [
+          "Ihr privater Tagesausflug nach Prag beginnt an Ihrem Hotel oder einer anderen Adresse in Karlsbad, an der Ihr Fahrer Sie abholt."
         ],
         "ru": [
           "Ваша индивидуальная поездка в Прагу начинается у вашего отеля или по другому адресу в Карловых Варах, где вас заберёт водитель."
@@ -159,6 +187,7 @@
       "title": {
         "en": "Private drive to Prague",
         "cs": "Soukromá cesta do Prahy",
+        "de": "Private Fahrt nach Prag",
         "ru": "Дорога в Прагу на личном автомобиле"
       },
       "description": {
@@ -167,6 +196,9 @@
         ],
         "cs": [
           "Vůz s řidičem je rezervován pouze pro vás a vaše spolucestující. Cesta z Karlových Varů do Prahy vede převážně po dálnici D6, měří přibližně 125 km a trvá asi hodinu a půl podle provozu."
+        ],
+        "de": [
+          "Auto und Fahrer sind nur für Sie und Ihre Mitreisenden reserviert. Die Fahrt von Karlsbad nach Prag führt größtenteils über die Autobahn D6, ist etwa 125 km lang und dauert je nach Verkehr etwa anderthalb Stunden."
         ],
         "ru": [
           "Автомобиль с водителем забронирован только для вас и ваших спутников. Дорога из Карловых Вар в Прагу идёт в основном по автомагистрали D6, составляет около 125 км и занимает около полутора часов в зависимости от движения."
@@ -179,6 +211,7 @@
       "title": {
         "en": "Excursion with a private guide or free time",
         "cs": "Prohlídka se soukromým průvodcem nebo volný čas",
+        "de": "Rundgang mit privatem Guide oder freie Zeit",
         "ru": "Экскурсия с личным гидом или свободное время"
       },
       "description": {
@@ -187,6 +220,9 @@
         ],
         "cs": [
           "Pokud si za příplatek zvolíte soukromého průvodce, čeká vás tříhodinová procházka jen pro vás a vaše spolucestující (Pražský hrad s katedrálou svatého Víta, Karlův most a Staroměstské náměstí) a potom tři hodiny volného času. Bez průvodce máte šest hodin volného času a Prahu si projdete vlastním tempem."
+        ],
+        "de": [
+          "Wenn Sie gegen Aufpreis einen privaten Guide dazubuchen, machen Sie einen dreistündigen Rundgang nur in Ihrer Gruppe (Prager Burg mit Veitsdom, Karlsbrücke und Altstädter Ring) und haben danach drei Stunden freie Zeit. Ohne Guide haben Sie sechs Stunden, um Prag in Ihrem eigenen Tempo zu entdecken."
         ],
         "ru": [
           "Если вы за доплату выберете личного гида, вас ждёт трёхчасовая пешая экскурсия только для вашей компании (Пражский Град с собором Святого Вита, Карлов мост и Староместская площадь), а затем три часа свободного времени. Без гида у вас будет шесть часов свободного времени, чтобы осмотреть Прагу в своём темпе."
@@ -199,6 +235,7 @@
       "title": {
         "en": "Return to Karlovy Vary",
         "cs": "Návrat do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
         "ru": "Возвращение в Карловы Вары"
       },
       "description": {
@@ -207,6 +244,9 @@
         ],
         "cs": [
           "Řidič vás odveze zpět do vašeho hotelu v Karlových Varech. Celý výlet trvá přibližně 9 hodin, od dveří ke dveřím."
+        ],
+        "de": [
+          "Ihr Fahrer bringt Sie zurück zu Ihrem Hotel in Karlsbad. Der ganze Ausflug dauert von Tür zu Tür etwa 9 Stunden."
         ],
         "ru": [
           "Водитель отвезёт вас обратно в ваш отель в Карловых Варах. Вся поездка занимает около 9 часов, от двери до двери."
@@ -219,11 +259,13 @@
       "title": {
         "en": "Private car",
         "cs": "Soukromý vůz",
+        "de": "Privates Auto",
         "ru": "Личный автомобиль"
       },
       "text": {
         "en": "Car and driver only for you and your travel companions, all day",
         "cs": "Vůz s řidičem jen pro vás a vaše spolucestující, po celý den",
+        "de": "Auto und Fahrer den ganzen Tag nur für Sie und Ihre Mitreisenden",
         "ru": "Автомобиль с водителем только для вас и ваших спутников на весь день"
       }
     },
@@ -231,11 +273,13 @@
       "title": {
         "en": "Hotel pickup",
         "cs": "Vyzvednutí v hotelu",
+        "de": "Abholung am Hotel",
         "ru": "Трансфер от отеля"
       },
       "text": {
         "en": "At your hotel or another address in Karlovy Vary",
         "cs": "U vašeho hotelu nebo na jiné adrese v Karlových Varech",
+        "de": "An Ihrem Hotel oder einer anderen Adresse in Karlsbad",
         "ru": "От вашего отеля или другого адреса в Карловых Варах"
       }
     },
@@ -243,11 +287,13 @@
       "title": {
         "en": "Return drop-off",
         "cs": "Návrat do hotelu",
+        "de": "Rückfahrt zum Hotel",
         "ru": "Обратный трансфер"
       },
       "text": {
         "en": "Back at your hotel in Karlovy Vary at the end of the day",
         "cs": "Zpět k vašemu hotelu v Karlových Varech na konci dne",
+        "de": "Am Ende des Tages zurück zu Ihrem Hotel in Karlsbad",
         "ru": "До вашего отеля в Карловых Варах в конце дня"
       }
     }
@@ -257,11 +303,13 @@
       "title": {
         "en": "Private guide",
         "cs": "Soukromý průvodce",
+        "de": "Privater Guide",
         "ru": "Личный гид"
       },
       "text": {
         "en": "A three-hour walk in Prague just for your party, at extra cost",
         "cs": "Tříhodinová prohlídka Prahy pěšky jen pro vaši skupinu, za příplatek",
+        "de": "Dreistündiger Rundgang in Prag nur für Ihre Gruppe, gegen Aufpreis",
         "ru": "Трёхчасовая пешая экскурсия по Праге только для вашей компании, за доплату"
       }
     }

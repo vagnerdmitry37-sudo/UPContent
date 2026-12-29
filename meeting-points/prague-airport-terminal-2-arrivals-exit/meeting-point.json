@@ -2,11 +2,13 @@
   "name": {
     "en": "Prague Airport Terminal 2 – Arrivals Hall, Arrivals Exit",
     "cs": "Letiště Praha, Terminál 2 – příletová hala, východ z příletů",
+    "de": "Flughafen Prag, Terminal 2 – Ankunftshalle, Ausgang Ankunft",
     "ru": "Аэропорт Праги, Терминал 2 – зал прилёта, выход из зоны прибытия"
   },
   "description": {
     "en": "After you collect your luggage, follow the ARRIVALS / EXIT signs into the public arrivals hall. Your driver will be waiting right by the arrivals exit, holding a sign with your name.",
     "cs": "Po vyzvednutí zavazadel pokračujte podle značení ARRIVALS / EXIT do veřejné příletové haly. Řidič na vás bude čekat hned u východu z příletů s cedulkou s vaším jménem.",
+    "de": "Wenn Sie Ihr Gepäck abgeholt haben, folgen Sie den Schildern ARRIVALS / EXIT in die öffentliche Ankunftshalle. Ihr Fahrer wartet direkt am Ausgang der Ankunft mit einem Schild mit Ihrem Namen auf Sie.",
     "ru": "Получив багаж, следуйте указателям ARRIVALS / EXIT в общий зал прилёта. Водитель будет ждать вас сразу у выхода из зоны прибытия с табличкой с вашим именем."
   },
   "latitude": 50.1055556,

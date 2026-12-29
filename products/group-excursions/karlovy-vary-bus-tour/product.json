@@ -17,21 +17,25 @@
   "mainKeyword": {
     "en": "Karlovy Vary bus tour",
     "cs": "prohlídka Karlových Varů autobusem",
+    "de": "Karlsbad Stadtrundfahrt",
     "ru": "автобусная экскурсия по Карловым Варам"
   },
   "name": {
     "en": "Karlovy Vary Bus Tour: City Sightseeing with a Guide",
     "cs": "Prohlídka Karlových Varů autobusem s průvodcem",
+    "de": "Karlsbad Stadtrundfahrt: Sightseeing im Bus mit Guide",
     "ru": "Автобусная экскурсия по Карловым Варам с гидом"
   },
   "shortDescription": {
     "en": "Karlovy Vary bus tour with a Russian-speaking guide: two hours of sightseeing around the famous spa town and its history, without a long walk between the sights.",
     "cs": "Prohlídka Karlových Varů autobusem s rusky mluvícím průvodcem: dvě hodiny po slavném lázeňském městě a jeho historii, bez dlouhého přecházení mezi památkami.",
+    "de": "Stadtrundfahrt durch Karlsbad mit russischsprachigem Guide: zwei Stunden durch die berühmte Kurstadt und ihre Geschichte, ohne lange Fußwege zwischen den Sehenswürdigkeiten.",
     "ru": "Автобусная экскурсия по Карловым Варам с русскоязычным гидом: два часа знакомства со знаменитым курортом и его историей без долгих пеших переходов."
   },
   "seoDescription": {
     "en": "Karlovy Vary bus tour in Russian: see the UNESCO-listed spa town in two hours by coach, with a guide who tells you about its history. Book your place.",
     "cs": "Prohlídka Karlových Varů autobusem v ruštině: lázeňské město ze seznamu UNESCO za dvě hodiny, s výkladem průvodce. Rezervujte si místo.",
+    "de": "Karlsbad Stadtrundfahrt auf Russisch: die UNESCO-Kurstadt in zwei Stunden im Reisebus, mit einem Guide, der ihre Geschichte erzählt. Jetzt Platz buchen.",
     "ru": "Автобусная экскурсия по Карловым Варам на русском языке: курорт из списка ЮНЕСКО за два часа, с рассказом гида об истории города. Забронируйте место."
   },
   "description": [
@@ -45,6 +49,10 @@
           "Prohlídka Karlových Varů autobusem vás za dvě hodiny seznámí s lázeňským městem. Jede s vámi rusky mluvící průvodce, který vypráví o městě a jeho historii.",
           "Karlovy Vary leží v úzkém údolí a mnoho známých staveb stojí ve svazích nad kolonádami. V roce 2021 bylo město zapsáno na seznam světového dědictví UNESCO jako jedno z jedenácti slavných lázeňských měst Evropy. Tady jsou některé stavby, kterými je známé."
         ],
+        "de": [
+          "Auf dieser zweistündigen Stadtrundfahrt lernen Sie die Kurstadt Karlsbad (Karlovy Vary) kennen. Sie fahren im Reisebus, und ein russischsprachiger Guide erzählt Ihnen von der Stadt und ihrer Geschichte.",
+          "Karlsbad liegt in einem engen Tal, und viele bekannte Gebäude stehen an den Hängen über den Kolonnaden. Seit 2021 gehört die Stadt als eine der elf „Great Spa Towns of Europe“ zum UNESCO-Welterbe. Hier sind einige der Bauwerke, für die sie bekannt ist."
+        ],
         "ru": [
           "Автобусная экскурсия по Карловым Варам за два часа познакомит вас с курортом. С вами едет русскоязычный гид, который рассказывает о городе и его истории.",
           "Карловы Вары лежат в узкой долине, и многие известные здания стоят на склонах над колоннадами. В 2021 году город вошёл в список Всемирного наследия ЮНЕСКО как один из одиннадцати знаменитых курортов Европы. Вот некоторые из зданий, которыми он известен."
@@ -55,6 +63,7 @@
       "title": {
         "en": "Church of St Peter and Paul",
         "cs": "Kostel svatých Petra a Pavla",
+        "de": "Kirche St. Peter und Paul",
         "ru": "Храм Петра и Павла"
       },
       "paragraphs": {
@@ -63,6 +72,9 @@
         ],
         "cs": [
           "Zlaté kopule pravoslavného kostela se zvedají nad vilami čtvrti Westend. Kostel byl postaven v letech 1893 až 1898 v byzantském slohu podle návrhu Gustava Wiedermanna."
+        ],
+        "de": [
+          "Die goldenen Kuppeln der orthodoxen Kirche erheben sich über den Villen des Viertels Westend. Sie wurde von 1893 bis 1898 nach einem Entwurf von Gustav Wiedermann im byzantinischen Stil gebaut."
         ],
         "ru": [
           "Золотые купола православного храма поднимаются над виллами района Вестенд. Его построили в 1893–1898 годах в византийском стиле по проекту архитектора Густава Видермана."
@@ -73,6 +85,7 @@
       "title": {
         "en": "Hotel Imperial",
         "cs": "Hotel Imperial",
+        "de": "Hotel Imperial",
         "ru": "Отель «Империал»"
       },
       "paragraphs": {
@@ -81,6 +94,9 @@
         ],
         "cs": [
           "Dlouhá budova s červenými střechami ve svahu nad městem je hotel Imperial. Otevřel v červnu 1912 po dvou letech stavby a z údolí je vidět z mnoha míst."
+        ],
+        "de": [
+          "Das lange Gebäude mit den roten Dächern am Hang ist das Hotel Imperial. Es wurde im Juni 1912 nach zwei Jahren Bauzeit eröffnet und ist von vielen Stellen im Tal gut zu sehen."
         ],
         "ru": [
           "Длинное здание с красными крышами на склоне над городом — отель «Империал». Он открылся в июне 1912 года после двух лет строительства и хорошо виден из многих точек долины."
@@ -91,6 +107,7 @@
       "title": {
         "en": "Imperial Spa",
         "cs": "Císařské lázně",
+        "de": "Kaiserbad",
         "ru": "Императорские ванны"
       },
       "paragraphs": {
@@ -99,6 +116,9 @@
         ],
         "cs": [
           "Císařské lázně byly otevřeny v roce 1895. Navrhli je vídeňští architekti Fellner a Helmer, autoři Městského divadla a Tržní kolonády. Po rozsáhlé obnově se budova v roce 2023 znovu otevřela veřejnosti."
+        ],
+        "de": [
+          "Das Kaiserbad wurde 1895 eröffnet. Seine Architekten, Fellner und Helmer aus Wien, entwarfen auch das Stadttheater und die Marktkolonnade. Nach einer langen Restaurierung ist das Gebäude seit 2023 wieder für Besucher geöffnet."
         ],
         "ru": [
           "Императорские ванны (Císařské lázně) открылись в 1895 году. Их спроектировали венские архитекторы Фельнер и Гельмер, авторы Городского театра и Рыночной колоннады. После большой реставрации здание снова открыли для посетителей в 2023 году."
@@ -109,6 +129,7 @@
       "title": {
         "en": "Hotel Thermal and the Film Festival",
         "cs": "Hotel Thermal a filmový festival",
+        "de": "Hotel Thermal und das Filmfestival",
         "ru": "Отель «Термал» и кинофестиваль"
       },
       "paragraphs": {
@@ -117,6 +138,9 @@
         ],
         "cs": [
           "Betonová věž hotelu Thermal se od zbytku lázeňského centra na první pohled liší. Věra Machoninová a Vladimír Machonin ji navrhli jako festivalový palác a hotel byl otevřen v roce 1977. Mezinárodní filmový festival Karlovy Vary se tu koná dodnes."
+        ],
+        "de": [
+          "Der Betonturm des Hotels Thermal sieht ganz anders aus als der Rest des Kurzentrums. Věra Machoninová und Vladimír Machonin entwarfen ihn als Festivalpalast, der 1977 eröffnet wurde. Bis heute ist hier das Internationale Filmfestival Karlovy Vary zu Hause."
         ],
         "ru": [
           "Бетонная башня отеля «Термал» совсем не похожа на остальной курортный центр. Вера Махонинова и Владимир Махонин спроектировали его как фестивальный дворец, и в 1977 году отель открылся. Международный кинофестиваль в Карловых Варах проходит здесь до сих пор."
@@ -127,6 +151,7 @@
       "title": {
         "en": "Good to Know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -135,6 +160,9 @@
         ],
         "cs": [
           "Prohlídka je v ruštině. Doporučujeme ji hned na začátek pobytu: budete pak vědět, kam se ve městě chcete vrátit."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Sie passt gut an den Anfang Ihres Aufenthalts: Danach wissen Sie, welche Teile der Stadt Sie noch einmal besuchen möchten."
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Рекомендуем посетить её в начале пребывания: после неё вы будете знать, куда в городе хочется вернуться."
@@ -148,11 +176,13 @@
       "title": {
         "en": "Meeting your guide",
         "cs": "Setkání s průvodcem",
+        "de": "Treffen mit dem Guide",
         "ru": "Встреча с гидом"
       },
       "description": {
         "en": ["Your guide meets the group at the meeting point shown on the map, and the bus tour of Karlovy Vary starts from there."],
         "cs": ["Průvodce se se skupinou setká na místě setkání vyznačeném na mapě, odkud začíná prohlídka Karlových Varů autobusem."],
+        "de": ["Ihr Guide trifft die Gruppe an dem Treffpunkt, der auf der Karte zu sehen ist. Dort beginnt die Stadtrundfahrt durch Karlsbad."],
         "ru": ["Гид встречает группу на месте встречи, отмеченном на карте, и оттуда начинается автобусная экскурсия по Карловым Варам."]
       }
     },
@@ -162,11 +192,13 @@
       "title": {
         "en": "Sightseeing tour by coach",
         "cs": "Prohlídka města autobusem",
+        "de": "Rundfahrt im Reisebus",
         "ru": "Обзорная экскурсия на автобусе"
       },
       "description": {
         "en": ["You travel around Karlovy Vary by coach, and your guide tells you about the town, its buildings and its history."],
         "cs": ["Autobusem projíždíte Karlovy Vary a průvodce vypráví o městě, jeho stavbách a historii."],
+        "de": ["Sie fahren im Reisebus durch Karlsbad, und Ihr Guide erzählt Ihnen von der Stadt, ihren Gebäuden und ihrer Geschichte."],
         "ru": ["Вы едете на автобусе по Карловым Варам, а гид рассказывает о городе, его зданиях и истории."]
       }
     },
@@ -175,29 +207,33 @@
       "title": {
         "en": "Back at the meeting point",
         "cs": "Konec prohlídky na místě setkání",
+        "de": "Zurück am Treffpunkt",
         "ru": "Окончание на месте встречи"
       },
       "description": {
         "en": ["The tour ends back at the meeting point."],
         "cs": ["Prohlídka končí opět na místě setkání."],
+        "de": ["Die Tour endet wieder am Treffpunkt."],
         "ru": ["Экскурсия завершается на месте встречи, где и начиналась."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Transport", "cs": "Doprava", "ru": "Транспорт" },
+      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Транспорт" },
       "text": {
         "en": "Coach for the whole tour",
         "cs": "Autobus po celou dobu prohlídky",
+        "de": "Reisebus für die ganze Tour",
         "ru": "Автобус на протяжении всей экскурсии"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
       "text": {
         "en": "Certified Russian-speaking guide",
         "cs": "Certifikovaný rusky mluvící průvodce",
+        "de": "Zertifizierter russischsprachiger Guide",
         "ru": "Сертифицированный русскоязычный гид"
       }
     }

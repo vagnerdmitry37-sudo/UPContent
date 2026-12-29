@@ -37,21 +37,25 @@
   "mainKeyword": {
     "en": "spa triangle day trip from Karlovy Vary",
     "cs": "výlet po lázeňském trojúhelníku z Karlových Varů",
+    "de": "Ausflug ins Bäderdreieck ab Karlsbad",
     "ru": "экскурсия «Курортный треугольник» из Карловых Вар"
   },
   "name": {
     "en": "Spa Triangle Day Trip from Karlovy Vary: Marienbad & Cheb",
     "cs": "Lázeňský trojúhelník z Karlových Varů: Mariánské Lázně a Cheb",
+    "de": "Bäderdreieck-Ausflug ab Karlsbad: Marienbad und Eger",
     "ru": "Курортный треугольник из Карловых Вар: Марианске-Лазне и Хеб"
   },
   "shortDescription": {
     "en": "Spa triangle day trip from Karlovy Vary with a Russian-speaking guide: medieval Cheb, Frantiskovy Lazne and Marianske Lazne, then dinner in a brewery's rock cellars.",
     "cs": "Výlet po lázeňském trojúhelníku z Karlových Varů s rusky mluvícím průvodcem: středověký Cheb, Františkovy a Mariánské Lázně a na závěr večeře ve skalních sklepích pivovaru.",
+    "de": "Ausflug ins Bäderdreieck ab Karlsbad mit russischsprachigem Guide: das mittelalterliche Eger, Franzensbad und Marienbad, danach Abendessen in den Felsenkellern einer Brauerei.",
     "ru": "Экскурсия «Курортный треугольник» из Карловых Вар с русскоязычным гидом: средневековый Хеб, Франтишковы-Лазне и Марианске-Лазне, а вечером ужин в скальных погребах пивоварни."
   },
   "seoDescription": {
     "en": "Spa triangle day trip from Karlovy Vary: two UNESCO spa towns and medieval Cheb in one afternoon with a guide, ending at a brewery restaurant. Book your place.",
     "cs": "Výlet po lázeňském trojúhelníku z Karlových Varů: dvoje lázně UNESCO a středověký Cheb za jedno odpoledne s průvodcem a večer pivovar. Rezervujte si místo.",
+    "de": "Ausflug ins Bäderdreieck ab Karlsbad: zwei UNESCO-Kurstädte und das mittelalterliche Eger an einem Nachmittag mit Guide, am Ende ein Brauereirestaurant.",
     "ru": "Экскурсия «Курортный треугольник» из Карловых Вар: два курорта ЮНЕСКО и средневековый Хеб за полдня с гидом, а вечером пивоварня. Забронируйте место."
   },
   "description": [
@@ -65,6 +69,10 @@
           "Na výletu po lázeňském trojúhelníku z Karlových Varů poznáte další dvoje slavné západočeské lázně, Františkovy a Mariánské Lázně, a k tomu Cheb, středověké město u německých hranic. Za jedno odpoledne s průvodcem uvidíte tři úplně odlišná místa a den zakončíte večeří v pivovarské restauraci.",
           "Obě lázeňská města patří spolu s Karlovými Vary od roku 2021 k památce UNESCO Významná lázeňská města Evropy, společně s dalšími osmi lázněmi v šesti zemích. Těmto třem městům se říká lázeňský trojúhelník."
         ],
+        "de": [
+          "Dieser Ausflug führt Sie von Karlsbad (Karlovy Vary) in die beiden anderen berühmten Kurstädte Westböhmens, Franzensbad (Františkovy Lázně) und Marienbad (Mariánské Lázně), und nach Eger (Cheb), eine mittelalterliche Stadt an der deutschen Grenze. An einem Nachmittag sehen Sie mit einem Guide drei sehr unterschiedliche Orte, und der Tag endet mit einem Abendessen in einem Brauereirestaurant.",
+          "Zusammen mit Karlsbad gehören die beiden Kurstädte seit 2021 zum UNESCO-Welterbe „Great Spa Towns of Europe“, neben acht weiteren Kurstädten in sechs Ländern. Die drei Städte sind als Bäderdreieck bekannt."
+        ],
         "ru": [
           "Экскурсия «Курортный треугольник» из Карловых Вар знакомит с двумя другими знаменитыми курортами Западной Чехии, Франтишковыми-Лазне и Марианске-Лазне, а также с Хебом, средневековым городом у границы с Германией. За одну половину дня вы с гидом увидите три совсем разных места, а вечером поужинаете в ресторане пивоварни.",
           "Вместе с Карловыми Варами оба курорта с 2021 года входят в объект ЮНЕСКО «Великие курорты Европы», где кроме них ещё восемь курортных городов из шести стран. Эти три города называют курортным треугольником."
@@ -75,6 +83,7 @@
       "title": {
         "en": "Cheb: a Medieval Border Town",
         "cs": "Cheb, středověké město u hranic",
+        "de": "Eger: mittelalterliche Stadt an der Grenze",
         "ru": "Хеб, средневековый город у границы"
       },
       "paragraphs": {
@@ -86,6 +95,10 @@
           "Cheb patří k nejstarším městům v zemi. Hrad pochází z 12. století a proslavila ho Černá věž a vzácná románsko-gotická dvojitá kaple. Na protáhlém náměstí stojí barevné měšťanské domy a uprostřed Špalíček, skupina úzkých hrázděných domů.",
           "V roce 1634 byl v Chebu zavražděn císařský generalissimus Albrecht z Valdštejna, což patří k nejznámějším událostem třicetileté války. V domě na náměstí, kde se to stalo, je dnes městské muzeum."
         ],
+        "de": [
+          "Eger ist eine der ältesten Städte des Landes. Die Burg stammt aus dem 12. Jahrhundert und ist bekannt für ihren Schwarzen Turm und eine seltene romanisch-gotische Doppelkapelle. Am langen Marktplatz stehen farbenfrohe Kaufmannshäuser und in seiner Mitte das Stöckl (Špalíček), eine Gruppe schmaler Fachwerkhäuser.",
+          "1634 wurde in Eger der kaiserliche Feldherr Albrecht von Wallenstein ermordet, eines der bekanntesten Ereignisse des Dreißigjährigen Krieges. Das Haus am Marktplatz, in dem es geschah, ist heute das Stadtmuseum."
+        ],
         "ru": [
           "Хеб — один из старейших городов страны. Замок основан в XII веке и известен Чёрной башней и редкой романско-готической двухъярусной капеллой. На вытянутой рыночной площади стоят яркие купеческие дома, а посередине — Шпаличек, группа узких фахверковых домов.",
           "В 1634 году в Хебе был убит имперский полководец Альбрехт фон Валленштейн, это одно из самых известных событий Тридцатилетней войны. В доме на площади, где это произошло, сейчас городской музей."
@@ -96,6 +109,7 @@
       "title": {
         "en": "Frantiskovy Lazne: the Smallest of the Three",
         "cs": "Františkovy Lázně, nejmenší z trojice",
+        "de": "Franzensbad: die kleinste der drei Kurstädte",
         "ru": "Франтишковы-Лазне, самый маленький из трёх"
       },
       "paragraphs": {
@@ -107,6 +121,10 @@
           "Františkovy Lázně vznikly v roce 1793 a jsou pojmenované po císaři Františkovi. Žlutobílé klasicistní domy, parky a pavilony pramenů se od 19. století téměř nezměnily. Lázně jsou známé hlavně léčbou ženských nemocí.",
           "Jejich symbolem je malá bronzová socha chlapce s rybou, které se říká Františku. Podle pověsti žena, která se ho dotkne, brzy otěhotní."
         ],
+        "de": [
+          "Franzensbad wurde 1793 gegründet und nach Kaiser Franz benannt. Seine gelb-weißen klassizistischen Häuser, Parks und Quellenpavillons haben sich seit dem 19. Jahrhundert kaum verändert. Der Kurort ist vor allem für die Behandlung von Frauenleiden bekannt.",
+          "Sein Wahrzeichen ist die kleine Bronzefigur eines Jungen mit einem Fisch, der František genannt wird. Der Legende nach wird eine Frau, die ihn berührt, bald Mutter."
+        ],
         "ru": [
           "Франтишковы-Лазне основаны в 1793 году и названы в честь императора Франца. Жёлто-белые дома в стиле классицизма, парки и павильоны источников почти не изменились с XIX века. Курорт известен прежде всего лечением женских болезней.",
           "Его символ — небольшая бронзовая статуя мальчика с рыбой, которую называют Франтишек. По легенде, женщина, которая прикоснётся к нему, скоро станет матерью."
@@ -117,6 +135,7 @@
       "title": {
         "en": "Marianske Lazne: Parks and Colonnade",
         "cs": "Mariánské Lázně, parky a kolonáda",
+        "de": "Marienbad: Parks und Kolonnade",
         "ru": "Марианске-Лазне, парки и колоннада"
       },
       "paragraphs": {
@@ -128,6 +147,10 @@
           "Mariánské Lázně vyrostly na začátku 19. století v zeleném údolí jako město parků s desítkami studených minerálních pramenů. Srdcem lázní je dlouhá litinová kolonáda. Před ní od jara do konce října hraje Zpívající fontána.",
           "Goethe tu strávil několik letních pobytů a po sedmdesátce se tu zamiloval do mladé Ulriky von Levetzow. Opakovaně sem jezdil i britský král Eduard VII."
         ],
+        "de": [
+          "Marienbad entstand im frühen 19. Jahrhundert in einem grünen Tal, als Stadt der Parks mit Dutzenden kalter Mineralquellen. Die lange gusseiserne Kolonnade ist das Herz des Kurorts. Davor spielt vom Frühjahr bis Ende Oktober die Singende Fontäne zu Musik.",
+          "Goethe verbrachte mehrere Sommer hier und verliebte sich mit über siebzig Jahren in die junge Ulrike von Levetzow. Auch der britische König Eduard VII. kam oft hierher."
+        ],
         "ru": [
           "Марианске-Лазне (Мариенбад) выросли в начале XIX века в зелёной долине как город парков с десятками холодных минеральных источников. Сердце курорта — длинная чугунная колоннада. Перед ней с весны до конца октября под музыку играет Поющий фонтан.",
           "Гёте провёл здесь несколько летних сезонов и, когда ему было за семьдесят, влюбился в юную Ульрику фон Леветцов. Сюда много раз приезжал и британский король Эдуард VII."
@@ -138,6 +161,7 @@
       "title": {
         "en": "Dinner in the Rock Cellars",
         "cs": "Večeře ve skalních sklepích",
+        "de": "Abendessen im Felsenkeller",
         "ru": "Ужин в скальных погребах"
       },
       "paragraphs": {
@@ -146,6 +170,9 @@
         ],
         "cs": [
           "Den končí v restauraci Ve Skále rodinného pivovaru Chodovar v Chodové Plané nedaleko Mariánských Lázní. Je ve starých sklepích vytesaných do žulové skály, pod kamennými klenbami. Pivovar se poprvé připomíná v roce 1573 a v restauraci nabízí české speciality a vlastní pivo."
+        ],
+        "de": [
+          "Der Tag endet im Restaurant Ve Skále der Familienbrauerei Chodovar in Chodová Planá bei Marienbad. Es liegt in alten Kellern, die in den Granit gehauen wurden, unter steinernen Gewölben. Hier wird mindestens seit 1573 Bier gebraut, und auf der Karte stehen tschechische Gerichte und eigenes Bier."
         ],
         "ru": [
           "День завершается в ресторане «Ве Скале» семейной пивоварни Ходовар в Ходовой Плане, недалеко от Марианске-Лазне. Он находится в старых погребах, вырубленных в гранитной скале, под каменными сводами. Пивоварня упоминается с 1573 года, а в ресторане подают чешские блюда и собственное пиво."
@@ -156,6 +183,7 @@
       "title": {
         "en": "Good to Know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -164,6 +192,9 @@
         ],
         "cs": [
           "Výlet je v ruštině. Celý den trvá asi šest hodin a ve všech třech městech se chodí pěšky, vezměte si proto pohodlné boty."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Der ganze Tag dauert etwa sechs Stunden, und in allen drei Städten sind Sie zu Fuß unterwegs, tragen Sie also bequeme Schuhe."
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Весь день занимает около шести часов, во всех трёх городах вы гуляете пешком, поэтому наденьте удобную обувь."
@@ -177,6 +208,7 @@
       "title": {
         "en": "Meeting for the spa triangle",
         "cs": "Sraz před výletem do lázeňského trojúhelníku",
+        "de": "Treffen für das Bäderdreieck",
         "ru": "Сбор перед поездкой по курортному треугольнику"
       },
       "description": {
@@ -185,6 +217,9 @@
         ],
         "cs": [
           "Výlet do tří západočeských měst začíná na místě setkání v Karlových Varech, které najdete na mapě."
+        ],
+        "de": [
+          "Die Fahrt in drei westböhmische Städte beginnt an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist."
         ],
         "ru": [
           "Поездка по трём городам Западной Чехии начинается на месте встречи в Карловых Варах, отмеченном на карте."
@@ -197,6 +232,7 @@
       "title": {
         "en": "Drive to Cheb",
         "cs": "Cesta do Chebu",
+        "de": "Fahrt nach Eger",
         "ru": "Дорога в Хеб"
       },
       "description": {
@@ -205,6 +241,9 @@
         ],
         "cs": [
           "Jedete s celou skupinou. Cesta trvá asi hodinu."
+        ],
+        "de": [
+          "Sie fahren mit der Gruppe. Die Fahrt dauert etwa eine Stunde."
         ],
         "ru": [
           "Вы едете вместе с группой. Дорога занимает около часа."
@@ -217,6 +256,7 @@
       "title": {
         "en": "Cheb, Frantiskovy Lazne and Marianske Lazne",
         "cs": "Cheb, Františkovy Lázně a Mariánské Lázně",
+        "de": "Eger, Franzensbad und Marienbad",
         "ru": "Хеб, Франтишковы-Лазне и Марианске-Лазне"
       },
       "description": {
@@ -225,6 +265,9 @@
         ],
         "cs": [
           "Asi za tři hodiny s průvodcem postupně navštívíte všechna tři města, mezi nimi krátce popojedete: staré město v Chebu, lázeňské centrum Františkových Lázní a kolonádu a parky Mariánských Lázní."
+        ],
+        "de": [
+          "In etwa drei Stunden besuchen Sie mit Ihrem Guide nacheinander die drei Städte, mit kurzen Fahrten dazwischen: die Altstadt von Eger, das Kurzentrum von Franzensbad und die Kolonnade und die Parks von Marienbad."
         ],
         "ru": [
           "Примерно за три часа вы с гидом посетите все три города по очереди, с короткими переездами между ними: старый город Хеба, курортный центр Франтишковых-Лазне и колоннаду и парки Марианске-Лазне."
@@ -237,6 +280,7 @@
       "title": {
         "en": "Dinner at the Chodovar brewery",
         "cs": "Večeře v pivovaru Chodovar",
+        "de": "Abendessen in der Brauerei Chodovar",
         "ru": "Ужин в пивоварне Ходовар"
       },
       "description": {
@@ -245,6 +289,9 @@
         ],
         "cs": [
           "Skupina večeří v restauraci Ve Skále ve skalních sklepích pivovaru v Chodové Plané. Jídlo si objednáte a zaplatíte sami."
+        ],
+        "de": [
+          "Die Gruppe isst im Restaurant Ve Skále in den Felsenkellern der Brauerei in Chodová Planá zu Abend. Ihr Essen bestellen und bezahlen Sie selbst."
         ],
         "ru": [
           "Группа ужинает в ресторане «Ве Скале» в скальных погребах пивоварни в Ходовой Плане. Блюда вы заказываете и оплачиваете сами."
@@ -257,6 +304,7 @@
       "title": {
         "en": "Drive to Karlovy Vary",
         "cs": "Cesta do Karlových Varů",
+        "de": "Fahrt nach Karlsbad",
         "ru": "Дорога в Карловы Вары"
       },
       "description": {
@@ -265,6 +313,9 @@
         ],
         "cs": [
           "Zpět jedete společně se skupinou. Cesta trvá asi hodinu."
+        ],
+        "de": [
+          "Sie fahren mit der Gruppe zurück. Die Fahrt dauert etwa eine Stunde."
         ],
         "ru": [
           "Вы возвращаетесь вместе с группой. Дорога занимает около часа."
@@ -276,6 +327,7 @@
       "title": {
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
         "ru": "Прибытие в Карловы Вары"
       },
       "description": {
@@ -284,6 +336,9 @@
         ],
         "cs": [
           "Výlet končí opět na místě setkání, asi šest hodin po odjezdu."
+        ],
+        "de": [
+          "Der Ausflug endet wieder am Treffpunkt, etwa sechs Stunden nach der Abfahrt."
         ],
         "ru": [
           "Экскурсия завершается на месте встречи, где и начиналась, примерно через шесть часов после выезда."
@@ -296,11 +351,13 @@
       "title": {
         "en": "Transport",
         "cs": "Doprava",
+        "de": "Fahrt",
         "ru": "Трансфер"
       },
       "text": {
         "en": "From Karlovy Vary to the three towns and the brewery, and back",
         "cs": "Z Karlových Varů do všech tří měst a do pivovaru a zpět",
+        "de": "Von Karlsbad in die drei Städte und zur Brauerei und zurück",
         "ru": "Из Карловых Вар в три города и пивоварню и обратно"
       }
     },
@@ -308,11 +365,13 @@
       "title": {
         "en": "Guide",
         "cs": "Průvodce",
+        "de": "Guide",
         "ru": "Гид"
       },
       "text": {
         "en": "Russian-speaking guide. By minivan, your guide meets the group in Cheb, Frantiskovy Lazne and Marianske Lazne; by coach, the guide travels with the group and leads the tours on arrival.",
         "cs": "Rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Chebu, Františkových Lázních i Mariánských Lázních, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídky.",
+        "de": "Russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Eger, Franzensbad und Marienbad, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Rundgänge nach der Ankunft.",
         "ru": "Русскоязычный гид. При поездке на минивэне гид встречает группу в Хебе, Франтишковых-Лазне и Марианске-Лазне, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсии по прибытии."
       }
     }
@@ -322,11 +381,13 @@
       "title": {
         "en": "Dinner",
         "cs": "Večeře",
+        "de": "Abendessen",
         "ru": "Ужин"
       },
       "text": {
         "en": "You order and pay for it yourself at the brewery restaurant.",
         "cs": "Objednáte a zaplatíte si ji sami v pivovarské restauraci.",
+        "de": "Sie bestellen und bezahlen es selbst im Brauereirestaurant.",
         "ru": "Вы заказываете и оплачиваете его сами в ресторане пивоварни."
       }
     }

@@ -1,10 +1,10 @@
 const fs = require("fs");
 const path = require("path");
 const { idsFile, readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone } = require("./environment.cjs");
+const { LANGUAGES } = require("./languages.cjs");
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
-const LANGUAGES = ["en", "cs", "ru"];
 const TYPES = ["Booking"];
 const INPUT_TYPES = ["Text", "LongText", "Number"];
 

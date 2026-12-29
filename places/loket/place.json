@@ -2,11 +2,13 @@
   "name": {
     "en": "Loket",
     "cs": "Loket",
+    "de": "Loket",
     "ru": "Локет"
   },
   "description": {
     "en": "A small historic town near Karlovy Vary, with a royal castle on a granite rock above a bend of the Ohre river.",
     "cs": "Malé historické město nedaleko Karlových Varů s královským hradem na žulové skále nad ohybem řeky Ohře.",
+    "de": "Kleine historische Stadt bei Karlsbad (deutsch auch Elbogen), mit einer königlichen Burg auf einem Granitfelsen über einer Schleife der Eger.",
     "ru": "Небольшой исторический город недалеко от Карловых Вар с королевским замком на гранитной скале над излучиной реки Огрже."
   },
   "images": [

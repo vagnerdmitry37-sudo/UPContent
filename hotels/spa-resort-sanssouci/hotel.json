@@ -11,16 +11,19 @@
   "name": {
     "en": "Spa Resort Sanssouci",
     "cs": "Spa Resort Sanssouci",
+    "de": "Spa Resort Sanssouci",
     "ru": "Spa Resort Sanssouci"
   },
   "shortDescription": {
     "en": "Spa hotel in Karlovy Vary with its own doctors and the Hot Spring piped into the house: drinking cure, mineral baths and peloid wraps, plus a pool and sauna free for guests.",
     "cs": "Lázeňský hotel v Karlových Varech s vlastními lékaři a Vřídlem přivedeným do domu: pitná kúra, minerální koupele a zábaly z peloidů, bazén a sauna pro hosty zdarma.",
+    "de": "Kurhotel in Karlsbad mit eigenen Ärzten und Sprudelwasser direkt im Haus: Trinkkur, Mineralbäder und Peloidpackungen, dazu Pool und Sauna für Gäste kostenlos.",
     "ru": "Курортный отель в Карловых Варах со своими врачами и водой Гейзера прямо в здании: питьевое лечение, минеральные ванны, грязевые обёртывания, бассейн и сауна бесплатно."
   },
   "seoDescription": {
     "en": "Spa Resort Sanssouci, Karlovy Vary: medical spa with doctors, Hot Spring water in the hotel, drinking cure, mineral baths, pool and sauna.",
     "cs": "Spa Resort Sanssouci, Karlovy Vary: lázeňský hotel s lékaři, Vřídlo přímo v hotelu, pitná kúra, minerální koupele, bazén a sauna.",
+    "de": "Spa Resort Sanssouci in Karlsbad: Kurhotel mit Ärzten, Sprudelwasser im Haus, Trinkkur, Mineralbädern, Pool und Sauna.",
     "ru": "Spa Resort Sanssouci, Карловы Вары: лечебный курортный отель с врачами, водой Гейзера в здании, питьевым лечением, ваннами, бассейном и сауной."
   },
   "description": [
@@ -32,6 +35,9 @@
         "cs": [
           "Spa Resort Sanssouci je lázeňský a wellness hotel v ulici U Imperiálu 198/11 v Karlových Varech, v klidné části města nad údolím Teplé, asi 2 km od centra. Tvoří ho tři budovy, Modrý dům, Zelený dům a lázeňské centrum Vila Mercedes, propojené podzemní chodbou."
         ],
+        "de": [
+          "Das Spa Resort Sanssouci ist ein Kur- und Wellnesshotel in der Straße U Imperiálu 198/11 in Karlsbad (Karlovy Vary), in einem ruhigen Stadtteil über dem Tal der Teplá, etwa 2 km vom Zentrum. Es besteht aus drei Gebäuden, dem Blauen Haus, dem Grünen Haus und dem Kurzentrum Villa Mercedes, die ein unterirdischer Gang verbindet."
+        ],
         "ru": [
           "Spa Resort Sanssouci — курортный и велнес-отель на улице У Империалу, 198/11, в Карловых Варах, в тихой части города над долиной реки Тепла, примерно в 2 км от центра. Он состоит из трёх зданий — Синего дома, Зелёного дома и спа-центра «Вилла Мерседес», соединённых подземным переходом."
         ]
@@ -41,6 +47,7 @@
       "title": {
         "en": "Medical care",
         "cs": "Lékařská péče",
+        "de": "Medizinische Betreuung",
         "ru": "Медицинская помощь"
       },
       "paragraphs": {
@@ -49,6 +56,9 @@
         ],
         "cs": [
           "Hotel má vlastní lékaře (vnitřní lékařství, rehabilitace, balneologie a neurologie), zdravotní sestry nepřetržitě ve službě, fyzioterapeuty a nutričního terapeuta. Lázeňské pobyty začínají vstupním vyšetřením u lékaře; pobyt Premium přidává kontrolní a výstupní vyšetření a laboratorní testy, pokud jsou lékařsky potřeba."
+        ],
+        "de": [
+          "Das Hotel hat eigene Ärzte (Innere Medizin, Rehabilitation, Balneologie und Neurologie), rund um die Uhr Pflegepersonal, Physiotherapeuten und eine Ernährungstherapie. Kuraufenthalte beginnen mit einer ärztlichen Eingangsuntersuchung; beim Premium-Aufenthalt kommen Kontroll- und Abschlussuntersuchungen dazu sowie Laborwerte, wenn sie medizinisch nötig sind."
         ],
         "ru": [
           "В отеле работают свои врачи (терапия, реабилитация, бальнеология и неврология), медсёстры дежурят круглосуточно, есть физиотерапевты и диетолог. Курортное лечение начинается с первичного осмотра у врача; в программе Premium добавляются контрольный и заключительный осмотры и анализы, если они нужны по медицинским показаниям."
@@ -59,6 +69,7 @@
       "title": {
         "en": "Mineral water and treatments",
         "cs": "Minerální voda a procedury",
+        "de": "Mineralwasser und Anwendungen",
         "ru": "Минеральная вода и процедуры"
       },
       "paragraphs": {
@@ -70,6 +81,10 @@
           "Voda z Vřídla je přivedena přímo do lázeňského centra hotelu a slouží k pitné kúře, minerálním koupelím a výplachům. Hotel nabízí také zábaly z peloidů, hydroterapii, masáže, fyzioterapii, rehabilitaci, elektroterapii, oxygenoterapii a lymfatickou drenáž.",
           "Podle hotelu je jeho léčba určena hlavně pro nemoci trávicího ústrojí a látkové výměny (včetně cukrovky a obezity), potíže páteře a velkých kloubů, některé nemoci nervového systému a zotavení po ukončené onkologické léčbě. Zda je pro vás lázeňský pobyt vhodný, se poraďte s lékařem."
         ],
+        "de": [
+          "Das Wasser des Sprudels (Vřídlo) wird direkt in das Kurzentrum des Hotels geleitet und für Trinkkur, Mineralbäder und Spülungen verwendet. Das Hotel bietet außerdem Peloidpackungen, Hydrotherapie, Massagen, Physiotherapie, Rehabilitation, Elektrotherapie, Sauerstofftherapie und Lymphdrainage.",
+          "Nach Angaben des Hotels ist die Kur vor allem für Erkrankungen der Verdauung und des Stoffwechsels (auch Diabetes und Adipositas), Beschwerden der Wirbelsäule und der großen Gelenke, einige Erkrankungen des Nervensystems und die Erholung nach abgeschlossener Krebsbehandlung gedacht. Fragen Sie einen Arzt, ob eine Kur für Sie geeignet ist."
+        ],
         "ru": [
           "Вода из Гейзера (Вржидло) подведена прямо в спа-центр отеля и используется для питьевого лечения, минеральных ванн и орошений. Также отель предлагает грязевые обёртывания, гидротерапию, массажи, физиотерапию, реабилитацию, электротерапию, кислородную терапию и лимфодренаж.",
           "По словам отеля, лечение здесь предназначено прежде всего при заболеваниях пищеварения и обмена веществ (в том числе диабете и ожирении), проблемах позвоночника и крупных суставов, некоторых болезнях нервной системы и для восстановления после завершённого онкологического лечения. Подходит ли вам курортное лечение, уточните у врача."
@@ -80,6 +95,7 @@
       "title": {
         "en": "Wellness",
         "cs": "Wellness",
+        "de": "Wellness",
         "ru": "Велнес"
       },
       "paragraphs": {
@@ -88,6 +104,9 @@
         ],
         "cs": [
           "Hosté hotelu mají zdarma bazén o délce 16,7 m (28 °C, bez minerální vody), vířivku, saunu, parní lázeň a Kneippův chodník. Děti do 15 let jen s dospělým, po 19:00 je zóna jen pro hosty starší 15 let."
+        ],
+        "de": [
+          "Hotelgäste nutzen den 16,7 m langen Pool (28 °C, kein Mineralwasser), Whirlpool, Sauna, Dampfbad und Kneippweg kostenlos. Kinder unter 15 Jahren haben nur in Begleitung Erwachsener Zutritt, und nach 19:00 Uhr ist der Bereich Gästen über 15 Jahren vorbehalten."
         ],
         "ru": [
           "Гости отеля бесплатно пользуются бассейном длиной 16,7 м (28 °C, без минеральной воды), джакузи, сауной, паровой баней и тропой Кнейпа. Дети до 15 лет — только со взрослыми, после 19:00 зона открыта только для гостей старше 15 лет."
@@ -98,6 +117,7 @@
       "title": {
         "en": "Rooms and restaurants",
         "cs": "Pokoje a restaurace",
+        "de": "Zimmer und Restaurants",
         "ru": "Номера и рестораны"
       },
       "paragraphs": {
@@ -106,6 +126,9 @@
         ],
         "cs": [
           "Pokoje sahají od jednolůžkových a dvoulůžkových po rodinné pokoje a apartmá, všechny nekuřácké, s koupelnou, minibarem, trezorem a Wi-Fi zdarma. Restaurace Charleston podává bufetovou snídani, oběd i večeři, v hotelu je také restaurace Melody, Blues Café a lobby bar."
+        ],
+        "de": [
+          "Es gibt Einzel-, Doppel- und Familienzimmer sowie Suiten, alle für Nichtraucher, mit Bad, Minibar, Safe und kostenlosem WLAN. Das Restaurant Charleston serviert Frühstück, Mittag- und Abendessen vom Buffet; außerdem gibt es das Restaurant Melody, das Blues Café und eine Lobbybar."
         ],
         "ru": [
           "Номера — от одноместных и двухместных до семейных и люксов, все для некурящих, с ванной комнатой, мини-баром, сейфом и бесплатным Wi-Fi. Ресторан Charleston подаёт завтрак, обед и ужин в формате шведского стола; в отеле есть также ресторан Melody, Blues Café и лобби-бар."
@@ -116,6 +139,7 @@
       "title": {
         "en": "Good to know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -124,6 +148,9 @@
         ],
         "cs": [
           "Příjezd od 14:00, odjezd do 11:00. Parkování je placené a nelze ho rezervovat předem. Domácí zvířata po domluvě za poplatek. Hosté na lázeňském pobytu jezdí autobusem č. 2 do lázeňské zóny zdarma. Místní poplatek 50 Kč za osobu a noc není v ceně."
+        ],
+        "de": [
+          "Check-in ab 14:00 Uhr, Check-out bis 11:00 Uhr. Parkplätze sind kostenpflichtig und können nicht reserviert werden. Haustiere sind nach Absprache gegen Gebühr erlaubt. Gäste mit Kuraufenthalt fahren kostenlos mit dem Bus Nr. 2 in die Kurzone. Die Kurtaxe von 50 CZK pro Person und Nacht ist nicht im Preis enthalten."
         ],
         "ru": [
           "Заезд с 14:00, выезд до 11:00. Парковка платная, забронировать её заранее нельзя. С домашними животными — по договорённости и за доплату. Гости на курортном лечении бесплатно ездят на автобусе № 2 в курортную зону. Курортный сбор 50 крон с человека за ночь в стоимость не входит."

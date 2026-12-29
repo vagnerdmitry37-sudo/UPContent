@@ -1,11 +1,11 @@
 const fs = require("fs");
 const path = require("path");
 const { environment, readConnection } = require("./environment.cjs");
+const { LANGUAGES } = require("./languages.cjs");
 
 const COMPANY_FILE = "company.json";
 const REQUIRED_FIELDS = ["name", "registrationNumber", "address", "email", "phone"];
 const FIELDS = [...REQUIRED_FIELDS, "vatNumber", "registerEntry"];
-const LANGUAGES = ["en", "cs", "ru"];
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");

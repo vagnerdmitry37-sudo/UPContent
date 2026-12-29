@@ -2,11 +2,13 @@
   "name": {
     "en": "Marianske Lazne",
     "cs": "Mariánské Lázně",
+    "de": "Marienbad",
     "ru": "Марианске-Лазне"
   },
   "description": {
     "en": "A spa town in West Bohemia, also known as Marienbad, with a long cast-iron colonnade, landscaped parks and dozens of cold mineral springs.",
     "cs": "Lázeňské město v západních Čechách s dlouhou litinovou kolonádou, lázeňskými parky a desítkami studených minerálních pramenů.",
+    "de": "Kurstadt in Westböhmen (tschechisch Mariánské Lázně) mit einer langen gusseisernen Kolonnade, Landschaftsparks und Dutzenden kalter Mineralquellen.",
     "ru": "Курортный город в Западной Чехии, известный также как Мариенбад, с длинной чугунной колоннадой, парками и десятками холодных минеральных источников."
   },
   "images": [

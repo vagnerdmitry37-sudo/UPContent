@@ -1,6 +1,6 @@
 ---
 name: excursion-plan
-description: Write the Plan (the programme or itinerary) and the Included / Not included lists for a group or individual excursion, walking tour or day trip, in English, Czech and Russian, and save them for publishing. Use when the user asks for a plan, programme, itinerary, stops, inclusions or exclusions of an excursion or tour. Not for transfers (use individual-transfer-plan and transfer-inclusions).
+description: Write the Plan (the programme or itinerary) and the Included / Not included lists for a group or individual excursion, walking tour or day trip, in English, Czech, German and Russian, and save them for publishing. Use when the user asks for a plan, programme, itinerary, stops, inclusions or exclusions of an excursion or tour. Not for transfers (use individual-transfer-plan and transfer-inclusions).
 ---
 
 # Excursion Plan and lists
@@ -39,7 +39,7 @@ Read [WRITING.md](../../../WRITING.md) first: its rules apply to every line here
 
 ## 4. Save
 
-1. Write `plan`, `included` and `notIncluded` in `product.json`, with all three languages (format: see "Saved products" in `CLAUDE.md`).
+1. Write `plan`, `included` and `notIncluded` in `product.json`, with all four languages (format: see "Saved products" in `CLAUDE.md`).
 2. Compare them with the description and the meeting point: same stops, same names, same end.
 3. Put confirmed answers and open points in `notes.md`.
 4. Run `node tools/publish-product.cjs <productDir> --dry-run`. Publish only when the user asks.

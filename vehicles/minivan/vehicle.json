@@ -2,11 +2,13 @@
   "name": {
     "en": "Minivan",
     "cs": "Minivan",
+    "de": "Kleinbus",
     "ru": "Минивэн"
   },
   "description": {
     "en": "A spacious passenger van such as a Renault Trafic, Volkswagen Transporter or Mercedes-Benz Vito, or a similar model. A good choice for families and small groups travelling with luggage. The exact model depends on availability.",
     "cs": "Prostorná osobní dodávka, například Renault Trafic, Volkswagen Transporter nebo Mercedes-Benz Vito, případně podobný model. Ideální volba pro rodiny a malé skupiny cestující se zavazadly. Konkrétní model závisí na dostupnosti.",
+    "de": "Ein geräumiger Kleinbus wie Renault Trafic, Volkswagen Transporter oder Mercedes-Benz Vito oder ein ähnliches Modell. Eine gute Wahl für Familien und kleine Gruppen mit Gepäck. Das genaue Modell hängt von der Verfügbarkeit ab.",
     "ru": "Просторный пассажирский микроавтобус, например Renault Trafic, Volkswagen Transporter или Mercedes-Benz Vito, либо аналогичная модель. Хороший выбор для семей и небольших групп с багажом. Конкретная модель зависит от наличия."
   },
   "passengerCapacity": 8,

@@ -18,21 +18,25 @@
   "mainKeyword": {
     "en": "Venice and Milan tour from Karlovy Vary",
     "cs": "zájezd do Benátek a Milána z Karlových Varů",
+    "de": "Reise nach Venedig und Mailand ab Karlsbad",
     "ru": "экскурсия в Венецию и Милан из Карловых Вар"
   },
   "name": {
     "en": "Venice & Milan Tour from Karlovy Vary: Weekend by Bus",
     "cs": "Benátky a Milán z Karlových Varů: víkend v Itálii",
+    "de": "Venedig und Mailand ab Karlsbad: Wochenende mit dem Bus",
     "ru": "Венеция и Милан из Карловых Вар: Италия за выходные"
   },
   "shortDescription": {
     "en": "Venice and Milan tour from Karlovy Vary by bus with a Russian-speaking guide: St Mark's Square and the Grand Canal on Saturday, the Duomo and the Galleria on Sunday, a hotel night between.",
     "cs": "Zájezd do Benátek a Milána z Karlových Varů autobusem s rusky mluvícím průvodcem: v sobotu náměstí sv. Marka a Canal Grande, v neděli Duomo a Galleria, mezi nimi noc v hotelu.",
+    "de": "Venedig und Mailand ab Karlsbad mit Bus und russischsprachigem Guide: Markusplatz und Canal Grande am Samstag, Dom und Galleria am Sonntag, dazwischen eine Hotelnacht.",
     "ru": "Экскурсия в Венецию и Милан из Карловых Вар на автобусе с русскоязычным гидом: в субботу площадь Сан-Марко и Гранд-канал, в воскресенье Дуомо и галерея, между ними ночь в отеле."
   },
   "seoDescription": {
     "en": "Venice and Milan tour from Karlovy Vary: a weekend in Italy by bus with a guide, St Mark's Square, the Grand Canal, Milan Cathedral and a hotel night.",
     "cs": "Zájezd do Benátek a Milána z Karlových Varů: víkend v Itálii autobusem s průvodcem, náměstí sv. Marka, Canal Grande, milánský dóm a noc v hotelu.",
+    "de": "Reise nach Venedig und Mailand ab Karlsbad: ein Wochenende in Italien mit Bus und Guide, Markusplatz, Canal Grande, Mailänder Dom und Hotelnacht.",
     "ru": "Экскурсия в Венецию и Милан из Карловых Вар: выходные в Италии на автобусе с гидом, площадь Сан-Марко, Гранд-канал, Миланский собор и ночь в отеле."
   },
   "description": [
@@ -46,6 +50,10 @@
           "Pokud jste na pobytu v Karlových Varech, tento zájezd vás na víkend zaveze do Itálie bez letadla. Autobus vyjíždí v pátek večer a jede přes noc, takže se probudíte nedaleko Benátek.",
           "Sobotu strávíte v Benátkách, přespíte v hotelu a neděli strávíte v Miláně. Do Karlových Varů vás autobus přiveze v pondělí brzy ráno."
         ],
+        "de": [
+          "Wenn Sie in Karlsbad (Karlovy Vary) zu Gast sind, bringt Sie diese Reise ohne Flug für ein Wochenende nach Italien. Der Bus fährt am Freitagabend los, und während Sie schlafen, kommen Sie Venedig immer näher.",
+          "Den Samstag verbringen Sie in Venedig, schlafen im Hotel und sind am Sonntag in Mailand. Am frühen Montagmorgen bringt der Bus Sie zurück nach Karlsbad."
+        ],
         "ru": [
           "Если вы отдыхаете в Карловых Варах, эта экскурсия на выходные отвезёт вас в Италию без перелёта. Автобус выезжает в пятницу вечером и едет ночью, пока вы спите, так что утром вы уже рядом с Венецией.",
           "Субботу вы проводите в Венеции, ночуете в отеле, а воскресенье проводите в Милане. В Карловы Вары автобус возвращается рано утром в понедельник."
@@ -56,6 +64,7 @@
       "title": {
         "en": "Venice: St Mark's Square and the Grand Canal",
         "cs": "Benátky: náměstí svatého Marka a Canal Grande",
+        "de": "Venedig: Markusplatz und Canal Grande",
         "ru": "Венеция: площадь Сан-Марко и Гранд-канал"
       },
       "paragraphs": {
@@ -67,6 +76,10 @@
           "Benátky stojí na více než stovce ostrovů v laguně, které spojují mosty, a v historickém centru nejezdí auta. S průvodcem projdete historické centrum, přes mosty a podél kanálů až na náměstí svatého Marka (Piazza San Marco) s bazilikou svatého Marka, její zvonicí a Dóžecím palácem.",
           "Canal Grande je hlavní vodní třídou města. Vine se Benátkami ve tvaru obráceného S kolem paláců a pod kamenným mostem Rialto. Po procházce máte ve městě volný čas."
         ],
+        "de": [
+          "Venedig steht auf mehr als hundert Inseln in einer Lagune, die durch Brücken verbunden sind, und in der Altstadt fahren keine Autos. Mit Ihrem Guide gehen Sie durch das historische Zentrum, über Brücken und an Kanälen entlang, bis zum Markusplatz (Piazza San Marco) mit dem Markusdom, dem Glockenturm und dem Dogenpalast.",
+          "Der Canal Grande ist die Hauptstraße der Stadt, nur eben aus Wasser. In Form eines umgekehrten S schlängelt er sich durch Venedig, vorbei an Palästen und unter der steinernen Rialtobrücke hindurch. Nach dem Rundgang haben Sie freie Zeit in der Stadt."
+        ],
         "ru": [
           "Венеция стоит более чем на сотне островов лагуны, соединённых мостами, и в историческом центре нет машин. Вместе с гидом вы пройдёте по историческому центру, по мостам и вдоль каналов к площади Сан-Марко с собором Святого Марка, его колокольней и Дворцом дожей.",
           "Гранд-канал - главная водная улица города. Он изгибается через Венецию в форме перевёрнутой буквы S мимо дворцов и под каменным мостом Риальто. После прогулки у вас будет свободное время в городе."
@@ -77,6 +90,7 @@
       "title": {
         "en": "Milan: the Duomo and the Galleria",
         "cs": "Milán: Duomo a Galleria",
+        "de": "Mailand: Dom und Galleria",
         "ru": "Милан: Дуомо и галерея"
       },
       "paragraphs": {
@@ -88,6 +102,10 @@
           "V Miláně vám průvodce ukáže historické centrum, hlavní náměstí a nejznámější stavby. Srdcem města je Piazza del Duomo s milánským dómem (Duomo), gotickým chrámem z bílého mramoru s lesem věžiček. Jeho stavba začala v roce 1386 a trvala staletí.",
           "Vedle katedrály je Galleria Vittorio Emanuele II, obchodní pasáž pod střechou ze skla a železa s velkou skleněnou kupolí. Vede z Piazza del Duomo na náměstí před operou La Scala."
         ],
+        "de": [
+          "In Mailand zeigt Ihnen Ihr Guide das historische Zentrum, die wichtigsten Plätze und die bekanntesten Gebäude. Das Herz der Stadt ist die Piazza del Duomo mit dem Mailänder Dom, einer gotischen Kirche aus weißem Marmor mit unzähligen Türmchen. Der Bau begann 1386 und dauerte Jahrhunderte.",
+          "Neben dem Dom liegt die Galleria Vittorio Emanuele II, eine Einkaufspassage unter einem Dach aus Glas und Eisen mit einer großen Glaskuppel. Sie führt von der Piazza del Duomo zum Platz vor dem Opernhaus La Scala."
+        ],
         "ru": [
           "В Милане гид покажет вам исторический центр, главные площади и самые известные здания. Сердце города - Соборная площадь (Piazza del Duomo) с Миланским собором Дуомо, готическим храмом из белого мрамора с лесом шпилей. Его начали строить в 1386 году, и стройка длилась веками.",
           "Рядом с собором находится галерея Виктора Эммануила II - торговый пассаж под крышей из стекла и железа с большим стеклянным куполом. Она ведёт с Соборной площади к площади перед оперным театром Ла Скала."
@@ -98,6 +116,7 @@
       "title": {
         "en": "Good to Know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -106,6 +125,9 @@
         ],
         "cs": [
           "Zájezd je v ruštině. Dvě noci strávíte v autobuse, proto si vezměte něco teplého a pohodlného, malý polštářek a dobré boty na chůzi. Časy závisí na provozu a přesné zastávky vám potvrdíme před cestou. Přes Německo a Rakousko jedete do Itálie, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Sie verbringen zwei Nächte im Bus, nehmen Sie also etwas Warmes und Bequemes, ein kleines Kissen und gute Laufschuhe mit. Die Zeiten hängen vom Verkehr ab, und die genauen Stopps bestätigen wir vor der Reise. Sie fahren durch Deutschland und Österreich nach Italien, nehmen Sie also Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis."
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Две ночи вы проводите в автобусе, поэтому возьмите тёплую и удобную одежду, небольшую подушку и удобную обувь для прогулок. Время зависит от дорожной ситуации, а точные остановки мы подтвердим перед поездкой. Вы едете в Италию через Германию и Австрию, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
@@ -119,11 +141,13 @@
       "title": {
         "en": "Meeting for the weekend in Italy",
         "cs": "Sraz před víkendem v Itálii",
+        "de": "Treffen für das Wochenende in Italien",
         "ru": "Сбор перед выходными в Италии"
       },
       "description": {
         "en": ["Your guide meets the group at the meeting point in Karlovy Vary marked on the map, and the overnight journey to Venice begins."],
         "cs": ["Průvodce se se skupinou setká na místě setkání v Karlových Varech, které najdete na mapě, a začíná noční cesta do Benátek."],
+        "de": ["Ihr Guide trifft die Gruppe an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist, und die Nachtfahrt nach Venedig beginnt."],
         "ru": ["Гид встречает группу на месте встречи в Карловых Варах, отмеченном на карте, и начинается ночной переезд в Венецию."]
       }
     },
@@ -133,11 +157,13 @@
       "title": {
         "en": "Overnight bus journey to Venice",
         "cs": "Noční cesta autobusem do Benátek",
+        "de": "Busfahrt nach Venedig über Nacht",
         "ru": "Ночной переезд в Венецию"
       },
       "description": {
         "en": ["You travel through the night with stops along the way and arrive in Venice in the morning."],
         "cs": ["Jedete přes noc s přestávkami cestou a do Benátek přijedete ráno."],
+        "de": ["Sie fahren mit Pausen durch die Nacht und kommen am Morgen in Venedig an."],
         "ru": ["Вы едете ночью с остановками по пути и утром прибываете в Венецию."]
       }
     },
@@ -147,11 +173,13 @@
       "title": {
         "en": "Day 2: Venice with a guide and free time",
         "cs": "2. den: Benátky s průvodcem a volný čas",
+        "de": "Tag 2: Venedig mit Guide und freie Zeit",
         "ru": "День 2: Венеция с гидом и свободное время"
       },
       "description": {
         "en": ["With your guide you walk through the historic centre, over its bridges and along its canals to St Mark's Square, and see the Grand Canal. The sights are seen from outside. Then you have free time in the city."],
         "cs": ["S průvodcem projdete historické centrum přes mosty a podél kanálů až na náměstí svatého Marka a uvidíte Canal Grande. Památky si prohlédnete zvenčí. Pak máte ve městě volný čas."],
+        "de": ["Mit Ihrem Guide gehen Sie durch das historische Zentrum, über Brücken und an Kanälen entlang bis zum Markusplatz und sehen den Canal Grande. Die Sehenswürdigkeiten sehen Sie von außen. Danach haben Sie freie Zeit in der Stadt."],
         "ru": ["Вместе с гидом вы пройдёте по историческому центру, по мостам и вдоль каналов к площади Сан-Марко и увидите Гранд-канал. Достопримечательности осматриваются снаружи. Затем у вас свободное время в городе."]
       }
     },
@@ -161,11 +189,13 @@
       "title": {
         "en": "Bus journey to the hotel",
         "cs": "Cesta autobusem do hotelu",
+        "de": "Busfahrt zum Hotel",
         "ru": "Переезд в отель"
       },
       "description": {
         "en": ["In the evening the bus takes the group from Venice towards Milan, to the hotel."],
         "cs": ["Večer vás autobus odveze z Benátek směrem na Milán do hotelu."],
+        "de": ["Am Abend bringt der Bus die Gruppe von Venedig in Richtung Mailand zum Hotel."],
         "ru": ["Вечером автобус везёт группу из Венеции в сторону Милана, в отель."]
       }
     },
@@ -175,11 +205,13 @@
       "title": {
         "en": "Night at the hotel",
         "cs": "Noc v hotelu",
+        "de": "Nacht im Hotel",
         "ru": "Ночь в отеле"
       },
       "description": {
         "en": ["You spend the night in a hotel. The bus picks the group up there in the morning."],
         "cs": ["Noc strávíte v hotelu. Ráno vás tam autobus vyzvedne."],
+        "de": ["Sie übernachten in einem Hotel. Am Morgen holt der Bus die Gruppe dort ab."],
         "ru": ["Вы ночуете в отеле. Утром автобус забирает группу оттуда."]
       }
     },
@@ -189,11 +221,13 @@
       "title": {
         "en": "Day 3: Milan with a guide and free time",
         "cs": "3. den: Milán s průvodcem a volný čas",
+        "de": "Tag 3: Mailand mit Guide und freie Zeit",
         "ru": "День 3: Милан с гидом и свободное время"
       },
       "description": {
         "en": ["With your guide you see the historic centre of Milan: Piazza del Duomo with the cathedral and the Galleria Vittorio Emanuele II, seen from outside. Then you have free time in the city."],
         "cs": ["S průvodcem si prohlédnete historické centrum Milána: Piazza del Duomo s katedrálou a pasáž Galleria Vittorio Emanuele II zvenčí. Pak máte ve městě volný čas."],
+        "de": ["Mit Ihrem Guide sehen Sie das historische Zentrum von Mailand: die Piazza del Duomo mit dem Dom und die Galleria Vittorio Emanuele II, von außen. Danach haben Sie freie Zeit in der Stadt."],
         "ru": ["Вместе с гидом вы осмотрите исторический центр Милана: Соборную площадь с собором и галерею Виктора Эммануила II снаружи. Затем у вас свободное время в городе."]
       }
     },
@@ -203,11 +237,13 @@
       "title": {
         "en": "Overnight bus journey to Karlovy Vary",
         "cs": "Noční cesta autobusem do Karlových Varů",
+        "de": "Busfahrt nach Karlsbad über Nacht",
         "ru": "Ночной переезд в Карловы Вары"
       },
       "description": {
         "en": ["In the evening the bus leaves Milan and travels through the night, with stops along the way."],
         "cs": ["Večer autobus vyjíždí z Milána a jede přes noc s přestávkami cestou."],
+        "de": ["Am Abend verlässt der Bus Mailand und fährt mit Pausen durch die Nacht."],
         "ru": ["Вечером автобус выезжает из Милана и едет ночью с остановками по пути."]
       }
     },
@@ -216,63 +252,71 @@
       "title": {
         "en": "Day 4: arrival in Karlovy Vary",
         "cs": "4. den: příjezd do Karlových Varů",
+        "de": "Tag 4: Ankunft in Karlsbad",
         "ru": "День 4: прибытие в Карловы Вары"
       },
       "description": {
         "en": ["The tour ends back at the meeting point early on Monday morning. The exact time depends on traffic."],
         "cs": ["Zájezd končí opět na místě setkání v pondělí brzy ráno. Přesný čas závisí na provozu."],
+        "de": ["Die Reise endet am frühen Montagmorgen wieder am Treffpunkt. Die genaue Zeit hängt vom Verkehr ab."],
         "ru": ["Экскурсия завершается на месте встречи, где и начиналась рано утром в понедельник. Точное время зависит от дорожной ситуации."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Bus transport", "cs": "Doprava autobusem", "ru": "Проезд на автобусе" },
+      "title": { "en": "Bus transport", "cs": "Doprava autobusem", "de": "Busfahrt", "ru": "Проезд на автобусе" },
       "text": {
         "en": "From Karlovy Vary to Venice and Milan and back",
         "cs": "Z Karlových Varů do Benátek a Milána a zpět",
+        "de": "Von Karlsbad nach Venedig und Mailand und zurück",
         "ru": "Из Карловых Вар в Венецию и Милан и обратно"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
       "text": {
         "en": "Russian-speaking guide for the whole tour",
         "cs": "Rusky mluvící průvodce po celou dobu zájezdu",
+        "de": "Russischsprachiger Guide für die ganze Reise",
         "ru": "Русскоязычный гид на протяжении всей поездки"
       }
     },
     {
-      "title": { "en": "Hotel", "cs": "Hotel", "ru": "Отель" },
+      "title": { "en": "Hotel", "cs": "Hotel", "de": "Hotel", "ru": "Отель" },
       "text": {
         "en": "One night between Venice and Milan",
         "cs": "Jedna noc mezi Benátkami a Milánem",
+        "de": "Eine Nacht zwischen Venedig und Mailand",
         "ru": "Одна ночь между Венецией и Миланом"
       }
     },
     {
-      "title": { "en": "City walks", "cs": "Prohlídky měst", "ru": "Обзорные экскурсии" },
+      "title": { "en": "City walks", "cs": "Prohlídky měst", "de": "Stadtrundgänge", "ru": "Обзорные экскурсии" },
       "text": {
         "en": "Venice on day 2 and Milan on day 3, with your guide",
         "cs": "Benátky 2. den a Milán 3. den s průvodcem",
+        "de": "Venedig am Tag 2 und Mailand am Tag 3, mit Ihrem Guide",
         "ru": "Венеция во второй день и Милан в третий, с гидом"
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "ru": "Входные билеты" },
+      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "de": "Eintrittskarten", "ru": "Входные билеты" },
       "text": {
         "en": "Basilica, palace, cathedral and other paid sights. During the walks you see the buildings from outside.",
         "cs": "Bazilika, palác, katedrála a další placené památky. Při procházkách vidíte stavby zvenčí.",
+        "de": "Markusdom, Dogenpalast, Mailänder Dom und andere kostenpflichtige Sehenswürdigkeiten. Während der Rundgänge sehen Sie die Gebäude von außen.",
         "ru": "Базилика, дворец, собор и другие платные достопримечательности. Во время прогулок здания осматриваются снаружи."
       }
     },
     {
-      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "ru": "Питание и напитки" },
+      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "de": "Essen und Getränke", "ru": "Питание и напитки" },
       "text": {
         "en": "Bring water and a snack for the journey.",
         "cs": "Na cestu si vezměte vodu a svačinu.",
+        "de": "Nehmen Sie Wasser und einen Snack für die Fahrt mit.",
         "ru": "Возьмите в дорогу воду и перекус."
       }
     }

@@ -19,21 +19,25 @@
   "mainKeyword": {
     "en": "Vienna day trip from Karlovy Vary",
     "cs": "výlet do Vídně z Karlových Varů",
+    "de": "Tagesausflug nach Wien ab Karlsbad",
     "ru": "экскурсия в Вену из Карловых Вар"
   },
   "name": {
     "en": "Vienna Day Trip from Karlovy Vary: Hofburg & Old Town",
     "cs": "Výlet do Vídně z Karlových Varů: Hofburg a staré město",
+    "de": "Tagesausflug nach Wien ab Karlsbad: Hofburg und Altstadt",
     "ru": "Экскурсия в Вену из Карловых Вар: Хофбург и старый город"
   },
   "shortDescription": {
     "en": "Vienna day trip from Karlovy Vary with a Russian-speaking guide: a walk past the Hofburg, Maria-Theresien-Platz and St Stephen's Cathedral, then free time for a Viennese coffee.",
     "cs": "Výlet do Vídně z Karlových Varů s rusky mluvícím průvodcem: procházka kolem Hofburgu, Maria-Theresien-Platz a katedrály sv. Štěpána a pak volný čas na vídeňskou kávu.",
+    "de": "Tagesausflug von Karlsbad nach Wien mit russischsprachigem Guide: Rundgang an Hofburg, Maria-Theresien-Platz und Stephansdom vorbei, dann freie Zeit für einen Wiener Kaffee.",
     "ru": "Экскурсия в Вену из Карловых Вар с русскоязычным гидом: прогулка мимо Хофбурга, площади Марии Терезии и собора Святого Стефана, а затем свободное время для венского кофе."
   },
   "seoDescription": {
     "en": "Vienna day trip from Karlovy Vary: a guided walk through the Hofburg courtyards and the old town to St Stephen's Cathedral, with free time in the city.",
     "cs": "Výlet do Vídně z Karlových Varů: procházka s průvodcem nádvořími Hofburgu a starým městem ke katedrále sv. Štěpána a volný čas ve městě.",
+    "de": "Tagesausflug nach Wien ab Karlsbad: Rundgang mit Guide durch die Höfe der Hofburg und die Altstadt zum Stephansdom, dazu freie Zeit in der Stadt.",
     "ru": "Экскурсия в Вену из Карловых Вар: прогулка с гидом по дворам Хофбурга и старому городу к собору Святого Стефана и свободное время в городе."
   },
   "description": [
@@ -47,6 +51,10 @@
           "Výlet do Vídně z Karlových Varů vás zavede do hlavního města Rakouska, po staletí sídla Habsburků. Jeho historické centrum je zapsáno na seznamu světového dědictví UNESCO.",
           "Během jedné dlouhé soboty projdete s průvodcem staré město, užijete si volný čas ve městě a v noci jste zpět v Karlových Varech."
         ],
+        "de": [
+          "Dieser Tagesausflug führt Sie von Karlsbad (Karlovy Vary) in die Hauptstadt Österreichs, jahrhundertelang Sitz der Habsburger. Das historische Zentrum gehört zum UNESCO-Welterbe.",
+          "An einem langen Samstag gehen Sie mit Ihrem Guide durch die Altstadt, haben freie Zeit in der Stadt und sind in der Nacht wieder in Karlsbad."
+        ],
         "ru": [
           "Экскурсия в Вену из Карловых Вар знакомит со столицей Австрии, веками бывшей резиденцией Габсбургов. Её исторический центр внесён в список Всемирного наследия ЮНЕСКО.",
           "За одну долгую субботу вы с гидом пройдёте по старому городу, проведёте свободное время в Вене, а ночью вернётесь в Карловы Вары."
@@ -57,6 +65,7 @@
       "title": {
         "en": "Stories on the Way",
         "cs": "Vyprávění cestou",
+        "de": "Geschichten unterwegs",
         "ru": "Рассказы в дороге"
       },
       "paragraphs": {
@@ -65,6 +74,9 @@
         ],
         "cs": [
           "Při cestě zájezdovým autobusem vám průvodce cestou vypráví o historii Vídně od římských dob po dnešek, o císařovně Alžbětě zvané Sisi, o vídeňských skladatelích, malířích a architektech i o kavárnách, vídeňské kávě a slavném Sacherově dortu."
+        ],
+        "de": [
+          "Wenn Sie im Reisebus fahren, erzählt Ihnen Ihr Guide unterwegs von der Geschichte Wiens von der Römerzeit bis heute, von Kaiserin Elisabeth, bekannt als Sisi, von den Komponisten, Malern und Architekten der Stadt und von ihren Kaffeehäusern, dem Wiener Kaffee und der berühmten Sachertorte."
         ],
         "ru": [
           "Если вы едете на туристическом автобусе, гид в дороге расскажет об истории Вены от римских времён до наших дней, об императрице Елизавете, которую называли Сиси, о венских композиторах, художниках и архитекторах, о кофейнях, венском кофе и знаменитом торте «Захер»."
@@ -75,6 +87,7 @@
       "title": {
         "en": "The Walk Through Vienna",
         "cs": "Procházka Vídní",
+        "de": "Der Rundgang durch Wien",
         "ru": "Прогулка по Вене"
       },
       "paragraphs": {
@@ -86,6 +99,10 @@
           "Procházka začíná na Maria-Theresien-Platz s pomníkem císařovny Marie Terezie mezi dvěma velkými muzei. Nedaleko je MuseumsQuartier, kulturní centrum v bývalých císařských stájích, a růžová zahrada v parku Volksgarten.",
           "Projdete nádvořími Hofburgu, císařského paláce Habsburků, a pak starými uličkami centra kolem kostela sv. Petra až ke katedrále sv. Štěpána, symbolu Vídně. Po procházce máte volný čas na kavárnu nebo obchody se suvenýry."
         ],
+        "de": [
+          "Der Rundgang beginnt am Maria-Theresien-Platz mit dem Denkmal der Kaiserin Maria Theresia zwischen zwei großen Museen. In der Nähe liegen das MuseumsQuartier, ein Kulturzentrum in den ehemaligen kaiserlichen Stallungen, und der Rosengarten im Volksgarten.",
+          "Sie gehen durch die Höfe der Hofburg, der kaiserlichen Residenz der Habsburger, und dann durch die alten Gassen des Zentrums an der Peterskirche vorbei zum Stephansdom, dem Wahrzeichen Wiens. Nach dem Rundgang haben Sie freie Zeit für ein Café oder die Souvenirläden."
+        ],
         "ru": [
           "Прогулка начинается на площади Марии Терезии с памятником императрице между двумя большими музеями. Рядом находятся MuseumsQuartier - культурный центр в бывших императорских конюшнях - и розарий парка Фольксгартен.",
           "Вы пройдёте через дворы Хофбурга, императорского дворца Габсбургов, а затем по старым улочкам центра мимо церкви Святого Петра к собору Святого Стефана - символу Вены. После прогулки у вас будет свободное время для кафе или сувенирных лавок."
@@ -96,6 +113,7 @@
       "title": {
         "en": "Good to Know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -104,6 +122,9 @@
         ],
         "cs": [
           "Výlet je v ruštině. Den je dlouhý, cesta trvá asi šest hodin každým směrem a časy závisí na provozu. Na procházku si vezměte pohodlné boty. Přejíždíte rakouskou hranici, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Der Tag ist lang, die Fahrt dauert pro Strecke etwa sechs Stunden, und die Zeiten hängen vom Verkehr ab. Tragen Sie für den Rundgang bequeme Schuhe. Sie fahren über die österreichische Grenze, nehmen Sie also Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis."
         ],
         "ru": [
           "Экскурсия проходит на русском языке. День долгий: дорога в одну сторону занимает около шести часов, а время зависит от пробок. Для прогулки наденьте удобную обувь. Вы пересекаете границу Австрии, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
@@ -117,11 +138,13 @@
       "title": {
         "en": "Early meeting for Vienna",
         "cs": "Ranní sraz před cestou do Vídně",
+        "de": "Frühes Treffen für Wien",
         "ru": "Ранний сбор перед поездкой в Вену"
       },
       "description": {
         "en": ["The long Saturday in Vienna starts early in the morning at the meeting point in Karlovy Vary marked on the map."],
         "cs": ["Dlouhá sobota ve Vídni začíná brzy ráno na místě setkání v Karlových Varech, které najdete na mapě."],
+        "de": ["Der lange Samstag in Wien beginnt früh am Morgen an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist."],
         "ru": ["Долгая суббота в Вене начинается рано утром на месте встречи в Карловых Варах, отмеченном на карте."]
       }
     },
@@ -131,11 +154,13 @@
       "title": {
         "en": "Drive to Vienna",
         "cs": "Cesta do Vídně",
+        "de": "Fahrt nach Wien",
         "ru": "Дорога в Вену"
       },
       "description": {
         "en": ["You travel with the group, with stops along the way."],
         "cs": ["Jedete s celou skupinou, s přestávkami cestou."],
+        "de": ["Sie fahren mit der Gruppe, mit Pausen unterwegs."],
         "ru": ["Вы едете вместе с группой, с остановками по пути."]
       }
     },
@@ -145,11 +170,13 @@
       "title": {
         "en": "Walking tour of Vienna",
         "cs": "Procházka Vídní s průvodcem",
+        "de": "Rundgang durch Wien",
         "ru": "Пешеходная экскурсия по Вене"
       },
       "description": {
         "en": ["With your guide you walk from Maria-Theresien-Platz past the MuseumsQuartier and the Volksgarten rose garden, through the Hofburg courtyards and the old lanes, past St Peter's Church to St Stephen's Cathedral. The buildings are seen from outside."],
         "cs": ["S průvodcem projdete od Maria-Theresien-Platz kolem MuseumsQuartier a růžové zahrady ve Volksgartenu, nádvořími Hofburgu a starými uličkami kolem kostela sv. Petra až ke katedrále sv. Štěpána. Stavby si prohlédnete zvenčí."],
+        "de": ["Mit Ihrem Guide gehen Sie vom Maria-Theresien-Platz am MuseumsQuartier und am Rosengarten im Volksgarten vorbei, durch die Höfe der Hofburg und die alten Gassen, vorbei an der Peterskirche bis zum Stephansdom. Die Gebäude sehen Sie von außen."],
         "ru": ["Вместе с гидом вы пройдёте от площади Марии Терезии мимо MuseumsQuartier и розария Фольксгартена, через дворы Хофбурга и старые улочки, мимо церкви Святого Петра к собору Святого Стефана. Здания осматриваются снаружи."]
       }
     },
@@ -159,11 +186,13 @@
       "title": {
         "en": "Free time in Vienna",
         "cs": "Volný čas ve Vídni",
+        "de": "Freie Zeit in Wien",
         "ru": "Свободное время в Вене"
       },
       "description": {
         "en": ["About two hours on your own for a cafe, a walk or the souvenir shops. Your guide tells you where and when the group meets for the journey back."],
         "cs": ["Asi dvě hodiny jen pro vás na kavárnu, procházku nebo obchody se suvenýry. Průvodce vám řekne, kde a kdy se skupina sejde na cestu zpět."],
+        "de": ["Etwa zwei Stunden auf eigene Faust für ein Café, einen Spaziergang oder die Souvenirläden. Ihr Guide sagt Ihnen, wann und wo sich die Gruppe zur Rückfahrt trifft."],
         "ru": ["Около двух часов на кафе, прогулку или сувенирные лавки. Гид скажет, где и когда группа собирается для обратной дороги."]
       }
     },
@@ -173,11 +202,13 @@
       "title": {
         "en": "Drive to Karlovy Vary",
         "cs": "Cesta do Karlových Varů",
+        "de": "Fahrt nach Karlsbad",
         "ru": "Дорога в Карловы Вары"
       },
       "description": {
         "en": ["In the late afternoon you travel back with the group, with stops along the way."],
         "cs": ["Pozdě odpoledne se vracíte se skupinou zpět, s přestávkami cestou."],
+        "de": ["Am späten Nachmittag fahren Sie mit der Gruppe zurück, mit Pausen unterwegs."],
         "ru": ["Ближе к вечеру вы возвращаетесь вместе с группой, с остановками по пути."]
       }
     },
@@ -186,47 +217,53 @@
       "title": {
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
         "ru": "Прибытие в Карловы Вары"
       },
       "description": {
         "en": ["The day trip ends back at the meeting point around midnight. The exact time depends on traffic."],
         "cs": ["Výlet končí opět na místě setkání kolem půlnoci. Přesný čas závisí na provozu."],
+        "de": ["Der Tagesausflug endet gegen Mitternacht wieder am Treffpunkt. Die genaue Zeit hängt vom Verkehr ab."],
         "ru": ["Экскурсия завершается на месте встречи, где и начиналась около полуночи. Точное время зависит от дорожной ситуации."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Transport", "cs": "Doprava", "ru": "Трансфер" },
+      "title": { "en": "Transport", "cs": "Doprava", "de": "Fahrt", "ru": "Трансфер" },
       "text": {
         "en": "From Karlovy Vary to Vienna and back",
         "cs": "Z Karlových Varů do Vídně a zpět",
+        "de": "Von Karlsbad nach Wien und zurück",
         "ru": "Из Карловых Вар в Вену и обратно"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
       "text": {
         "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Vienna; by coach, the guide travels with the group and leads the tour on arrival.",
         "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká ve Vídni, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Wien, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
         "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Вене, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "ru": "Входные билеты" },
+      "title": { "en": "Entrance tickets", "cs": "Vstupenky", "de": "Eintrittskarten", "ru": "Входные билеты" },
       "text": {
         "en": "Palace rooms, museums and other paid sights. During the walk you see the buildings from outside.",
         "cs": "Palácové interiéry, muzea a další placené památky. Při procházce vidíte stavby zvenčí.",
+        "de": "Palasträume, Museen und andere kostenpflichtige Sehenswürdigkeiten. Während des Rundgangs sehen Sie die Gebäude von außen.",
         "ru": "Залы дворца, музеи и другие платные достопримечательности. Во время прогулки здания осматриваются снаружи."
       }
     },
     {
-      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "ru": "Питание и напитки" },
+      "title": { "en": "Meals and drinks", "cs": "Jídlo a pití", "de": "Essen und Getränke", "ru": "Питание и напитки" },
       "text": {
         "en": "Bring water and a snack for the journey.",
         "cs": "Na cestu si vezměte vodu a svačinu.",
+        "de": "Nehmen Sie Wasser und einen Snack für die Fahrt mit.",
         "ru": "Возьмите в дорогу воду и перекус."
       }
     }

@@ -31,21 +31,25 @@
   "mainKeyword": {
     "en": "Loket evening tour from Karlovy Vary",
     "cs": "večerní výlet do Lokte z Karlových Varů",
+    "de": "Abendausflug nach Loket ab Karlsbad",
     "ru": "вечерняя экскурсия в Локет из Карловых Вар"
   },
   "name": {
     "en": "Loket Evening Tour from Karlovy Vary: Castle & Brewery",
     "cs": "Večerní výlet do Lokte z Karlových Varů: hrad a pivovar",
+    "de": "Loket am Abend ab Karlsbad: Burg und Brauerei",
     "ru": "Вечерняя экскурсия в Локет из Карловых Вар: замок и пивоварня"
   },
   "shortDescription": {
     "en": "Loket evening tour from Karlovy Vary with a guide: the old town and its castle, then an evening at the St Florian family brewery with a medieval-style show. Dinner is paid separately.",
     "cs": "Večerní výlet do Lokte z Karlových Varů s průvodcem: staré město a hrad, potom večer v rodinném pivovaru Svatý Florian s programem ve středověkém stylu. Večeře se platí zvlášť.",
+    "de": "Abendausflug von Karlsbad nach Loket mit Guide: Altstadt und Burg, danach ein Abend in der Familienbrauerei St. Florian mit Show im Mittelalterstil. Abendessen extra.",
     "ru": "Вечерняя экскурсия в Локет из Карловых Вар с гидом: старый город и замок, затем вечер в семейной пивоварне «Св. Флориан» с шоу в средневековом стиле. Ужин оплачивается отдельно."
   },
   "seoDescription": {
     "en": "Loket evening tour from Karlovy Vary every Thursday: a guided walk through the castle town, local beer and a medieval-style show at a brewery. Book your place.",
     "cs": "Večerní výlet do Lokte z Karlových Varů každý čtvrtek: město a hrad s průvodcem, místní pivo a středověký program v pivovaru. Rezervujte si místo.",
+    "de": "Abendausflug nach Loket ab Karlsbad, jeden Donnerstag: Rundgang durch die Burgstadt, Bier aus Loket und Mittelalter-Show in der Brauerei. Jetzt buchen.",
     "ru": "Вечерняя экскурсия в Локет из Карловых Вар по четвергам: город и замок с гидом, местное пиво и средневековое шоу в пивоварне. Забронируйте место."
   },
   "description": [
@@ -59,6 +63,10 @@
           "Večerní výlet do Lokte z Karlových Varů spojuje prohlídku s průvodcem a návštěvu místního rodinného pivovaru. Nejdřív asi za hodinu poznáte město a hrad, potom vás čeká večeře, pivo a program ve středověkém stylu.",
           "Loket leží asi 12 km od Karlových Varů a celý večer trvá přibližně čtyři hodiny."
         ],
+        "de": [
+          "Dieser Abendausflug von Karlsbad (Karlovy Vary) nach Loket verbindet einen geführten Rundgang mit dem Besuch einer Familienbrauerei. Zuerst sehen Sie in etwa einer Stunde die Stadt und ihre Burg, dann folgen Abendessen, Bier und eine Show im Mittelalterstil.",
+          "Loket (Elbogen) liegt etwa 12 km von Karlsbad entfernt, der ganze Abend dauert etwa vier Stunden."
+        ],
         "ru": [
           "Вечерняя экскурсия в Локет из Карловых Вар объединяет прогулку с гидом и посещение местной семейной пивоварни. Сначала вы примерно за час познакомитесь с городом и замком, а затем вас ждут ужин, пиво и шоу в средневековом стиле.",
           "Локет находится примерно в 12 км от Карловых Вар, а весь вечер занимает около четырёх часов."
@@ -69,6 +77,7 @@
       "title": {
         "en": "The Old Town of Loket",
         "cs": "Staré město Loket",
+        "de": "Die Altstadt von Loket",
         "ru": "Старый город"
       },
       "paragraphs": {
@@ -77,6 +86,9 @@
         ],
         "cs": [
           "Řeka Ohře obtéká Loket ze tří stran a staré domy se tisknou k sobě pod hradem. Mnohé mají pastelové fasády, některé hrázděné štíty. V roce 2006 se Loket objevil v bondovce Casino Royale, kde hrál město v Černé Hoře."
+        ],
+        "de": [
+          "Die Eger umfließt Loket auf drei Seiten, und die alten Häuser stehen dicht an dicht unterhalb der Burg. Viele sind in Pastellfarben gestrichen, einige haben Fachwerkgiebel. Der James-Bond-Film „Casino Royale“ (2006) wurde teilweise hier gedreht: Loket spielt darin eine Stadt in Montenegro."
         ],
         "ru": [
           "Река Огрже огибает Локет с трёх сторон, а старые дома стоят вплотную друг к другу под стенами замка. Многие из них выкрашены в пастельные тона, у некоторых фахверковые фронтоны. Здесь снимали часть фильма о Джеймсе Бонде «Казино Рояль» (2006): Локет сыграл город в Черногории."
@@ -87,6 +99,7 @@
       "title": {
         "en": "Fortress, Residence and Prison",
         "cs": "Pevnost, sídlo a vězení",
+        "de": "Festung, Residenz und Gefängnis",
         "ru": "Крепость, резиденция и тюрьма"
       },
       "paragraphs": {
@@ -98,6 +111,10 @@
           "Hrad Loket je starý více než 900 let. Střežil hranici, poskytoval útočiště královské rodině a do roku 1948 sloužil jako vězení. Husité ho v 15. století dvakrát obléhali, ale nikdy ho nedobyli.",
           "K hradu patří také „zakletý purkrabí“, meteorit, který lidé kdysi považovali za prokletého šlechtice, a vlastní drak jménem Šarkan."
         ],
+        "de": [
+          "Die Burg Loket ist mehr als 900 Jahre alt. Sie schützte die Grenze, bot der Königsfamilie Zuflucht und diente bis 1948 als Gefängnis. Die Hussiten belagerten sie im 15. Jahrhundert zweimal und nahmen sie nie ein.",
+          "Bekannt ist die Burg auch für den „verwunschenen Burggrafen“, einen Meteoriten, den man früher für einen verfluchten Adligen hielt, und für ihren eigenen Drachen Šarkan."
+        ],
         "ru": [
           "Замку Локет более 900 лет. Он охранял границу, давал убежище королевской семье и до 1948 года служил тюрьмой. В XV веке его дважды осаждали гуситы, но так и не взяли.",
           "С замком связан и «заколдованный бургграф» — метеорит, который когда-то считали проклятым дворянином. Есть здесь и свой дракон по имени Шаркан."
@@ -108,6 +125,7 @@
       "title": {
         "en": "St Florian Family Brewery",
         "cs": "Rodinný pivovar Svatý Florian",
+        "de": "Familienbrauerei St. Florian",
         "ru": "Семейная пивоварня «Св. Флориан»"
       },
       "paragraphs": {
@@ -119,6 +137,10 @@
           "Pivo má v Lokti dlouhou historii: právo ho vařit potvrdil městu Karel IV. v roce 1352. Pivovar Svatý Florian vznikl v roce 2006 v budově historické sladovny a vaří vlastní světlé i tmavé ležáky.",
           "K večeři formou bufetu můžete ochutnat několik zdejších piv. K večeru patří i program ve středověkém stylu."
         ],
+        "de": [
+          "Bier hat in Loket eine lange Geschichte: Karl IV. bestätigte der Stadt 1352 das Braurecht. Die Brauerei St. Florian (Svatý Florián) wurde 2006 in einem historischen Malzhaus eröffnet und braut eigenes helles und dunkles Lagerbier.",
+          "Zum Abendbuffet können Sie mehrere Biere der Brauerei probieren. Zum Abend gehört auch eine Show im Mittelalterstil."
+        ],
         "ru": [
           "У пива в Локете давняя история: право варить его город получил ещё в Средние века, и в 1352 году это право подтвердил Карл IV. Пивоварня «Св. Флориан» открылась в 2006 году в здании старой солодовни и варит собственные светлые и тёмные лагеры.",
           "За ужином в формате шведского стола можно попробовать несколько сортов. В программе вечера есть и шоу в средневековом стиле."
@@ -129,6 +151,7 @@
       "title": {
         "en": "Good to Know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -137,6 +160,9 @@
         ],
         "cs": [
           "Prohlídka je v ruštině. Staré ulice jsou dlážděné a k hradu stoupají, vezměte si proto pohodlné boty. Pivo se podává jen hostům od 18 let."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Die alten Straßen haben Kopfsteinpflaster und führen bergauf zur Burg, tragen Sie also bequeme Schuhe. Bier wird nur an Gäste ab 18 Jahren ausgeschenkt."
         ],
         "ru": [
           "Экскурсия проходит на русском языке. Старые улицы вымощены камнем и поднимаются к замку, поэтому наденьте удобную обувь. Пиво подают только гостям старше 18 лет."
@@ -150,6 +176,7 @@
       "title": {
         "en": "Meeting for the evening in Loket",
         "cs": "Sraz před večerem v Lokti",
+        "de": "Treffen für den Abend in Loket",
         "ru": "Сбор перед вечером в Локте"
       },
       "description": {
@@ -158,6 +185,9 @@
         ],
         "cs": [
           "Skupina se schází na místě setkání v Karlových Varech, které najdete na mapě, a vyráží na večer do Lokte."
+        ],
+        "de": [
+          "Die Gruppe trifft sich an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist, und fährt zu einem Abend nach Loket."
         ],
         "ru": [
           "Группа собирается на месте встречи в Карловых Варах, отмеченном на карте, и отправляется на вечер в Локет."
@@ -170,6 +200,7 @@
       "title": {
         "en": "Drive to Loket",
         "cs": "Cesta do Lokte",
+        "de": "Fahrt nach Loket",
         "ru": "Дорога в Локет"
       },
       "description": {
@@ -178,6 +209,9 @@
         ],
         "cs": [
           "Cesta trvá asi 15 až 20 minut."
+        ],
+        "de": [
+          "Die Fahrt dauert etwa 15 bis 20 Minuten."
         ],
         "ru": [
           "Дорога занимает около 15-20 минут."
@@ -190,6 +224,7 @@
       "title": {
         "en": "Tour of the town and castle",
         "cs": "Prohlídka města a hradu",
+        "de": "Rundgang durch Stadt und Burg",
         "ru": "Экскурсия по городу и замку"
       },
       "description": {
@@ -198,6 +233,9 @@
         ],
         "cs": [
           "Asi za hodinu vám průvodce ukáže staré město a hrad Loket."
+        ],
+        "de": [
+          "In etwa einer Stunde zeigt Ihnen Ihr Guide die Altstadt und die Burg Loket."
         ],
         "ru": [
           "Примерно за час гид покажет вам старый город и замок Локет."
@@ -210,6 +248,7 @@
       "title": {
         "en": "Evening at the St Florian brewery",
         "cs": "Večer v pivovaru Svatý Florian",
+        "de": "Abend in der Brauerei St. Florian",
         "ru": "Вечер в пивоварне «Св. Флориан»"
       },
       "description": {
@@ -218,6 +257,9 @@
         ],
         "cs": [
           "Máte asi hodinu a půl na večeři formou bufetu, ochutnávku několika místních piv a program ve středověkém stylu. Večeře a pivo se platí zvlášť."
+        ],
+        "de": [
+          "Sie haben etwa anderthalb Stunden für das Abendbuffet, eine Verkostung mehrerer Biere der Brauerei und eine Show im Mittelalterstil. Abendessen und Bier werden extra bezahlt."
         ],
         "ru": [
           "У вас есть около полутора часов на ужин в формате шведского стола, дегустацию нескольких сортов местного пива и шоу в средневековом стиле. Ужин и пиво оплачиваются отдельно."
@@ -230,6 +272,7 @@
       "title": {
         "en": "Return to Karlovy Vary",
         "cs": "Návrat do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
         "ru": "Возвращение в Карловы Вары"
       },
       "description": {
@@ -238,6 +281,9 @@
         ],
         "cs": [
           "Skupina se po večeři sejde a asi do půl hodiny odjíždí. Cesta trvá asi 15 až 20 minut."
+        ],
+        "de": [
+          "Nach dem Abendessen trifft sich die Gruppe und fährt innerhalb von etwa einer halben Stunde ab. Die Fahrt dauert etwa 15 bis 20 Minuten."
         ],
         "ru": [
           "После ужина группа собирается и отправляется обратно в течение получаса. Дорога занимает около 15-20 минут."
@@ -249,6 +295,7 @@
       "title": {
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
         "ru": "Прибытие в Карловы Вары"
       },
       "description": {
@@ -257,6 +304,9 @@
         ],
         "cs": [
           "Výlet končí opět na místě setkání."
+        ],
+        "de": [
+          "Die Tour endet wieder am Treffpunkt."
         ],
         "ru": [
           "Экскурсия завершается на месте встречи, где и начиналась."
@@ -269,11 +319,13 @@
       "title": {
         "en": "Transport",
         "cs": "Doprava",
+        "de": "Fahrt",
         "ru": "Трансфер"
       },
       "text": {
         "en": "From Karlovy Vary to Loket and back",
         "cs": "Z Karlových Varů do Lokte a zpět",
+        "de": "Von Karlsbad nach Loket und zurück",
         "ru": "Из Карловых Вар в Локет и обратно"
       }
     },
@@ -281,11 +333,13 @@
       "title": {
         "en": "Guide",
         "cs": "Průvodce",
+        "de": "Guide",
         "ru": "Гид"
       },
       "text": {
         "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Loket; by coach, the guide travels with the group and leads the tour on arrival.",
         "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Lokti, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Loket, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
         "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Локте, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
       }
     }
@@ -295,11 +349,13 @@
       "title": {
         "en": "Dinner and beer tasting",
         "cs": "Večeře a ochutnávka piva",
+        "de": "Abendessen und Bierverkostung",
         "ru": "Ужин и дегустация пива"
       },
       "text": {
         "en": "Buffet dinner with several beers at the St Florian brewery, paid separately",
         "cs": "Bufet a několik druhů piva v pivovaru Svatý Florian, platí se zvlášť",
+        "de": "Abendbuffet mit mehreren Bieren in der Brauerei St. Florian, extra zu bezahlen",
         "ru": "Шведский стол и несколько сортов пива в пивоварне «Св. Флориан», оплачиваются отдельно"
       }
     }

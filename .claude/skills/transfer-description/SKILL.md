@@ -1,6 +1,6 @@
 ---
 name: transfer-description
-description: Write the SEO-optimized Description (the product page overview) for an individual (private) transfer, in English, Czech and Russian, and save it for publishing. Use when the user asks for a description, product description, page text or overview for a transfer product. Not for excursions (use excursion-description-writer), the step-by-step Plan (individual-transfer-plan) or the Included / Not included lists (transfer-inclusions).
+description: Write the SEO-optimized Description (the product page overview) for an individual (private) transfer, in English, Czech, German and Russian, and save it for publishing. Use when the user asks for a description, product description, page text or overview for a transfer product. Not for excursions (use excursion-description-writer), the step-by-step Plan (individual-transfer-plan) or the Included / Not included lists (transfer-inclusions).
 ---
 
 # Transfer description
@@ -47,7 +47,7 @@ The Description is only the **overview**: 3-4 short paragraphs, **100-150 words*
 - No hype or clichés ("hassle-free", "seamless", "unforgettable", "VIP", "best").
 - Vary the wording from the Plan and the short description, so no sentence is copied from them. Some overlap of facts is fine.
 - Make it unique per product: route facts, place names and the comparison must belong to this route. Don't copy another product's paragraphs.
-- English uses plain letters only (A-Z): "Vaclav Havel Airport", a normal hyphen, no en dash. Czech and Russian are written natively, with the same facts.
+- English uses plain letters only (A-Z): "Vaclav Havel Airport", a normal hyphen, no en dash. Czech, German and Russian are written natively, with the same facts.
 
 ## 6. Storage format
 
@@ -77,7 +77,7 @@ Write the overview into `description` in `product.json` as one section without a
    - Is anything repetitive, promotional or unsupported?
    - Is anything copied from the Plan?
    - Is the English text ASCII only?
-4. Write the Czech and Russian versions and measure them.
+4. Write the Czech, German and Russian versions and measure them.
 5. Save the text and add notes to `To verify` in `notes.md`:
    - the keywords used
    - the SEO title (50-60 characters) and slug suggestions

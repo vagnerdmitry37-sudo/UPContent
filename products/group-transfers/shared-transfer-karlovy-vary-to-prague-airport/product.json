@@ -33,21 +33,25 @@
   "mainKeyword": {
     "en": "shared transfer from Karlovy Vary to Prague Airport",
     "cs": "sdílený transfer z Karlových Varů na letiště Praha",
+    "de": "Sammeltransfer von Karlsbad zum Flughafen Prag",
     "ru": "групповой трансфер из Карловых Вар в аэропорт Праги"
   },
   "name": {
     "en": "Shared Transfer from Karlovy Vary to Prague Airport",
     "cs": "Sdílený transfer z Karlových Varů na letiště Praha",
+    "de": "Sammeltransfer von Karlsbad zum Flughafen Prag",
     "ru": "Групповой трансфер из Карловых Вар в аэропорт Праги"
   },
   "shortDescription": {
     "en": "Shared shuttle from Karlovy Vary to Prague Airport, with pickup at your hotel and drop-off at Terminal 1 or Terminal 2. You travel with other passengers.",
     "cs": "Sdílený transfer z Karlových Varů na letiště Praha s vyzvednutím u vašeho hotelu a vysazením u Terminálu 1 nebo 2. Cestujete spolu s dalšími cestujícími.",
+    "de": "Sammeltransfer von Karlsbad zum Flughafen Prag: Abholung an Ihrem Hotel, Ausstieg an Terminal 1 oder Terminal 2. Sie fahren zusammen mit anderen Fahrgästen.",
     "ru": "Групповой трансфер из Карловых Вар в аэропорт Праги: заберём вас от отеля и довезём до Терминала 1 или 2. Вы едете вместе с другими пассажирами."
   },
   "seoDescription": {
     "en": "Shared transfer from Karlovy Vary to Prague Airport: hotel pickup in the spa town, a seat in a shared shuttle and drop-off at Terminal 1 or 2. Book your seat.",
     "cs": "Sdílený transfer z Karlových Varů na letiště Praha: vyzvednutí u hotelu, místo ve voze s dalšími cestujícími a vysazení u Terminálu 1 nebo 2. Rezervujte.",
+    "de": "Sammeltransfer von Karlsbad zum Flughafen Prag: Abholung am Hotel, Sitzplatz im Shuttle und Ausstieg an Terminal 1 oder 2. Jetzt Platz buchen.",
     "ru": "Групповой трансфер из Карловых Вар в аэропорт Праги: встреча у отеля, место в машине с другими пассажирами, высадка у Терминала 1 или 2. Забронируйте."
   },
   "description": [
@@ -65,6 +69,12 @@
           "Sdílený transfer se hodí pro ty, kdo cestují sami nebo ve dvou, a pro všechny, kdo se chtějí dostat od hotelu na letiště za cenu jednoho místa. Na rozdíl od linkového autobusu nemusíte se zavazadly na autobusové nádraží.",
           "Rezervujte si sdílený transfer na letiště předem a vyrazte na svůj let přímo od dveří hotelu."
         ],
+        "de": [
+          "Unser Transfer von Karlsbad (Karlovy Vary) zum Flughafen Prag ist ein Sammelshuttle: Sie buchen einen Sitzplatz, und im Fahrzeug reisen weitere Fahrgäste auf derselben Strecke mit. Wir holen Sie an Ihrem Hotel in Karlsbad ab und bringen Sie zu Ihrem Terminal am Václav-Havel-Flughafen (PRG).",
+          "Die Strecke führt größtenteils über die Autobahn D6. Die Fahrt dauert je nach Verkehr meist etwa 1,5 Stunden. Dazu kommt die Zeit, in der andere Fahrgäste ein- und aussteigen. Planen Sie diese Stopps ein, wenn Sie Ihre Abfahrtszeit wählen.",
+          "Ein Sammeltransfer passt für Alleinreisende, Paare und alle, die zum Preis eines Sitzplatzes vom Hotel zum Flughafen kommen möchten. Anders als beim Linienbus müssen Sie mit Ihrem Gepäck nicht erst zum Busbahnhof.",
+          "Buchen Sie Ihren Flughafentransfer im Voraus und starten Sie direkt vor Ihrem Hotel zu Ihrem Flug."
+        ],
         "ru": [
           "Наш трансфер из Карловых Вар в аэропорт Праги — групповой: вы бронируете место, а в машине едут и другие пассажиры по тому же маршруту. Мы заберём вас от вашего отеля в Карловых Варах и довезём до вашего терминала в аэропорту имени Вацлава Гавела (PRG).",
           "Маршрут идёт в основном по автомагистрали D6. Дорога обычно занимает около 1,5 часа в зависимости от движения, плюс время на посадку и высадку других пассажиров. Учитывайте эти остановки, когда выбираете время отправления.",
@@ -80,6 +90,7 @@
       "title": {
         "en": "Pickup at your hotel in Karlovy Vary",
         "cs": "Vyzvednutí u hotelu v Karlových Varech",
+        "de": "Abholung an Ihrem Hotel in Karlsbad",
         "ru": "Встреча у отеля в Карловых Варах"
       },
       "description": {
@@ -88,6 +99,9 @@
         ],
         "cs": [
           "Váš sdílený transfer z Karlových Varů na letiště Praha začíná u vašeho hotelu v lázeňském městě, kde vás vyzvedne řidič."
+        ],
+        "de": [
+          "Ihr Sammeltransfer von Karlsbad zum Flughafen Prag beginnt an Ihrem Hotel in der Kurstadt. Dort holt Ihr Fahrer Sie ab."
         ],
         "ru": [
           "Ваш групповой трансфер из Карловых Вар в аэропорт Праги начинается у вашего отеля в курортном городе, где вас заберёт водитель."
@@ -99,6 +113,7 @@
       "title": {
         "en": "Shared ride",
         "cs": "Sdílená jízda",
+        "de": "Gemeinsame Fahrt",
         "ru": "Совместная поездка"
       },
       "description": {
@@ -107,6 +122,9 @@
         ],
         "cs": [
           "Vůz sdílíte s dalšími cestujícími na letiště, proto řidič může cestou vyzvednout nebo vysadit i další cestující."
+        ],
+        "de": [
+          "Sie teilen sich das Fahrzeug mit anderen Reisenden zum Flughafen. Unterwegs können deshalb weitere Fahrgäste ein- oder aussteigen."
         ],
         "ru": [
           "Вы едете в одной машине с другими путешественниками в аэропорт, поэтому по пути водитель может забирать или высаживать других пассажиров."
@@ -118,6 +136,7 @@
       "title": {
         "en": "Journey to Prague Airport",
         "cs": "Cesta na letiště Praha",
+        "de": "Fahrt zum Flughafen Prag",
         "ru": "Дорога в аэропорт Праги"
       },
       "description": {
@@ -126,6 +145,9 @@
         ],
         "cs": [
           "Trasa vede převážně po dálnici D6. Samotná jízda obvykle trvá přibližně 1,5 hodiny podle provozu, k tomu čas na zastávky ostatních cestujících."
+        ],
+        "de": [
+          "Die Strecke führt größtenteils über die Autobahn D6. Die reine Fahrzeit beträgt je nach Verkehr meist etwa 1,5 Stunden, dazu kommen die Stopps für die anderen Fahrgäste."
         ],
         "ru": [
           "Маршрут идёт в основном по автомагистрали D6. Сама дорога обычно занимает около 1,5 часа в зависимости от движения, плюс время на остановки других пассажиров."
@@ -137,6 +159,7 @@
       "title": {
         "en": "Drop-off at your terminal",
         "cs": "Vysazení u vašeho terminálu",
+        "de": "Ausstieg an Ihrem Terminal",
         "ru": "Высадка у вашего терминала"
       },
       "description": {
@@ -145,6 +168,9 @@
         ],
         "cs": [
           "Transfer končí u odletové haly terminálu, který si zvolíte při rezervaci: Terminál 1 pro lety mimo schengenský prostor, Terminál 2 pro lety v jeho rámci."
+        ],
+        "de": [
+          "Ihr Transfer endet am Abflugbereich des Terminals, das Sie bei der Buchung gewählt haben: Terminal 1 für Flüge außerhalb des Schengen-Raums, Terminal 2 für Flüge innerhalb."
         ],
         "ru": [
           "Трансфер заканчивается у зоны вылета терминала, который вы выбрали при бронировании: Терминал 1 для рейсов за пределы Шенгенской зоны, Терминал 2 для рейсов внутри неё."
@@ -157,11 +183,13 @@
       "title": {
         "en": "Seat in a shared vehicle",
         "cs": "Místo ve sdíleném voze",
+        "de": "Sitzplatz im Sammelfahrzeug",
         "ru": "Место в общей машине"
       },
       "text": {
         "en": "Transport from Karlovy Vary to Prague Airport with other travellers",
         "cs": "Doprava z Karlových Varů na letiště Praha s dalšími cestujícími",
+        "de": "Fahrt von Karlsbad zum Flughafen Prag mit anderen Reisenden",
         "ru": "Поездка из Карловых Вар в аэропорт Праги вместе с другими пассажирами"
       }
     },
@@ -169,11 +197,13 @@
       "title": {
         "en": "Hotel pickup",
         "cs": "Vyzvednutí u hotelu",
+        "de": "Abholung am Hotel",
         "ru": "Встреча у отеля"
       },
       "text": {
         "en": "At your hotel in Karlovy Vary",
         "cs": "U vašeho hotelu v Karlových Varech",
+        "de": "An Ihrem Hotel in Karlsbad",
         "ru": "У вашего отеля в Карловых Варах"
       }
     },
@@ -181,11 +211,13 @@
       "title": {
         "en": "Terminal drop-off",
         "cs": "Odvoz k terminálu",
+        "de": "Ausstieg am Terminal",
         "ru": "Поездка до терминала"
       },
       "text": {
         "en": "At Terminal 1 or Terminal 2 of Prague Airport (PRG)",
         "cs": "K Terminálu 1 nebo 2 na letišti Praha (PRG)",
+        "de": "An Terminal 1 oder Terminal 2 des Flughafens Prag (PRG)",
         "ru": "К Терминалу 1 или 2 аэропорта Праги (PRG)"
       }
     }

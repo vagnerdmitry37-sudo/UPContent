@@ -2,11 +2,11 @@ const fs = require("fs");
 const path = require("path");
 const { environment, readConnection } = require("./environment.cjs");
 const { sectionsHtml } = require("./rich-text.cjs");
+const { LANGUAGES } = require("./languages.cjs");
 
 const TEXTS_FILE = "legal-texts.json";
 const TEXT_NAMES = ["privacyPolicy", "termsAndConditions"];
 const SECTION_FIELDS = ["title", "paragraphs"];
-const LANGUAGES = ["en", "cs", "ru"];
 const MAX_TEXT = 50000;
 
 const args = process.argv.slice(2);

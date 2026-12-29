@@ -2,11 +2,13 @@
   "name": {
     "en": "Paris",
     "cs": "Paříž",
+    "de": "Paris",
     "ru": "Париж"
   },
   "description": {
     "en": "The capital of France on the Seine, known for the Eiffel Tower, Notre-Dame Cathedral, the Louvre and the Champs-Elysees.",
     "cs": "Hlavní město Francie na řece Seině, známé Eiffelovou věží, katedrálou Notre-Dame, Louvrem a třídou Champs-Élysées.",
+    "de": "Die Hauptstadt Frankreichs an der Seine, bekannt für den Eiffelturm, die Kathedrale Notre-Dame, den Louvre und die Champs-Élysées.",
     "ru": "Столица Франции на реке Сене, известная Эйфелевой башней, собором Нотр-Дам, Лувром и Елисейскими полями."
   },
   "images": [

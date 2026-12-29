@@ -87,7 +87,7 @@ Skip or merge sections when the material is thin. Not every excursion needs all 
 
 ## 6. Language
 
-- Write the English text first. A text saved to `product.json` needs English, Czech and Russian.
+- Write the English text first. A text saved to `product.json` needs English, Czech, German and Russian.
 - Write each language in full, using native phrasing and place names in their established local forms rather than translating word for word.
 
 ## 7. Workflow

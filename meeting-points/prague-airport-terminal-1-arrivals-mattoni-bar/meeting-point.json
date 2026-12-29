@@ -2,11 +2,13 @@
   "name": {
     "en": "Prague Airport Terminal 1 – Arrivals Hall, Mattoni Bar",
     "cs": "Letiště Praha, Terminál 1 – příletová hala, Mattoni Bar",
+    "de": "Flughafen Prag, Terminal 1 – Ankunftshalle, Mattoni Bar",
     "ru": "Аэропорт Праги, Терминал 1 – зал прилёта, Mattoni Bar"
   },
   "description": {
     "en": "After you collect your luggage and pass through customs, follow the ARRIVALS / EXIT signs into the public arrivals hall. Your driver will be waiting in front of Mattoni Bar, holding a sign with your name.",
     "cs": "Po vyzvednutí zavazadel a průchodu celní kontrolou pokračujte podle značení ARRIVALS / EXIT do veřejné příletové haly. Řidič na vás bude čekat u Mattoni Baru s cedulkou s vaším jménem.",
+    "de": "Wenn Sie Ihr Gepäck abgeholt und den Zoll passiert haben, folgen Sie den Schildern ARRIVALS / EXIT in die öffentliche Ankunftshalle. Ihr Fahrer wartet vor der Mattoni Bar mit einem Schild mit Ihrem Namen auf Sie.",
     "ru": "Получив багаж и пройдя таможенный контроль, следуйте указателям ARRIVALS / EXIT в общий зал прилёта. Водитель будет ждать вас у Mattoni Bar с табличкой с вашим именем."
   },
   "latitude": 50.1079882,

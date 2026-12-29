@@ -2,11 +2,13 @@
   "name": {
     "en": "Vienna",
     "cs": "Vídeň",
+    "de": "Wien",
     "ru": "Вена"
   },
   "description": {
     "en": "The capital of Austria on the Danube, for centuries the seat of the Habsburgs, with the Hofburg palace, St Stephen's Cathedral, the State Opera and its famous coffee houses.",
     "cs": "Hlavní město Rakouska na Dunaji, po staletí sídlo Habsburků, s palácem Hofburg, katedrálou sv. Štěpána, Státní operou a slavnými kavárnami.",
+    "de": "Die Hauptstadt Österreichs an der Donau, jahrhundertelang Sitz der Habsburger, mit der Hofburg, dem Stephansdom, der Staatsoper und den berühmten Kaffeehäusern.",
     "ru": "Столица Австрии на Дунае, веками резиденция Габсбургов, с дворцом Хофбург, собором Святого Стефана, Венской оперой и знаменитыми кофейнями."
   },
   "images": [

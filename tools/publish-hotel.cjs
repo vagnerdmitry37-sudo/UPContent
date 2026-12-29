@@ -3,10 +3,10 @@ const path = require("path");
 const { CONTENT_DIR, readConnection, databaseIdOf, saveDatabaseId, publishAgainWithoutId, notFoundAsNone } = require("./environment.cjs");
 const { imageProblems, imagesSummary, uploadMissingImages } = require("./images.cjs");
 const { sectionsHtml } = require("./rich-text.cjs");
+const { LANGUAGES } = require("./languages.cjs");
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
-const LANGUAGES = ["en", "cs", "ru"];
 const KINDS = ["MedicalSpa", "WellnessHotel", "Hotel", "Aparthotel", "Apartment", "Guesthouse"];
 const FIELDS = ["kind", "place", "stars", "address", "latitude", "longitude", "website", "phone", "email", "name", "shortDescription", "seoDescription", "description", "insights", "images", "verify"];
 const TEXT_LIMITS = { name: 200, shortDescription: 200, seoDescription: 160 };

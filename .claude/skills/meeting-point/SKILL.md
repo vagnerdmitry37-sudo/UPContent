@@ -1,6 +1,6 @@
 ---
 name: meeting-point
-description: Create or improve a meeting point (the reusable place where a driver or guide meets the traveller, e.g. an airport arrivals hall or a hotel lobby) with its name, description, coordinates and photo, in English, Czech and Russian, and save it to the database. Use when the user asks to create, check, review, translate or add a photo to a meeting point.
+description: Create or improve a meeting point (the reusable place where a driver or guide meets the traveller, e.g. an airport arrivals hall or a hotel lobby) with its name, description, coordinates and photo, in English, Czech, German and Russian, and save it to the database. Use when the user asks to create, check, review, translate or add a photo to a meeting point.
 ---
 
 # Meeting point
@@ -55,14 +55,14 @@ Example (airport):
 
 ## 5. Languages
 
-Always English (`en`, the default language), Czech (`cs`) and Russian (`ru`). Translate the final English text; the meaning must be identical in all three.
+Always English (`en`, the default language), Czech (`cs`), German (`de`) and Russian (`ru`). Translate the final English text; the meaning must be identical in all four.
 
-| Item | English | Czech | Russian |
-|---|---|---|---|
-| Prague Airport | Prague Airport | Letiště Praha | Аэропорт Праги |
-| Terminal 1 | Terminal 1 | Terminál 1 | Терминал 1 |
-| Arrivals hall | arrivals hall | příletová hala | зал прилёта |
-| Sign with your name | a sign with your name | cedulka s vaším jménem | табличка с вашим именем |
+| Item | English | Czech | German | Russian |
+|---|---|---|---|---|
+| Prague Airport | Prague Airport | Letiště Praha | Flughafen Prag | Аэропорт Праги |
+| Terminal 1 | Terminal 1 | Terminál 1 | Terminal 1 | Терминал 1 |
+| Arrivals hall | arrivals hall | příletová hala | Ankunftshalle | зал прилёта |
+| Sign with your name | a sign with your name | cedulka s vaším jménem | ein Schild mit Ihrem Namen | табличка с вашим именем |
 
 - Keep brand and venue names in Latin letters (`Mattoni Bar`). Czech declines them naturally (`u Mattoni Baru`); Russian keeps them undeclined (`у Mattoni Bar`).
 - Sign texts stay as on the sign (usually English) in every language.
@@ -109,7 +109,7 @@ Save with `node tools/publish-meeting-point.cjs meeting-points/<slug> [--env loc
 
 - [ ] The name, the description's final spot and the map pin are the same landmark.
 - [ ] The steps are in walking order and the final spot is named once.
-- [ ] EN, CS and RU say the same thing. Sign texts are identical in all three.
+- [ ] EN, CS, DE and RU say the same thing. Sign texts are identical in all four.
 - [ ] No `TBD` promises, times, prices or phone numbers.
 - [ ] Photos show the exact spot and come from an approved site or the user.
 - [ ] Report "Please verify" items and any useful facts left out (for example another terminal) to the user.

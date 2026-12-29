@@ -33,21 +33,25 @@
   "mainKeyword": {
     "en": "private transfer from Karlovy Vary to Prague Airport",
     "cs": "transfer z Karlových Varů na letiště Praha",
+    "de": "Privattransfer von Karlsbad zum Flughafen Prag",
     "ru": "трансфер из Карловых Вар в аэропорт Праги"
   },
   "name": {
     "en": "Private Transfer from Karlovy Vary to Prague Airport",
     "cs": "Soukromý transfer z Karlových Varů na letiště Praha",
+    "de": "Privattransfer von Karlsbad zum Flughafen Prag",
     "ru": "Индивидуальный трансфер из Карловых Вар в аэропорт Праги"
   },
   "shortDescription": {
     "en": "Private transfer from Karlovy Vary to Prague Airport with pickup at your hotel or any other address in town. The car is only for you and your travel companions, straight to your terminal.",
     "cs": "Soukromý transfer z Karlových Varů na letiště Praha s vyzvednutím u hotelu nebo na jiné adrese ve městě. Vůz jen pro vás a vaše spolucestující, přímo k vašemu terminálu.",
+    "de": "Privattransfer von Karlsbad zum Flughafen Prag mit Abholung am Hotel oder an jeder anderen Adresse der Stadt. Das Auto ist nur für Sie und Ihre Mitreisenden, direkt zum Terminal.",
     "ru": "Индивидуальный трансфер из Карловых Вар в аэропорт Праги: заберём вас от отеля или по другому адресу в городе. Автомобиль только для вас и ваших спутников, прямо к терминалу."
   },
   "seoDescription": {
     "en": "Private transfer from Karlovy Vary to Prague Airport: pickup at your hotel or any address, a car only for your party and drop-off at your terminal. Book now.",
     "cs": "Soukromý transfer z Karlových Varů na letiště Praha: vyzvednutí u hotelu nebo na jiné adrese, vůz jen pro vás a cesta až k terminálu. Rezervujte si jízdu.",
+    "de": "Privattransfer von Karlsbad zum Flughafen Prag: Abholung am Hotel oder an jeder Adresse, ein Auto nur für Sie, Ausstieg am Terminal. Jetzt buchen.",
     "ru": "Трансфер из Карловых Вар в аэропорт Праги: встреча у отеля или по другому адресу, автомобиль только для вас, поездка прямо к терминалу. Забронируйте."
   },
   "description": [
@@ -65,6 +69,12 @@
           "Trasa vede převážně po dálnici D6 a obvykle trvá přibližně 1,5 hodiny podle provozu. Na rozdíl od linkového autobusu nemusíte s kufry na autobusové nádraží ani se přizpůsobovat jízdnímu řádu. Dětské sedačky jsou na vyžádání zdarma.",
           "Rezervujte si soukromý transfer na letiště předem a vydejte se na cestu domů přímo od svých dveří."
         ],
+        "de": [
+          "Unser Transfer von Karlsbad (Karlovy Vary) zum Flughafen Prag bringt Sie im privaten Auto von Ihrem Hotel, Kurhotel oder jeder anderen Adresse der Stadt direkt zum Václav-Havel-Flughafen (PRG), ohne andere Fahrgäste.",
+          "Die Abholzeit vereinbaren Sie vorab mit uns, sodass die Fahrt zu Ihrem Flug passt. Auto und Fahrer sind unterwegs nur für Sie da. Das ist praktisch für Familien mit Gepäck, Paare und Geschäftsreisende.",
+          "Die Strecke führt größtenteils über die Autobahn D6 und dauert je nach Verkehr meist etwa 1,5 Stunden. Anders als beim Linienbus müssen Sie Ihre Koffer nicht zum Busbahnhof tragen und sich nach keinem Fahrplan richten. Kindersitze sind auf Anfrage kostenlos.",
+          "Buchen Sie Ihren privaten Flughafentransfer ab Karlsbad im Voraus und beginnen Sie die Heimreise direkt vor Ihrer Tür."
+        ],
         "ru": [
           "Наш трансфер из Карловых Вар в аэропорт Праги доставит вас на индивидуальном автомобиле от отеля, санатория или другого адреса в городе прямо в аэропорт имени Вацлава Гавела (PRG), без других пассажиров.",
           "Время выезда вы согласуете с нами заранее, поэтому поездка планируется под ваш рейс. Автомобиль и водитель в пути только для вас, что удобно семьям с багажом, парам и тем, кто едет по делам.",
@@ -80,6 +90,7 @@
       "title": {
         "en": "Pickup at your address in Karlovy Vary",
         "cs": "Vyzvednutí na vaší adrese v Karlových Varech",
+        "de": "Abholung an Ihrer Adresse in Karlsbad",
         "ru": "Встреча по вашему адресу в Карловых Варах"
       },
       "description": {
@@ -88,6 +99,9 @@
         ],
         "cs": [
           "Váš soukromý transfer z Karlových Varů na letiště Praha (PRG) začíná u vašeho hotelu, lázeňského hotelu nebo na jiné adrese v Karlových Varech, kterou nám sdělíte. Řidič vás tam vyzvedne v předem dohodnutém čase."
+        ],
+        "de": [
+          "Ihr Privattransfer von Karlsbad zum Flughafen Prag (PRG) beginnt an Ihrem Hotel, Kurhotel oder jeder anderen Adresse in Karlsbad, die Sie uns nennen. Ihr Fahrer holt Sie dort zur vereinbarten Zeit ab."
         ],
         "ru": [
           "Ваш индивидуальный трансфер из Карловых Вар в аэропорт Праги (PRG) начинается у вашего отеля, санатория или по другому адресу в Карловых Варах, который вы укажете. Водитель заберёт вас там в заранее согласованное время."
@@ -99,6 +113,7 @@
       "title": {
         "en": "Help with your luggage",
         "cs": "Pomoc se zavazadly",
+        "de": "Hilfe mit dem Gepäck",
         "ru": "Помощь с багажом"
       },
       "description": {
@@ -107,6 +122,9 @@
         ],
         "cs": [
           "Řidič vás přivítá, pomůže vám se zavazadly a doprovodí vás k vozu. Nemusíte s kufry na autobusové nádraží."
+        ],
+        "de": [
+          "Ihr Fahrer begrüßt Sie, hilft mit dem Gepäck und begleitet Sie zum Auto. Sie müssen Ihre Koffer nicht zum Busbahnhof bringen."
         ],
         "ru": [
           "Водитель поприветствует вас, поможет с багажом и проводит к автомобилю. Вам не придётся везти чемоданы на автовокзал."
@@ -118,6 +136,7 @@
       "title": {
         "en": "Your private journey",
         "cs": "Vaše soukromá cesta",
+        "de": "Ihre private Fahrt",
         "ru": "Ваша индивидуальная поездка"
       },
       "description": {
@@ -126,6 +145,9 @@
         ],
         "cs": [
           "Vůz i řidič jsou rezervováni pouze pro vás a vaše spolucestující, bez společných zastávek po cestě. Cesta z Karlových Varů na letiště Praha vede převážně po dálnici D6 a obvykle trvá přibližně 1,5 hodiny podle provozu. Čas vyzvednutí plánujeme tak, abyste dorazili s dostatečným předstihem před odbavením."
+        ],
+        "de": [
+          "Auto und Fahrer sind nur für Sie und Ihre Mitreisenden reserviert, ohne Stopps für andere Fahrgäste. Die Fahrt von Karlsbad zum Flughafen Prag führt größtenteils über die Autobahn D6 und dauert je nach Verkehr meist etwa 1,5 Stunden. Die Abholzeit wird so geplant, dass Sie rechtzeitig vor dem Check-in ankommen."
         ],
         "ru": [
           "Автомобиль с водителем забронирован только для вас и ваших спутников, без попутных остановок для других пассажиров. Дорога из Карловых Вар в аэропорт Праги проходит в основном по автомагистрали D6 и обычно занимает около 1,5 часа в зависимости от дорожной ситуации. Время выезда планируется так, чтобы вы приехали с запасом до регистрации."
@@ -137,6 +159,7 @@
       "title": {
         "en": "Drop-off at Prague Airport",
         "cs": "Příjezd na letiště Praha",
+        "de": "Ausstieg am Flughafen Prag",
         "ru": "Прибытие в аэропорт Праги"
       },
       "description": {
@@ -145,6 +168,9 @@
         ],
         "cs": [
           "Transfer ode dveří ke dveřím končí u odletové haly vašeho terminálu na Letišti Václava Havla Praha: Terminál 1 pro lety mimo schengenský prostor, Terminál 2 pro lety v jeho rámci. Po příjezdu vám řidič pomůže se zavazadly."
+        ],
+        "de": [
+          "Ihr Transfer von Tür zu Tür endet am Abflugbereich Ihres Terminals am Václav-Havel-Flughafen: Terminal 1 für Flüge außerhalb des Schengen-Raums, Terminal 2 für Flüge innerhalb. Ihr Fahrer hilft Ihnen bei der Ankunft mit dem Gepäck."
         ],
         "ru": [
           "Трансфер «от двери до двери» заканчивается у зоны вылета вашего терминала в аэропорту имени Вацлава Гавела: Терминал 1 для рейсов за пределы Шенгенской зоны, Терминал 2 для рейсов внутри неё. По прибытии водитель поможет с багажом."
@@ -157,11 +183,13 @@
       "title": {
         "en": "Private car",
         "cs": "Soukromý vůz",
+        "de": "Privates Auto",
         "ru": "Индивидуальный автомобиль"
       },
       "text": {
         "en": "Car and driver only for you and your travel companions",
         "cs": "Vůz s řidičem pouze pro vás a vaše spolucestující",
+        "de": "Auto und Fahrer nur für Sie und Ihre Mitreisenden",
         "ru": "Автомобиль с водителем только для вас и ваших спутников"
       }
     },
@@ -169,11 +197,13 @@
       "title": {
         "en": "Pickup at your address",
         "cs": "Vyzvednutí na adrese",
+        "de": "Abholung an Ihrer Adresse",
         "ru": "Встреча по адресу"
       },
       "text": {
         "en": "At your hotel or any other address in Karlovy Vary",
         "cs": "U vašeho hotelu nebo na jiné adrese v Karlových Varech",
+        "de": "An Ihrem Hotel oder jeder anderen Adresse in Karlsbad",
         "ru": "У вашего отеля или по другому адресу в Карловых Варах"
       }
     },
@@ -181,11 +211,13 @@
       "title": {
         "en": "Luggage help",
         "cs": "Pomoc se zavazadly",
+        "de": "Hilfe mit dem Gepäck",
         "ru": "Помощь с багажом"
       },
       "text": {
         "en": "At pickup in Karlovy Vary and on arrival at the airport",
         "cs": "Při vyzvednutí v Karlových Varech i po příjezdu na letiště",
+        "de": "Bei der Abholung in Karlsbad und bei der Ankunft am Flughafen",
         "ru": "При встрече в Карловых Варах и по прибытии в аэропорт"
       }
     },
@@ -193,11 +225,13 @@
       "title": {
         "en": "Terminal drop-off",
         "cs": "Odvoz k terminálu",
+        "de": "Ausstieg am Terminal",
         "ru": "Поездка до терминала"
       },
       "text": {
         "en": "At your departure terminal at Prague Airport (PRG)",
         "cs": "K vašemu odletovému terminálu na letišti Praha (PRG)",
+        "de": "An Ihrem Abflugterminal am Flughafen Prag (PRG)",
         "ru": "К вашему терминалу вылета в аэропорту Праги (PRG)"
       }
     },
@@ -205,11 +239,13 @@
       "title": {
         "en": "Child seats",
         "cs": "Dětské sedačky",
+        "de": "Kindersitze",
         "ru": "Детские кресла"
       },
       "text": {
         "en": "Free of charge, on request",
         "cs": "Zdarma, na vyžádání",
+        "de": "Kostenlos, auf Anfrage",
         "ru": "Бесплатно, по запросу"
       }
     }
@@ -219,11 +255,13 @@
       "title": {
         "en": "Route changes",
         "cs": "Změny trasy",
+        "de": "Änderungen der Strecke",
         "ru": "Изменение маршрута"
       },
       "text": {
         "en": "Contact us first to agree a detour or new destination and its extra cost",
         "cs": "Zajížďku nebo jiný cíl během cesty nejprve domluvte s námi, včetně příplatku",
+        "de": "Sprechen Sie einen Umweg oder ein neues Ziel und die Mehrkosten vorher mit uns ab",
         "ru": "Заезд по пути или новый пункт назначения сначала согласуйте с нами, включая доплату"
       }
     },
@@ -231,11 +269,13 @@
       "title": {
         "en": "Tips",
         "cs": "Spropitné",
+        "de": "Trinkgeld",
         "ru": "Чаевые"
       },
       "text": {
         "en": "For your driver, optional and up to you",
         "cs": "Pro řidiče, dobrovolné a podle vašeho uvážení",
+        "de": "Für Ihren Fahrer, freiwillig und nach Ihrem Ermessen",
         "ru": "Для водителя, по вашему желанию"
       }
     }

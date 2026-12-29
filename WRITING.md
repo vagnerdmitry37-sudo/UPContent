@@ -6,7 +6,7 @@ When the user approves or corrects a wording, add the general rule here, not onl
 
 ## 1. Write each language natively
 
-Write English, Czech and Russian from the same facts, not word for word. Read each version as a local editor would: if a phrase only makes sense when you know the original, rewrite it. A correction in one language changes the others only when the facts change or they have the same fault.
+Write English, Czech, German and Russian from the same facts, not word for word. Read each version as a local editor would: if a phrase only makes sense when you know the original, rewrite it. A correction in one language changes the others only when the facts change or they have the same fault.
 
 ## 2. Say it plainly
 
@@ -48,19 +48,23 @@ Write English, Czech and Russian from the same facts, not word for word. Read ea
 | CS | "minerální prameny" for springs people drink from | "horké prameny" |
 | RU | "экскурсия" for the tour, "пребывание" for the stay | "поездка" for either |
 | RU | "завершается у...", "Возвращение к ... не предусмотрено" | an end point without saying there is no return |
+| DE | polite "Sie"; the German town name, with the Czech one in brackets once: "Karlsbad (Karlovy Vary)", "Marienbad", "Franzensbad", "Eger (Cheb)", "Pilsen", "Prag"; Loket and Chyše keep their Czech names | "Karlovy Vary" throughout |
+| DE | "Stadtrundgang" for a walk, "Stadtrundfahrt" for a bus tour, "Tagesausflug" or "Ausflug" for another town, "Reise" for several days, "Tour" in general | "Exkursion" |
+| DE | "Guide" for the guide, "Reisebus" and "Kleinbus" for Coach and Minivan, "extra zu bezahlen" for paid separately | "Reiseführer" (also a book) |
+| DE | "Mühlbrunnkolonnade", "Marktkolonnade", "Sprudel (Vřídlo)", "Altstädter Ring", "Veitsdom", "Moldau" | word-for-word names such as "Mühlenkolonnade" |
 | RU | "Пражские куранты" for the Prague Astronomical Clock | "часы Орлой" |
 
 The shared labels ("Skupinový výlet", "Group tour") also cover day trips, so don't change them to suit one product.
 
 ## 6. Letters
 
-English uses plain letters only (A-Z) and a normal hyphen. The one exception is meeting points: the official local name and the street address keep their accents, so travellers can match them to signs and maps. Czech and Russian use their full spelling.
+English uses plain letters only (A-Z) and a normal hyphen. The one exception is meeting points: the official local name and the street address keep their accents, so travellers can match them to signs and maps. Czech, German and Russian use their full spelling (ä, ö, ü, ß), and German quotes are „...“.
 
 ## 7. Check before saving
 
 - [ ] Read each language aloud: does anything sound translated?
 - [ ] Can a first-time visitor tell where it starts, where it ends and what to bring?
-- [ ] Is each practical fact said once, and the same in all three languages?
+- [ ] Is each practical fact said once, and the same in all four languages?
 - [ ] Is every promise confirmed, and every open point in `notes.md`?
 - [ ] Do the Plan, description, lists and meeting point use the same names for the same things?
 - [ ] Do the description and the Plan give the same order of the day, including the free time?

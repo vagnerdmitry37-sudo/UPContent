@@ -2,11 +2,13 @@
   "name": {
     "en": "Prague",
     "cs": "Praha",
+    "de": "Prag",
     "ru": "Прага"
   },
   "description": {
     "en": "The capital of the Czech Republic on the Vltava River, known for Prague Castle, Charles Bridge and its historic Old Town.",
     "cs": "Hlavní město České republiky na řece Vltavě, známé Pražským hradem, Karlovým mostem a historickým Starým Městem.",
+    "de": "Die Hauptstadt Tschechiens an der Moldau, bekannt für die Prager Burg, die Karlsbrücke und die historische Altstadt.",
     "ru": "Столица Чехии на реке Влтаве, известная Пражским Градом, Карловым мостом и историческим Старым городом."
   },
   "images": [

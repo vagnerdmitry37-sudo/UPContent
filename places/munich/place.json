@@ -2,11 +2,13 @@
   "name": {
     "en": "Munich",
     "cs": "Mnichov",
+    "de": "München",
     "ru": "Мюнхен"
   },
   "description": {
     "en": "The capital of Bavaria in southern Germany, known for Marienplatz, the twin towers of the Frauenkirche, its beer halls and the Oktoberfest.",
     "cs": "Hlavní město Bavorska na jihu Německa, známé náměstím Marienplatz, dvěma věžemi kostela Frauenkirche, pivnicemi a Oktoberfestem.",
+    "de": "Die Hauptstadt Bayerns, bekannt für den Marienplatz, die beiden Türme der Frauenkirche, ihre Bierhallen und das Oktoberfest.",
     "ru": "Столица Баварии на юге Германии, известная площадью Мариенплац, двумя башнями церкви Фрауэнкирхе, пивными и Октоберфестом."
   },
   "images": [

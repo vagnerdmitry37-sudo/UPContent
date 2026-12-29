@@ -2,12 +2,12 @@ const fs = require("fs");
 const path = require("path");
 const { environment, readConnection } = require("./environment.cjs");
 const { sectionsHtml } = require("./rich-text.cjs");
+const { LANGUAGES } = require("./languages.cjs");
 
 const TERMS_FILE = "cancellation-terms.json";
 const FIELDS = ["productTypes", "shortDescription", "description"];
 const SECTION_FIELDS = ["title", "paragraphs"];
 const PRODUCT_TYPES = ["GroupExcursion", "IndividualExcursion", "GroupTransfer", "IndividualTransfer"];
-const LANGUAGES = ["en", "cs", "ru"];
 const MAX_SHORT_DESCRIPTION = 200;
 const MAX_DESCRIPTION = 5000;
 

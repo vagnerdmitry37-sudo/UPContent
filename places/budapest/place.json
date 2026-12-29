@@ -2,11 +2,13 @@
   "name": {
     "en": "Budapest",
     "cs": "Budapešť",
+    "de": "Budapest",
     "ru": "Будапешт"
   },
   "description": {
     "en": "The capital of Hungary, with hilly Buda and flat Pest on the two banks of the Danube, the Parliament on the river, Buda Castle, the Chain Bridge and thermal baths.",
     "cs": "Hlavní město Maďarska, kopcovitá Buda a rovinatá Pešť na dvou březích Dunaje, s parlamentem u řeky, Budínským hradem, Řetězovým mostem a termálními lázněmi.",
+    "de": "Die Hauptstadt Ungarns mit dem hügeligen Buda und dem flachen Pest an den beiden Ufern der Donau, dem Parlament am Fluss, dem Burgpalast, der Kettenbrücke und Thermalbädern.",
     "ru": "Столица Венгрии: холмистая Буда и равнинный Пешт на двух берегах Дуная, Парламент у реки, Королевский дворец, Цепной мост и термальные купальни."
   },
   "images": [

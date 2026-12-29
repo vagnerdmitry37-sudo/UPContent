@@ -17,21 +17,25 @@
   "mainKeyword": {
     "en": "Prague evening tour from Karlovy Vary",
     "cs": "večerní Praha z Karlových Varů",
+    "de": "Abendausflug nach Prag ab Karlsbad",
     "ru": "вечерняя Прага из Карловых Вар"
   },
   "name": {
     "en": "Prague Evening Tour from Karlovy Vary: Old Town & Vltava",
     "cs": "Večerní Praha z Karlových Varů: Staré Město a Vltava",
+    "de": "Prag am Abend ab Karlsbad: Altstadt und Moldau",
     "ru": "Вечерняя Прага из Карловых Вар: Старый город и Влтава"
   },
   "shortDescription": {
     "en": "Prague evening tour from Karlovy Vary with a Russian-speaking guide: the lanes and legends of the Old Town, the Jewish Quarter and a dinner cruise on the Vltava, paid separately.",
     "cs": "Večerní Praha z Karlových Varů s rusky mluvícím průvodcem: uličky a pověsti Starého Města, židovská čtvrť Josefov a plavba po Vltavě s večeří, která se platí zvlášť.",
+    "de": "Abendausflug von Karlsbad nach Prag mit russischsprachigem Guide: Gassen und Legenden der Altstadt, das jüdische Viertel und eine Moldaufahrt mit Abendessen, extra zu bezahlen.",
     "ru": "Вечерняя Прага из Карловых Вар с русскоязычным гидом: улочки и легенды Старого города, еврейский квартал и ужин на теплоходе по Влтаве (оплачивается отдельно)."
   },
   "seoDescription": {
     "en": "Prague evening tour from Karlovy Vary by bus: a guided walk through the Old Town and Jewish Quarter, then Prague Castle seen from the river. Book your place.",
     "cs": "Večerní Praha z Karlových Varů autobusem: Staré Město a Josefov s průvodcem a potom Pražský hrad z paluby lodi na Vltavě. Rezervujte si místo.",
+    "de": "Abendausflug nach Prag ab Karlsbad mit dem Bus: Rundgang durch Altstadt und jüdisches Viertel, dann die Prager Burg vom Fluss aus. Jetzt Platz buchen.",
     "ru": "Вечерняя Прага из Карловых Вар на автобусе: Старый город и еврейский квартал с гидом, а затем Пражский Град с борта теплохода. Забронируйте место."
   },
   "description": [
@@ -45,6 +49,10 @@
           "Na tento výlet do večerní Prahy z Karlových Varů vyrazíte po poledni a ještě týž večer jste zpátky. Do Prahy jedete autobusem, historické centrum projdete s průvodcem a den můžete zakončit na lodi na Vltavě.",
           "Poznáte jinou Prahu než při denní návštěvě Hradu: uličky Starého a Nového Města, jejich pověsti a strašidla a světla podél řeky."
         ],
+        "de": [
+          "Dieser Abendausflug nach Prag startet mittags in Karlsbad (Karlovy Vary) und bringt Sie noch in derselben Nacht zurück. Sie fahren mit dem Bus, gehen mit einem Guide durch das historische Zentrum und können den Tag auf einem Schiff auf der Moldau beenden.",
+          "Sie sehen ein anderes Prag als bei einem Besuch der Burg am Tag: die Gassen der Altstadt und der Neustadt, ihre Legenden und Geistergeschichten und die Lichter am Fluss."
+        ],
         "ru": [
           "Экскурсия «Вечерняя Прага» из Карловых Вар начинается днём, а возвращаетесь вы в тот же вечер. Вы едете в Прагу на автобусе, гуляете с гидом по историческому центру и можете завершить день на теплоходе по Влтаве.",
           "Это другая Прага, не та, что во время дневной прогулки по Граду: улочки Старого и Нового города, их легенды и привидения, огни вдоль реки."
@@ -55,6 +63,7 @@
       "title": {
         "en": "Old Town and New Town",
         "cs": "Staré a Nové Město",
+        "de": "Altstadt und Neustadt",
         "ru": "Старый и Новый город"
       },
       "paragraphs": {
@@ -63,6 +72,9 @@
         ],
         "cs": [
           "Nové Město je nové jen podle jména: Karel IV. ho založil v roce 1348. Sousední Staré Město je ještě starší a nejznámější je v něm orloj z roku 1410 na Staroměstském náměstí. Průvodce vypráví o domech, o lidech, kteří tu žili, i o strašidlech, která se prý v úzkých uličkách zjevují."
+        ],
+        "de": [
+          "Die Neustadt ist nur dem Namen nach neu: Karl IV. gründete sie 1348. Die Altstadt daneben ist noch älter, und ihre bekannteste Sehenswürdigkeit ist die Astronomische Uhr von 1410 am Altstädter Ring. Ihr Guide erzählt Ihnen von den Gebäuden, den Menschen, die hier lebten, und den Geistern, die in den engen Gassen umgehen sollen."
         ],
         "ru": [
           "Новый город нов только по названию: его основал Карл IV в 1348 году. Соседний Старый город ещё старше, а самое известное в нём — Пражские куранты 1410 года на Староместской площади. Гид расскажет о домах, о людях, которые здесь жили, и о привидениях, которые, по легендам, бродят по узким улочкам."
@@ -73,6 +85,7 @@
       "title": {
         "en": "Josefov, the Jewish Quarter",
         "cs": "Josefov, židovská čtvrť",
+        "de": "Josefov, das jüdische Viertel",
         "ru": "Йозефов, еврейский квартал"
       },
       "paragraphs": {
@@ -84,6 +97,10 @@
           "Josefov je známý svými synagogami. Staronová synagoga pochází z poslední třetiny 13. století a je nejstarší dosud užívanou synagogou v Evropě. Podle pověsti rabi Löw, který je s ní spojený, stvořil z hlíny Golema.",
           "Na Starém židovském hřbitově se pohřbívalo od 15. století do roku 1787. Těsně vedle sebe tu stojí více než 12 000 náhrobků."
         ],
+        "de": [
+          "Josefov ist für seine Synagogen bekannt. Die Altneu-Synagoge stammt aus dem letzten Drittel des 13. Jahrhunderts und ist die älteste in Europa, die noch genutzt wird. Der Legende nach erschuf Rabbi Löw, dessen Name mit ihr verbunden ist, den Golem, einen Riesen aus Lehm.",
+          "Der Alte Jüdische Friedhof wurde vom 15. Jahrhundert bis 1787 genutzt. Mehr als 12.000 Grabsteine stehen hier dicht beieinander."
+        ],
         "ru": [
           "Йозефов известен своими синагогами. Староновая синагога построена в последней трети XIII века, это старейшая действующая синагога Европы. По легенде, связанный с ней раввин Лёв создал из глины Голема.",
           "На Старом еврейском кладбище хоронили с XV века до 1787 года. Здесь тесно стоят более 12 000 надгробий."
@@ -94,6 +111,7 @@
       "title": {
         "en": "Prague from the River",
         "cs": "Praha z řeky",
+        "de": "Prag vom Fluss aus",
         "ru": "Прага с реки"
       },
       "paragraphs": {
@@ -102,6 +120,9 @@
         ],
         "cs": [
           "Večer můžete zakončit plavbou po Vltavě. Z lodi uvidíte Pražský hrad, Karlův most, Národní divadlo a Petřín. Divadlo v roce 1881 krátce po otevření vyhořelo. Lidé na jeho obnovu během 47 dní vybrali milion zlatých a v roce 1883 se znovu otevřelo."
+        ],
+        "de": [
+          "Den Abend können Sie mit einer Schifffahrt auf der Moldau beenden. Vom Schiff aus sehen Sie die Prager Burg, die Karlsbrücke, das Nationaltheater und den Petřín. Das Theater brannte 1881 kurz nach seiner Eröffnung ab. Für den Wiederaufbau spendeten die Menschen in 47 Tagen eine Million Gulden, und 1883 wurde es wiedereröffnet."
         ],
         "ru": [
           "Вечер можно завершить прогулкой на теплоходе по Влтаве. С борта видны Пражский Град, Карлов мост, Национальный театр и холм Петршин. Театр сгорел в 1881 году, вскоре после открытия. На его восстановление за 47 дней собрали миллион золотых, и в 1883 году он открылся снова."
@@ -112,6 +133,7 @@
       "title": {
         "en": "Good to Know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -120,6 +142,9 @@
         ],
         "cs": [
           "Prohlídka je v ruštině. Město se prochází pěšky, vezměte si proto pohodlné boty a na večer u řeky něco teplého na sebe."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. In der Stadt sind Sie zu Fuß unterwegs, tragen Sie also bequeme Schuhe und nehmen Sie für den Abend am Fluss etwas Warmes mit."
         ],
         "ru": [
           "Экскурсия проходит на русском языке. По городу вы ходите пешком, поэтому наденьте удобную обувь и возьмите тёплую одежду для вечера у реки."
@@ -133,11 +158,13 @@
       "title": {
         "en": "Meeting for evening Prague",
         "cs": "Sraz před večerní Prahou",
+        "de": "Treffen für den Abend in Prag",
         "ru": "Сбор перед поездкой в вечернюю Прагу"
       },
       "description": {
         "en": ["Your guide meets the group at the meeting point in Karlovy Vary marked on the map before the bus leaves for Prague."],
         "cs": ["Průvodce se se skupinou setká na místě setkání v Karlových Varech, které najdete na mapě, a pak autobus vyráží do Prahy."],
+        "de": ["Ihr Guide trifft die Gruppe an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist, bevor der Bus nach Prag abfährt."],
         "ru": ["Гид встречает группу на месте встречи в Карловых Варах, отмеченном на карте, после чего автобус отправляется в Прагу."]
       }
     },
@@ -147,11 +174,13 @@
       "title": {
         "en": "Bus journey to Prague",
         "cs": "Cesta autobusem do Prahy",
+        "de": "Busfahrt nach Prag",
         "ru": "Дорога в Прагу на автобусе"
       },
       "description": {
         "en": ["The drive takes about an hour and a half."],
         "cs": ["Cesta trvá asi hodinu a půl."],
+        "de": ["Die Fahrt dauert etwa anderthalb Stunden."],
         "ru": ["Дорога занимает около полутора часов."]
       }
     },
@@ -161,11 +190,13 @@
       "title": {
         "en": "Guided walk and dinner cruise",
         "cs": "Prohlídka s průvodcem a plavba s večeří",
+        "de": "Rundgang mit Guide und Schifffahrt mit Abendessen",
         "ru": "Прогулка с гидом и ужин на теплоходе"
       },
       "description": {
         "en": ["You spend about six hours in Prague. First you walk with your guide through the Old Town, the New Town and the Jewish Quarter (Josefov), where you see the synagogues and the cemetery from outside. Then you board a boat for dinner and a cruise on the Vltava. The cruise with dinner is optional and paid separately: if you skip it, you have free time in the city."],
         "cs": ["V Praze strávíte asi šest hodin. Nejdřív projdete s průvodcem Staré Město, Nové Město a židovskou čtvrť Josefov, kde si synagogy a hřbitov prohlédnete zvenku. Potom nastoupíte na loď na večeři a plavbu po Vltavě. Plavba s večeří je nepovinná a platí se zvlášť. Pokud na ni nepůjdete, máte ve městě volno."],
+        "de": ["Sie verbringen etwa sechs Stunden in Prag. Zuerst gehen Sie mit Ihrem Guide durch die Altstadt, die Neustadt und das jüdische Viertel (Josefov), wo Sie die Synagogen und den Friedhof von außen sehen. Danach gehen Sie zum Abendessen und zur Fahrt auf der Moldau an Bord eines Schiffes. Die Schifffahrt mit Abendessen ist optional und wird extra bezahlt: Wenn Sie darauf verzichten, haben Sie freie Zeit in der Stadt."],
         "ru": ["В Праге вы проведёте около шести часов. Сначала вы гуляете с гидом по Старому городу, Новому городу и еврейскому кварталу Йозефов, где осматриваете синагоги и кладбище снаружи. Затем вас ждут ужин и прогулка на теплоходе по Влтаве. Теплоход с ужином — по желанию и оплачивается отдельно. Если вы от него откажетесь, у вас будет свободное время в городе."]
       }
     },
@@ -175,11 +206,13 @@
       "title": {
         "en": "Bus journey to Karlovy Vary",
         "cs": "Cesta autobusem do Karlových Varů",
+        "de": "Busfahrt nach Karlsbad",
         "ru": "Дорога в Карловы Вары на автобусе"
       },
       "description": {
         "en": ["The bus takes the group back. The drive takes about an hour and a half."],
         "cs": ["Autobus odveze skupinu zpět. Cesta trvá asi hodinu a půl."],
+        "de": ["Der Bus bringt die Gruppe zurück. Die Fahrt dauert etwa anderthalb Stunden."],
         "ru": ["Автобус везёт группу обратно. Дорога занимает около полутора часов."]
       }
     },
@@ -188,47 +221,53 @@
       "title": {
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
         "ru": "Прибытие в Карловы Вары"
       },
       "description": {
         "en": ["The tour ends back at the meeting point, about nine hours after departure."],
         "cs": ["Výlet končí opět na místě setkání, asi devět hodin po odjezdu."],
+        "de": ["Die Tour endet wieder am Treffpunkt, etwa neun Stunden nach der Abfahrt."],
         "ru": ["Экскурсия завершается на месте встречи, где и начиналась, примерно через девять часов после выезда."]
       }
     }
   ],
   "included": [
     {
-      "title": { "en": "Bus transport", "cs": "Doprava autobusem", "ru": "Проезд на автобусе" },
+      "title": { "en": "Bus transport", "cs": "Doprava autobusem", "de": "Busfahrt", "ru": "Проезд на автобусе" },
       "text": {
         "en": "From Karlovy Vary to Prague and back",
         "cs": "Z Karlových Varů do Prahy a zpět",
+        "de": "Von Karlsbad nach Prag und zurück",
         "ru": "Из Карловых Вар в Прагу и обратно"
       }
     },
     {
-      "title": { "en": "Guide", "cs": "Průvodce", "ru": "Гид" },
+      "title": { "en": "Guide", "cs": "Průvodce", "de": "Guide", "ru": "Гид" },
       "text": {
         "en": "Certified Russian-speaking guide for the walk through Prague",
         "cs": "Certifikovaný rusky mluvící průvodce na prohlídce Prahy",
+        "de": "Zertifizierter russischsprachiger Guide für den Rundgang durch Prag",
         "ru": "Сертифицированный русскоязычный гид на прогулке по Праге"
       }
     }
   ],
   "notIncluded": [
     {
-      "title": { "en": "Dinner cruise", "cs": "Plavba s večeří", "ru": "Теплоход с ужином" },
+      "title": { "en": "Dinner cruise", "cs": "Plavba s večeří", "de": "Schifffahrt mit Abendessen", "ru": "Теплоход с ужином" },
       "text": {
         "en": "Boat trip on the Vltava with dinner, paid separately: 850 CZK (35 EUR) per person",
         "cs": "Plavba lodí po Vltavě s večeří, platí se zvlášť: 850 Kč (35 €) na osobu",
+        "de": "Fahrt auf der Moldau mit Abendessen, extra zu bezahlen: 850 CZK (35 EUR) pro Person",
         "ru": "Прогулка на теплоходе по Влтаве с ужином, оплачивается отдельно: 850 крон (35 €) с человека"
       }
     },
     {
-      "title": { "en": "Synagogue and cemetery tickets", "cs": "Vstupenky do synagog a na hřbitov", "ru": "Билеты в синагоги и на кладбище" },
+      "title": { "en": "Synagogue and cemetery tickets", "cs": "Vstupenky do synagog a na hřbitov", "de": "Eintritt in Synagogen und Friedhof", "ru": "Билеты в синагоги и на кладбище" },
       "text": {
         "en": "The tour does not go inside the synagogues or the Old Jewish Cemetery.",
         "cs": "Do synagog ani na Starý židovský hřbitov se během prohlídky nevstupuje.",
+        "de": "Die Tour führt nicht in die Synagogen und nicht auf den Alten Jüdischen Friedhof.",
         "ru": "Посещение синагог и Старого еврейского кладбища внутри не входит в экскурсию."
       }
     }

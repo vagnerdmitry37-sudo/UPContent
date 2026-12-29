@@ -35,21 +35,25 @@
   "mainKeyword": {
     "en": "Nuremberg day trip from Karlovy Vary",
     "cs": "výlet do Norimberku z Karlových Varů",
+    "de": "Tagesausflug nach Nürnberg ab Karlsbad",
     "ru": "экскурсия в Нюрнберг из Карловых Вар"
   },
   "name": {
     "en": "Nuremberg Day Trip from Karlovy Vary: Castle & Old Town",
     "cs": "Výlet do Norimberku z Karlových Varů: hrad a staré město",
+    "de": "Tagesausflug nach Nürnberg ab Karlsbad: Burg und Altstadt",
     "ru": "Экскурсия в Нюрнберг из Карловых Вар: крепость и Старый город"
   },
   "shortDescription": {
     "en": "Nuremberg day trip from Karlovy Vary with a Russian-speaking guide: the Imperial Castle, the Beautiful Fountain, Gothic churches and Durer's house, plus free time in the city.",
     "cs": "Výlet do Norimberku z Karlových Varů s rusky mluvícím průvodcem: císařský hrad, Krásná kašna, gotické kostely a Dürerův dům a k tomu volný čas ve městě.",
+    "de": "Tagesausflug von Karlsbad nach Nürnberg mit russischsprachigem Guide: Kaiserburg, Schöner Brunnen, gotische Kirchen und das Dürer-Haus, dazu freie Zeit in der Stadt.",
     "ru": "Экскурсия в Нюрнберг из Карловых Вар с русскоязычным гидом: Императорская крепость, Прекрасный фонтан, готические церкви и дом Дюрера, а также свободное время в городе."
   },
   "seoDescription": {
     "en": "Nuremberg day trip from Karlovy Vary: a guided walk from the Imperial Castle to the market square of the old imperial city, then free time. Book your place.",
     "cs": "Výlet do Norimberku z Karlových Varů: procházka s průvodcem od císařského hradu po tržní náměstí a pak volný čas ve městě. Rezervujte si místo.",
+    "de": "Tagesausflug nach Nürnberg ab Karlsbad: Rundgang mit Guide von der Kaiserburg zum Hauptmarkt der alten Reichsstadt, dann freie Zeit. Jetzt Platz buchen.",
     "ru": "Экскурсия в Нюрнберг из Карловых Вар: прогулка с гидом от Императорской крепости до Рыночной площади и свободное время. Забронируйте место."
   },
   "description": [
@@ -63,6 +67,10 @@
           "Na výletu do Norimberku z Karlových Varů přejedete hranici do Franků na severu Bavorska. S průvodcem projdete staré město od císařského hradu dolů na tržní náměstí a pak máte čas na vlastní procházku.",
           "Norimberk patřil po staletí k nejvýznamnějším městům Svaté říše římské. Na zdejším hradě pobývali císaři a v letech 1424 až 1796 se tu uchovávaly říšské klenoty. Velká část starého města byla za druhé světové války zničena a pečlivě obnovena."
         ],
+        "de": [
+          "Dieser Tagesausflug führt Sie von Karlsbad (Karlovy Vary) über die Grenze nach Franken, in den Norden Bayerns. Mit einem Guide gehen Sie durch die Nürnberger Altstadt, von der Kaiserburg hinunter zum Hauptmarkt, und danach haben Sie Zeit, die Stadt auf eigene Faust zu entdecken.",
+          "Jahrhundertelang war Nürnberg eine der wichtigsten Städte des Heiligen Römischen Reiches. Kaiser wohnten in seiner Burg, und von 1424 bis 1796 wurden hier die Reichskleinodien aufbewahrt. Ein großer Teil der Altstadt wurde im Zweiten Weltkrieg zerstört und sorgfältig wieder aufgebaut."
+        ],
         "ru": [
           "Экскурсия в Нюрнберг из Карловых Вар ведёт через границу во Франконию, на север Баварии. С гидом вы пройдёте по Старому городу от Императорской крепости до Рыночной площади, а потом у вас будет время погулять самостоятельно.",
           "Веками Нюрнберг был одним из важнейших городов Священной Римской империи. В его крепости останавливались императоры, а с 1424 по 1796 год здесь хранились имперские регалии. Большая часть Старого города была разрушена во Второй мировой войне и бережно восстановлена."
@@ -73,6 +81,7 @@
       "title": {
         "en": "The Imperial Castle",
         "cs": "Císařský hrad",
+        "de": "Die Kaiserburg",
         "ru": "Императорская крепость"
       },
       "paragraphs": {
@@ -81,6 +90,9 @@
         ],
         "cs": [
           "Císařský hrad (Kaiserburg) stojí na pískovcové skále nad starým městem a jeho počátky sahají do 11. století. Z hradeb je výhled na červené střechy a kostelní věže města."
+        ],
+        "de": [
+          "Die Kaiserburg steht auf einem Sandsteinfelsen über der Altstadt, ihre Anfänge reichen bis ins 11. Jahrhundert zurück. Von ihren Mauern blicken Sie über die roten Dächer und Kirchtürme der Stadt."
         ],
         "ru": [
           "Императорская крепость (Кайзербург) стоит на песчаниковой скале над Старым городом, её история начинается в XI веке. С крепостных стен открывается вид на красные крыши и церковные башни."
@@ -91,6 +103,7 @@
       "title": {
         "en": "Albrecht Durer's House",
         "cs": "Dům Albrechta Dürera",
+        "de": "Das Albrecht-Dürer-Haus",
         "ru": "Дом Альбрехта Дюрера"
       },
       "paragraphs": {
@@ -99,6 +112,9 @@
         ],
         "cs": [
           "Pod hradem stojí hrázděný dům, ve kterém malíř Albrecht Dürer žil a tvořil od roku 1509 až do své smrti v roce 1528. Válku přečkal a dnes je v něm muzeum."
+        ],
+        "de": [
+          "Unterhalb der Burg steht das Fachwerkhaus, in dem der Maler Albrecht Dürer von 1509 bis zu seinem Tod 1528 lebte und arbeitete. Es überstand den Krieg und ist heute ein Museum."
         ],
         "ru": [
           "Под крепостью стоит фахверковый дом, где художник Альбрехт Дюрер жил и работал с 1509 года до своей смерти в 1528 году. Он пережил войну, и сейчас в нём музей."
@@ -109,6 +125,7 @@
       "title": {
         "en": "The Market Square and the Beautiful Fountain",
         "cs": "Tržní náměstí a Krásná kašna",
+        "de": "Hauptmarkt und Schöner Brunnen",
         "ru": "Рыночная площадь и Прекрасный фонтан"
       },
       "paragraphs": {
@@ -120,6 +137,10 @@
           "Na Hlavním trhu se tyčí Krásná kašna (Schöner Brunnen), gotická věž z kamenných soch z konce 14. století. V její mříži je zasazený mosazný kruh a otočit jím prý přináší štěstí.",
           "Na východní straně náměstí stojí kostel Panny Marie, postavený v 50. letech 14. století za císaře Karla IV. na místě synagogy zničené v roce 1349. Každý den v poledne vyjde na jeho hodinách sedm kurfiřtů a obejde postavu císaře."
         ],
+        "de": [
+          "Auf dem Hauptmarkt erhebt sich der Schöne Brunnen, eine gotische Spitze voller Steinfiguren vom Ende des 14. Jahrhunderts. In sein Gitter ist ein Messingring eingelassen, und wer daran dreht, soll Glück haben.",
+          "An der Ostseite des Platzes steht die Frauenkirche. Sie wurde in den 1350er-Jahren unter Kaiser Karl IV. an der Stelle der 1349 zerstörten Synagoge gebaut. Jeden Tag um 12 Uhr treten an ihrer Uhr die sieben Kurfürsten hervor und ziehen um den Kaiser."
+        ],
         "ru": [
           "На Главной рыночной площади возвышается Прекрасный фонтан (Шёнер Бруннен), готический шпиль из каменных фигур, созданный в конце XIV века. В его решётку вделано латунное кольцо: говорят, если его повернуть, это приносит удачу.",
           "На восточной стороне площади стоит церковь Богоматери, построенная в 1350-х годах при императоре Карле IV на месте синагоги, разрушенной в 1349 году. Каждый день в полдень на её часах выходят семь курфюрстов и обходят вокруг императора."
@@ -130,6 +151,7 @@
       "title": {
         "en": "St Lorenz Church",
         "cs": "Kostel svatého Vavřince",
+        "de": "St. Lorenz",
         "ru": "Церковь Святого Лаврентия"
       },
       "paragraphs": {
@@ -138,6 +160,9 @@
         ],
         "cs": [
           "Kostel svatého Vavřince je největší gotický kostel starého města se dvěma vysokými věžemi v průčelí. Norimberk přijal reformaci jako jedno z prvních měst, v roce 1525, a kostel je od té doby luterský. Uvnitř visí Andělské zvěstování, řezba Víta Stoše."
+        ],
+        "de": [
+          "St. Lorenz ist die größte gotische Kirche der Altstadt, mit zwei hohen Türmen an der Vorderseite. Nürnberg nahm 1525 als eine der ersten Städte die Reformation an, und seitdem ist die Kirche evangelisch-lutherisch. Innen hängt der Engelsgruß, ein Schnitzwerk von Veit Stoß."
         ],
         "ru": [
           "Церковь Святого Лаврентия — самая большая готическая церковь Старого города с двумя высокими башнями на фасаде. Нюрнберг одним из первых принял Реформацию, в 1525 году, и с тех пор церковь лютеранская. Внутри висит «Благовещение», резная работа Фейта Штосса."
@@ -148,6 +173,7 @@
       "title": {
         "en": "Good to Know",
         "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
         "ru": "Полезно знать"
       },
       "paragraphs": {
@@ -156,6 +182,9 @@
         ],
         "cs": [
           "Výlet je v ruštině. Den je dlouhý, cesta trvá dvě až dvě a půl hodiny každým směrem a časy závisí na provozu. Na procházku si vezměte pohodlné boty. Přejíždíte německou hranici, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Der Tag ist lang, die Fahrt dauert pro Strecke zwei bis zweieinhalb Stunden, und die Zeiten hängen vom Verkehr ab. Tragen Sie für den Rundgang bequeme Schuhe. Sie fahren über die deutsche Grenze, nehmen Sie also Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis."
         ],
         "ru": [
           "Экскурсия проходит на русском языке. День долгий: дорога в одну сторону занимает два-два с половиной часа, а время зависит от пробок. Для прогулки наденьте удобную обувь. Вы пересекаете границу Германии, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
@@ -169,6 +198,7 @@
       "title": {
         "en": "Meeting for Nuremberg",
         "cs": "Sraz před cestou do Norimberku",
+        "de": "Treffen für Nürnberg",
         "ru": "Сбор перед поездкой в Нюрнберг"
       },
       "description": {
@@ -177,6 +207,9 @@
         ],
         "cs": [
           "Skupina se schází na místě setkání v Karlových Varech, které najdete na mapě, a pak vyráží přes hranici do Franků."
+        ],
+        "de": [
+          "Die Gruppe trifft sich an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist, und fährt dann über die Grenze nach Franken."
         ],
         "ru": [
           "Группа собирается на месте встречи в Карловых Варах, отмеченном на карте, и отправляется через границу во Франконию."
@@ -189,6 +222,7 @@
       "title": {
         "en": "Drive to Nuremberg",
         "cs": "Cesta do Norimberku",
+        "de": "Fahrt nach Nürnberg",
         "ru": "Дорога в Нюрнберг"
       },
       "description": {
@@ -197,6 +231,9 @@
         ],
         "cs": [
           "Jedete s celou skupinou. Cesta trvá dvě až dvě a půl hodiny."
+        ],
+        "de": [
+          "Sie fahren mit der Gruppe. Die Fahrt dauert zwei bis zweieinhalb Stunden."
         ],
         "ru": [
           "Вы едете вместе с группой. Дорога занимает два-два с половиной часа."
@@ -209,6 +246,7 @@
       "title": {
         "en": "Guided walk through Nuremberg",
         "cs": "Prohlídka Norimberku s průvodcem",
+        "de": "Rundgang mit Guide durch Nürnberg",
         "ru": "Прогулка по Нюрнбергу с гидом"
       },
       "description": {
@@ -217,6 +255,9 @@
         ],
         "cs": [
           "Asi za dvě a půl hodiny uvidíte císařský hrad, dům Albrechta Dürera, Hlavní trh s Krásnou kašnou a kostelem Panny Marie a kostel svatého Vavřince."
+        ],
+        "de": [
+          "In etwa zweieinhalb Stunden sehen Sie die Kaiserburg, das Albrecht-Dürer-Haus, den Hauptmarkt mit dem Schönen Brunnen und der Frauenkirche sowie die Kirche St. Lorenz."
         ],
         "ru": [
           "Примерно за два с половиной часа вы увидите Императорскую крепость, дом Альбрехта Дюрера, Главную рыночную площадь с Прекрасным фонтаном и церковью Богоматери и церковь Святого Лаврентия."
@@ -229,6 +270,7 @@
       "title": {
         "en": "Free time in Nuremberg",
         "cs": "Volný čas v Norimberku",
+        "de": "Freie Zeit in Nürnberg",
         "ru": "Свободное время в Нюрнберге"
       },
       "description": {
@@ -237,6 +279,9 @@
         ],
         "cs": [
           "Po prohlídce máte čas pro sebe na jídlo, procházku nebo nákupy."
+        ],
+        "de": [
+          "Nach dem Rundgang haben Sie Zeit für sich, zum Essen, Bummeln oder Einkaufen."
         ],
         "ru": [
           "После экскурсии у вас есть свободное время, чтобы поесть, погулять или сделать покупки."
@@ -249,6 +294,7 @@
       "title": {
         "en": "Return to Karlovy Vary",
         "cs": "Cesta zpět do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
         "ru": "Дорога обратно в Карловы Вары"
       },
       "description": {
@@ -257,6 +303,9 @@
         ],
         "cs": [
           "Po volném čase se skupina sejde a vyrazí na cestu. Cesta trvá asi tři hodiny."
+        ],
+        "de": [
+          "Nach der freien Zeit trifft sich die Gruppe und fährt los. Die Fahrt dauert etwa drei Stunden."
         ],
         "ru": [
           "После свободного времени группа собирается и отправляется в путь. Дорога занимает около трёх часов."
@@ -268,6 +317,7 @@
       "title": {
         "en": "Arrival in Karlovy Vary",
         "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
         "ru": "Прибытие в Карловы Вары"
       },
       "description": {
@@ -276,6 +326,9 @@
         ],
         "cs": [
           "Výlet končí opět na místě setkání."
+        ],
+        "de": [
+          "Der Tagesausflug endet wieder am Treffpunkt."
         ],
         "ru": [
           "Экскурсия завершается на месте встречи, где и начиналась."
@@ -288,11 +341,13 @@
       "title": {
         "en": "Transport",
         "cs": "Doprava",
+        "de": "Fahrt",
         "ru": "Трансфер"
       },
       "text": {
         "en": "From Karlovy Vary to Nuremberg and back",
         "cs": "Z Karlových Varů do Norimberku a zpět",
+        "de": "Von Karlsbad nach Nürnberg und zurück",
         "ru": "Из Карловых Вар в Нюрнберг и обратно"
       }
     },
@@ -300,11 +355,13 @@
       "title": {
         "en": "Guide",
         "cs": "Průvodce",
+        "de": "Guide",
         "ru": "Гид"
       },
       "text": {
         "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Nuremberg; by coach, the guide travels with the group and leads the tour on arrival.",
         "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Norimberku, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Nürnberg, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
         "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Нюрнберге, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии."
       }
     },
@@ -312,11 +369,13 @@
       "title": {
         "en": "Audio receiver and earphones",
         "cs": "Audiozařízení",
+        "de": "Audioempfänger und Ohrhörer",
         "ru": "Аудиооборудование"
       },
       "text": {
         "en": "So you can hear the guide clearly in the group",
         "cs": "Abyste průvodce ve skupině dobře slyšeli",
+        "de": "Damit Sie den Guide in der Gruppe gut hören",
         "ru": "Чтобы хорошо слышать гида в группе"
       }
     }
@@ -326,11 +385,13 @@
       "title": {
         "en": "Food and drinks",
         "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
         "ru": "Еда и напитки"
       },
       "text": {
         "en": "You choose and pay for your meal yourself during the free time.",
         "cs": "Jídlo si vyberete a zaplatíte sami během volného času.",
+        "de": "Sie wählen und bezahlen Ihr Essen in der freien Zeit selbst.",
         "ru": "Еду вы выбираете и оплачиваете сами в свободное время."
       }
     }

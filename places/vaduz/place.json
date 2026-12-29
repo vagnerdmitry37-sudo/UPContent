@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Vaduz",
+    "cs": "Vaduz",
+    "de": "Vaduz",
+    "ru": "Вадуц",
+    "uk": "Вадуц"
+  },
+  "description": {
+    "en": "The capital of the Principality of Liechtenstein, in the Rhine valley between Switzerland and Austria, below the prince's castle.",
+    "cs": "Hlavní město Lichtenštejnského knížectví v údolí Rýna mezi Švýcarskem a Rakouskem, pod knížecím zámkem.",
+    "de": "Hauptort des Fürstentums Liechtenstein im Rheintal zwischen der Schweiz und Österreich, unterhalb des Fürstenschlosses.",
+    "ru": "Столица княжества Лихтенштейн в долине Рейна между Швейцарией и Австрией, у подножия княжеского замка.",
+    "uk": "Столиця князівства Ліхтенштейн у долині Рейну між Швейцарією та Австрією, біля підніжжя княжого замку."
+  },
+  "images": [
+    {
+      "file": "01-vaduz-castle-meadow.jpg",
+      "source": "https://www.pexels.com/photo/a-vaduz-castle-near-the-green-grass-field-13895514/",
+      "photographer": "Benni Fish",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-29",
+      "alt": "Vaduz Castle in Liechtenstein with a green meadow and trees in front"
+    }
+  ],
+  "verify": []
+}

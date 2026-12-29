@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Bern",
+    "cs": "Bern",
+    "de": "Bern",
+    "ru": "Берн",
+    "uk": "Берн"
+  },
+  "description": {
+    "en": "The seat of the Swiss government, with a UNESCO-listed old town in a bend of the River Aare, covered arcades and painted fountains.",
+    "cs": "Sídlo švýcarské vlády se starým městem v ohybu řeky Aary, zapsaným na seznamu UNESCO, s podloubími a barevnými kašnami.",
+    "de": "Sitz der Schweizer Regierung mit einer Altstadt in der Aareschleife, die zum UNESCO-Welterbe gehört, mit Lauben und bemalten Brunnen.",
+    "ru": "Город, где находится правительство Швейцарии, со Старым городом в излучине реки Аре из списка ЮНЕСКО, крытыми аркадами и расписными фонтанами.",
+    "uk": "Місто, де розташований уряд Швейцарії, зі Старим містом у закруті річки Ааре зі списку ЮНЕСКО, критими аркадами та розписними фонтанами."
+  },
+  "images": [
+    {
+      "file": "01-bern-aare-bridge.jpg",
+      "source": "https://www.pexels.com/photo/birds-eye-view-of-bern-in-switzerland-22039000/",
+      "photographer": "Vish Pix",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-29",
+      "alt": "Stone bridge over the River Aare in Bern with red roofs and green hills"
+    }
+  ],
+  "verify": []
+}

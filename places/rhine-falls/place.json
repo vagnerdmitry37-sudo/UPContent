@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Rhine Falls",
+    "cs": "Rýnské vodopády",
+    "de": "Rheinfall",
+    "ru": "Рейнский водопад",
+    "uk": "Рейнський водоспад"
+  },
+  "description": {
+    "en": "The largest waterfall in Europe, on the Rhine near Schaffhausen in northern Switzerland, with Laufen Castle on the cliff above it.",
+    "cs": "Největší vodopády v Evropě, na Rýně u Schaffhausenu na severu Švýcarska, se zámkem Laufen na skále nad nimi.",
+    "de": "Der größte Wasserfall Europas, am Rhein bei Schaffhausen im Norden der Schweiz, mit dem Schloss Laufen auf dem Felsen darüber.",
+    "ru": "Крупнейший водопад Европы на Рейне у Шаффхаузена, на севере Швейцарии, с замком Лауфен на скале над ним.",
+    "uk": "Найбільший водоспад Європи на Рейні біля Шаффгаузена, на півночі Швейцарії, із замком Лауфен на скелі над ним."
+  },
+  "images": [
+    {
+      "file": "01-rhine-falls-laufen-castle.jpg",
+      "source": "https://www.pexels.com/photo/cascade-of-large-creeks-on-wide-river-in-rhine-falls-in-switzerland-24532104/",
+      "photographer": "Christopher Politano",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-29",
+      "alt": "Rhine Falls with Laufen Castle among the trees on the cliff above the water"
+    }
+  ],
+  "verify": []
+}

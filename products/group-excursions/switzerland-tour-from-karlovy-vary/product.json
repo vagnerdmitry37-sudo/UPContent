@@ -1,0 +1,649 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "rhine-falls",
+    "zurich",
+    "bern",
+    "interlaken",
+    "lucerne",
+    "vaduz"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "coach"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 350,
+    "USD": 389,
+    "CZK": 8500
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Saturday",
+        "departureTime": "05:00"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Switzerland tour from Karlovy Vary",
+    "cs": "zájezd do Švýcarska z Karlových Varů",
+    "de": "Reise in die Schweiz ab Karlsbad",
+    "ru": "экскурсия в Швейцарию из Карловых Вар",
+    "uk": "екскурсія до Швейцарії з Карлових Вар"
+  },
+  "name": {
+    "en": "Switzerland 2-Day Tour from Karlovy Vary: Zurich & Lucerne",
+    "cs": "Švýcarsko z Karlových Varů: Curych, Bern a Lucern na 2 dny",
+    "de": "Schweiz ab Karlsbad: 2-Tage-Reise nach Zürich, Bern und Luzern",
+    "ru": "Швейцария из Карловых Вар на 2 дня: Цюрих, Берн, Люцерн",
+    "uk": "Швейцарія з Карлових Вар на 2 дні: Цюрих, Берн, Люцерн"
+  },
+  "shortDescription": {
+    "en": "Switzerland tour from Karlovy Vary by bus with a Russian-speaking guide: the Rhine Falls and Zurich on Saturday, Bern, Interlaken, Lucerne and Liechtenstein on Sunday, with a hotel night.",
+    "cs": "Zájezd do Švýcarska z Karlových Varů s rusky mluvícím průvodcem: v sobotu Rýnské vodopády a Curych, v neděli Bern, Interlaken, Lucern a Lichtenštejnsko. Noc v hotelu v ceně.",
+    "de": "Reise in die Schweiz ab Karlsbad mit russischsprachigem Guide: am Samstag Rheinfall und Zürich, am Sonntag Bern, Interlaken, Luzern und Liechtenstein, mit Hotelnacht in Zürich.",
+    "ru": "Экскурсия в Швейцарию из Карловых Вар с русскоязычным гидом: в субботу Рейнский водопад и Цюрих, в воскресенье Берн, Интерлакен, Люцерн и Лихтенштейн. Ночь в отеле включена.",
+    "uk": "Екскурсія до Швейцарії з Карлових Вар із російськомовним гідом: у суботу Рейнський водоспад і Цюрих, у неділю Берн, Інтерлакен, Люцерн і Ліхтенштейн. Ніч у готелі включено."
+  },
+  "seoDescription": {
+    "en": "Switzerland tour from Karlovy Vary: two days by bus to the Rhine Falls, Zurich, Bern and Lucerne, with a guide, a Zurich hotel and breakfast. Book your place.",
+    "cs": "Zájezd do Švýcarska z Karlových Varů: 2 dny autobusem k Rýnským vodopádům, do Curychu, Bernu a Lucernu, s průvodcem, hotelem a snídaní.",
+    "de": "Reise in die Schweiz ab Karlsbad: 2 Tage mit dem Bus zum Rheinfall, nach Zürich, Bern und Luzern, mit Guide, Hotel in Zürich und Frühstück.",
+    "ru": "Экскурсия в Швейцарию из Карловых Вар: 2 дня на автобусе, Рейнский водопад, Цюрих, Берн и Люцерн, гид, отель в Цюрихе и завтрак. Забронируйте место.",
+    "uk": "Екскурсія до Швейцарії з Карлових Вар: 2 дні автобусом, Рейнський водоспад, Цюрих, Берн і Люцерн, гід, готель у Цюриху та сніданок. Забронюйте місце."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Switzerland tour from Karlovy Vary fits the Rhine Falls, Zurich, Bern, Interlaken and Lucerne into one weekend, with a stop in the Principality of Liechtenstein on the way back. You travel by bus with a guide and sleep in a hotel in Zurich."
+        ],
+        "cs": [
+          "Zájezd do Švýcarska z Karlových Varů spojuje do jednoho víkendu Rýnské vodopády, Curych, Bern, Interlaken a Lucern a na zpáteční cestě ještě zastávku v Lichtenštejnském knížectví. Jedete autobusem s průvodcem a spíte v hotelu v Curychu."
+        ],
+        "de": [
+          "Die Reise in die Schweiz ab Karlsbad (Karlovy Vary) führt Sie an einem Wochenende zum Rheinfall, nach Zürich, Bern, Interlaken und Luzern, und auf dem Rückweg halten Sie im Fürstentum Liechtenstein. Sie reisen mit Bus und Guide und übernachten in einem Hotel in Zürich."
+        ],
+        "ru": [
+          "Экскурсия в Швейцарию из Карловых Вар за одни выходные охватывает Рейнский водопад, Цюрих, Берн, Интерлакен и Люцерн, а на обратном пути — остановку в княжестве Лихтенштейн. Вы едете на автобусе с гидом и ночуете в отеле в Цюрихе."
+        ],
+        "uk": [
+          "Екскурсія до Швейцарії з Карлових Вар за одні вихідні охоплює Рейнський водоспад, Цюрих, Берн, Інтерлакен і Люцерн, а на зворотному шляху — зупинку в князівстві Ліхтенштейн. Ви їдете автобусом із гідом і ночуєте в готелі в Цюриху."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Saturday: the Rhine Falls and Zurich",
+        "cs": "Sobota: Rýnské vodopády a Curych",
+        "de": "Samstag: Rheinfall und Zürich",
+        "ru": "Суббота: Рейнский водопад и Цюрих",
+        "uk": "Субота: Рейнський водоспад і Цюрих"
+      },
+      "paragraphs": {
+        "en": [
+          "The Rhine Falls (Rheinfall) near Schaffhausen are the largest waterfall in Europe: about 150 metres wide and 23 metres high. You see them from the viewing platform by Laufen Castle, close enough to hear the roar of the water.",
+          "Zurich is the largest city in Switzerland. On a guided walk you see its medieval old town, the 17th-century Town Hall and the embankment of the River Limmat. The evening is free for dinner, shopping or a walk by the lake."
+        ],
+        "cs": [
+          "Rýnské vodopády (Rheinfall) u Schaffhausenu jsou největší v Evropě: asi 150 metrů široké a 23 metrů vysoké. Uvidíte je z vyhlídkové plošiny u zámku Laufen, odkud je dobře slyšet hukot vody.",
+          "Curych je největší město Švýcarska. Při procházce s průvodcem uvidíte středověké staré město, radnici ze 17. století a nábřeží řeky Limmat. Večer máte volno na večeři, nákupy nebo procházku k jezeru."
+        ],
+        "de": [
+          "Der Rheinfall bei Schaffhausen ist der größte Wasserfall Europas: rund 150 Meter breit und 23 Meter hoch. Sie sehen ihn von der Aussichtsplattform beim Schloss Laufen, wo das Tosen des Wassers gut zu hören ist.",
+          "Zürich ist die größte Stadt der Schweiz. Beim Stadtrundgang mit Ihrem Guide sehen Sie die mittelalterliche Altstadt, das Rathaus aus dem 17. Jahrhundert und das Ufer der Limmat. Der Abend ist frei für ein Abendessen, einen Einkaufsbummel oder einen Spaziergang am See."
+        ],
+        "ru": [
+          "Рейнский водопад (Rheinfall) у Шаффхаузена — крупнейший в Европе: около 150 метров в ширину и 23 метра в высоту. Вы увидите его со смотровой площадки у замка Лауфен, где хорошо слышен грохот воды.",
+          "Цюрих — самый большой город Швейцарии. На пешеходной экскурсии с гидом вы увидите средневековый Старый город, ратушу XVII века и набережную реки Лиммат. Вечер свободен: можно поужинать, пройтись по магазинам или погулять у озера."
+        ],
+        "uk": [
+          "Рейнський водоспад (Rheinfall) біля Шаффгаузена — найбільший у Європі: близько 150 метрів завширшки та 23 метри заввишки. Ви побачите його з оглядового майданчика біля замку Лауфен, де добре чути гуркіт води.",
+          "Цюрих — найбільше місто Швейцарії. На пішохідній екскурсії з гідом ви побачите середньовічне Старе місто, ратушу XVII століття та набережну річки Ліммат. Вечір вільний: можна повечеряти, пройтися крамницями або прогулятися біля озера."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Sunday morning: Bern and Interlaken",
+        "cs": "Neděle dopoledne: Bern a Interlaken",
+        "de": "Sonntagvormittag: Bern und Interlaken",
+        "ru": "Воскресное утро: Берн и Интерлакен",
+        "uk": "Недільний ранок: Берн та Інтерлакен"
+      },
+      "paragraphs": {
+        "en": [
+          "Bern is the seat of the Swiss government. Its old town, a UNESCO World Heritage site since 1983, has about six kilometres of covered arcades and many painted fountains. The bear is the symbol of the city.",
+          "Interlaken lies between Lake Thun and Lake Brienz, below the peaks of the Bernese Alps. In clear weather you can see the Jungfrau from the town. You have free time here for lunch and a walk."
+        ],
+        "cs": [
+          "V Bernu sídlí švýcarská vláda. Staré město je od roku 1983 na seznamu světového dědictví UNESCO a má asi šest kilometrů krytých podloubí a řadu barevných kašen. Symbolem města je medvěd.",
+          "Interlaken leží mezi Thunským a Brienzským jezerem pod vrcholy Bernských Alp. Za jasného počasí je z města vidět Jungfrau. Máte tu volno na oběd a procházku."
+        ],
+        "de": [
+          "Bern ist Sitz der Schweizer Regierung. Die Altstadt gehört seit 1983 zum UNESCO-Welterbe und hat rund sechs Kilometer Lauben, so heißen hier die Arkaden, und viele bemalte Brunnen. Das Wappentier der Stadt ist der Bär.",
+          "Interlaken liegt zwischen Thunersee und Brienzersee am Fuß der Berner Alpen. Bei klarem Wetter sieht man vom Ort aus die Jungfrau. Hier haben Sie freie Zeit für das Mittagessen und einen Spaziergang."
+        ],
+        "ru": [
+          "В Берне находится правительство Швейцарии. Старый город с 1983 года входит в список Всемирного наследия ЮНЕСКО: здесь около шести километров крытых аркад и много расписных фонтанов. Символ города — медведь.",
+          "Интерлакен расположен между Тунским и Бриенцским озёрами, у подножия Бернских Альп. В ясную погоду из города видна гора Юнгфрау. Здесь у вас будет свободное время на обед и прогулку."
+        ],
+        "uk": [
+          "У Берні розташований уряд Швейцарії. Старе місто з 1983 року входить до списку Світової спадщини ЮНЕСКО: тут близько шести кілометрів критих аркад і багато розписних фонтанів. Символ міста — ведмідь.",
+          "Інтерлакен розташований між Тунським і Брієнцським озерами, біля підніжжя Бернських Альп. У ясну погоду з міста видно гору Юнгфрау. Тут у вас буде вільний час на обід і прогулянку."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Lucerne and Liechtenstein",
+        "cs": "Lucern a Lichtenštejnsko",
+        "de": "Luzern und Liechtenstein",
+        "ru": "Люцерн и Лихтенштейн",
+        "uk": "Люцерн і Ліхтенштейн"
+      },
+      "paragraphs": {
+        "en": [
+          "A winding mountain road takes you to Lucerne, on the shore of Lake Lucerne. Its landmark is the Chapel Bridge (Kapellbrucke), a covered wooden bridge from the 14th century with a stone water tower beside it. The Lion Monument, carved into a rock face, remembers the Swiss Guards who died in Paris in 1792.",
+          "On the way home you stop in Liechtenstein, one of the smallest countries in Europe. The prince's castle stands on the hillside above the capital, Vaduz."
+        ],
+        "cs": [
+          "Horskou silnicí plnou zatáček přijedete do Lucernu na břehu Lucernského jezera. Poznáte ho podle Kapličkového mostu (Kapellbrücke), krytého dřevěného mostu ze 14. století s kamennou vodárenskou věží. Pomník lva vytesaný do skály připomíná švýcarské gardisty, kteří padli v Paříži roku 1792.",
+          "Cestou domů zastavíte v Lichtenštejnsku, jedné z nejmenších zemí Evropy. Nad hlavním městem Vaduz stojí ve svahu knížecí zámek."
+        ],
+        "de": [
+          "Über eine kurvenreiche Bergstraße kommen Sie nach Luzern am Vierwaldstättersee. Das Wahrzeichen der Stadt ist die Kapellbrücke, eine gedeckte Holzbrücke aus dem 14. Jahrhundert, mit dem steinernen Wasserturm. Das in den Fels gehauene Löwendenkmal erinnert an die Schweizergardisten, die 1792 in Paris fielen.",
+          "Auf dem Heimweg halten Sie in Liechtenstein, einem der kleinsten Länder Europas. Am Hang über dem Hauptort Vaduz steht das Schloss des Fürsten."
+        ],
+        "ru": [
+          "По горному серпантину вы приедете в Люцерн на берегу Фирвальдштетского озера. Главный символ города — Капелльбрюкке, крытый деревянный мост XIV века с каменной водонапорной башней. Высеченный в скале «Умирающий лев» напоминает о швейцарских гвардейцах, погибших в Париже в 1792 году.",
+          "По дороге домой вы остановитесь в Лихтенштейне, одной из самых маленьких стран Европы. На склоне над столицей, Вадуцем, стоит княжеский замок."
+        ],
+        "uk": [
+          "Гірським серпантином ви приїдете до Люцерна на березі Фірвальдштетського озера. Головний символ міста — Капельбрюкке, критий дерев’яний міст XIV століття з кам’яною водонапірною вежею. Висічений у скелі «Вмираючий лев» нагадує про швейцарських гвардійців, які загинули в Парижі 1792 року.",
+          "Дорогою додому ви зупинитеся в Ліхтенштейні, одній із найменших країн Європи. На схилі над столицею, Вадуцом, стоїть княжий замок."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. Both days start early, and the times depend on traffic. Bring comfortable shoes and a light jacket, because it is cooler in the mountains. Pack your passport or, if you are an EU citizen, your identity card, and travel insurance. Switzerland and Liechtenstein belong to the Schengen area but not to the EU, and the local currency is the Swiss franc."
+        ],
+        "cs": [
+          "Zájezd je v ruštině. Oba dny začínají brzy a časy závisí na provozu. Vezměte si pohodlné boty a lehkou bundu, na horách bývá chladněji. Nezapomeňte na cestovní pas, nebo jste-li občanem EU, občanský průkaz, a na cestovní pojištění. Švýcarsko a Lichtenštejnsko patří do schengenského prostoru, ale ne do EU, a místní měnou je švýcarský frank."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Beide Tage beginnen früh, und die Zeiten hängen vom Verkehr ab. Nehmen Sie bequeme Schuhe und eine leichte Jacke mit, denn in den Bergen ist es kühler. Denken Sie an Ihren Reisepass oder als EU-Bürger an Ihren Personalausweis und an eine Reiseversicherung. Die Schweiz und Liechtenstein gehören zum Schengen-Raum, aber nicht zur EU. Die Landeswährung ist der Schweizer Franken."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Оба дня начинаются рано, а время зависит от дорожной ситуации. Возьмите удобную обувь и лёгкую куртку: в горах прохладнее. Не забудьте паспорт (гражданам ЕС достаточно удостоверения личности) и туристическую страховку. Швейцария и Лихтенштейн входят в Шенгенскую зону, но не в ЕС, а местная валюта — швейцарский франк."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Обидва дні починаються рано, а час залежить від дорожньої ситуації. Візьміть зручне взуття та легку куртку: у горах прохолодніше. Не забудьте паспорт (громадянам ЄС достатньо посвідчення особи) і туристичну страховку. Швейцарія та Ліхтенштейн входять до Шенгенської зони, але не до ЄС, а місцева валюта — швейцарський франк."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting for the Swiss weekend",
+        "cs": "Sraz před víkendem ve Švýcarsku",
+        "de": "Treffen für das Wochenende in der Schweiz",
+        "ru": "Сбор перед выходными в Швейцарии",
+        "uk": "Збір перед вихідними у Швейцарії"
+      },
+      "description": {
+        "en": [
+          "The weekend in Switzerland starts early on Saturday morning at the meeting point in Karlovy Vary shown on the map."
+        ],
+        "cs": [
+          "Víkend ve Švýcarsku začíná v sobotu brzy ráno na místě setkání v Karlových Varech, které najdete na mapě."
+        ],
+        "de": [
+          "Das Wochenende in der Schweiz beginnt am frühen Samstagmorgen an dem Treffpunkt in Karlsbad, der auf der Karte zu sehen ist."
+        ],
+        "ru": [
+          "Выходные в Швейцарии начинаются рано утром в субботу на месте встречи в Карловых Варах, отмеченном на карте."
+        ],
+        "uk": [
+          "Вихідні у Швейцарії починаються рано вранці в суботу на місці зустрічі в Карлових Варах, позначеному на карті."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 600,
+      "title": {
+        "en": "Bus journey to the Rhine Falls",
+        "cs": "Cesta autobusem k Rýnským vodopádům",
+        "de": "Busfahrt zum Rheinfall",
+        "ru": "Дорога к Рейнскому водопаду",
+        "uk": "Дорога до Рейнського водоспаду"
+      },
+      "description": {
+        "en": [
+          "You travel through Bavaria with stops along the way and reach the falls in the afternoon."
+        ],
+        "cs": [
+          "Jedete přes Bavorsko s přestávkami cestou a k vodopádům přijedete odpoledne."
+        ],
+        "de": [
+          "Sie fahren mit Pausen durch Bayern und kommen am Nachmittag am Rheinfall an."
+        ],
+        "ru": [
+          "Вы едете через Баварию с остановками по пути и приезжаете к водопаду во второй половине дня."
+        ],
+        "uk": [
+          "Ви їдете через Баварію із зупинками дорогою та приїжджаєте до водоспаду в другій половині дня."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Day 1: the Rhine Falls",
+        "cs": "1. den: Rýnské vodopády",
+        "de": "Tag 1: Rheinfall",
+        "ru": "День 1: Рейнский водопад",
+        "uk": "День 1: Рейнський водоспад"
+      },
+      "description": {
+        "en": [
+          "You see the falls from the viewing platform by Laufen Castle and have time for photos. Then the bus takes the group to Zurich."
+        ],
+        "cs": [
+          "Vodopády si prohlédnete z vyhlídkové plošiny u zámku Laufen a máte čas na fotografie. Potom autobus pokračuje do Curychu."
+        ],
+        "de": [
+          "Sie sehen den Rheinfall von der Aussichtsplattform beim Schloss Laufen und haben Zeit für Fotos. Danach bringt der Bus die Gruppe nach Zürich."
+        ],
+        "ru": [
+          "Вы смотрите на водопад со смотровой площадки у замка Лауфен, есть время на фотографии. Затем автобус везёт группу в Цюрих."
+        ],
+        "uk": [
+          "Ви дивитеся на водоспад з оглядового майданчика біля замку Лауфен, є час на фотографії. Потім автобус везе групу до Цюриха."
+        ]
+      }
+    },
+    {
+      "icon": "building",
+      "durationMinutes": 960,
+      "title": {
+        "en": "Zurich: guided walk and hotel night",
+        "cs": "Curych: prohlídka a noc v hotelu",
+        "de": "Zürich: Stadtrundgang und Hotelnacht",
+        "ru": "Цюрих: экскурсия и ночь в отеле",
+        "uk": "Цюрих: екскурсія та ніч у готелі"
+      },
+      "description": {
+        "en": [
+          "You check in at the hotel and walk through the old town with your guide, past the Town Hall and along the Limmat. The evening is free. In the morning you have breakfast at the hotel."
+        ],
+        "cs": [
+          "Ubytujete se v hotelu a s průvodcem projdete staré město kolem radnice a po nábřeží Limmatu. Večer máte volno. Ráno posnídáte v hotelu."
+        ],
+        "de": [
+          "Sie checken im Hotel ein und gehen mit Ihrem Guide durch die Altstadt, am Rathaus vorbei und an der Limmat entlang. Der Abend ist frei. Am Morgen frühstücken Sie im Hotel."
+        ],
+        "ru": [
+          "Вы заселяетесь в отель и гуляете с гидом по Старому городу, мимо ратуши и по набережной Лиммата. Вечер свободен. Утром вы завтракаете в отеле."
+        ],
+        "uk": [
+          "Ви заселяєтеся в готель і гуляєте з гідом Старим містом, повз ратушу та набережною Ліммату. Вечір вільний. Уранці ви снідаєте в готелі."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Day 2: Bern with a guide",
+        "cs": "2. den: Bern s průvodcem",
+        "de": "Tag 2: Bern mit Guide",
+        "ru": "День 2: Берн с гидом",
+        "uk": "День 2: Берн із гідом"
+      },
+      "description": {
+        "en": [
+          "The bus takes you from Zurich to Bern, where your guide shows you the old town with its arcades and fountains. Then you continue to Interlaken."
+        ],
+        "cs": [
+          "Autobusem přejedete z Curychu do Bernu, kde vám průvodce ukáže staré město s podloubími a kašnami. Potom pokračujete do Interlakenu."
+        ],
+        "de": [
+          "Der Bus bringt Sie von Zürich nach Bern, wo Ihr Guide Ihnen die Altstadt mit ihren Lauben und Brunnen zeigt. Danach geht es weiter nach Interlaken."
+        ],
+        "ru": [
+          "Автобус везёт вас из Цюриха в Берн, где гид показывает Старый город с аркадами и фонтанами. Затем вы едете в Интерлакен."
+        ],
+        "uk": [
+          "Автобус везе вас із Цюриха до Берна, де гід показує Старе місто з аркадами та фонтанами. Потім ви їдете до Інтерлакена."
+        ]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Free time in Interlaken",
+        "cs": "Volný čas v Interlakenu",
+        "de": "Freie Zeit in Interlaken",
+        "ru": "Свободное время в Интерлакене",
+        "uk": "Вільний час в Інтерлакені"
+      },
+      "description": {
+        "en": [
+          "Time on your own for lunch, a walk and the view of the Alps."
+        ],
+        "cs": [
+          "Čas pro sebe na oběd, procházku a výhled na Alpy."
+        ],
+        "de": [
+          "Zeit für Sie allein: für das Mittagessen, einen Spaziergang und den Blick auf die Alpen."
+        ],
+        "ru": [
+          "Время для обеда, прогулки и вида на Альпы."
+        ],
+        "uk": [
+          "Час для обіду, прогулянки та краєвиду на Альпи."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Lucerne with a guide",
+        "cs": "Lucern s průvodcem",
+        "de": "Luzern mit Guide",
+        "ru": "Люцерн с гидом",
+        "uk": "Люцерн із гідом"
+      },
+      "description": {
+        "en": [
+          "You take the winding mountain road to Lucerne. Your guide shows you the lake, the Chapel Bridge and the Lion Monument."
+        ],
+        "cs": [
+          "Horskou silnicí přejedete do Lucernu. Průvodce vám ukáže jezero, Kapličkový most a Pomník lva."
+        ],
+        "de": [
+          "Über die kurvenreiche Bergstraße fahren Sie nach Luzern. Ihr Guide zeigt Ihnen den See, die Kapellbrücke und das Löwendenkmal."
+        ],
+        "ru": [
+          "По горному серпантину вы едете в Люцерн. Гид показывает озеро, мост Капелльбрюкке и памятник «Умирающий лев»."
+        ],
+        "uk": [
+          "Гірським серпантином ви їдете до Люцерна. Гід показує озеро, міст Капельбрюкке та пам’ятник «Вмираючий лев»."
+        ]
+      }
+    },
+    {
+      "icon": "map-marker",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Stop in Liechtenstein",
+        "cs": "Zastávka v Lichtenštejnsku",
+        "de": "Stopp in Liechtenstein",
+        "ru": "Остановка в Лихтенштейне",
+        "uk": "Зупинка в Ліхтенштейні"
+      },
+      "description": {
+        "en": [
+          "You drive to Vaduz, the capital of the principality, for a short stop. You see the castle on the hill from outside."
+        ],
+        "cs": [
+          "Přejedete do Vaduzu, hlavního města knížectví, na krátkou zastávku. Zámek na kopci uvidíte zvenčí."
+        ],
+        "de": [
+          "Sie fahren nach Vaduz, in den Hauptort des Fürstentums, und machen dort einen kurzen Halt. Das Schloss am Hang sehen Sie von außen."
+        ],
+        "ru": [
+          "Вы едете в Вадуц, столицу княжества, на короткую остановку. Замок на холме осматривается снаружи."
+        ],
+        "uk": [
+          "Ви їдете до Вадуца, столиці князівства, на коротку зупинку. Замок на пагорбі оглядають зовні."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 360,
+      "title": {
+        "en": "Night journey to Karlovy Vary",
+        "cs": "Noční cesta do Karlových Varů",
+        "de": "Nachtfahrt nach Karlsbad",
+        "ru": "Ночная дорога в Карловы Вары",
+        "uk": "Нічна дорога до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "In the evening the bus sets off home and drives into the night."
+        ],
+        "cs": [
+          "Večer se autobus vydává na cestu domů a jede do noci."
+        ],
+        "de": [
+          "Am Abend macht sich der Bus auf den Heimweg und fährt bis in die Nacht."
+        ],
+        "ru": [
+          "Вечером автобус отправляется домой и едет до глубокой ночи."
+        ],
+        "uk": [
+          "Увечері автобус вирушає додому та їде до пізньої ночі."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The tour ends back at the meeting point in the night from Sunday to Monday. The exact time depends on traffic."
+        ],
+        "cs": [
+          "Zájezd končí opět na místě setkání v noci z neděle na pondělí. Přesný čas závisí na provozu."
+        ],
+        "de": [
+          "Die Reise endet in der Nacht von Sonntag auf Montag wieder am Treffpunkt. Die genaue Zeit hängt vom Verkehr ab."
+        ],
+        "ru": [
+          "Экскурсия завершается в ночь с воскресенья на понедельник на месте встречи, где и начиналась. Точное время зависит от дорожной ситуации."
+        ],
+        "uk": [
+          "Екскурсія завершується в ніч із неділі на понеділок на місці зустрічі, де й починалася. Точний час залежить від дорожньої ситуації."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Bus transport",
+        "cs": "Doprava autobusem",
+        "de": "Busfahrt",
+        "ru": "Проезд на автобусе",
+        "uk": "Проїзд автобусом"
+      },
+      "text": {
+        "en": "From Karlovy Vary to Switzerland and Liechtenstein and back",
+        "cs": "Z Karlových Varů do Švýcarska a Lichtenštejnska a zpět",
+        "de": "Von Karlsbad in die Schweiz und nach Liechtenstein und zurück",
+        "ru": "Из Карловых Вар в Швейцарию и Лихтенштейн и обратно",
+        "uk": "З Карлових Вар до Швейцарії та Ліхтенштейну й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "de": "Guide",
+        "ru": "Гид",
+        "uk": "Гід"
+      },
+      "text": {
+        "en": "Certified Russian-speaking guide for the whole tour, with guided walks in Zurich, Bern and Lucerne",
+        "cs": "Certifikovaný rusky mluvící průvodce po celou dobu zájezdu, s prohlídkami Curychu, Bernu a Lucernu",
+        "de": "Zertifizierter russischsprachiger Guide für die ganze Reise, mit Rundgängen in Zürich, Bern und Luzern",
+        "ru": "Сертифицированный русскоязычный гид на протяжении всей поездки, с экскурсиями по Цюриху, Берну и Люцерну",
+        "uk": "Сертифікований російськомовний гід протягом усієї поїздки, з екскурсіями Цюрихом, Берном і Люцерном"
+      }
+    },
+    {
+      "title": {
+        "en": "Hotel and breakfast",
+        "cs": "Hotel a snídaně",
+        "de": "Hotel und Frühstück",
+        "ru": "Отель и завтрак",
+        "uk": "Готель і сніданок"
+      },
+      "text": {
+        "en": "One night in a hotel in Zurich, with breakfast",
+        "cs": "Jedna noc v hotelu v Curychu se snídaní",
+        "de": "Eine Nacht in einem Hotel in Zürich, mit Frühstück",
+        "ru": "Одна ночь в отеле в Цюрихе с завтраком",
+        "uk": "Одна ніч у готелі в Цюриху зі сніданком"
+      }
+    },
+    {
+      "title": {
+        "en": "Rhine Falls platform",
+        "cs": "Plošina u Rýnských vodopádů",
+        "de": "Plattform am Rheinfall",
+        "ru": "Площадка у Рейнского водопада",
+        "uk": "Майданчик біля Рейнського водоспаду"
+      },
+      "text": {
+        "en": "Visit to the viewing platform by Laufen Castle",
+        "cs": "Návštěva vyhlídkové plošiny u zámku Laufen",
+        "de": "Besuch der Aussichtsplattform beim Schloss Laufen",
+        "ru": "Посещение смотровой площадки у замка Лауфен",
+        "uk": "Відвідування оглядового майданчика біля замку Лауфен"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Museum tickets",
+        "cs": "Vstupenky do muzeí",
+        "de": "Eintrittskarten für Museen",
+        "ru": "Билеты в музеи",
+        "uk": "Квитки до музеїв"
+      },
+      "text": {
+        "en": "For museums you choose to visit in your free time",
+        "cs": "Do muzeí, která si vyberete ve volném čase",
+        "de": "Für Museen, die Sie in Ihrer freien Zeit besuchen möchten",
+        "ru": "В музеи, которые вы захотите посетить в свободное время",
+        "uk": "До музеїв, які ви захочете відвідати у вільний час"
+      }
+    },
+    {
+      "title": {
+        "en": "Lunches and dinners",
+        "cs": "Obědy a večeře",
+        "de": "Mittag- und Abendessen",
+        "ru": "Обеды и ужины",
+        "uk": "Обіди та вечері"
+      },
+      "text": {
+        "en": "Bring water and a snack for the journey, and a card, euros or Swiss francs for meals.",
+        "cs": "Na cestu si vezměte vodu a svačinu, na jídlo kartu, eura nebo švýcarské franky.",
+        "de": "Nehmen Sie Wasser und einen Snack für die Fahrt mit und für das Essen eine Karte, Euro oder Schweizer Franken.",
+        "ru": "Возьмите в дорогу воду и перекус, а для оплаты еды — карту, евро или швейцарские франки.",
+        "uk": "Візьміть у дорогу воду та перекус, а для оплати їжі — картку, євро або швейцарські франки."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-lucerne-chapel-bridge-pilatus.jpg",
+      "shows": "Chapel Bridge and Water Tower on the Reuss with Mount Pilatus behind",
+      "alt": "Chapel Bridge and the stone Water Tower in Lucerne at dusk with Mount Pilatus behind",
+      "source": "https://www.pexels.com/photo/scenic-view-of-chapel-bridge-and-mount-pilatus-lucerne-39415961/",
+      "photographer": "Tushar Mahajan",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "02-rhine-falls-rock.jpg",
+      "shows": "Rhine Falls with the rock and the Swiss flag in the middle",
+      "alt": "Rhine Falls in Switzerland with the rock in the middle and a Swiss flag on top",
+      "source": "https://unsplash.com/photos/rhine-falls-and-rocky-island-switzerland-FixyBsiXYLA",
+      "photographer": "Ethan Feng",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "03-zurich-limmat-sunset.jpg",
+      "shows": "River Limmat at sunset with St Peter's and the Grossmunster towers",
+      "alt": "River Limmat in Zurich under a pink sunset sky with the twin towers of the Grossmunster",
+      "source": "https://unsplash.com/photos/cityscape-with-river-and-historic-buildings-at-sunset-5oiGnDYHxjQ",
+      "photographer": "Claudio Schwarz",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "04-bern-aare-old-bridge.jpg",
+      "shows": "Turquoise Aare with the Untertorbrucke bridge and old houses",
+      "alt": "Turquoise River Aare in Bern with an old stone bridge and red-roofed houses",
+      "source": "https://www.pexels.com/photo/scenic-view-of-bern-s-aare-river-and-historic-bridge-40735701/",
+      "photographer": "Luka Franzi",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "05-interlaken-from-above.jpg",
+      "shows": "Interlaken and the Aare from above with the Alps behind",
+      "alt": "Interlaken from above with the River Aare and the snowy peaks of the Bernese Alps",
+      "source": "https://www.pexels.com/photo/aerial-view-of-interlaken-with-swiss-alps-37995173/",
+      "photographer": "Baublewave",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "06-vaduz-castle.jpg",
+      "shows": "Vaduz Castle above a green meadow",
+      "alt": "Vaduz Castle in Liechtenstein above a green meadow on a sunny day",
+      "source": "https://www.pexels.com/photo/a-vaduz-castle-near-the-green-grass-field-13895514/",
+      "photographer": "Benni Fish",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "07-zurich-old-town-aerial.jpg",
+      "shows": "Zurich from the air with the Limmat, Limmatquai and the Grossmunster",
+      "alt": "Zurich old town from above with the River Limmat and the twin towers of the Grossmunster",
+      "source": "https://www.pexels.com/photo/aerial-view-of-zurich-cityscape-with-river-and-historic-buildings-28445206/",
+      "photographer": "OConnor Studios",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    }
+  ]
+}

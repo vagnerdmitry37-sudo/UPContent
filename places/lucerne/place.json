@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Lucerne",
+    "cs": "Lucern",
+    "de": "Luzern",
+    "ru": "Люцерн",
+    "uk": "Люцерн"
+  },
+  "description": {
+    "en": "A Swiss city on Lake Lucerne, known for the covered wooden Chapel Bridge, the Water Tower and the Lion Monument.",
+    "cs": "Švýcarské město u Lucernského jezera, známé krytým dřevěným Kapličkovým mostem, vodárenskou věží a Pomníkem lva.",
+    "de": "Schweizer Stadt am Vierwaldstättersee, bekannt für die gedeckte Kapellbrücke aus Holz, den Wasserturm und das Löwendenkmal.",
+    "ru": "Швейцарский город на Фирвальдштетском озере, известный крытым деревянным мостом Капелльбрюкке, водонапорной башней и памятником «Умирающий лев».",
+    "uk": "Швейцарське місто на Фірвальдштетському озері, відоме критим дерев’яним мостом Капельбрюкке, водонапірною вежею та пам’ятником «Вмираючий лев»."
+  },
+  "images": [
+    {
+      "file": "01-lucerne-chapel-bridge-water-tower.jpg",
+      "source": "https://www.pexels.com/photo/lucerne-cityscape-with-chapel-bridge-and-water-tower-18429608/",
+      "photographer": "Adrien Olichon",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-29",
+      "alt": "Chapel Bridge and Water Tower in Lucerne reflected in the River Reuss"
+    }
+  ],
+  "verify": []
+}

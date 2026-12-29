@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Zurich",
+    "cs": "Curych",
+    "de": "Zürich",
+    "ru": "Цюрих",
+    "uk": "Цюрих"
+  },
+  "description": {
+    "en": "The largest city in Switzerland, where the River Limmat leaves Lake Zurich, with a medieval old town on both banks.",
+    "cs": "Největší město Švýcarska, kde řeka Limmat vytéká z Curyšského jezera, se středověkým starým městem na obou březích.",
+    "de": "Die größte Stadt der Schweiz am Ausfluss der Limmat aus dem Zürichsee, mit einer mittelalterlichen Altstadt an beiden Ufern.",
+    "ru": "Самый большой город Швейцарии у истока реки Лиммат из Цюрихского озера, со средневековым Старым городом на обоих берегах.",
+    "uk": "Найбільше місто Швейцарії, де річка Ліммат витікає з Цюрихського озера, із середньовічним Старим містом на обох берегах."
+  },
+  "images": [
+    {
+      "file": "01-zurich-old-town-evening.jpg",
+      "source": "https://www.pexels.com/photo/panoramic-view-of-zurich-cityscape-at-dusk-36549289/",
+      "photographer": "Natalia Sevruk",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-29",
+      "alt": "Old town of Zurich in warm evening light with a green church spire"
+    }
+  ],
+  "verify": []
+}

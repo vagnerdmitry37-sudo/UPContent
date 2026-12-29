@@ -11,3 +11,4 @@ One line per page, used to avoid near-duplicates. Add the user's approved descri
 | Karlovy Vary Walking Tour: Colonnades & Hot Springs | Karlovy Vary walking tour in Russian: 1.5 hours among the colonnades, with mineral water tasting, the Hot Spring (Vridlo) and Grandhotel Pupp. Book your tour. | 158 |
 | Shared Transfer from Prague Airport to Karlovy Vary | Shared transfer from Prague Airport to Karlovy Vary: your driver meets you in arrivals and takes you to your hotel. Pay only for your seat. Book your transfer. | 159 |
 | Pilsen Day Trip from Karlovy Vary: Pilsner Urquell Brewery | Pilsen day trip from Karlovy Vary: the old town with St Bartholomew's Cathedral and the Pilsner Urquell brewery tour with a tasting in its cellars. | 147 |
+| Switzerland 2-Day Tour from Karlovy Vary: Zurich & Lucerne | Switzerland tour from Karlovy Vary: two days by bus to the Rhine Falls, Zurich, Bern and Lucerne, with a guide, a Zurich hotel and breakfast. Book your place. | 158 |

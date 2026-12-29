@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Interlaken",
+    "cs": "Interlaken",
+    "de": "Interlaken",
+    "ru": "Интерлакен",
+    "uk": "Інтерлакен"
+  },
+  "description": {
+    "en": "A Swiss town between Lake Thun and Lake Brienz, below the Bernese Alps with the Eiger, Monch and Jungfrau.",
+    "cs": "Švýcarské město mezi Thunským a Brienzským jezerem pod Bernskými Alpami s vrcholy Eiger, Mönch a Jungfrau.",
+    "de": "Schweizer Ort zwischen Thunersee und Brienzersee am Fuß der Berner Alpen mit Eiger, Mönch und Jungfrau.",
+    "ru": "Швейцарский город между Тунским и Бриенцским озёрами у подножия Бернских Альп с вершинами Эйгер, Мёнх и Юнгфрау.",
+    "uk": "Швейцарське місто між Тунським і Брієнцським озерами біля підніжжя Бернських Альп із вершинами Ейгер, Менх і Юнгфрау."
+  },
+  "images": [
+    {
+      "file": "01-interlaken-lake-mountains.jpg",
+      "source": "https://www.pexels.com/photo/view-of-interlaken-from-the-harder-kulm-mountain-in-switzerland-13818274/",
+      "photographer": "Paintalia",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-29",
+      "alt": "View from Harder Kulm over a turquoise lake, green fields and mountains at Interlaken"
+    }
+  ],
+  "verify": []
+}

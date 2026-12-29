@@ -42,3 +42,7 @@ Reserve: Pixabay [2132365](https://pixabay.com/photos/nuremberg-hangman-bridge-b
 ## Sources
 
 Read on 2026-12-22 (search results): [Beautiful Fountain](https://nuernberg.de/internet/stadtportal_e/beautiful_fountain.html), [Durer's House](https://museums.nuernberg.de/albrecht-duerer-house/general-information).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data. Open question: the description gives 2 to 2.5 hours each way, the Plan about 3 hours back.

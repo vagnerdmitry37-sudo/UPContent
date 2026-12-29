@@ -25,3 +25,7 @@ The photo in [images/](images/) is **4:3** JPEG, 0.36 MB.
 - Included (2026-12-03, `transfer-inclusions`): rows 1, 2, 4, 9, 10 and 13 (child seats free on request, confirmed by you on 2026-12-03; no notice period stated because none is confirmed). TBD rows that would add items: free waiting time (5), fuel/tolls/parking (11), driver's languages (17), air-conditioning (18).
 - Not included (2026-12-03): rows 20 (tips) and 22 (route changes after departure), both confirmed by you on 2026-12-03. TBD rows that could add items: extra stops (15), extra waiting time (19), luggage and bulky items (14).
 - Route facts kept for a possible route line: about 115-135 km, about 1.5 h via the D6 ([Rome2rio](https://www.rome2rio.com/s/Prague-Airport-Terminal-1-2/Karlovy-Vary), [FlixBus](https://www.flixbus.com/bus-routes/bus-prague-airport-karlovy-vary), [ADAC](https://maps.adac.de/routenplaner/route-von-prag-nach-karlsbad)).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

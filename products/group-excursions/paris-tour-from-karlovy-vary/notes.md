@@ -28,3 +28,7 @@ All free for commercial use with no credit required. Each license was checked on
 ## Sources
 
 - As for the tour from Prague. General knowledge: the twelve avenues at the Arc de Triomphe, the Eiffel company.
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

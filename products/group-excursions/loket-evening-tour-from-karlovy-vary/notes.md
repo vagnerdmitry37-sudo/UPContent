@@ -35,3 +35,7 @@ All six are free for commercial use with no credit required, 4:3, and none is us
 ## Sources
 
 Read on 2026-12-21: [brewery](https://pivovarloket.cz/vyroba-piva/), [its beers](https://pivovarloket.cz/nase-piva/), [castle history](https://www.hradloket.cz/hrad-loket/), [castle opening hours](https://www.hradloket.cz/pokladna/), [Casino Royale](https://en.wikipedia.org/wiki/Loket_Castle).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

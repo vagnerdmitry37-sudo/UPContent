@@ -41,8 +41,8 @@
     "en": "Vienna day trip from Karlovy Vary: a guided walk through the Hofburg courtyards and the old town to St Stephen's Cathedral, with free time in the city.",
     "cs": "Výlet do Vídně z Karlových Varů: procházka s průvodcem nádvořími Hofburgu a starým městem ke katedrále sv. Štěpána a volný čas ve městě.",
     "de": "Tagesausflug nach Wien ab Karlsbad: Rundgang mit Guide durch die Höfe der Hofburg und die Altstadt zum Stephansdom, dazu freie Zeit in der Stadt.",
-    "ru": "Экскурсия в Вену из Карловых Вар: прогулка с гидом по дворам Хофбурга и старому городу к собору Святого Стефана и свободное время в городе.",
-    "uk": "Екскурсія до Відня з Карлових Вар: прогулянка з гідом дворами Гофбурга та старим містом до собору Святого Стефана й вільний час у місті."
+    "ru": "Экскурсия в Вену из Карловых Вар: прогулка с гидом по дворам Хофбурга и старому городу к собору Святого Стефана и свободное время в Вене.",
+    "uk": "Екскурсія до Відня з Карлових Вар: прогулянка з гідом дворами Гофбурга та старим містом до собору Святого Стефана й вільний час у Відні."
   },
   "description": [
     {
@@ -56,7 +56,7 @@
           "Během jedné dlouhé soboty projdete s průvodcem staré město, užijete si volný čas ve městě a v noci jste zpět v Karlových Varech."
         ],
         "de": [
-          "Dieser Tagesausflug führt Sie von Karlsbad (Karlovy Vary) in die Hauptstadt Österreichs, jahrhundertelang Sitz der Habsburger. Das historische Zentrum gehört zum UNESCO-Welterbe.",
+          "Der Tagesausflug nach Wien ab Karlsbad (Karlovy Vary) führt Sie in die Hauptstadt Österreichs, jahrhundertelang Sitz der Habsburger. Das historische Zentrum gehört zum UNESCO-Welterbe.",
           "An einem langen Samstag gehen Sie mit Ihrem Guide durch die Altstadt, haben freie Zeit in der Stadt und sind in der Nacht wieder in Karlsbad."
         ],
         "ru": [
@@ -117,12 +117,12 @@
           "Sie gehen durch die Höfe der Hofburg, der kaiserlichen Residenz der Habsburger, und dann durch die alten Gassen des Zentrums an der Peterskirche vorbei zum Stephansdom, dem Wahrzeichen Wiens. Nach dem Rundgang haben Sie freie Zeit für ein Café oder die Souvenirläden."
         ],
         "ru": [
-          "Прогулка начинается на площади Марии Терезии с памятником императрице между двумя большими музеями. Рядом находятся MuseumsQuartier - культурный центр в бывших императорских конюшнях - и розарий парка Фольксгартен.",
-          "Вы пройдёте через дворы Хофбурга, императорского дворца Габсбургов, а затем по старым улочкам центра мимо церкви Святого Петра к собору Святого Стефана - символу Вены. После прогулки у вас будет свободное время для кафе или сувенирных лавок."
+          "Прогулка начинается на площади Марии Терезии с памятником императрице между двумя большими музеями. Рядом находятся MuseumsQuartier — культурный центр в бывших императорских конюшнях — и розарий парка Фольксгартен.",
+          "Вы пройдёте через дворы Хофбурга, императорского дворца Габсбургов, а затем по старым улочкам центра мимо церкви Святого Петра к собору Святого Стефана — символу Вены. После прогулки у вас будет свободное время для кафе или сувенирных лавок."
         ],
         "uk": [
-          "Прогулянка починається на площі Марії Терезії з пам’ятником імператриці між двома великими музеями. Поруч розташовані MuseumsQuartier - культурний центр у колишніх імператорських стайнях - і розарій парку Фольксгартен.",
-          "Ви пройдете через двори Гофбурга, імператорського палацу Габсбургів, а потім старими вуличками центру повз церкву Святого Петра до собору Святого Стефана - символу Відня. Після прогулянки у вас буде вільний час для кафе або сувенірних крамниць."
+          "Прогулянка починається на площі Марії Терезії з пам’ятником імператриці між двома великими музеями. Поруч розташовані MuseumsQuartier — культурний центр у колишніх імператорських стайнях — і розарій парку Фольксгартен.",
+          "Ви пройдете через двори Гофбурга, імператорського палацу Габсбургів, а потім старими вуличками центру повз церкву Святого Петра до собору Святого Стефана — символу Відня. Після прогулянки у вас буде вільний час для кафе або сувенірних крамниць."
         ]
       }
     },
@@ -256,7 +256,7 @@
         "en": ["The day trip ends back at the meeting point around midnight. The exact time depends on traffic."],
         "cs": ["Výlet končí opět na místě setkání kolem půlnoci. Přesný čas závisí na provozu."],
         "de": ["Der Tagesausflug endet gegen Mitternacht wieder am Treffpunkt. Die genaue Zeit hängt vom Verkehr ab."],
-        "ru": ["Экскурсия завершается на месте встречи, где и начиналась около полуночи. Точное время зависит от дорожной ситуации."],
+        "ru": ["Экскурсия завершается около полуночи на месте встречи, где и начиналась. Точное время зависит от дорожной ситуации."],
         "uk": ["Екскурсія завершується близько опівночі на місці зустрічі, де й починалася. Точний час залежить від дорожньої ситуації."]
       }
     }

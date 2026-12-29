@@ -1,4 +1,4 @@
-# Notes: Pilsen Day Trip from Karlovy Vary: Old Town & Brewery
+# Notes: Pilsen Day Trip from Karlovy Vary: Pilsner Urquell Brewery
 
 Not for publication. The product itself is in [product.json](product.json).
 
@@ -29,3 +29,7 @@ Reserve: [Pixabay 6472695](https://pixabay.com/photos/pilsen-czech-republic-city
 ## Sources
 
 Read on 2026-12-25: [Pilsner Urquell brewery tour](https://www.prazdrojvisit.cz/en/tours/pilsner-urquell-brewery-tour) (100 min, 430 CZK, CZ/DE/EN, brewhouses 1931 and 2004, 9 km of cellars at about +5 °C, unfiltered beer from an oak barrel, tasting 18+, 1842, Josef Groll), [Cathedral of St. Bartholomew, Wikipedia](https://en.wikipedia.org/wiki/Cathedral_of_St._Bartholomew_(Plze%C5%88)) (tower 103 m, tallest in the Czech Republic), [Great Synagogue, Wikipedia](https://en.wikipedia.org/wiki/Great_Synagogue_(Plze%C5%88)) (completed 1893, second largest in Europe). The Renaissance Town Hall was not checked against a source.
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data. The name now says Pilsner Urquell.

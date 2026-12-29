@@ -36,3 +36,7 @@ Reserve: [Pixabay 10150586](https://pixabay.com/photos/czechia-czech-loket-castl
 ## Sources
 
 Read on 2026-12-21: [castle guide and history](https://www.hradloket.cz/hrad-loket/), [opening hours, tickets and repairs](https://www.hradloket.cz/pokladna/), [meteorite](https://en.wikipedia.org/wiki/Elbogen_(meteorite)), [Loket Castle, Casino Royale](https://en.wikipedia.org/wiki/Loket_Castle). From search results only: [Goethe and Ulrike](https://en.wikipedia.org/wiki/Marienbad_Elegy).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

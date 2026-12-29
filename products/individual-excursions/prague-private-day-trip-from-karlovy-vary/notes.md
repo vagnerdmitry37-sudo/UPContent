@@ -1,4 +1,4 @@
-# Notes: Prague Day Trip from Karlovy Vary: Private Car & Driver
+# Notes: Private Prague Day Trip from Karlovy Vary: Car & Driver
 
 Not for publication. The product itself is in [product.json](product.json).
 
@@ -28,3 +28,7 @@ Note on photo 2: the cathedral spire sits close to the top edge, so it has less 
 - Route facts: about 125 km, mainly via the D6 and road 6, 1.5 to 2 hours depending on traffic ([Rome2rio](https://www.rome2rio.com/s/Karlovy-Vary/Prague), [ADAC](https://maps.adac.de/routenplaner/route-von-prag-nach-karlsbad), [VIP Transfers](https://viptransfers.pl/en/route/karlovy-vary-to-prague-airport-transfer/)).
 - Sights: [Prague Castle (official, Guinness record)](https://www.hrad.cz/en/prague-castle-for-visitors), [UNESCO Historic Centre of Prague](https://whc.unesco.org/en/list/616), [Wikipedia: Prague](https://wikipedia.com/wiki/Praha).
 - Spelling is British (colourful, metres), as in the Bamberg excursion.
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data. New keyword "private Prague day trip from Karlovy Vary", because the group trip uses "Prague day trip from Karlovy Vary"; new name and SEO description; the closing paragraph that repeated the page is gone.

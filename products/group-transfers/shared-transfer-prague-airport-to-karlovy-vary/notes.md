@@ -15,3 +15,7 @@ Transfers get **one photo of the starting point**, different from every other tr
 - Duration: not set (it depends on the other passengers).
 - Route facts: mainly the D6, about 1.5 hours depending on traffic, and the terminals: sources in the notes of `private-transfer-prague-airport-to-karlovy-vary`. Direct buses exist, so the Description compares, never says there is no bus.
 - SEO title suggestion: "Prague Airport to Karlovy Vary Shared Transfer"; slug `prague-airport-to-karlovy-vary-shared-transfer`.
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data. The description opens with the shared transfer keyword; the D6 stays only in the Plan; the SEO description names the per-seat price.

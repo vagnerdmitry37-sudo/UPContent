@@ -44,3 +44,7 @@ None found on Unsplash, Pexels or Pixabay (searched 2026-12-22).
 ## Sources
 
 Read on 2026-12-22: [Zamek Chyse, Czech Wikipedia](https://cs.wikipedia.org/wiki/Z%C3%A1mek_Chy%C5%A1e), [Chyse, English Wikipedia](https://en.wikipedia.org/wiki/Chy%C5%A1e), [toulejse.cz](https://www.toulejse.cz/en/tips-for-trips/castles-and-palaces/karlovarsky-kraj/karlovy-vary/chyse-chateau), [CNN Prima News 2021](https://cnn.iprima.cz/zamek-a-zamecky-pivovar-v-chysich-na-karlovarsku-je-lakadlem-pro-turisty-33126), [VisitCzechia](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/chateaux/c-chyse-chateau). From search results only: opening hours ([Slevomat](https://www.slevomat.cz/vylety/3183-zamek-chyse)).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data. Corrected: the family owns the castle again since 1996, not without a break.

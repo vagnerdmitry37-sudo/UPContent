@@ -40,7 +40,9 @@ const productJobs = fs.readdirSync(path.join(CONTENT_DIR, "products"))
   .sort()
   .flatMap((type) => jobsIn(path.join("products", type), "product.json", "publish-product.cjs"));
 
+const languagesJob = listJob("languages", "publish-languages.cjs");
 const allJobs = [
+  languagesJob,
   listJob("currencies", "publish-currencies.cjs"),
   listJob("company", "publish-company.cjs"),
   listJob("cancellation-terms", "publish-cancellation-terms.cjs"),
@@ -84,13 +86,21 @@ const jobsToSend = async () => {
   return [...changedJobs, ...photoJobs];
 };
 
+const failureReason = (errorOutput) =>
+  errorOutput
+    .split(/\r?\n/)
+    .filter((line) => line.trim() !== "" && !line.startsWith("(node:") && !line.startsWith("(Use `node"))
+    .join("\n")
+    .replace(/^FAILED: /, "") || "no error message";
+
 const publish = ({ tool, dir, dataFile }) => {
   const toolArgs = [path.join(__dirname, tool), dir, "--env", environment, ...(DRY_RUN ? ["--dry-run"] : [])];
   const fingerprint = fingerprintOf(dataFile);
-  const { status } = spawnSync(process.execPath, toolArgs, { stdio: "inherit" });
-  if (status !== 0) return false;
+  const { status, stderr } = spawnSync(process.execPath, toolArgs, { stdio: ["inherit", "inherit", "pipe"], encoding: "utf8" });
+  process.stderr.write(stderr);
+  if (status !== 0) return { isPublished: false, reason: failureReason(stderr) };
   if (!DRY_RUN) saveFingerprint(dir, fingerprint);
-  return true;
+  return { isPublished: true };
 };
 
 (async () => {
@@ -100,16 +110,23 @@ const publish = ({ tool, dir, dataFile }) => {
     return;
   }
 
-  const failedFolders = [];
+  const failures = [];
   for (const [index, job] of jobs.entries()) {
     const folder = path.relative(CONTENT_DIR, job.dir);
     console.log(`\n[${index + 1}/${jobs.length}] ${folder} -> ${environment}`);
-    if (!publish(job)) failedFolders.push(folder);
+    const { isPublished: isSent, reason } = publish(job);
+    if (isSent) continue;
+    if (job === languagesJob) {
+      console.error(`\nStopped: all texts need these languages in ${environment}, so nothing else was sent.`);
+      process.exitCode = 1;
+      return;
+    }
+    failures.push(`${folder}: ${reason}`);
   }
 
-  console.log(`\n${DRY_RUN ? "Dry run: checked" : "Published"} ${jobs.length - failedFolders.length} of ${jobs.length} folders (${environment}).`);
-  if (failedFolders.length) {
-    console.error(`Failed, see the messages above:\n- ${failedFolders.join("\n- ")}`);
+  console.log(`\n${DRY_RUN ? "Dry run: checked" : "Published"} ${jobs.length - failures.length} of ${jobs.length} folders (${environment}).`);
+  if (failures.length) {
+    console.error(`Failed:\n- ${failures.join("\n- ")}`);
     process.exitCode = 1;
   }
 })().catch((error) => {

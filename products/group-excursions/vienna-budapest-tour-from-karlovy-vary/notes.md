@@ -35,3 +35,7 @@ Taken from it: 350 EUR per person; Saturdays; 06:00 departure, 13:00 arrival in 
 Six, all free for commercial use with no credit required, each license read on the photo's own page on 2026-12-25. Three of Vienna and three of Budapest. No landscape photo of the Fisherman's Bastion, the Hofburg or the City Hall was found on Pexels (all portrait). Photo 06 is 2709 px wide in the original.
 
 Reserve: [Pexels 37921193](https://www.pexels.com/photo/illuminated-hungarian-parliament-building-at-night-37921193/) (Parliament at night, a wide panorama), [Pexels 40748475](https://www.pexels.com/photo/st-stephen-s-cathedral-in-vienna-at-dusk-40748475/) (St Stephen's, scaffolding and a bright sky; rejected). The place photos are Pexels 4220961 (Vienna) and 40779382 (Budapest).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

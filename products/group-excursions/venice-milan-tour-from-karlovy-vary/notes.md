@@ -37,3 +37,7 @@ Venice on more than a hundred islands, no cars in the old town, the Grand Canal'
 Seven, all free for commercial use with no credit required, each license read on the photo's own page on 2026-12-25. Five of Venice and two of Milan; every Milan Duomo photo on Pexels was portrait, and the Galleria photo (07) is a 4:3 band cut from a portrait shot. Photo 04 sat in an Unsplash "sponsored" block in the search grid, but its own page shows the plain Unsplash License.
 
 Reserve: [Pexels 39050776](https://www.pexels.com/photo/sunset-over-gondolas-and-wooden-piers-in-venice-39050776/) (lagoon sunset with piers, orientation landscape), [Pexels 6685133](https://www.pexels.com/photo/6685133/) (Campanile and basilica, grey sky). The place photos are Pexels 31447909 (Venice) and 36161904 (Milan).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

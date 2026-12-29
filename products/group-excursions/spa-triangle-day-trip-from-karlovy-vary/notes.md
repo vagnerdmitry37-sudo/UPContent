@@ -49,3 +49,7 @@ Reserve: Pixabay [4546628](https://pixabay.com/photos/square-house-cheb-architec
 ## Sources
 
 Read on 2026-12-22 (search results): [UNESCO Great Spa Towns of Europe](https://whc.unesco.org/en/list/1613/), [Frantiskovy Lazne history](https://www.frantiskovy-lazne.info/en/discover-city/history-and-famous-guests), [Cheb Castle](https://www.visitczechia.com/en-US/Things-to-Do/Places/Landmarks/Castles-and-Ruins/c-cheb-castle), [Wallenstein's death room](https://atlasobscura.com/places/wallensteins-death-room-czechia), [Singing Fountain](https://www.marianskelazne.cz/en/o-meste/vyznamna-mista/singing-fountain/), [Chodova Plana and Chodovar](https://www.marianskelazne.cz/en/tourist-attractions/chodova-plana/), [Marienbad Elegy](https://en.wikipedia.org/wiki/Marienbad_Elegy).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

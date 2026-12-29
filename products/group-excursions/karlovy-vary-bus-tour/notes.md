@@ -33,3 +33,7 @@ Six photos from Pexels, 4:3. Each license was read on the photo's own page on 20
 ## Sources
 
 Read on 2026-12-21: [church](https://www.karlovyvary.cz/en/orthodox-church-saint-peter-and-paul), [Hotel Imperial](https://www.spa-hotel-imperial.cz/en/hotel/history-of-the-hotel-imperial/), [Imperial Spa](https://cisarskelazne.cz/o-nas), [its architects](https://www.karlovyvary.cz/en/interesting-places), [Hotel Thermal](https://thermal.cz/en/history), [UNESCO towns](https://www.karlovyvary.cz/en/member-unesco), [UNESCO year](https://en.wikipedia.org/wiki/Great_Spa_Towns_of_Europe).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

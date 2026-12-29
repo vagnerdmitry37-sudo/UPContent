@@ -30,3 +30,7 @@ Taken from it: 3500 CZK / 145 EUR per person; Saturdays; 06:00 departure, walkin
 Four, not 6-8: on Pexels and Unsplash most Vienna old-town photos are portrait, and no landscape photo of the Volksgarten, the MuseumsQuartier or the Hofburg courtyards was found. Photo 02 is the same file as photo 02 of the Vienna-Budapest tour (renamed). Photo 03 is not named on its page; it is identified as St Peter's Church by its look. Photo 04 has a white sky. Licenses checked on each photo's page on 2026-12-25.
 
 Rejected: [Pexels 38343082](https://www.pexels.com/photo/vibrant-day-at-maria-theresien-platz-vienna-38343082/) (Heldenplatz, tourists in the foreground), Pexels 19343897 (the same Hofburg view as photo 01).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

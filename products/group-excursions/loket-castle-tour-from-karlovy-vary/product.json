@@ -54,15 +54,15 @@
           "Hrad stojí na žulové skále, kterou obtéká řeka Ohře. Její ohyb připomíná ohnutou paži a podle něj dostalo místo své jméno."
         ],
         "de": [
-          "Dieser Ausflug führt Sie von Karlsbad (Karlovy Vary) zu einer königlichen Burg aus dem Mittelalter, etwa 12 km von der Kurstadt entfernt. Er dauert mit Hin- und Rückfahrt drei Stunden und passt damit in einen Nachmittag.",
+          "Der Ausflug zur Burg Loket ab Karlsbad (Karlovy Vary) führt Sie zu einer königlichen Burg aus dem Mittelalter, etwa 12 km von der Kurstadt entfernt. Er dauert mit Hin- und Rückfahrt drei Stunden und passt damit in einen Nachmittag.",
           "Die Burg steht auf einem Granitfelsen, und die Eger (Ohře) legt sich in einem Bogen um sie. Daher kommt auch der Name: „Loket“ ist das tschechische Wort für Ellbogen, und auf Deutsch hieß die Stadt Elbogen."
         ],
         "ru": [
-          "Экскурсия в замок Локет из Карловых Вар знакомит со средневековым королевским замком примерно в 12 км от курорта. Вместе с дорогой туда и обратно она занимает три часа, то есть одну половину дня.",
+          "Экскурсия в замок Локет из Карловых Вар знакомит со средневековым королевским замком примерно в 12 км от курорта. Вместе с дорогой туда и обратно она занимает три часа, то есть полдня.",
           "Замок стоит на гранитной скале, которую огибает река Огрже. Её изгиб похож на согнутую руку, отсюда и название: «локет» по-чешски значит «локоть»."
         ],
         "uk": [
-          "Екскурсія до замку Локет із Карлових Вар знайомить із середньовічним королівським замком приблизно за 12 км від курорту. Разом із дорогою туди й назад вона триває три години, тобто одну половину дня.",
+          "Екскурсія до замку Локет із Карлових Вар знайомить із середньовічним королівським замком приблизно за 12 км від курорту. Разом із дорогою туди й назад вона триває три години, тобто пів дня.",
           "Замок стоїть на гранітній скелі, яку огинає річка Огрже. Її вигин схожий на зігнуту руку, звідси й назва: «локет» чеською означає «лікоть»."
         ]
       }
@@ -315,7 +315,7 @@
         "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Loket; by coach, the guide travels with the group and leads the tour on arrival.",
         "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Lokti, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
         "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Loket, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
-        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Локте, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Локете, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
         "uk": "Сертифікований російськомовний гід. Під час поїздки мінівеном гід зустрічає групу в Локеті, а під час поїздки туристичним автобусом супроводжує її в дорозі та проводить екскурсію після прибуття."
       }
     },
@@ -337,8 +337,8 @@
         "en": "You need one to go inside. Buy it on the spot: adults 220 CZK (10 EUR), children, students and seniors 190 CZK (8 EUR).",
         "cs": "Budete ji potřebovat ke vstupu na hrad. Koupíte si ji na místě: dospělí 220 Kč (10 €), děti, studenti a senioři 190 Kč (8 €).",
         "de": "Sie brauchen eine Eintrittskarte. Kaufen Sie sie vor Ort: Erwachsene 220 CZK (10 EUR), Kinder, Studierende und Senioren 190 CZK (8 EUR).",
-        "ru": "Нужен для входа в замок. Оплачивается на месте: взрослые - 220 крон (10 €), дети, студенты и пенсионеры - 190 крон (8 €).",
-        "uk": "Потрібен для входу до замку. Оплачується на місці: дорослі - 220 крон (10 €), діти, студенти та пенсіонери - 190 крон (8 €)."
+        "ru": "Нужен для входа в замок. Оплачивается на месте: взрослые — 220 крон (10 €), дети, студенты и пенсионеры — 190 крон (8 €).",
+        "uk": "Потрібен для входу до замку. Оплачується на місці: дорослі — 220 крон (10 €), діти, студенти та пенсіонери — 190 крон (8 €)."
       }
     }
   ],

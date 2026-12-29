@@ -35,3 +35,7 @@ Reserve: [Pexels 32518078](https://www.pexels.com/photo/bayreuth-festspielhaus-i
 ## Sources
 
 Read on 2026-12-22 (search results): [Rotmain-Center, ECE](https://www.ece.com/en/center-portfolio/center/rotmain-center-bayreuth), [Margravial Opera House, Bayreuth Tourism](https://www.bayreuth-tourismus.de/wp-content/uploads/2023/10/Bayreuth-Markgraefliches-Opernhaus_20250102.pdf), [Lonely Planet](https://www.lonelyplanet.com/germany/bayreuth/attractions/markgrafliches-opernhaus/a/poi-sig/1141478/1303584).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data. Open question: the Plan gives 2 hours there but 1.5 hours back.

@@ -23,18 +23,18 @@
     "dailyDepartureTimes": []
   },
   "mainKeyword": {
-    "en": "Prague day trip from Karlovy Vary",
-    "cs": "výlet do Prahy z Karlových Varů",
-    "de": "Tagesausflug von Karlsbad nach Prag",
-    "ru": "экскурсия в Прагу из Карловых Вар",
-    "uk": "екскурсія до Праги з Карлових Вар"
+    "en": "private Prague day trip from Karlovy Vary",
+    "cs": "soukromý výlet do Prahy z Karlových Varů",
+    "de": "privater Tagesausflug nach Prag ab Karlsbad",
+    "ru": "индивидуальная экскурсия в Прагу из Карловых Вар",
+    "uk": "індивідуальна екскурсія до Праги з Карлових Вар"
   },
   "name": {
-    "en": "Prague Day Trip from Karlovy Vary: Private Car & Driver",
-    "cs": "Výlet do Prahy z Karlových Varů: soukromý vůz s řidičem",
-    "de": "Prag-Tagesausflug ab Karlsbad: Privatauto mit Fahrer",
-    "ru": "Экскурсия в Прагу из Карловых Вар: личный автомобиль с водителем",
-    "uk": "Екскурсія до Праги з Карлових Вар: особистий автомобіль із водієм"
+    "en": "Private Prague Day Trip from Karlovy Vary: Car & Driver",
+    "cs": "Soukromý výlet do Prahy z Karlových Varů: vůz s řidičem",
+    "de": "Privater Tagesausflug nach Prag ab Karlsbad mit Fahrer",
+    "ru": "Индивидуальная экскурсия в Прагу из Карловых Вар на автомобиле",
+    "uk": "Індивідуальна екскурсія до Праги з Карлових Вар автомобілем"
   },
   "shortDescription": {
     "en": "Private day trip from Karlovy Vary to Prague with hotel pickup. See Prague Castle, Charles Bridge and Old Town Square on your own, or add a private guide at extra cost.",
@@ -44,29 +44,34 @@
     "uk": "Індивідуальна поїздка з Карлових Вар до Праги з трансфером від готелю. Огляньте Празький Град, Карлів міст і Староміську площу самі або з особистим гідом за доплату."
   },
   "seoDescription": {
-    "en": "Prague day trip from Karlovy Vary in a private car with hotel pickup: Prague Castle, Charles Bridge, Old Town Square and an optional guide. Book your day.",
-    "cs": "Výlet do Prahy z Karlových Varů soukromým vozem: Pražský hrad, Karlův most a Staroměstské náměstí, vyzvednutí v hotelu, průvodce za příplatek. Rezervujte.",
-    "de": "Tagesausflug von Karlsbad nach Prag im Privatauto mit Abholung am Hotel: Prager Burg, Karlsbrücke, Altstädter Ring, auf Wunsch mit Guide. Jetzt buchen.",
-    "ru": "Экскурсия в Прагу из Карловых Вар на личном автомобиле: Пражский Град, Карлов мост и Староместская площадь, личный гид за доплату. Забронируйте поездку.",
-    "uk": "Екскурсія до Праги з Карлових Вар особистим автомобілем: Празький Град, Карлів міст і Староміська площа, особистий гід за доплату. Забронюйте поїздку."
+    "en": "Private Prague day trip from Karlovy Vary: car with driver, hotel pickup and six hours for Prague Castle, Charles Bridge and the Old Town. Guide optional.",
+    "cs": "Soukromý výlet do Prahy z Karlových Varů: vůz s řidičem, vyzvednutí u hotelu a šest hodin na Pražský hrad, Karlův most a Staré Město. Průvodce za příplatek.",
+    "de": "Privater Tagesausflug nach Prag ab Karlsbad: Auto mit Fahrer, Abholung am Hotel und sechs Stunden für Burg, Karlsbrücke und Altstadt. Guide gegen Aufpreis.",
+    "ru": "Индивидуальная экскурсия в Прагу из Карловых Вар: автомобиль с водителем, встреча у отеля и шесть часов в городе. Личный гид за доплату. Забронируйте поездку.",
+    "uk": "Індивідуальна екскурсія до Праги з Карлових Вар: автомобіль із водієм, зустріч біля готелю та шість годин у місті. Особистий гід за доплату. Забронюйте поїздку."
   },
   "description": [
     {
       "paragraphs": {
         "en": [
-          "This private Prague day trip from Karlovy Vary takes you from the spa town to the Czech capital in a car reserved only for you and your travel companions. Your driver picks you up at your hotel, and in Prague you have about six hours to see the city and its three best-known sights: Prague Castle, Charles Bridge and Old Town Square. You can explore on your own or, at extra cost, add a private guide for a three-hour walk. At the end of the day you are driven back to your hotel, about 9 hours after you set off."
+          "This private Prague day trip from Karlovy Vary takes you from the spa town to the Czech capital in a car reserved only for you and your travel companions. Your driver picks you up at your hotel, and in Prague you have about six hours to see the city and its three best-known sights: Prague Castle, Charles Bridge and Old Town Square.",
+          "You can explore on your own or, at extra cost, add a private guide for a three-hour walk. At the end of the day you are driven back to your hotel, about 9 hours after you set off."
         ],
         "cs": [
-          "Soukromý výlet do Prahy z Karlových Varů vás z lázeňského města doveze do hlavního města vozem, který je rezervován jen pro vás a vaše spolucestující. Řidič vás vyzvedne v hotelu a v Praze máte asi šest hodin na prohlídku města a jeho tří nejznámějších památek: Pražského hradu, Karlova mostu a Staroměstského náměstí. Můžete se vydat sami, nebo si za příplatek přibrat soukromého průvodce na tříhodinovou procházku. Na konci dne vás řidič odveze zpět do hotelu, přibližně 9 hodin po odjezdu."
+          "Soukromý výlet do Prahy z Karlových Varů vás z lázeňského města doveze do hlavního města vozem, který je rezervován jen pro vás a vaše spolucestující. Řidič vás vyzvedne v hotelu a v Praze máte asi šest hodin na prohlídku města a jeho tří nejznámějších památek: Pražského hradu, Karlova mostu a Staroměstského náměstí.",
+          "Můžete se vydat sami, nebo si za příplatek přibrat soukromého průvodce na tříhodinovou procházku. Na konci dne vás řidič odveze zpět do hotelu, přibližně 9 hodin po odjezdu."
         ],
         "de": [
-          "Dieser private Tagesausflug bringt Sie von Karlsbad (Karlovy Vary) in die tschechische Hauptstadt, in einem Auto nur für Sie und Ihre Mitreisenden. Ihr Fahrer holt Sie am Hotel ab, und in Prag haben Sie etwa sechs Stunden Zeit für die Stadt und ihre drei bekanntesten Sehenswürdigkeiten: Prager Burg, Karlsbrücke und Altstädter Ring. Sie können Prag auf eigene Faust entdecken oder gegen Aufpreis einen privaten Guide für einen dreistündigen Rundgang dazubuchen. Am Ende des Tages werden Sie zurück zum Hotel gefahren, etwa 9 Stunden nach der Abfahrt."
+          "Dieser private Tagesausflug nach Prag ab Karlsbad (Karlovy Vary) bringt Sie in die tschechische Hauptstadt, in einem Auto nur für Sie und Ihre Mitreisenden. Ihr Fahrer holt Sie am Hotel ab, und in Prag haben Sie etwa sechs Stunden Zeit für die Stadt und ihre drei bekanntesten Sehenswürdigkeiten: Prager Burg, Karlsbrücke und Altstädter Ring.",
+          "Sie können Prag auf eigene Faust entdecken oder gegen Aufpreis einen privaten Guide für einen dreistündigen Rundgang dazubuchen. Am Ende des Tages werden Sie zurück zum Hotel gefahren, etwa 9 Stunden nach der Abfahrt."
         ],
         "ru": [
-          "Индивидуальная экскурсия в Прагу из Карловых Вар отвезёт вас из курортного города в столицу Чехии на автомобиле, который забронирован только для вас и ваших спутников. Водитель заберёт вас из отеля, а в Праге у вас будет около шести часов, чтобы осмотреть город и три его самые известные достопримечательности: Пражский Град, Карлов мост и Староместскую площадь. Вы можете гулять самостоятельно или за доплату взять личного гида на трёхчасовую экскурсию. В конце дня вас отвезут обратно в отель, примерно через 9 часов после отъезда."
+          "Индивидуальная экскурсия в Прагу из Карловых Вар отвезёт вас из курортного города в столицу Чехии на автомобиле, который забронирован только для вас и ваших спутников. Водитель заберёт вас из отеля, а в Праге у вас будет около шести часов, чтобы осмотреть город и три его самые известные достопримечательности: Пражский Град, Карлов мост и Староместскую площадь.",
+          "Вы можете гулять самостоятельно или за доплату взять личного гида на трёхчасовую экскурсию. В конце дня вас отвезут обратно в отель, примерно через 9 часов после отъезда."
         ],
         "uk": [
-          "Індивідуальна екскурсія до Праги з Карлових Вар відвезе вас із курортного міста до столиці Чехії автомобілем, заброньованим лише для вас і ваших супутників. Водій забере вас із готелю, а в Празі у вас буде близько шести годин, щоб оглянути місто та три його найвідоміші визначні місця: Празький Град, Карлів міст і Староміську площу. Ви можете гуляти самостійно або за доплату взяти особистого гіда на тригодинну екскурсію. Наприкінці дня вас відвезуть назад до готелю, приблизно через 9 годин після від’їзду."
+          "Індивідуальна екскурсія до Праги з Карлових Вар відвезе вас із курортного міста до столиці Чехії автомобілем, заброньованим лише для вас і ваших супутників. Водій забере вас із готелю, а в Празі у вас буде близько шести годин, щоб оглянути місто та три його найвідоміші визначні місця: Празький Град, Карлів міст і Староміську площу.",
+          "Ви можете гуляти самостійно або за доплату взяти особистого гіда на тригодинну екскурсію. Наприкінці дня вас відвезуть назад до готелю, приблизно через 9 годин після від’їзду."
         ]
       }
     },
@@ -115,7 +120,7 @@
           "Die Karlsbrücke verbindet seit dem 14. Jahrhundert die Kleinseite mit der Altstadt. Sie wurde unter Karl IV. aus Stein gebaut, barocke Heiligenfiguren säumen sie, und an beiden Enden stehen gotische Türme. Dahinter erhebt sich die Burg über dem Fluss."
         ],
         "ru": [
-          "Карлов мост соединяет Малую Страну со Старым Местом с XIV века. Каменный мост, построенный в правление Карла IV, украшен барочными статуями святых, а на обоих его концах стоят готические башни. За рекой над мостом поднимается Град."
+          "Карлов мост соединяет Малую Страну со Старым городом с XIV века. Каменный мост, построенный в правление Карла IV, украшен барочными статуями святых, а на обоих его концах стоят готические башни. За рекой над мостом поднимается Град."
         ],
         "uk": [
           "Карлів міст з’єднує Малу Страну зі Старим містом із XIV століття. Кам’яний міст, збудований за правління Карла IV, прикрашають барокові статуї святих, а на обох його кінцях стоять готичні вежі. За річкою над мостом здіймається Град."
@@ -141,7 +146,7 @@
           "Der Altstädter Ring ist das Herz der Altstadt, umgeben von farbenfrohen Fassaden und den beiden Türmen der Teynkirche. Am Turm des Altstädter Rathauses befindet sich die Astronomische Uhr. Sie zeigt seit 1410 die Zeit an und ist eine der ältesten noch funktionierenden astronomischen Uhren der Welt."
         ],
         "ru": [
-          "Староместская площадь — сердце Старого Места, окружённое яркими фасадами и двумя шпилями Тынского храма. На башне Староместской ратуши находятся Пражские куранты, которые показывают время с 1410 года и входят в число старейших действующих астрономических часов в мире."
+          "Староместская площадь — сердце Старого города, окружённое яркими фасадами и двумя шпилями Тынского храма. На башне Староместской ратуши находятся Пражские куранты, которые показывают время с 1410 года и входят в число старейших действующих астрономических часов в мире."
         ],
         "uk": [
           "Староміська площа — серце Старого міста, оточене яскравими фасадами та двома шпилями Тинського храму. На вежі Староміської ратуші розташовані Празькі куранти, які показують час із 1410 року й належать до найстаріших діючих астрономічних годинників у світі."
@@ -158,24 +163,19 @@
       },
       "paragraphs": {
         "en": [
-          "The Historic Centre of Prague has been a UNESCO World Heritage Site since 1992. After the colonnades and hot springs of Karlovy Vary, Prague shows you the other side of Bohemia: a capital city with ten centuries of churches, palaces and bridges along its river. With a private car, you share the day only with the people you travel with, and nobody else sets the pace.",
-          "Leave the spa town behind for a day and see the castle, the bridge and the clock that made Prague famous."
+          "The Historic Centre of Prague has been a UNESCO World Heritage Site since 1992. After the colonnades and hot springs of Karlovy Vary, Prague shows you the other side of Bohemia: a capital city with ten centuries of churches, palaces and bridges along its river. With a private car, you share the day only with the people you travel with, and nobody else sets the pace."
         ],
         "cs": [
-          "Historické centrum Prahy je od roku 1992 zapsáno na Seznam světového dědictví UNESCO. Po kolonádách a horkých pramenech Karlových Varů vám Praha ukáže jinou tvář Čech: hlavní město s deseti stoletími kostelů, paláců a mostů podél řeky. Se soukromým vozem trávíte den jen s lidmi, se kterými cestujete, a tempo nikdo jiný neurčuje.",
-          "Opusťte na jeden den lázeňské město a podívejte se na hrad, most a orloj, které proslavily Prahu."
+          "Historické centrum Prahy je od roku 1992 zapsáno na Seznam světového dědictví UNESCO. Po kolonádách a minerálních pramenech Karlových Varů vám Praha ukáže jinou tvář Čech: hlavní město s deseti stoletími kostelů, paláců a mostů podél řeky. Se soukromým vozem trávíte den jen s lidmi, se kterými cestujete, a tempo nikdo jiný neurčuje."
         ],
         "de": [
-          "Das historische Zentrum von Prag gehört seit 1992 zum UNESCO-Welterbe. Nach den Kolonnaden und heißen Quellen von Karlsbad lernen Sie in Prag die andere Seite Böhmens kennen: eine Hauptstadt mit Kirchen, Palästen und Brücken aus zehn Jahrhunderten. Im privaten Auto verbringen Sie den Tag nur mit den Menschen, mit denen Sie reisen, und niemand sonst bestimmt das Tempo.",
-          "Verlassen Sie die Kurstadt für einen Tag und sehen Sie die Burg, die Brücke und die Uhr, für die Prag berühmt ist."
+          "Das historische Zentrum von Prag gehört seit 1992 zum UNESCO-Welterbe. Nach den Kolonnaden und heißen Quellen von Karlsbad lernen Sie in Prag die andere Seite Böhmens kennen: eine Hauptstadt mit Kirchen, Palästen und Brücken aus zehn Jahrhunderten. Im privaten Auto verbringen Sie den Tag nur mit den Menschen, mit denen Sie reisen, und niemand sonst bestimmt das Tempo."
         ],
         "ru": [
-          "Исторический центр Праги с 1992 года входит в список Всемирного наследия ЮНЕСКО. После колоннад и горячих источников Карловых Вар Прага покажет вам другую сторону Богемии: столицу, где вдоль реки стоят церкви, дворцы и мосты десяти веков. С личным автомобилем вы проводите день только с теми, с кем путешествуете, и темп никто другой не задаёт.",
-          "Оставьте курорт на один день и увидьте замок, мост и часы, которые прославили Прагу."
+          "Исторический центр Праги с 1992 года входит в список Всемирного наследия ЮНЕСКО. После колоннад и горячих источников Карловых Вар Прага покажет вам другую сторону Чехии: столицу, где вдоль реки стоят церкви, дворцы и мосты десяти веков. В индивидуальной поездке вы проводите день только с теми, с кем путешествуете, и темп никто другой не задаёт."
         ],
         "uk": [
-          "Історичний центр Праги з 1992 року входить до списку Світової спадщини ЮНЕСКО. Після колонад і гарячих джерел Карлових Вар Прага покаже вам інший бік Богемії: столицю, де вздовж річки стоять церкви, палаци та мости десяти століть. З особистим автомобілем ви проводите день лише з тими, з ким подорожуєте, і темп не задає ніхто інший.",
-          "Залиште курорт на один день і побачте замок, міст і годинник, які прославили Прагу."
+          "Історичний центр Праги з 1992 року входить до списку Світової спадщини ЮНЕСКО. Після колонад і гарячих джерел Карлових Вар Прага покаже вам інший бік Чехії: столицю, де вздовж річки стоять церкви, палаци та мости десяти століть. В індивідуальній поїздці ви проводите день лише з тими, з ким подорожуєте, і темп не задає ніхто інший."
         ]
       }
     }
@@ -216,8 +216,8 @@
         "en": "Private drive to Prague",
         "cs": "Soukromá cesta do Prahy",
         "de": "Private Fahrt nach Prag",
-        "ru": "Дорога в Прагу на личном автомобиле",
-        "uk": "Дорога до Праги особистим автомобілем"
+        "ru": "Индивидуальная поездка в Прагу",
+        "uk": "Індивідуальна поїздка до Праги"
       },
       "description": {
         "en": [
@@ -300,8 +300,8 @@
         "en": "Private car",
         "cs": "Soukromý vůz",
         "de": "Privates Auto",
-        "ru": "Личный автомобиль",
-        "uk": "Особистий автомобіль"
+        "ru": "Индивидуальный автомобиль",
+        "uk": "Індивідуальний автомобіль"
       },
       "text": {
         "en": "Car and driver only for you and your travel companions, all day",

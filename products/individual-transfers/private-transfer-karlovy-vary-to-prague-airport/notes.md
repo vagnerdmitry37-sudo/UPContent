@@ -16,3 +16,7 @@ Transfers get **one photo of the starting point**. It is the same photo as the p
 - Route facts: mainly the D6, about 1.5 hours depending on traffic; some operators say up to 1 h 50 min ([mytransfers](https://www.mytransfers.com/en/destination/czech-republic/prague-airport-prg/karlovy-vary/), [Rome2rio](https://www.rome2rio.com/s/Prague-Airport-Terminal-1-2/Karlovy-Vary), [VIP Transfers](https://viptransfers.pl/en/route/karlovy-vary-to-prague-airport-transfer/)). Distance left out because the sources differ (115-135 km). Direct buses exist ([FlixBus](https://global.flixbus.com/bus-routes/bus-karlovy-vary-prague-airport)), so the text only compares with them.
 - Terminals: Terminal 1 for flights outside Schengen, Terminal 2 within it ([Prague Airport](https://www.prg.aero/en/regular-and-charter-flights)).
 - Keywords: "Karlovy Vary to Prague Airport transfer" in the first sentence of the Description; "private car" and "private airport transfer from Karlovy Vary" once each. SEO title suggestion: "Karlovy Vary to Prague Airport Transfer | Private Car"; slug `karlovy-vary-to-prague-airport-transfer`.
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

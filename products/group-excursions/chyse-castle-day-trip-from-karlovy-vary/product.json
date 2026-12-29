@@ -48,23 +48,23 @@
     {
       "paragraphs": {
         "en": [
-          "This Chyse Castle day trip from Karlovy Vary takes you to a chateau about 35 km from the spa town. Far fewer visitors come here than to the big castles of the region, and the house is still owned by the family that lived in it for almost two centuries.",
+          "This Chyse Castle day trip from Karlovy Vary takes you to a chateau about 35 km from the spa town. Far fewer visitors come here than to the big castles of the region, and the house once again belongs to the family that lived in it for almost two centuries.",
           "In one afternoon you see the castle with your guide, walk through its park and visit the castle brewery."
         ],
         "cs": [
-          "Výlet na zámek Chyše z Karlových Varů vás zavede na zámek asi 35 km od lázní. Turistů sem jezdí mnohem méně než na velké hrady v kraji a zámek dodnes patří rodu, který v něm žil téměř dvě století.",
+          "Výlet na zámek Chyše z Karlových Varů vás zavede na zámek asi 35 km od lázní. Turistů sem jezdí mnohem méně než na velké hrady v kraji a zámek dnes opět patří rodu, který v něm žil téměř dvě století.",
           "Během jednoho odpoledne si s průvodcem prohlédnete zámek, projdete se zámeckým parkem a navštívíte zámecký pivovar."
         ],
         "de": [
-          "Dieser Ausflug führt Sie von Karlsbad (Karlovy Vary) zu einem Schloss etwa 35 km von der Kurstadt entfernt. Hierher kommen viel weniger Besucher als zu den großen Burgen und Schlössern der Region, und das Haus gehört wieder der Familie, die fast zwei Jahrhunderte darin lebte.",
+          "Der Ausflug zum Schloss Chyše ab Karlsbad (Karlovy Vary) führt Sie etwa 35 km aus der Kurstadt hinaus. Hierher kommen viel weniger Besucher als zu den großen Burgen und Schlössern der Region, und das Haus gehört wieder der Familie, die fast zwei Jahrhunderte darin lebte.",
           "An einem Nachmittag sehen Sie mit Ihrem Guide das Schloss, spazieren durch den Park und besuchen die Schlossbrauerei."
         ],
         "ru": [
-          "Экскурсия в замок Хише из Карловых Вар знакомит с замком примерно в 35 км от курорта. Туристов здесь гораздо меньше, чем в больших замках края, а сам замок до сих пор принадлежит роду, который прожил в нём почти два столетия.",
-          "За одну вторую половину дня вы с гидом осмотрите замок, погуляете по парку и побываете в замковой пивоварне."
+          "Экскурсия в замок Хише из Карловых Вар знакомит с замком примерно в 35 км от курорта. Туристов здесь гораздо меньше, чем в больших замках края, а сам замок снова принадлежит роду, который прожил в нём почти два столетия.",
+          "За полдня вы с гидом осмотрите замок, погуляете по парку и побываете в замковой пивоварне."
         ],
         "uk": [
-          "Екскурсія до замку Хише з Карлових Вар знайомить із замком приблизно за 35 км від курорту. Туристів тут набагато менше, ніж у великих замках краю, а сам замок досі належить роду, який прожив у ньому майже два століття.",
+          "Екскурсія до замку Хише з Карлових Вар знайомить із замком приблизно за 35 км від курорту. Туристів тут набагато менше, ніж у великих замках краю, а сам замок знову належить роду, який прожив у ньому майже два століття.",
           "За одне пообіддя ви з гідом оглянете замок, погуляєте парком і побуваєте в замковій пивоварні."
         ]
       }
@@ -119,10 +119,10 @@
           "Das wertvollste Kunstwerk im Schloss ist ein Deckengemälde von 1699. Es stammt von Petr Brandl, einem der großen Maler des böhmischen Barocks, und ist ein Original, keine Kopie."
         ],
         "ru": [
-          "Главное художественное сокровище замка - потолочная роспись 1699 года работы Петра Брандла, одного из крупнейших художников чешского барокко. Это подлинник, а не копия."
+          "Главное художественное сокровище замка — потолочная роспись 1699 года работы Петра Брандла, одного из крупнейших художников чешского барокко. Это подлинник, а не копия."
         ],
         "uk": [
-          "Головний мистецький скарб замку - стельовий розпис 1699 року роботи Петра Брандла, одного з найвидатніших художників чеського бароко. Це оригінал, а не копія."
+          "Головний мистецький скарб замку — стельовий розпис 1699 року роботи Петра Брандла, одного з найвидатніших художників чеського бароко. Це оригінал, а не копія."
         ]
       }
     },
@@ -362,8 +362,8 @@
         "en": "You need one to go inside. Buy it on the spot: adults 350 CZK, children 120 CZK.",
         "cs": "Budete ji potřebovat ke vstupu na zámek. Koupíte si ji na místě: dospělí 350 Kč, děti 120 Kč.",
         "de": "Sie brauchen eine Eintrittskarte. Kaufen Sie sie vor Ort: Erwachsene 350 CZK, Kinder 120 CZK.",
-        "ru": "Нужен для входа в замок. Оплачивается на месте: взрослые - 350 крон, дети - 120 крон.",
-        "uk": "Потрібен для входу до замку. Оплачується на місці: дорослі - 350 крон, діти - 120 крон."
+        "ru": "Нужен для входа в замок. Оплачивается на месте: взрослые — 350 крон, дети — 120 крон.",
+        "uk": "Потрібен для входу до замку. Оплачується на місці: дорослі — 350 крон, діти — 120 крон."
       }
     },
     {

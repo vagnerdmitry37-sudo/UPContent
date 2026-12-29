@@ -33,3 +33,7 @@ Reserve: Mill Colonnade under a blue sky, people in front ([Unsplash AlfFQJM0Qg8
 - Moser's founding in 1857 and the list of famous visitors come from the reference page and general knowledge, not from a separate check.
 
 Sources: [Mill Colonnade](https://www.karlovyvary.cz/en/mill-colonnade), [Market Colonnade](https://www.karlovyvary.cz/en/market-colonnade), [Hot Spring Colonnade](https://www.karlovyvary.cz/en/hot-spring-colonnade-0), [City Theatre](https://www.karlovyvary.cz/en/town-theatre), [Pupp history](https://www.pupp.cz/en/hotel-history), [Pupp and film](https://www.pupp.cz/en/film).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

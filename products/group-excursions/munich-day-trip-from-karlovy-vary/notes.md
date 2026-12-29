@@ -33,3 +33,7 @@ Six photos from Pexels, 4:3. Each license was read on the photo's own page on 20
 ## Sources
 
 Read on 2026-12-21: [New Town Hall](https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/neues-rathaus), [Glockenspiel](https://www.muenchen.de/sehenswuerdigkeiten/glockenspiel), [Frauenkirche](https://www.muenchen.de/sehenswuerdigkeiten/frauenkirche), [Residenz and Odeonsplatz](https://www.muenchen.de/sehenswuerdigkeiten/die-25-top-sehenswuerdigkeiten-muenchen), [Viktualienmarkt](https://maerkte-muenchen.de/unsere-maerkte/viktualienmarkt/Geschichte.html), [Hofbraeuhaus](https://www.hofbraeuhaus.de/geschichte/), [Marienplatz](https://en.wikipedia.org/wiki/Marienplatz). From search results only: [Wittelsbachs 1180-1918](https://archiv.hdbg.de/polges/pages/druck/kapitel3.pdf), [border checks](https://aroundprague.cz/en/guides/germany-czechia-border-controls-2026-documents).
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

@@ -44,3 +44,7 @@ Reserve: Arc de Triomphe from the street, https://unsplash.com/photos/white-conc
 - Programme and extras, facts only: MegaTour, "Экскурсия в Париж из Праги (4 дня)", text pasted by the user on 2026-12-21.
 - Earlier programme, no longer used: https://moj-tur.com/ekskursia-parizh-iz-pragi-gradatus.aspx.
 - General knowledge: Arc de Triomphe 1806, World's Fair of 1889, the Luxor obelisk, Picasso in Montmartre, Montmartre joined to Paris in 1860, Napoleon's abdication at Fontainebleau in 1814.
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

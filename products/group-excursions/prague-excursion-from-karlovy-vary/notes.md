@@ -36,3 +36,7 @@ No Old Town Square photo: the good ones are already in the private excursion's g
 - Read on 2026-12-18: [Charles Bridge](https://prague.eu/en/objevujte/charles-bridge-karluv-most/), [Old Town Hall and Astronomical Clock](https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/).
 - From search results only, pages not opened (hrad.cz and UNESCO block automated reading): [St Vitus Cathedral](https://prague.eu/en/objevujte/prague-castle-cathedral-of-st-vitus-st-wenceslas-and-st-adalbert/), [Old Royal Palace](https://hrad.cz/en/prague-castle-for-visitors/objects-for-visitors/old-royal-palace-10332), [security checks at Prague Castle](https://www.prague.eu/en/objevujte/prague-castle-prazsky-hrad/).
 - General knowledge or kept from the earlier texts: [UNESCO listing in 1992](https://whc.unesco.org/en/list/616), the Basilica of St George, the two governors of 1618.
+
+## SEO review (2026-12-29)
+
+All five languages checked with seo-content-optimizer. Keywords are suggestions, not measured data.

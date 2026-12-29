@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Bozi Dar",
+    "cs": "Boží Dar",
+    "de": "Boží Dar",
+    "ru": "Божи-Дар",
+    "uk": "Божі-Дар"
+  },
+  "description": {
+    "en": "A small mountain town in the Ore Mountains at 1,028 metres, with ski slopes and the Baby Jesus Post Office.",
+    "cs": "Malé horské město v Krušných horách ve výšce 1 028 metrů, se sjezdovkami a Ježíškovou poštou.",
+    "de": "Kleine Bergstadt im Erzgebirge auf 1.028 Metern (deutsch auch Gottesgab), mit Skipisten und dem Christkindl-Postamt.",
+    "ru": "Маленький город в Рудных горах на высоте 1028 метров, с горнолыжными склонами и рождественской почтой Ежишека.",
+    "uk": "Маленьке місто в Рудних горах на висоті 1028 метрів, з гірськолижними схилами та різдвяною поштою Єжишека."
+  },
+  "images": [
+    {
+      "file": "01-bozi-dar-snowy-plateau.jpg",
+      "source": "https://pixabay.com/photos/peat-bog-swamp-mud-snowy-snow-4911062/",
+      "photographer": "ivabalk",
+      "license": "Pixabay Content License (free), checked on the photo page on 2026-12-29",
+      "alt": "Snowy open plateau near Bozi Dar in the Ore Mountains under a blue sky"
+    }
+  ],
+  "verify": [
+    "The photo is only 1128x846: replace it with the original (5356x3539, Pixabay login needed)."
+  ]
+}

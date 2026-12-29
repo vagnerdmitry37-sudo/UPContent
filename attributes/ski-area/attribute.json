@@ -1,0 +1,18 @@
+{
+  "type": "Booking",
+  "inputType": "Text",
+  "label": {
+    "en": "Ski area: Novako or Klinovec",
+    "cs": "Lyžařský areál: Novako, nebo Klínovec",
+    "de": "Skigebiet: Novako oder Klínovec",
+    "ru": "Склон: Novako или Клиновец",
+    "uk": "Схил: Novako або Клиновець"
+  },
+  "description": {
+    "en": "Novako is for beginners, Klinovec for more experienced skiers. If you are not sure, write how well you ski and we will advise you.",
+    "cs": "Novako je pro začátečníky, Klínovec pro zkušenější lyžaře. Pokud si nejste jistí, napište, jak dobře lyžujete, a my vám poradíme.",
+    "de": "Novako ist für Anfänger, Klínovec für geübtere Skifahrer. Wenn Sie unsicher sind, schreiben Sie, wie gut Sie fahren, und wir beraten Sie.",
+    "ru": "Novako — для новичков, Клиновец — для более опытных. Если сомневаетесь, напишите, как вы катаетесь, и мы подскажем.",
+    "uk": "Novako — для новачків, Клиновець — для досвідченіших. Якщо вагаєтеся, напишіть, як ви катаєтеся, і ми порадимо."
+  }
+}

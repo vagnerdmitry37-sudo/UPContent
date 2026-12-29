@@ -1,0 +1,541 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "dresden"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "minivan",
+    "coach"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 75,
+    "USD": 83,
+    "CZK": 1800
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Saturday",
+        "departureTime": "08:00"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Dresden day trip from Karlovy Vary",
+    "cs": "výlet do Drážďan z Karlových Varů",
+    "de": "Tagesausflug nach Dresden ab Karlsbad",
+    "ru": "экскурсия в Дрезден из Карловых Вар",
+    "uk": "екскурсія до Дрездена з Карлових Вар"
+  },
+  "name": {
+    "en": "Dresden Day Trip from Karlovy Vary: Old Masters Gallery",
+    "cs": "Výlet do Drážďan z Karlových Varů: Galerie starých mistrů",
+    "de": "Tagesausflug nach Dresden ab Karlsbad mit Gemäldegalerie",
+    "ru": "Экскурсия в Дрезден из Карловых Вар и Картинная галерея",
+    "uk": "Екскурсія до Дрездена з Карлових Вар і Картинна галерея"
+  },
+  "shortDescription": {
+    "en": "Dresden day trip from Karlovy Vary with a Russian-speaking guide: the Zwinger, the Frauenkirche and Bruhl's Terrace, a visit to the Old Masters Gallery and three hours of free time.",
+    "cs": "Výlet do Drážďan z Karlových Varů s rusky mluvícím průvodcem: Zwinger, Frauenkirche a Brühlova terasa, návštěva Galerie starých mistrů a tři hodiny volného času.",
+    "de": "Tagesausflug von Karlsbad nach Dresden mit russischsprachigem Guide: Zwinger, Frauenkirche und Brühlsche Terrasse, Besuch der Gemäldegalerie und drei Stunden freie Zeit.",
+    "ru": "Экскурсия в Дрезден из Карловых Вар с русскоязычным гидом: Цвингер, Фрауэнкирхе и терраса Брюля, посещение Картинной галереи и три часа свободного времени.",
+    "uk": "Екскурсія до Дрездена з Карлових Вар із російськомовним гідом: Цвінгер, Фрауенкірхе й тераса Брюля, відвідування Картинної галереї та три години вільного часу."
+  },
+  "seoDescription": {
+    "en": "Dresden day trip from Karlovy Vary: a guided Old Town walk, Raphael's Sistine Madonna in the Old Masters Gallery and free time by the Elbe. Book your place.",
+    "cs": "Výlet do Drážďan z Karlových Varů: staré město s průvodcem, Sixtinská madona v Galerii starých mistrů a volný čas u Labe. Rezervujte si místo.",
+    "de": "Tagesausflug nach Dresden ab Karlsbad: Altstadt mit Guide, Sixtinische Madonna in der Gemäldegalerie und freie Zeit an der Elbe. Jetzt Platz buchen.",
+    "ru": "Экскурсия в Дрезден из Карловых Вар: Старый город с гидом, «Сикстинская Мадонна» в Картинной галерее и свободное время у Эльбы. Забронируйте место.",
+    "uk": "Екскурсія до Дрездена з Карлових Вар: Старе місто з гідом, «Сикстинська Мадонна» в Картинній галереї та вільний час біля Ельби. Забронюйте місце."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Dresden day trip from Karlovy Vary takes you across the border to the capital of Saxony. You walk through the Old Town with a guide, visit the Old Masters Gallery and then have three hours to explore on your own.",
+          "Dresden is often called the Florence on the Elbe for its Baroque palaces and art collections. In February 1945 bombing destroyed most of the historic centre. Its main landmarks have since been rebuilt, some of them only in the last few decades."
+        ],
+        "cs": [
+          "Na výletu do Drážďan z Karlových Varů přejedete hranici do hlavního města Saska. S průvodcem projdete staré město, navštívíte Galerii starých mistrů a pak máte tři hodiny na vlastní procházku.",
+          "Drážďanům se pro jejich barokní paláce a umělecké sbírky říká Florencie na Labi. V únoru 1945 bombardování zničilo většinu historického centra. Hlavní památky byly od té doby obnoveny, některé až v posledních desetiletích."
+        ],
+        "de": [
+          "Der Tagesausflug nach Dresden ab Karlsbad (Karlovy Vary) führt Sie über die Grenze in die sächsische Landeshauptstadt. Sie gehen mit einem Guide durch die Altstadt, besuchen die Gemäldegalerie Alte Meister und haben danach drei Stunden Zeit für sich.",
+          "Wegen seiner Barockbauten und Kunstsammlungen wird Dresden oft Elbflorenz genannt. Im Februar 1945 zerstörten Bomben den größten Teil des historischen Zentrums. Die wichtigsten Bauwerke wurden seitdem wieder aufgebaut, einige erst in den letzten Jahrzehnten."
+        ],
+        "ru": [
+          "Экскурсия в Дрезден из Карловых Вар ведёт через границу, в столицу Саксонии. Вы пройдёте по Старому городу с гидом, посетите Картинную галерею, а потом у вас будет три часа, чтобы погулять самостоятельно.",
+          "За барочные дворцы и художественные собрания Дрезден называют Флоренцией на Эльбе. В феврале 1945 года бомбардировки разрушили большую часть исторического центра. С тех пор главные памятники восстановили, некоторые — лишь в последние десятилетия."
+        ],
+        "uk": [
+          "Екскурсія до Дрездена з Карлових Вар веде через кордон, до столиці Саксонії. Ви пройдете Старим містом із гідом, відвідаєте Картинну галерею, а потім матимете три години, щоб погуляти самостійно.",
+          "За барокові палаци та мистецькі зібрання Дрезден називають Флоренцією на Ельбі. У лютому 1945 року бомбардування зруйнували більшу частину історичного центру. Відтоді головні пам’ятки відбудували, деякі — лише в останні десятиліття."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Zwinger and the Old Masters Gallery",
+        "cs": "Zwinger a Galerie starých mistrů",
+        "de": "Zwinger und Gemäldegalerie Alte Meister",
+        "ru": "Цвингер и Картинная галерея",
+        "uk": "Цвінгер і Картинна галерея"
+      },
+      "paragraphs": {
+        "en": [
+          "The Zwinger was built between 1710 and 1728 for Augustus the Strong, Elector of Saxony and King of Poland. Its pavilions and long galleries surround a large courtyard with lawns and fountains.",
+          "The Old Masters Gallery (Gemaldegalerie Alte Meister) occupies the wing between the courtyard and the opera house. Its most famous painting is Raphael's Sistine Madonna, with the two little angels at the bottom edge. The collection also includes Giorgione's Sleeping Venus and works by Rembrandt."
+        ],
+        "cs": [
+          "Zwinger vznikl v letech 1710 až 1728 pro Augusta Silného, saského kurfiřta a polského krále. Jeho pavilony a dlouhé galerie obklopují velké nádvoří s trávníky a fontánami.",
+          "Galerie starých mistrů (Gemäldegalerie Alte Meister) sídlí v křídle mezi nádvořím a operou. Jejím nejslavnějším obrazem je Raffaelova Sixtinská madona se dvěma andílky u spodního okraje. Ke sbírce patří také Spící Venuše od Giorgiona a díla Rembrandta."
+        ],
+        "de": [
+          "Der Zwinger entstand von 1710 bis 1728 für August den Starken, Kurfürst von Sachsen und König von Polen. Seine Pavillons und langen Galerien umschließen einen großen Hof mit Rasenflächen und Brunnen.",
+          "Die Gemäldegalerie Alte Meister befindet sich im Flügel zwischen Zwingerhof und Oper. Ihr berühmtestes Bild ist Raffaels Sixtinische Madonna mit den beiden kleinen Engeln am unteren Rand. Zur Sammlung gehören auch Giorgiones Schlummernde Venus und Werke von Rembrandt."
+        ],
+        "ru": [
+          "Цвингер построили в 1710–1728 годах для Августа Сильного, курфюрста Саксонии и короля Польши. Его павильоны и длинные галереи окружают большой двор с газонами и фонтанами.",
+          "Галерея старых мастеров, которую по-русски чаще называют Дрезденской картинной галереей, занимает крыло между двором и оперой. Её самая известная картина — «Сикстинская Мадонна» Рафаэля с двумя ангелочками у нижнего края. В собрание входят также «Спящая Венера» Джорджоне и работы Рембрандта."
+        ],
+        "uk": [
+          "Цвінгер збудували в 1710–1728 роках для Августа Сильного, курфюрста Саксонії та короля Польщі. Його павільйони й довгі галереї оточують великий двір із газонами та фонтанами.",
+          "Галерея старих майстрів, відома також як Дрезденська картинна галерея, займає крило між двором і оперою. Її найвідоміша картина — «Сикстинська Мадонна» Рафаеля з двома янголятами біля нижнього краю. До зібрання входять також «Спляча Венера» Джорджоне та роботи Рембрандта."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Frauenkirche",
+        "cs": "Kostel Frauenkirche",
+        "de": "Die Frauenkirche",
+        "ru": "Фрауэнкирхе",
+        "uk": "Фрауенкірхе"
+      },
+      "paragraphs": {
+        "en": [
+          "The domed Protestant church on the Neumarkt square collapsed two days after the air raid of 13 February 1945. Its ruins lay there for almost half a century. It was rebuilt from 1994 and consecrated again in 2005."
+        ],
+        "cs": [
+          "Protestantský kostel s kupolí na náměstí Neumarkt se zřítil dva dny po náletu z 13. února 1945. Jeho trosky tu ležely téměř půl století. Od roku 1994 se stavěl znovu a v roce 2005 byl opět vysvěcen."
+        ],
+        "de": [
+          "Die evangelische Kuppelkirche am Neumarkt stürzte zwei Tage nach dem Luftangriff vom 13. Februar 1945 ein. Fast ein halbes Jahrhundert lang blieb sie eine Ruine. Ab 1994 wurde sie wieder aufgebaut und 2005 neu geweiht."
+        ],
+        "ru": [
+          "Протестантская церковь с высоким куполом на площади Ноймаркт рухнула через два дня после авианалёта 13 февраля 1945 года. Почти полвека на её месте лежали руины. С 1994 года её отстраивали заново, а в 2005 году вновь освятили."
+        ],
+        "uk": [
+          "Протестантська церква з високим куполом на площі Ноймаркт обвалилася через два дні після авіанальоту 13 лютого 1945 року. Майже пів століття на її місці лежали руїни. З 1994 року її відбудовували, а 2005 року знову освятили."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Bruhl's Terrace, the Procession of Princes and the opera",
+        "cs": "Brühlova terasa, Průvod knížat a opera",
+        "de": "Brühlsche Terrasse, Fürstenzug und Semperoper",
+        "ru": "Терраса Брюля, «Шествие князей» и опера",
+        "uk": "Тераса Брюля, «Хода князів» та опера"
+      },
+      "paragraphs": {
+        "en": [
+          "Bruhl's Terrace runs high above the bank of the Elbe and has been nicknamed the Balcony of Europe since the early 19th century. Close by is the Procession of Princes (Furstenzug), a mural about 102 metres long. It shows the rulers of Saxony on Meissen porcelain tiles.",
+          "The Semperoper, the opera house on Theaterplatz, is named after its architect Gottfried Semper. Wagner's Tannhauser was first performed in 1845 in the earlier theatre built by Semper. The present building reopened in 1985 after its wartime destruction.",
+          "The city also has Russian connections: Fyodor Dostoevsky lived here, and the statesman Pyotr Stolypin was born in Dresden."
+        ],
+        "cs": [
+          "Brühlova terasa vede vysoko nad břehem Labe a od začátku 19. století se jí přezdívá Balkon Evropy. Nedaleko je Průvod knížat (Fürstenzug), asi 102 metrů dlouhý obraz na zdi. Na dlaždicích z míšeňského porcelánu zachycuje saské panovníky.",
+          "Semperova opera na náměstí Theaterplatz nese jméno svého architekta Gottfrieda Sempera. V jejím předchůdci, který také postavil Semper, měl v roce 1845 premiéru Wagnerův Tannhäuser. Dnešní budova byla po válečném zničení znovu otevřena v roce 1985.",
+          "Město je spojené i s Rusy: žil tu Fjodor Dostojevskij a narodil se zde státník Petr Stolypin."
+        ],
+        "de": [
+          "Die Brühlsche Terrasse verläuft hoch über dem Elbufer und trägt seit dem frühen 19. Jahrhundert den Beinamen Balkon Europas. Ganz in der Nähe zeigt der Fürstenzug, ein rund 102 Meter langes Wandbild, die Herrscher Sachsens auf Fliesen aus Meissener Porzellan.",
+          "Die Semperoper am Theaterplatz ist nach ihrem Architekten Gottfried Semper benannt. In ihrem Vorgängerbau, ebenfalls von Semper, wurde 1845 Wagners Tannhäuser uraufgeführt. Das heutige Haus wurde nach der Zerstörung im Krieg 1985 wiedereröffnet.",
+          "Auch mit Russland ist die Stadt verbunden: Fjodor Dostojewski lebte hier, und der Staatsmann Pjotr Stolypin wurde in Dresden geboren."
+        ],
+        "ru": [
+          "Терраса Брюля тянется высоко над берегом Эльбы, и с начала XIX века её называют Балконом Европы. Неподалёку находится «Шествие князей» (Фюрстенцуг) — панно длиной около 102 метров, на котором правители Саксонии изображены на плитках из мейсенского фарфора.",
+          "Опера на Театральной площади носит имя своего архитектора Готфрида Земпера. В прежнем здании, которое тоже построил Земпер, в 1845 году состоялась премьера «Тангейзера» Вагнера. Нынешнее здание было разрушено в войну и вновь открылось в 1985 году.",
+          "Дрезден связан и с русской историей: здесь жил Фёдор Достоевский и родился Пётр Столыпин."
+        ],
+        "uk": [
+          "Тераса Брюля тягнеться високо над берегом Ельби, і з початку XIX століття її називають Балконом Європи. Неподалік розташована «Хода князів» (Фюрстенцуг) — панно завдовжки близько 102 метрів, на якому правителів Саксонії зображено на плитках із мейсенської порцеляни.",
+          "Опера на Театральній площі носить ім’я свого архітектора Готфріда Земпера. У попередній будівлі, яку теж звів Земпер, 1845 року відбулася прем’єра «Тангейзера» Вагнера. Нинішню будівлю було зруйновано під час війни, а 1985 року вона відкрилася знову.",
+          "У Дрездені жив письменник Федір Достоєвський, а державний діяч Петро Столипін тут народився."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The drive takes about three hours each way, and the times depend on traffic. Wear comfortable shoes for the walk and the gallery. You cross the German border, so pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Cesta trvá asi tři hodiny každým směrem a časy závisí na provozu. Na procházku i do galerie si vezměte pohodlné boty. Přejíždíte německou hranici, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Die Fahrt dauert pro Strecke etwa drei Stunden, und die Zeiten hängen vom Verkehr ab. Tragen Sie für den Rundgang und die Galerie bequeme Schuhe. Sie fahren über die deutsche Grenze, nehmen Sie also Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Дорога в одну сторону занимает около трёх часов, время зависит от пробок. Для прогулки и галереи наденьте удобную обувь. Вы пересекаете границу Германии, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Дорога в один бік триває близько трьох годин, час залежить від заторів. Для прогулянки й галереї взуйте зручне взуття. Ви перетинаєте кордон Німеччини, тому візьміть із собою паспорт, а громадянам ЄС достатньо посвідчення особи."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting for Dresden",
+        "cs": "Sraz před cestou do Drážďan",
+        "de": "Treffen für Dresden",
+        "ru": "Сбор перед поездкой в Дрезден",
+        "uk": "Збір перед поїздкою до Дрездена"
+      },
+      "description": {
+        "en": [
+          "Your Saturday in Dresden starts at the meeting point in Karlovy Vary shown on the map."
+        ],
+        "cs": [
+          "Sobota v Drážďanech začíná na místě setkání v Karlových Varech, které najdete na mapě."
+        ],
+        "de": [
+          "Ihr Samstag in Dresden beginnt an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist."
+        ],
+        "ru": [
+          "Суббота в Дрездене начинается на месте встречи в Карловых Варах, отмеченном на карте."
+        ],
+        "uk": [
+          "Субота в Дрездені починається на місці зустрічі в Карлових Варах, позначеному на карті."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Drive to Dresden",
+        "cs": "Cesta do Drážďan",
+        "de": "Fahrt nach Dresden",
+        "ru": "Дорога в Дрезден",
+        "uk": "Дорога до Дрездена"
+      },
+      "description": {
+        "en": [
+          "You travel with the group across the border to Saxony. The drive takes about three hours."
+        ],
+        "cs": [
+          "Jedete s celou skupinou přes hranici do Saska. Cesta trvá asi tři hodiny."
+        ],
+        "de": [
+          "Sie fahren mit der Gruppe über die Grenze nach Sachsen. Die Fahrt dauert etwa drei Stunden."
+        ],
+        "ru": [
+          "Вы едете вместе с группой через границу в Саксонию. Дорога занимает около трёх часов."
+        ],
+        "uk": [
+          "Ви їдете разом із групою через кордон до Саксонії. Дорога триває близько трьох годин."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Guided walk through Dresden",
+        "cs": "Prohlídka Drážďan s průvodcem",
+        "de": "Rundgang mit Guide durch Dresden",
+        "ru": "Прогулка по Дрездену с гидом",
+        "uk": "Прогулянка Дрезденом із гідом"
+      },
+      "description": {
+        "en": [
+          "In an hour and a half you see the Zwinger, the Semperoper, the Procession of Princes, Bruhl's Terrace and the Frauenkirche. The buildings are seen from outside."
+        ],
+        "cs": [
+          "Za hodinu a půl uvidíte Zwinger, Semperovu operu, Průvod knížat, Brühlovu terasu a kostel Frauenkirche. Stavby si prohlédnete zvenčí."
+        ],
+        "de": [
+          "In anderthalb Stunden sehen Sie den Zwinger, die Semperoper, den Fürstenzug, die Brühlsche Terrasse und die Frauenkirche. Die Gebäude sehen Sie von außen."
+        ],
+        "ru": [
+          "За полтора часа вы увидите Цвингер, оперу Земпера, «Шествие князей», террасу Брюля и Фрауэнкирхе. Здания осматриваются снаружи."
+        ],
+        "uk": [
+          "За півтори години ви побачите Цвінгер, оперу Земпера, «Ходу князів», терасу Брюля та Фрауенкірхе. Будівлі оглядають зовні."
+        ]
+      }
+    },
+    {
+      "icon": "ticket",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Old Masters Gallery",
+        "cs": "Galerie starých mistrů",
+        "de": "Gemäldegalerie Alte Meister",
+        "ru": "Картинная галерея",
+        "uk": "Картинна галерея"
+      },
+      "description": {
+        "en": [
+          "You have an hour and a half in the gallery to see Raphael's Sistine Madonna and other Old Master paintings."
+        ],
+        "cs": [
+          "V galerii máte hodinu a půl na Raffaelovu Sixtinskou madonu a další obrazy starých mistrů."
+        ],
+        "de": [
+          "In der Galerie haben Sie anderthalb Stunden für Raffaels Sixtinische Madonna und weitere Gemälde Alter Meister."
+        ],
+        "ru": [
+          "В галерее у вас полтора часа, чтобы увидеть «Сикстинскую Мадонну» Рафаэля и другие картины старых мастеров."
+        ],
+        "uk": [
+          "У галереї ви маєте півтори години, щоб побачити «Сикстинську Мадонну» Рафаеля та інші картини старих майстрів."
+        ]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Free time in Dresden",
+        "cs": "Volný čas v Drážďanech",
+        "de": "Freie Zeit in Dresden",
+        "ru": "Свободное время в Дрездене",
+        "uk": "Вільний час у Дрездені"
+      },
+      "description": {
+        "en": [
+          "After the gallery you have three hours to yourself for a meal, a walk by the Elbe or shopping."
+        ],
+        "cs": [
+          "Po galerii máte tři hodiny pro sebe na jídlo, procházku u Labe nebo nákupy."
+        ],
+        "de": [
+          "Nach der Galerie haben Sie drei Stunden für sich, zum Essen, für einen Spaziergang an der Elbe oder zum Einkaufen."
+        ],
+        "ru": [
+          "После галереи у вас есть три часа, чтобы поесть, погулять у Эльбы или сделать покупки."
+        ],
+        "uk": [
+          "Після галереї у вас є три години, щоб поїсти, погуляти біля Ельби або зробити покупки."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Cesta zpět do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Дорога обратно в Карловы Вары",
+        "uk": "Дорога назад до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The group gathers after the free time and sets off. The journey takes about three hours."
+        ],
+        "cs": [
+          "Po volném čase se skupina sejde a vyrazí na cestu. Cesta trvá asi tři hodiny."
+        ],
+        "de": [
+          "Nach der freien Zeit trifft sich die Gruppe und fährt los. Die Fahrt dauert etwa drei Stunden."
+        ],
+        "ru": [
+          "После свободного времени группа собирается и отправляется в путь. Дорога занимает около трёх часов."
+        ],
+        "uk": [
+          "Після вільного часу група збирається й вирушає в дорогу. Дорога триває близько трьох годин."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The day trip ends back at the meeting point."
+        ],
+        "cs": [
+          "Výlet končí opět na místě setkání."
+        ],
+        "de": [
+          "Der Tagesausflug endet wieder am Treffpunkt."
+        ],
+        "ru": [
+          "Экскурсия завершается на месте встречи, где и начиналась."
+        ],
+        "uk": [
+          "Екскурсія завершується на місці зустрічі, де й починалася."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Transport",
+        "cs": "Doprava",
+        "de": "Fahrt",
+        "ru": "Трансфер",
+        "uk": "Трансфер"
+      },
+      "text": {
+        "en": "From Karlovy Vary to Dresden and back",
+        "cs": "Z Karlových Varů do Drážďan a zpět",
+        "de": "Von Karlsbad nach Dresden und zurück",
+        "ru": "Из Карловых Вар в Дрезден и обратно",
+        "uk": "З Карлових Вар до Дрездена й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "de": "Guide",
+        "ru": "Гид",
+        "uk": "Гід"
+      },
+      "text": {
+        "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Dresden; by coach, the guide travels with the group and leads the tour on arrival.",
+        "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Drážďanech, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Dresden, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Дрездене, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
+        "uk": "Сертифікований російськомовний гід. Під час поїздки мінівеном гід зустрічає групу в Дрездені, а під час поїздки туристичним автобусом супроводжує її в дорозі та проводить екскурсію після прибуття."
+      }
+    },
+    {
+      "title": {
+        "en": "Audio receiver and earphones",
+        "cs": "Audiozařízení",
+        "de": "Audioempfänger und Ohrhörer",
+        "ru": "Аудиооборудование",
+        "uk": "Аудіообладнання"
+      },
+      "text": {
+        "en": "So you can hear the guide clearly in the group",
+        "cs": "Abyste průvodce ve skupině dobře slyšeli",
+        "de": "Damit Sie den Guide in der Gruppe gut hören",
+        "ru": "Чтобы хорошо слышать гида в группе",
+        "uk": "Щоб добре чути гіда в групі"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Gallery ticket",
+        "cs": "Vstupenka do galerie",
+        "de": "Eintrittskarte für die Galerie",
+        "ru": "Билет в галерею",
+        "uk": "Квиток до галереї"
+      },
+      "text": {
+        "en": "Admission to the Old Masters Gallery is paid separately.",
+        "cs": "Vstup do Galerie starých mistrů se platí zvlášť.",
+        "de": "Der Eintritt in die Gemäldegalerie Alte Meister ist extra zu bezahlen.",
+        "ru": "Вход в Картинную галерею оплачивается отдельно.",
+        "uk": "Вхід до Картинної галереї оплачується окремо."
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You choose and pay for your meal yourself during the free time.",
+        "cs": "Jídlo si vyberete a zaplatíte sami během volného času.",
+        "de": "Sie wählen und bezahlen Ihr Essen in der freien Zeit selbst.",
+        "ru": "Еду вы выбираете и оплачиваете сами в свободное время.",
+        "uk": "Їжу ви вибираєте й оплачуєте самі у вільний час."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-dresden-elbe-skyline-sunset.jpg",
+      "shows": "Old Town skyline with the Frauenkirche across the Elbe at sunset",
+      "alt": "Dresden Old Town skyline with the Frauenkirche dome above the Elbe at sunset",
+      "source": "https://www.pexels.com/photo/elbe-river-and-dresden-skyline-at-dusk-6906555/",
+      "photographer": "Andres Garcia",
+      "license": "Pexels License (Free)",
+      "size": "2136x1602"
+    },
+    {
+      "file": "02-dresden-zwinger-moat.jpg",
+      "shows": "Zwinger and its Crown Gate above the moat",
+      "alt": "Zwinger palace in Dresden with the Crown Gate reflected in the moat under a blue sky",
+      "source": "https://unsplash.com/photos/nQg3Kk8bOos",
+      "photographer": "Joerg Breuer",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    },
+    {
+      "file": "03-dresden-semperoper-theaterplatz.jpg",
+      "shows": "Semperoper and Theaterplatz from above",
+      "alt": "Semperoper opera house and the equestrian statue on Theaterplatz in Dresden from above",
+      "source": "https://www.pexels.com/photo/semperoper-dresden-luftaufnahme-27551901/",
+      "photographer": "Kristin Muecke",
+      "license": "Pexels License (Free)",
+      "size": "2328x1746"
+    },
+    {
+      "file": "04-dresden-frauenkirche-elbe.jpg",
+      "shows": "Bruhl's Terrace and the Frauenkirche from across the Elbe",
+      "alt": "Frauenkirche dome above Bruhl's Terrace and river boats on the Elbe in Dresden",
+      "source": "https://unsplash.com/photos/dresden-skyline-reflected-in-the-elbe-river-NkeWqIdonDc",
+      "photographer": "Ben Kupke",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    },
+    {
+      "file": "05-dresden-zwinger-courtyard-pond.jpg",
+      "shows": "Zwinger courtyard with a pavilion reflected in a fountain basin",
+      "alt": "Baroque pavilion of the Zwinger in Dresden reflected in a courtyard fountain basin",
+      "source": "https://www.pexels.com/photo/historic-zwinger-palace-with-reflecting-pond-35345696/",
+      "photographer": "Valentin Ivantsov",
+      "license": "Pexels License (Free)",
+      "size": "1920x1440"
+    },
+    {
+      "file": "06-dresden-cathedral-elbe-meadows.jpg",
+      "shows": "Dresden Cathedral (Hofkirche) and the castle from the Elbe meadows",
+      "alt": "Dresden Cathedral and castle towers across the Elbe under a summer sky",
+      "source": "https://www.pexels.com/photo/dresden-cathedral-and-historic-skyline-view-38564970/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    }
+  ]
+}

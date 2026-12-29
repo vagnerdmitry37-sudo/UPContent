@@ -1,0 +1,496 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "bozi-dar"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": [
+    "standard-car",
+    "minivan"
+  ],
+  "attributes": [
+    {
+      "slug": "ski-area",
+      "isRequired": true
+    }
+  ],
+  "prices": {
+    "EUR": 80,
+    "USD": 89,
+    "CZK": 2000
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": [
+      "09:00",
+      "16:00"
+    ],
+    "activeFrom": "2026-12-04",
+    "activeTo": "2027-03-31"
+  },
+  "mainKeyword": {
+    "en": "ski trip from Karlovy Vary",
+    "cs": "lyžování z Karlových Varů",
+    "de": "Skiausflug ab Karlsbad",
+    "ru": "горные лыжи из Карловых Вар",
+    "uk": "гірські лижі з Карлових Вар"
+  },
+  "name": {
+    "en": "Private Ski Trip from Karlovy Vary: Bozi Dar & Klinovec",
+    "cs": "Soukromý výlet na lyže z Karlových Varů: Boží Dar a Klínovec",
+    "de": "Privater Skiausflug ab Karlsbad: Boží Dar und Klínovec",
+    "ru": "Горные лыжи из Карловых Вар: Божи-Дар и Клиновец с водителем",
+    "uk": "Гірські лижі з Карлових Вар: Божі-Дар і Клиновець із водієм"
+  },
+  "shortDescription": {
+    "en": "Private ski trip from Karlovy Vary to the Ore Mountains: easy slopes at Novako for beginners or long runs at Klinovec. Your driver helps with equipment and the ski pass.",
+    "cs": "Soukromý výlet na lyže z Karlových Varů do Krušných hor: mírné svahy Novako pro začátečníky, nebo dlouhé sjezdovky na Klínovci. Řidič pomůže s vybavením i skipasem.",
+    "de": "Privater Skiausflug ab Karlsbad ins Erzgebirge: sanfte Hänge in Novako für Anfänger oder lange Pisten am Klínovec. Ihr Fahrer hilft bei Ausrüstung und Skipass.",
+    "ru": "Горные лыжи из Карловых Вар: пологие склоны Novako для новичков или длинные трассы Клиновца для опытных. Водитель поможет с прокатом снаряжения и ски-пассом.",
+    "uk": "Гірські лижі з Карлових Вар: пологі схили Novako для новачків або довгі траси Клиновця для досвідчених. Водій допоможе з прокатом спорядження та скі-пасом."
+  },
+  "seoDescription": {
+    "en": "Ski trip from Karlovy Vary by private car: hotel pickup, Novako for beginners or Klinovec for experienced skiers, and help with rental. Book your ski day.",
+    "cs": "Lyžování z Karlových Varů soukromým vozem: vyzvednutí v hotelu, Novako pro začátečníky nebo Klínovec pro zkušené a pomoc v půjčovně. Rezervujte si místo.",
+    "de": "Skiausflug ab Karlsbad im Privatwagen: Abholung am Hotel, Novako für Anfänger oder Klínovec für Geübte, Hilfe beim Skiverleih. Buchen Sie Ihren Skitag.",
+    "ru": "Горные лыжи из Карловых Вар на автомобиле с водителем: встреча у отеля, Novako для новичков или Клиновец для опытных, помощь в прокате. Забронируйте день.",
+    "uk": "Гірські лижі з Карлових Вар автомобілем із водієм: зустріч біля готелю, Novako для новачків або Клиновець для досвідчених, допомога в прокаті. Забронюйте день."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This private ski trip from Karlovy Vary takes you to Bozi Dar, a small mountain town in the Ore Mountains, and to the ski area that suits your level: Novako for beginners or Klinovec for more experienced skiers.",
+          "You don't need your own skis or any knowledge of the resort. Your driver goes with you to the rental shop, helps you get the clothing, equipment and ski pass, and explains how to ride the lifts that take you to the top of the slopes."
+        ],
+        "cs": [
+          "Soukromý výlet na lyže z Karlových Varů vás zaveze na Boží Dar, do malého horského města v Krušných horách, a do areálu, který odpovídá vašim zkušenostem: na Novako pro začátečníky, nebo na Klínovec pro zkušenější lyžaře.",
+          "Nepotřebujete vlastní lyže ani znalost střediska. Řidič s vámi zajde do půjčovny, pomůže vám s oblečením, vybavením i skipasem a vysvětlí, jak používat vleky a lanovky, které vás vyvezou nahoru."
+        ],
+        "de": [
+          "Dieser private Skiausflug ab Karlsbad (Karlovy Vary) führt Sie nach Boží Dar, in eine kleine Bergstadt im Erzgebirge, und in das Skigebiet, das zu Ihrem Können passt: Novako für Anfänger oder Klínovec für geübtere Skifahrer.",
+          "Sie brauchen weder eigene Ski noch Ortskenntnis. Ihr Fahrer begleitet Sie zum Skiverleih, hilft Ihnen bei Kleidung, Ausrüstung und Skipass und erklärt, wie Sie die Lifte nutzen, die Sie nach oben bringen."
+        ],
+        "ru": [
+          "Эта индивидуальная поездка на горные лыжи из Карловых Вар приведёт вас в Божи-Дар, маленький город в Рудных горах, и на склоны, которые подходят вам по уровню: Novako для новичков или Клиновец для более опытных лыжников.",
+          "Свои лыжи и знание курорта не нужны. Водитель пойдёт с вами в прокат, поможет подобрать одежду и снаряжение, купить ски-пасс и объяснит, как пользоваться подъёмниками, которые отвезут вас наверх."
+        ],
+        "uk": [
+          "Ця індивідуальна поїздка на гірські лижі з Карлових Вар приведе вас до Божі-Дару, маленького міста в Рудних горах, і на схили, що відповідають вашому рівню: Novako для новачків або Клиновець для досвідченіших лижників.",
+          "Власні лижі та знання курорту не потрібні. Водій піде з вами до прокату, допоможе підібрати одяг і спорядження, купити скі-пас і пояснить, як користуватися підйомниками, які відвезуть вас нагору."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Novako: First Time on Skis",
+        "cs": "Novako: poprvé na lyžích",
+        "de": "Novako: zum ersten Mal auf Skiern",
+        "ru": "Novako: первый раз на лыжах",
+        "uk": "Novako: вперше на лижах"
+      },
+      "paragraphs": {
+        "en": [
+          "Novako is a small family ski area in the centre of Bozi Dar. It has two easy slopes, 300 and 200 metres long, and a moving carpet that carries beginners uphill without a lift. The rental shop and the ski school are at the slope, and there is a snow tubing track for a break from skiing."
+        ],
+        "cs": [
+          "Novako je malý rodinný areál v centru Božího Daru. Má dvě lehké sjezdovky dlouhé 300 a 200 metrů a pojízdný koberec, který začátečníky vyveze nahoru bez vleku. Půjčovna i lyžařská škola jsou přímo v areálu a odpočinout si od lyží můžete na snowtubingu."
+        ],
+        "de": [
+          "Novako ist ein kleines Familienskigebiet im Zentrum von Boží Dar. Es hat zwei leichte Pisten von 300 und 200 Metern Länge und ein Förderband, das Anfänger ohne Schlepplift nach oben bringt. Skiverleih und Skischule sind direkt vor Ort, und für eine Pause vom Skifahren gibt es eine Snowtubing-Bahn."
+        ],
+        "ru": [
+          "Novako — небольшой семейный склон в центре Божи-Дара. Здесь две лёгкие трассы длиной 300 и 200 метров и лента-транспортёр, которая поднимает новичков наверх без подъёмника. Прокат и лыжная школа находятся тут же, а отдохнуть от лыж можно на трассе для сноутюбинга."
+        ],
+        "uk": [
+          "Novako — невеликий сімейний схил у центрі Божі-Дару. Тут дві легкі траси завдовжки 300 і 200 метрів та стрічковий конвеєр, який піднімає новачків нагору без витягу. Прокат і лижна школа розташовані тут же, а відпочити від лиж можна на трасі для сноутюбінгу."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Klinovec: Longer Runs for Experienced Skiers",
+        "cs": "Klínovec: delší sjezdovky pro zkušené",
+        "de": "Klínovec: längere Pisten für Geübte",
+        "ru": "Клиновец: длинные трассы для опытных",
+        "uk": "Клиновець: довгі траси для досвідчених"
+      },
+      "paragraphs": {
+        "en": [
+          "Klinovec is the largest ski resort in the Ore Mountains, with about 31 km of slopes from easy to difficult. Chairlifts take you up, and the longest slope, Lazenska, runs for 3.4 km. The resort also has a snowpark, its own ski school and a rental shop close to the chairlift."
+        ],
+        "cs": [
+          "Klínovec je největší lyžařské středisko v Krušných horách a nabízí asi 31 km sjezdovek od lehkých po těžké. Nahoru vás vyvezou sedačkové lanovky a nejdelší sjezdovka, Lázeňská, měří 3,4 km. Ve středisku je také snowpark, lyžařská škola a půjčovna kousek od lanovky."
+        ],
+        "de": [
+          "Klínovec (Keilberg) ist das größte Skigebiet auf der tschechischen Seite des Erzgebirges, mit rund 31 km Pisten von leicht bis schwer. Sessellifte bringen Sie nach oben, und die längste Abfahrt, Lázeňská, ist 3,4 km lang. Es gibt auch einen Snowpark, eine Skischule und einen Skiverleih nahe am Sessellift."
+        ],
+        "ru": [
+          "Клиновец — крупнейший горнолыжный курорт чешских Рудных гор: около 31 км трасс, от лёгких до сложных. Наверх поднимают кресельные подъёмники, а самая длинная трасса, Lázeňská, тянется на 3,4 км. На курорте есть сноупарк, лыжная школа и прокат рядом с подъёмником."
+        ],
+        "uk": [
+          "Клиновець — найбільший гірськолижний курорт чеських Рудних гір: близько 31 км трас, від легких до складних. Нагору піднімають крісельні підйомники, а найдовша траса, Lázeňská, має 3,4 км. На курорті є сноупарк, лижна школа та прокат поруч із підйомником."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Bozi Dar, a Town at 1,028 Metres",
+        "cs": "Boží Dar, město ve výšce 1 028 metrů",
+        "de": "Boží Dar, eine Stadt auf 1.028 Metern",
+        "ru": "Божи-Дар, город на высоте 1028 метров",
+        "uk": "Божі-Дар, місто на висоті 1028 метрів"
+      },
+      "paragraphs": {
+        "en": [
+          "Bozi Dar lies 1,028 metres above sea level, close to the German border. The town is known for its Baby Jesus Post Office, which has been stamping Christmas mail since 1994."
+        ],
+        "cs": [
+          "Boží Dar leží v nadmořské výšce 1 028 metrů, kousek od německých hranic. Známý je Ježíškovou poštou, která tu razítkuje vánoční zásilky od roku 1994."
+        ],
+        "de": [
+          "Boží Dar (Gottesgab) liegt 1.028 Meter über dem Meer, nahe der deutschen Grenze. Bekannt ist die Stadt für ihr Christkindl-Postamt, das seit 1994 Weihnachtspost abstempelt."
+        ],
+        "ru": [
+          "Божи-Дар лежит на высоте 1028 метров над уровнем моря, недалеко от границы с Германией. Город известен рождественской почтой Ежишека, где с 1994 года ставят штемпели на праздничные письма."
+        ],
+        "uk": [
+          "Божі-Дар лежить на висоті 1028 метрів над рівнем моря, недалеко від кордону з Німеччиною. Місто відоме різдвяною поштою Єжишека, де з 1994 року ставлять штемпелі на святкові листи."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "Choose Novako or Klinovec when you book. If you are not sure, describe your experience and we will advise you. Your driver helps you get started but is not a ski instructor: if you have never skied, we recommend a lesson at the ski school. Which slopes are open depends on the snow and the weather.",
+          "You can start in the morning or in the afternoon. The afternoon departure is for evening skiing at Klinovec, on the Damska slope. Novako is open in the evening only on some days, so ask us before you choose it."
+        ],
+        "cs": [
+          "Novako, nebo Klínovec si vyberete při rezervaci. Pokud si nejste jistí, popište nám své zkušenosti a my vám poradíme. Řidič vám pomůže se vším na začátku, není ale instruktor: pokud jste na lyžích nikdy nestáli, doporučujeme lekci v lyžařské škole. Které sjezdovky jsou otevřené, záleží na sněhu a počasí.",
+          "Vyrazit můžete ráno, nebo odpoledne. Odpolední odjezd je na večerní lyžování na Klínovci, na sjezdovce Dámská. Novako má večer otevřeno jen v některé dny, proto se nás předem zeptejte."
+        ],
+        "de": [
+          "Novako oder Klínovec wählen Sie bei der Buchung. Wenn Sie unsicher sind, beschreiben Sie Ihre Erfahrung, und wir beraten Sie. Ihr Fahrer hilft Ihnen beim Start, ist aber kein Skilehrer: Wenn Sie noch nie auf Skiern standen, empfehlen wir eine Stunde in der Skischule. Welche Pisten geöffnet sind, hängt von Schnee und Wetter ab.",
+          "Sie können am Morgen oder am Nachmittag starten. Die Abfahrt am Nachmittag ist für das Abendskifahren am Klínovec auf der Piste Dámská gedacht. Novako hat abends nur an einigen Tagen geöffnet, fragen Sie uns bitte vorher."
+        ],
+        "ru": [
+          "Novako или Клиновец вы выбираете при бронировании. Если сомневаетесь, опишите свой опыт, и мы подскажем. Водитель поможет вам начать, но он не инструктор: если вы никогда не катались, советуем взять урок в лыжной школе. Какие трассы открыты, зависит от снега и погоды.",
+          "Выехать можно утром или днём. Дневной выезд — для вечернего катания на Клиновце, на трассе Dámská. Novako вечером работает только в некоторые дни, поэтому сначала уточните у нас."
+        ],
+        "uk": [
+          "Novako або Клиновець ви обираєте під час бронювання. Якщо вагаєтеся, опишіть свій досвід, і ми порадимо. Водій допоможе вам почати, але він не інструктор: якщо ви ніколи не каталися, радимо взяти урок у лижній школі. Які траси відкриті, залежить від снігу та погоди.",
+          "Виїхати можна вранці або вдень. Денний виїзд — для вечірнього катання на Клиновці, на трасі Dámská. Novako ввечері працює лише в деякі дні, тому спершу уточніть у нас."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "durationMinutes": 0,
+      "title": {
+        "en": "Pickup at your hotel in Karlovy Vary",
+        "cs": "Vyzvednutí v hotelu v Karlových Varech",
+        "de": "Abholung an Ihrem Hotel in Karlsbad",
+        "ru": "Встреча у отеля в Карловых Варах",
+        "uk": "Зустріч біля готелю в Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "Your driver picks you up at your hotel or another address in Karlovy Vary."
+        ],
+        "cs": [
+          "Řidič vás vyzvedne v hotelu nebo na jiné adrese v Karlových Varech."
+        ],
+        "de": [
+          "Ihr Fahrer holt Sie an Ihrem Hotel oder einer anderen Adresse in Karlsbad ab."
+        ],
+        "ru": [
+          "Водитель заберёт вас у отеля или по другому адресу в Карловых Варах."
+        ],
+        "uk": [
+          "Водій забере вас біля готелю або за іншою адресою в Карлових Варах."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 45,
+      "title": {
+        "en": "Drive to the Ore Mountains",
+        "cs": "Cesta do Krušných hor",
+        "de": "Fahrt ins Erzgebirge",
+        "ru": "Дорога в Рудные горы",
+        "uk": "Дорога в Рудні гори"
+      },
+      "description": {
+        "en": [
+          "The drive to Novako or Klinovec is about 30 km. In winter it takes around 45 minutes, depending on snow and traffic."
+        ],
+        "cs": [
+          "Cesta na Novako nebo na Klínovec měří asi 30 km. V zimě trvá zhruba 45 minut, podle sněhu a provozu."
+        ],
+        "de": [
+          "Die Fahrt nach Novako oder zum Klínovec ist etwa 30 km lang. Im Winter dauert sie rund 45 Minuten, je nach Schnee und Verkehr."
+        ],
+        "ru": [
+          "До Novako или Клиновца около 30 км. Зимой дорога занимает примерно 45 минут, в зависимости от снега и движения."
+        ],
+        "uk": [
+          "До Novako або Клиновця близько 30 км. Узимку дорога триває приблизно 45 хвилин, залежно від снігу та руху."
+        ]
+      }
+    },
+    {
+      "icon": "ticket",
+      "durationMinutes": 75,
+      "title": {
+        "en": "Equipment and ski pass",
+        "cs": "Vybavení a skipas",
+        "de": "Ausrüstung und Skipass",
+        "ru": "Снаряжение и ски-пасс",
+        "uk": "Спорядження та скі-пас"
+      },
+      "description": {
+        "en": [
+          "Your driver helps you get ski clothing, equipment and the right ski pass, and shows you how the lifts work."
+        ],
+        "cs": [
+          "Řidič vám pomůže s lyžařským oblečením, vybavením a výběrem skipasu a ukáže vám, jak fungují vleky a lanovky."
+        ],
+        "de": [
+          "Ihr Fahrer hilft Ihnen bei Skikleidung, Ausrüstung und der Wahl des Skipasses und zeigt Ihnen, wie die Lifte funktionieren."
+        ],
+        "ru": [
+          "Водитель поможет вам с одеждой, снаряжением и выбором ски-пасса и покажет, как пользоваться подъёмниками."
+        ],
+        "uk": [
+          "Водій допоможе вам з одягом, спорядженням і вибором скі-пасу та покаже, як користуватися підйомниками."
+        ]
+      }
+    },
+    {
+      "icon": "map-marker",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Time on the slopes",
+        "cs": "Čas na sjezdovce",
+        "de": "Zeit auf der Piste",
+        "ru": "Время на склоне",
+        "uk": "Час на схилі"
+      },
+      "description": {
+        "en": [
+          "You have about 3 hours to ski at your own pace and take a break whenever you like. Beginners can take a lesson at the ski school."
+        ],
+        "cs": [
+          "Máte asi 3 hodiny na lyžování vlastním tempem a přestávku si uděláte, kdy chcete. Začátečníci si mohou vzít lekci v lyžařské škole."
+        ],
+        "de": [
+          "Sie haben etwa 3 Stunden, um in Ihrem eigenen Tempo zu fahren, und machen Pause, wann Sie möchten. Anfänger können eine Stunde in der Skischule nehmen."
+        ],
+        "ru": [
+          "У вас около 3 часов: катайтесь в своём темпе и делайте перерыв, когда захотите. Новички могут взять урок в лыжной школе."
+        ],
+        "uk": [
+          "У вас близько 3 годин: катайтеся у власному темпі та робіть перерву, коли захочете. Новачки можуть узяти урок у лижній школі."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Return to your hotel",
+        "cs": "Návrat do hotelu",
+        "de": "Rückfahrt zum Hotel",
+        "ru": "Возвращение в отель",
+        "uk": "Повернення до готелю"
+      },
+      "description": {
+        "en": [
+          "You return the rented equipment, and your driver takes you back to your hotel in Karlovy Vary. The whole trip takes about 6 hours."
+        ],
+        "cs": [
+          "Vrátíte půjčené vybavení a řidič vás odveze zpět do hotelu v Karlových Varech. Celý výlet trvá přibližně 6 hodin."
+        ],
+        "de": [
+          "Sie geben die geliehene Ausrüstung zurück, und Ihr Fahrer bringt Sie wieder zu Ihrem Hotel in Karlsbad. Der ganze Ausflug dauert etwa 6 Stunden."
+        ],
+        "ru": [
+          "Вы сдадите снаряжение в прокат, и водитель отвезёт вас обратно в отель в Карловых Варах. Вся поездка занимает около 6 часов."
+        ],
+        "uk": [
+          "Ви повернете спорядження до прокату, і водій відвезе вас назад до готелю в Карлових Варах. Уся поїздка триває близько 6 годин."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to the ski area and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech do lyžařského areálu a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad ins Skigebiet und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах до склона и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до схилу й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "Help at the resort",
+        "cs": "Pomoc na místě",
+        "de": "Hilfe vor Ort",
+        "ru": "Помощь на курорте",
+        "uk": "Допомога на курорті"
+      },
+      "text": {
+        "en": "Your driver helps with clothing, equipment and the ski pass and shows you how to use the ski lifts that take you up the slope",
+        "cs": "Řidič pomůže s oblečením, vybavením a skipasem a ukáže vám, jak používat vleky a lanovky, které vás vyvezou nahoru",
+        "de": "Ihr Fahrer hilft bei Kleidung, Ausrüstung und Skipass und zeigt Ihnen, wie Sie die Lifte nutzen, die Sie nach oben bringen",
+        "ru": "Водитель поможет с одеждой, снаряжением и ски-пассом и покажет, как пользоваться подъёмниками, которые отвезут вас наверх",
+        "uk": "Водій допоможе з одягом, спорядженням і скі-пасом та покаже, як користуватися підйомниками, які відвезуть вас нагору"
+      }
+    },
+    {
+      "title": {
+        "en": "About 3 hours on the slopes",
+        "cs": "Asi 3 hodiny na sjezdovce",
+        "de": "Etwa 3 Stunden auf der Piste",
+        "ru": "Около 3 часов на склоне",
+        "uk": "Близько 3 годин на схилі"
+      },
+      "text": {
+        "en": "Time to ski after you have your equipment and ski pass",
+        "cs": "Čas na lyžování, až budete mít vybavení a skipas",
+        "de": "Zeit zum Skifahren, sobald Sie Ausrüstung und Skipass haben",
+        "ru": "Время на катание, когда снаряжение и ски-пасс уже у вас",
+        "uk": "Час на катання, коли спорядження та скі-пас уже у вас"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Ski pass",
+        "cs": "Skipas",
+        "de": "Skipass",
+        "ru": "Ски-пасс",
+        "uk": "Скі-пас"
+      },
+      "text": {
+        "en": "You pay for it at the resort; the price depends on the ski area and the length of the pass",
+        "cs": "Zaplatíte ho na místě, cena závisí na areálu a délce platnosti",
+        "de": "Vor Ort extra zu bezahlen, der Preis hängt vom Skigebiet und von der Gültigkeitsdauer ab",
+        "ru": "Оплачивается на месте, цена зависит от склона и срока действия",
+        "uk": "Оплачується на місці, ціна залежить від схилу та терміну дії"
+      }
+    },
+    {
+      "title": {
+        "en": "Equipment and clothing rental",
+        "cs": "Půjčení vybavení a oblečení",
+        "de": "Verleih von Ausrüstung und Kleidung",
+        "ru": "Прокат снаряжения и одежды",
+        "uk": "Прокат спорядження та одягу"
+      },
+      "text": {
+        "en": "You pay the rental shop directly. Both areas rent skis and boots; ski jackets and trousers are rented only at Klinovec",
+        "cs": "Platíte přímo v půjčovně. Lyže a boty půjčují oba areály, lyžařské bundy a kalhoty jen Klínovec",
+        "de": "Sie bezahlen direkt im Verleih. Ski und Schuhe gibt es in beiden Gebieten, Skijacken und Skihosen nur am Klínovec",
+        "ru": "Вы платите прямо в прокате. Лыжи и ботинки есть на обоих склонах, куртки и брюки только на Клиновце",
+        "uk": "Ви платите безпосередньо в прокаті. Лижі та черевики є на обох схилах, куртки й штани лише на Клиновці"
+      }
+    },
+    {
+      "title": {
+        "en": "Ski lessons",
+        "cs": "Lekce lyžování",
+        "de": "Skiunterricht",
+        "ru": "Уроки катания",
+        "uk": "Уроки катання"
+      },
+      "text": {
+        "en": "Given by the instructors of the ski school and paid for there",
+        "cs": "Vedou je instruktoři lyžařské školy a platí se u nich",
+        "de": "Bei den Skilehrern der Skischule, dort extra zu bezahlen",
+        "ru": "Проводят инструкторы лыжной школы, оплата там же",
+        "uk": "Проводять інструктори лижної школи, оплата там само"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-klinovec-ski-slope-chairlift.jpg",
+      "shows": "Klinovec, ski slope and chairlift with orange covers",
+      "alt": "Sunny ski slope and chairlift with orange covers among spruces at Klinovec",
+      "source": "https://pixabay.com/photos/snow-ski-slope-cableway-wedge-1706183/",
+      "photographer": "KostkaCZ",
+      "license": "Pixabay Content License (free)",
+      "size": "1137x853"
+    },
+    {
+      "file": "02-ski-trip-chairlift-frosted-forest.jpg",
+      "shows": "Covered chairlift over a frosted forest (generic, not Klinovec)",
+      "alt": "Covered chairlift above a frosted white forest under a blue sky",
+      "source": "https://www.pexels.com/photo/ski-lift-in-winter-11127302/",
+      "photographer": "URAL",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "03-bozi-dar-snowy-plateau.jpg",
+      "shows": "Bozi Dar peat bog in snow",
+      "alt": "Snowy open plateau near Bozi Dar in the Ore Mountains under a blue sky",
+      "source": "https://pixabay.com/photos/peat-bog-swamp-mud-snowy-snow-4911062/",
+      "photographer": "ivabalk",
+      "license": "Pixabay Content License (free)",
+      "size": "1128x846"
+    },
+    {
+      "file": "04-bozi-dar-red-bridge-winter-forest.jpg",
+      "shows": "Red wooden bridge in a snowy forest, tagged Bozi Dar",
+      "alt": "Snow-covered path over a red wooden bridge in the winter forest near Bozi Dar",
+      "source": "https://pixabay.com/photos/gods-gift-ore-mountains-snow-snowy-4923395/",
+      "photographer": "ivabalk",
+      "license": "Pixabay Content License (free)",
+      "size": "1136x852"
+    },
+    {
+      "file": "05-ski-trip-skis-on-groomed-slope.jpg",
+      "shows": "Skis and poles on a slope, seen by the skier (generic)",
+      "alt": "Skis and poles on a snowy slope seen from above by the skier",
+      "source": "https://www.pexels.com/photo/skis-on-snowy-slope-with-poles-in-winter-30964294/",
+      "photographer": "Kiry",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "06-klinovec-snowy-spruces-sunlight.jpg",
+      "shows": "Snowy spruces with sun behind them, tagged Keilberg (Klinovec)",
+      "alt": "Snow-covered spruces with sunlight shining through the mist at Klinovec",
+      "source": "https://pixabay.com/photos/fog-the-shade-keilberg-1455280/",
+      "photographer": "Oimheidi",
+      "license": "Pixabay Content License (free)",
+      "size": "1137x853"
+    }
+  ]
+}

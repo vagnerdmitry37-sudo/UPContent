@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Dresden",
+    "cs": "Drážďany",
+    "de": "Dresden",
+    "ru": "Дрезден",
+    "uk": "Дрезден"
+  },
+  "description": {
+    "en": "The capital of Saxony on the Elbe, known for the Baroque Zwinger, the rebuilt Frauenkirche and the Old Masters Gallery.",
+    "cs": "Hlavní město Saska na Labi, známé barokním Zwingerem, obnoveným kostelem Frauenkirche a Galerií starých mistrů.",
+    "de": "Sächsische Landeshauptstadt an der Elbe, bekannt für den barocken Zwinger, die wieder aufgebaute Frauenkirche und die Gemäldegalerie Alte Meister.",
+    "ru": "Столица Саксонии на Эльбе, известная барочным Цвингером, восстановленной церковью Фрауэнкирхе и Картинной галереей.",
+    "uk": "Столиця Саксонії на Ельбі, відома бароковим Цвінгером, відбудованою церквою Фрауенкірхе та Картинною галереєю."
+  },
+  "images": [
+    {
+      "file": "01-dresden-elbe-old-town-boat.jpg",
+      "source": "https://unsplash.com/photos/boat-on-river-in-dresden-fjR8nXS18QE",
+      "photographer": "Niklas Koenig",
+      "license": "Unsplash License, checked on the photo page on 2026-12-29",
+      "alt": "River boat on the Elbe in front of the towers of the Dresden Old Town in soft light"
+    }
+  ],
+  "verify": []
+}

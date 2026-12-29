@@ -1,0 +1,399 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "ingolstadt"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "minivan"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 92,
+    "USD": 102,
+    "CZK": 2200
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Saturday",
+        "departureTime": "08:00"
+      }
+    ],
+    "overrides": [
+      {
+        "from": "2027-05-01",
+        "to": "2027-05-01",
+        "departureTimes": []
+      },
+      {
+        "from": "2027-12-25",
+        "to": "2027-12-25",
+        "departureTimes": []
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Ingolstadt Village shopping trip from Karlovy Vary",
+    "cs": "nákupní výlet do Ingolstadt Village z Karlových Varů",
+    "de": "Shoppingausflug Ingolstadt Village ab Karlsbad",
+    "ru": "шопинг-тур в Ingolstadt Village из Карловых Вар",
+    "uk": "шопінг-тур до Ingolstadt Village з Карлових Вар"
+  },
+  "name": {
+    "en": "Ingolstadt Village Shopping Trip from Karlovy Vary",
+    "cs": "Nákupní výlet do Ingolstadt Village z Karlových Varů",
+    "de": "Shoppingausflug ins Ingolstadt Village ab Karlsbad",
+    "ru": "Шопинг-тур в Ingolstadt Village из Карловых Вар",
+    "uk": "Шопінг-тур до Ingolstadt Village з Карлових Вар"
+  },
+  "shortDescription": {
+    "en": "Ingolstadt Village shopping trip from Karlovy Vary: a Saturday at a designer outlet in Bavaria with 110 boutiques and four hours to shop at your own pace.",
+    "cs": "Nákupní výlet do Ingolstadt Village z Karlových Varů: sobota v bavorském outletu se 110 butiky a čtyři hodiny na nákupy vlastním tempem.",
+    "de": "Shoppingausflug von Karlsbad ins Ingolstadt Village: ein Samstag im bayerischen Designer-Outlet mit 110 Boutiquen und vier Stunden zum Einkaufen in Ihrem Tempo.",
+    "ru": "Шопинг-тур в Ingolstadt Village из Карловых Вар: суббота в баварском аутлете, где 110 бутиков, и четыре часа на покупки в своём темпе.",
+    "uk": "Шопінг-тур до Ingolstadt Village з Карлових Вар: субота в баварському аутлеті, де 110 бутиків, і чотири години на покупки у власному темпі."
+  },
+  "seoDescription": {
+    "en": "Ingolstadt Village shopping trip from Karlovy Vary: transport to the Bavarian designer outlet and back, with four hours for its boutiques. Book your place.",
+    "cs": "Nákupní výlet do Ingolstadt Village z Karlových Varů: doprava do bavorského outletu a zpět a čtyři hodiny na značkové butiky. Rezervujte si místo.",
+    "de": "Shoppingausflug ins Ingolstadt Village ab Karlsbad: Hin- und Rückfahrt zum Designer-Outlet in Bayern und vier Stunden zum Einkaufen. Jetzt Platz buchen.",
+    "ru": "Шопинг-тур в Ingolstadt Village из Карловых Вар: дорога в баварский аутлет и обратно, четыре часа на брендовые бутики. Забронируйте место.",
+    "uk": "Шопінг-тур до Ingolstadt Village з Карлових Вар: дорога до баварського аутлету й назад, чотири години на брендові бутики. Забронюйте місце."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Ingolstadt Village shopping trip from Karlovy Vary is a Saturday for shopping only. You travel to the outlet in Bavaria in the morning, have four hours there on your own and are back in the evening.",
+          "There is no guided tour and no fixed programme. You choose the shops, take a break when you like and return with the group at the agreed time."
+        ],
+        "cs": [
+          "Nákupní výlet do Ingolstadt Village z Karlových Varů je sobota vyhrazená jen nákupům. Ráno vyrazíte do outletu v Bavorsku, na místě máte čtyři hodiny pro sebe a večer jste zpátky.",
+          "Nečeká vás prohlídka ani pevný program. Obchody si vybíráte sami, přestávku si uděláte, kdy chcete, a v dohodnutý čas se vracíte se skupinou."
+        ],
+        "de": [
+          "Der Shoppingausflug ins Ingolstadt Village ab Karlsbad (Karlovy Vary) ist ein Samstag nur zum Einkaufen. Morgens fahren Sie zum Outlet nach Bayern, haben dort vier Stunden für sich und sind abends wieder zurück.",
+          "Es gibt keine Führung und kein festes Programm. Sie suchen sich die Geschäfte selbst aus, machen Pause, wann Sie möchten, und fahren zur vereinbarten Zeit mit der Gruppe zurück."
+        ],
+        "ru": [
+          "Шопинг-тур в Ingolstadt Village из Карловых Вар — это суббота только для покупок. Утром вы едете в аутлет в Баварии, проводите там четыре часа самостоятельно, а вечером возвращаетесь.",
+          "Экскурсии и обязательной программы нет. Вы сами выбираете магазины, делаете перерыв, когда захочется, и в назначенное время уезжаете вместе с группой."
+        ],
+        "uk": [
+          "Шопінг-тур до Ingolstadt Village з Карлових Вар — це субота лише для покупок. Уранці ви їдете до аутлету в Баварії, проводите там чотири години самостійно, а ввечері повертаєтеся.",
+          "Екскурсії та обов’язкової програми немає. Ви самі обираєте крамниці, робите перерву, коли захочеться, і в призначений час від’їжджаєте разом із групою."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "110 boutiques in one place",
+        "cs": "110 butiků na jednom místě",
+        "de": "110 Boutiquen an einem Ort",
+        "ru": "110 бутиков в одном месте",
+        "uk": "110 бутиків в одному місці"
+      },
+      "paragraphs": {
+        "en": [
+          "Ingolstadt Village is laid out like a small town, with boutiques along pedestrian streets. BOSS, Michael Kors, Polo Ralph Lauren, Nike and Samsonite are among the brands with a shop here, so you can look for clothes, shoes, bags and luggage in one visit.",
+          "The outlet states savings from 30% off the recommended retail price all year round. The discount differs from shop to shop and item to item."
+        ],
+        "cs": [
+          "Ingolstadt Village vypadá jako malé městečko s butiky podél pěších ulic. Svůj obchod tu mají například BOSS, Michael Kors, Polo Ralph Lauren, Nike a Samsonite, takže na jednom místě vyberete oblečení, boty, kabelky i kufry.",
+          "Outlet uvádí po celý rok slevy od 30 % z doporučené maloobchodní ceny. Výše slevy se liší podle obchodu i zboží."
+        ],
+        "de": [
+          "Das Ingolstadt Village ist wie eine kleine Stadt angelegt, mit Boutiquen entlang autofreier Straßen. Vertreten sind unter anderem BOSS, Michael Kors, Polo Ralph Lauren, Nike und Samsonite. So finden Sie Kleidung, Schuhe, Taschen und Koffer bei einem Besuch.",
+          "Das Outlet nennt ganzjährig Preise ab 30 % unter der unverbindlichen Preisempfehlung. Der Nachlass ist je nach Geschäft und Artikel verschieden."
+        ],
+        "ru": [
+          "Ingolstadt Village похож на маленький городок: бутики стоят вдоль пешеходных улиц. Здесь есть магазины BOSS, Michael Kors, Polo Ralph Lauren, Nike, Samsonite и других марок, так что одежду, обувь, сумки и чемоданы можно выбрать за один приезд.",
+          "Аутлет заявляет скидки от 30 % от рекомендованной розничной цены круглый год. Размер скидки зависит от магазина и товара."
+        ],
+        "uk": [
+          "Ingolstadt Village схожий на маленьке містечко: бутики стоять уздовж пішохідних вулиць. Тут є крамниці BOSS, Michael Kors, Polo Ralph Lauren, Nike, Samsonite та інших марок, тож одяг, взуття, сумки й валізи можна вибрати за один приїзд.",
+          "Аутлет заявляє знижки від 30 % від рекомендованої роздрібної ціни цілий рік. Розмір знижки залежить від крамниці й товару."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "A break between the shops",
+        "cs": "Přestávka mezi nákupy",
+        "de": "Pause zwischen den Geschäften",
+        "ru": "Перерыв между покупками",
+        "uk": "Перерва між покупками"
+      },
+      "paragraphs": {
+        "en": [
+          "There are cafes and restaurants on site, for a quick coffee or a proper lunch. Four hours are enough for both if you pick the shops that matter most to you beforehand; the list of brands is on the outlet's website."
+        ],
+        "cs": [
+          "Přímo v areálu jsou kavárny a restaurace na rychlou kávu i pořádný oběd. Čtyři hodiny stačí na obojí, když si předem vyberete obchody, které vás zajímají nejvíc. Seznam značek najdete na webu outletu."
+        ],
+        "de": [
+          "Auf dem Gelände gibt es Cafés und Restaurants, für einen schnellen Kaffee oder ein richtiges Mittagessen. Vier Stunden reichen für beides, wenn Sie sich vorher die wichtigsten Geschäfte aussuchen. Die Liste der Marken steht auf der Website des Outlets."
+        ],
+        "ru": [
+          "На территории есть кафе и рестораны: можно быстро выпить кофе или спокойно пообедать. Четырёх часов хватит на всё, если заранее выбрать самые важные для вас магазины. Список марок есть на сайте аутлета."
+        ],
+        "uk": [
+          "На території є кафе й ресторани: можна швидко випити кави або спокійно пообідати. Чотирьох годин вистачить на все, якщо заздалегідь вибрати найважливіші для вас крамниці. Список марок є на сайті аутлету."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The outlet lies outside the centre of Ingolstadt, so the trip does not include the old town. The drive there takes about three hours, and the times depend on traffic.",
+          "You cross the German border, so pack your passport or, if you are an EU citizen, your identity card. The outlet offers tax-free shopping: if you live outside the EU, show your passport when you pay and ask about the tax refund."
+        ],
+        "cs": [
+          "Outlet leží mimo centrum Ingolstadtu, staré město proto není součástí výletu. Cesta tam trvá asi tři hodiny a časy závisí na provozu.",
+          "Přejíždíte německou hranici, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz. Outlet nabízí nákupy tax free: pokud žijete mimo EU, ukažte při placení pas a zeptejte se na vrácení daně."
+        ],
+        "de": [
+          "Das Outlet liegt außerhalb des Ingolstädter Zentrums, die Altstadt gehört deshalb nicht zum Ausflug. Die Hinfahrt dauert etwa drei Stunden, und die Zeiten hängen vom Verkehr ab.",
+          "Sie fahren über die deutsche Grenze, nehmen Sie also Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis. Das Outlet bietet Tax-free-Shopping an: Wenn Sie außerhalb der EU wohnen, zeigen Sie beim Bezahlen Ihren Pass und fragen Sie nach der Steuererstattung."
+        ],
+        "ru": [
+          "Аутлет находится за пределами центра Ингольштадта, поэтому Старый город в поездку не входит. Дорога туда занимает около трёх часов, время зависит от пробок.",
+          "Вы пересекаете границу Германии, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности. В аутлете действует tax free: если вы живёте за пределами ЕС, покажите паспорт при оплате и спросите о возврате налога."
+        ],
+        "uk": [
+          "Аутлет розташований поза центром Інгольштадта, тому Старе місто до поїздки не входить. Дорога туди триває близько трьох годин, час залежить від заторів.",
+          "Ви перетинаєте кордон Німеччини, тому візьміть із собою паспорт, а громадянам ЄС достатньо посвідчення особи. В аутлеті діє tax free: якщо ви живете за межами ЄС, покажіть паспорт під час оплати й запитайте про повернення податку."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting for the outlet trip",
+        "cs": "Sraz před cestou do outletu",
+        "de": "Treffen für die Fahrt zum Outlet",
+        "ru": "Сбор перед поездкой в аутлет",
+        "uk": "Збір перед поїздкою до аутлету"
+      },
+      "description": {
+        "en": [
+          "Your shopping Saturday begins at the meeting point in Karlovy Vary shown on the map."
+        ],
+        "cs": [
+          "Nákupní sobota začíná na místě setkání v Karlových Varech, které najdete na mapě."
+        ],
+        "de": [
+          "Ihr Shopping-Samstag beginnt an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist."
+        ],
+        "ru": [
+          "Суббота для покупок начинается на месте встречи в Карловых Варах, отмеченном на карте."
+        ],
+        "uk": [
+          "Субота для покупок починається на місці зустрічі в Карлових Варах, позначеному на карті."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Drive to Ingolstadt Village",
+        "cs": "Cesta do Ingolstadt Village",
+        "de": "Fahrt zum Ingolstadt Village",
+        "ru": "Дорога в Ingolstadt Village",
+        "uk": "Дорога до Ingolstadt Village"
+      },
+      "description": {
+        "en": [
+          "You travel with the group across the border to Bavaria. The drive takes about three hours."
+        ],
+        "cs": [
+          "Jedete se skupinou přes hranici do Bavorska. Cesta trvá asi tři hodiny."
+        ],
+        "de": [
+          "Sie fahren mit der Gruppe über die Grenze nach Bayern. Die Fahrt dauert etwa drei Stunden."
+        ],
+        "ru": [
+          "Вы едете вместе с группой через границу в Баварию. Дорога занимает около трёх часов."
+        ],
+        "uk": [
+          "Ви їдете разом із групою через кордон до Баварії. Дорога триває близько трьох годин."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 240,
+      "title": {
+        "en": "Four hours of shopping",
+        "cs": "Čtyři hodiny na nákupy",
+        "de": "Vier Stunden zum Einkaufen",
+        "ru": "Четыре часа на покупки",
+        "uk": "Чотири години на покупки"
+      },
+      "description": {
+        "en": [
+          "You explore the boutiques, cafes and restaurants of the outlet on your own."
+        ],
+        "cs": [
+          "Butiky, kavárny a restaurace outletu procházíte podle svého."
+        ],
+        "de": [
+          "Sie erkunden die Boutiquen, Cafés und Restaurants des Outlets auf eigene Faust."
+        ],
+        "ru": [
+          "Вы самостоятельно ходите по бутикам, кафе и ресторанам аутлета."
+        ],
+        "uk": [
+          "Ви самостійно ходите бутиками, кафе й ресторанами аутлету."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 270,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Cesta zpět do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Дорога обратно в Карловы Вары",
+        "uk": "Дорога назад до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "There is half an hour to gather with your purchases, and then the group sets off. Up to four hours are planned for the way back."
+        ],
+        "cs": [
+          "Na sraz s nákupy je půl hodiny a pak skupina vyráží. Na cestu zpět jsou vyhrazeny až čtyři hodiny."
+        ],
+        "de": [
+          "Eine halbe Stunde ist eingeplant, damit sich alle mit ihren Einkäufen sammeln, dann fährt die Gruppe los. Für die Rückfahrt sind bis zu vier Stunden vorgesehen."
+        ],
+        "ru": [
+          "Полчаса отведено на то, чтобы все собрались с покупками, затем группа отправляется в путь. На обратную дорогу запланировано до четырёх часов."
+        ],
+        "uk": [
+          "Пів години відведено на те, щоб усі зібралися з покупками, потім група вирушає. На зворотну дорогу заплановано до чотирьох годин."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The trip ends back at the meeting point."
+        ],
+        "cs": [
+          "Výlet končí opět na místě setkání."
+        ],
+        "de": [
+          "Der Ausflug endet wieder am Treffpunkt."
+        ],
+        "ru": [
+          "Поездка завершается на месте встречи, где и начиналась."
+        ],
+        "uk": [
+          "Поїздка завершується на місці зустрічі, де й починалася."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Transport",
+        "cs": "Doprava",
+        "de": "Fahrt",
+        "ru": "Трансфер",
+        "uk": "Трансфер"
+      },
+      "text": {
+        "en": "From Karlovy Vary to Ingolstadt Village and back",
+        "cs": "Z Karlových Varů do Ingolstadt Village a zpět",
+        "de": "Von Karlsbad zum Ingolstadt Village und zurück",
+        "ru": "Из Карловых Вар в Ingolstadt Village и обратно",
+        "uk": "З Карлових Вар до Ingolstadt Village й назад"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Purchases, food and drinks",
+        "cs": "Nákupy, jídlo a pití",
+        "de": "Einkäufe, Essen und Getränke",
+        "ru": "Покупки, еда и напитки",
+        "uk": "Покупки, їжа та напої"
+      },
+      "text": {
+        "en": "You pay for everything you buy at the outlet yourself.",
+        "cs": "Vše, co si v outletu koupíte, platíte sami.",
+        "de": "Alles, was Sie im Outlet kaufen, bezahlen Sie selbst.",
+        "ru": "Всё, что вы купите в аутлете, вы оплачиваете сами.",
+        "uk": "Усе, що ви купите в аутлеті, ви оплачуєте самі."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-shopping-trip-colourful-paper-bags.jpg",
+      "shows": "Hand holding paper bags without logos (generic, not taken at the outlet)",
+      "alt": "Hand holding brown, white, red and blue paper shopping bags against a light wall",
+      "source": "https://unsplash.com/photos/hand-holding-colorful-shopping-bags-against-a-light-background-uaWMyAIpF2g",
+      "photographer": "Iuliia Pilipeichenko",
+      "license": "Unsplash License",
+      "size": "2136x1602"
+    },
+    {
+      "file": "02-shopping-trip-red-white-bags.jpg",
+      "shows": "Row of red and white paper bags (generic)",
+      "alt": "Red and white paper shopping bags standing in a row on a brick shelf",
+      "source": "https://www.pexels.com/photo/similar-white-and-red-shopping-bags-on-brick-counter-7319110/",
+      "photographer": "Angela Roma",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "03-shopping-trip-hand-with-bags.jpg",
+      "shows": "Hand with a red and a white bag (generic)",
+      "alt": "Hand holding red and white shopping bags against a yellow background",
+      "source": "https://www.pexels.com/photo/a-person-holding-shopping-bags-5868127/",
+      "photographer": "Max Fischer",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    },
+    {
+      "file": "04-shopping-trip-gift-bags.jpg",
+      "shows": "Gift bags with tissue paper and snowflake tags (generic)",
+      "alt": "Red and brown gift bags with tissue paper and snowflake tags",
+      "source": "https://unsplash.com/photos/shallow-focus-photography-of-paper-bags-spP6LqxN0-g",
+      "photographer": "freestocks",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    }
+  ]
+}

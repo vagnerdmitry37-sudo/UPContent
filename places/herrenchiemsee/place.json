@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Herrenchiemsee",
+    "cs": "Herrenchiemsee",
+    "de": "Herrenchiemsee",
+    "ru": "Херренкимзе",
+    "uk": "Герренкімзе"
+  },
+  "description": {
+    "en": "King Ludwig II's palace on an island in Lake Chiemsee in Bavaria, modelled on Versailles and reached by boat.",
+    "cs": "Zámek krále Ludvíka II. na ostrově v bavorském jezeře Chiemsee, postavený podle Versailles. Jezdí se k němu lodí.",
+    "de": "Das Schloss von König Ludwig II. auf einer Insel im Chiemsee, nach dem Vorbild von Versailles gebaut und mit dem Schiff zu erreichen.",
+    "ru": "Дворец короля Людвига II на острове озера Кимзе в Баварии, построенный по образцу Версаля. Добираются сюда на корабле.",
+    "uk": "Палац короля Людвіга II на острові озера Кімзе в Баварії, збудований за зразком Версаля. Дістаються сюди кораблем."
+  },
+  "images": [
+    {
+      "file": "01-herrenchiemsee-new-palace.jpg",
+      "source": "https://unsplash.com/photos/loXISYB5p3A",
+      "photographer": "Wolfgang Weiser",
+      "license": "Unsplash License, checked on the photo page on 2026-12-29",
+      "alt": "The long facade of Herrenchiemsee New Palace on a sunny day"
+    }
+  ],
+  "verify": []
+}

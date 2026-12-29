@@ -10,6 +10,7 @@ Taken from it: Wednesday and Saturday, 07:30-21:00, 2400 CZK / 98 EUR per person
 
 ## To confirm
 
+- Audio receivers only by coach, not by minivan (user, 2026-12-29).
 - **Inside or outside:** the page does not say whether the group goes into the Frauenkirche or the Residenz. When confirmed, say so in the Plan; if the Residenz is seen only from outside, add its tickets to Not included.
 - **Vehicles:** Minivan and Coach, as for Loket. The page's groups of 7-19 people fit neither exactly (8 and 49 seats).
 - **Group size:** 7-19 on the page, not in the texts. If the trip needs at least 7 people, customers must be told before they book.

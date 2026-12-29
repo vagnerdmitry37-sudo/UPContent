@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Rothenburg ob der Tauber",
+    "cs": "Rothenburg ob der Tauber",
+    "de": "Rothenburg ob der Tauber",
+    "ru": "Ротенбург-на-Таубере",
+    "uk": "Ротенбург-на-Таубері"
+  },
+  "description": {
+    "en": "A medieval town in Franconia, northern Bavaria, known for its town wall, gate towers and half-timbered houses.",
+    "cs": "Středověké město ve Francích na severu Bavorska, známé hradbami, věžemi bran a hrázděnými domy.",
+    "de": "Mittelalterliche Stadt in Franken im Norden Bayerns, bekannt für ihre Stadtmauer, Tortürme und Fachwerkhäuser.",
+    "ru": "Средневековый город во Франконии на севере Баварии, известный городской стеной, надвратными башнями и фахверковыми домами.",
+    "uk": "Середньовічне місто у Франконії на півночі Баварії, відоме міським муром, надбрамними вежами та фахверковими будинками."
+  },
+  "images": [
+    {
+      "file": "01-rothenburg-markus-tower-street.jpg",
+      "source": "https://www.pexels.com/photo/charming-street-view-in-rothenburg-ob-der-tauber-35413358/",
+      "photographer": "0xd1ma",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-29",
+      "alt": "Colourful half-timbered houses and the Markus Tower in Rothenburg ob der Tauber"
+    }
+  ],
+  "verify": []
+}

@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Bamberg",
+    "cs": "Bamberk",
+    "de": "Bamberg",
+    "ru": "Бамберг",
+    "uk": "Бамберг"
+  },
+  "description": {
+    "en": "A town in Franconia, northern Bavaria, with a UNESCO-listed old town, a four-towered cathedral and a town hall in the middle of the river.",
+    "cs": "Město ve Francích na severu Bavorska se starým městem na seznamu UNESCO, katedrálou se čtyřmi věžemi a radnicí uprostřed řeky.",
+    "de": "Stadt in Franken im Norden Bayerns mit einer Altstadt auf der UNESCO-Liste, einem Dom mit vier Türmen und einem Rathaus mitten im Fluss.",
+    "ru": "Город во Франконии на севере Баварии: Старый город из списка ЮНЕСКО, собор с четырьмя башнями и ратуша посреди реки.",
+    "uk": "Місто у Франконії на півночі Баварії: Старе місто зі списку ЮНЕСКО, собор із чотирма вежами та ратуша посеред річки."
+  },
+  "images": [
+    {
+      "file": "01-bamberg-old-town-hall.jpg",
+      "source": "https://unsplash.com/photos/yrBXMhmDaLc",
+      "photographer": "Siegfried Poepperl",
+      "license": "Unsplash License, checked on 2026-12-29",
+      "alt": "Old Town Hall of Bamberg on its bridge above the river Regnitz"
+    }
+  ],
+  "verify": []
+}

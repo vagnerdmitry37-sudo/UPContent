@@ -1,0 +1,18 @@
+{
+  "type": "Booking",
+  "inputType": "Text",
+  "label": {
+    "en": "Beer spa, restaurant or both",
+    "cs": "Pivní lázně, restaurace, nebo obojí",
+    "de": "Bierbad, Restaurant oder beides",
+    "ru": "Пивное спа, ресторан или всё вместе",
+    "uk": "Пивне спа, ресторан чи все разом"
+  },
+  "description": {
+    "en": "Write what you would like to visit. For the beer spa, add how many people want a bath and choose a departure between 9:00 and 15:00. We will ask about free places.",
+    "cs": "Napište, co chcete navštívit. U pivních lázní doplňte, kolik osob chce koupel, a zvolte odjezd mezi 9:00 a 15:00. My se zeptáme na volná místa.",
+    "de": "Schreiben Sie, was Sie besuchen möchten. Für das Bierbad ergänzen Sie bitte, wie viele Personen baden möchten, und wählen Sie eine Abfahrt zwischen 9:00 und 15:00 Uhr. Wir fragen nach freien Plätzen.",
+    "ru": "Напишите, что вы хотите посетить. Для пивного спа укажите, сколько человек хотят принять ванну, и выберите отправление с 9:00 до 15:00. Мы узнаем о свободных местах.",
+    "uk": "Напишіть, що ви хочете відвідати. Для пивного спа вкажіть, скільки людей хочуть прийняти ванну, і виберіть відправлення з 9:00 до 15:00. Ми дізнаємося про вільні місця."
+  }
+}

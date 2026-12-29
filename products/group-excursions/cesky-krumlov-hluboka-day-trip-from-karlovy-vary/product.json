@@ -1,0 +1,513 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "hluboka-nad-vltavou",
+    "cesky-krumlov"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "minivan",
+    "coach"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 108,
+    "CZK": 2600
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Sunday",
+        "departureTime": "07:00"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Cesky Krumlov day trip from Karlovy Vary",
+    "cs": "výlet do Českého Krumlova z Karlových Varů",
+    "de": "Tagesausflug nach Český Krumlov ab Karlsbad",
+    "ru": "экскурсия в Чешский Крумлов из Карловых Вар",
+    "uk": "екскурсія до Чеського Крумлова з Карлових Вар"
+  },
+  "name": {
+    "en": "Cesky Krumlov & Hluboka Castle Day Trip from Karlovy Vary",
+    "cs": "Výlet do Českého Krumlova a na Hlubokou z Karlových Varů",
+    "de": "Tagesausflug nach Český Krumlov und Hluboká ab Karlsbad",
+    "ru": "Экскурсия в Чешский Крумлов и замок Глубока из Карловых Вар",
+    "uk": "Екскурсія до Чеського Крумлова й замку Глибока з Карлових Вар"
+  },
+  "shortDescription": {
+    "en": "Cesky Krumlov day trip from Karlovy Vary with a Russian-speaking guide: the white Hluboka Castle, then a walk through the UNESCO-listed old town with the Cloak Bridge.",
+    "cs": "Výlet do Českého Krumlova z Karlových Varů s rusky mluvícím průvodcem: bílý zámek Hluboká, potom procházka historickým centrem na seznamu UNESCO s Plášťovým mostem.",
+    "de": "Tagesausflug von Karlsbad nach Český Krumlov mit russischsprachigem Guide: das weiße Schloss Hluboká, dann ein Rundgang durch die UNESCO-Altstadt mit der Mantelbrücke.",
+    "ru": "Экскурсия в Чешский Крумлов из Карловых Вар с русскоязычным гидом: белоснежный замок Глубока, а затем прогулка по Старому городу из списка ЮНЕСКО с Плащевым мостом.",
+    "uk": "Екскурсія до Чеського Крумлова з Карлових Вар із російськомовним гідом: білий замок Глибока, а потім прогулянка Старим містом зі списку ЮНЕСКО з Плащовим мостом."
+  },
+  "seoDescription": {
+    "en": "Cesky Krumlov day trip from Karlovy Vary: two South Bohemian castles in one Sunday, Hluboka in Windsor style and Krumlov above the Vltava. Book your place.",
+    "cs": "Výlet do Českého Krumlova z Karlových Varů: dva jihočeské zámky za jednu neděli, Hluboká ve stylu Windsoru a Krumlov nad Vltavou. Rezervujte si místo.",
+    "de": "Tagesausflug nach Český Krumlov ab Karlsbad: zwei südböhmische Schlösser an einem Sonntag, Hluboká im Windsor-Stil und Krumlov an der Moldau. Jetzt buchen.",
+    "ru": "Экскурсия в Чешский Крумлов из Карловых Вар: два замка Южной Чехии за одно воскресенье, Глубока в стиле Виндзора и Крумлов над Влтавой. Забронируйте место.",
+    "uk": "Екскурсія до Чеського Крумлова з Карлових Вар: два замки Південної Чехії за одну неділю, Глибока у стилі Віндзора та Крумлов над Влтавою. Забронюйте місце."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Cesky Krumlov day trip from Karlovy Vary takes you to South Bohemia, to two castles that look nothing alike. In the morning you visit Hluboka, a white castle with battlements and towers. Then you travel on to Cesky Krumlov, a small town in a bend of the Vltava river.",
+          "Krumlov is one of the most visited towns in the country after Prague. Its historic centre has been on the UNESCO World Heritage List since 1992."
+        ],
+        "cs": [
+          "Výlet do Českého Krumlova z Karlových Varů vede na jih Čech ke dvěma zámkům, které si nejsou vůbec podobné. Dopoledne navštívíte Hlubokou, bílý zámek s cimbuřím a věžemi. Potom pokračujete do Českého Krumlova, malého města v ohybu Vltavy.",
+          "Krumlov patří po Praze k nejnavštěvovanějším městům v zemi. Jeho historické centrum je od roku 1992 na seznamu světového dědictví UNESCO."
+        ],
+        "de": [
+          "Der Tagesausflug nach Český Krumlov ab Karlsbad (Karlovy Vary) führt Sie nach Südböhmen zu zwei Schlössern, die sich überhaupt nicht ähneln. Am Vormittag besuchen Sie Hluboká, ein weißes Schloss mit Zinnen und Türmen. Danach geht es weiter nach Český Krumlov (Krumau), einer kleinen Stadt in einer Moldauschleife.",
+          "Krumlov gehört nach Prag zu den meistbesuchten Städten des Landes. Die Altstadt steht seit 1992 auf der Welterbeliste der UNESCO."
+        ],
+        "ru": [
+          "Экскурсия в Чешский Крумлов из Карловых Вар ведёт в Южную Чехию, к двум совершенно непохожим замкам. Утром вы посетите Глубоку — белый замок с зубчатыми стенами и башнями. Затем группа переедет в Чешский Крумлов, небольшой город в излучине Влтавы.",
+          "После Праги Крумлов — один из самых посещаемых городов страны. Его исторический центр с 1992 года входит в список Всемирного наследия ЮНЕСКО."
+        ],
+        "uk": [
+          "Екскурсія до Чеського Крумлова з Карлових Вар веде до Південної Чехії, до двох зовсім не схожих замків. Уранці ви відвідаєте Глибоку — білий замок із зубчастими стінами та вежами. Потім група переїде до Чеського Крумлова, невеликого міста в закруті Влтави.",
+          "Після Праги Крумлов — одне з найвідвідуваніших міст країни. Його історичний центр із 1992 року входить до списку Світової спадщини ЮНЕСКО."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Hluboka Castle",
+        "cs": "Zámek Hluboká",
+        "de": "Schloss Hluboká",
+        "ru": "Замок Глубока",
+        "uk": "Замок Глибока"
+      },
+      "paragraphs": {
+        "en": [
+          "The Schwarzenberg family bought Hluboka in 1661 and kept it until the 20th century. Between 1841 and 1871 they had it rebuilt in the style of Windsor Castle in England, and it has looked that way ever since.",
+          "The rooms hold paintings by European masters, stained glass, Delft pottery and inlaid furniture. The largest room is the library. A landscaped park surrounds the castle."
+        ],
+        "cs": [
+          "Schwarzenbergové koupili Hlubokou v roce 1661 a patřila jim až do 20. století. V letech 1841 až 1871 ji dali přestavět podle anglického Windsoru a od té doby se její podoba téměř nezměnila.",
+          "V interiérech jsou obrazy evropských mistrů, barevné vitraje, keramika z Delft a intarzovaný nábytek. Největší místností je knihovna. Kolem zámku se rozkládá krajinářský park."
+        ],
+        "de": [
+          "Die Familie Schwarzenberg kaufte Hluboká 1661 und behielt es bis ins 20. Jahrhundert. Von 1841 bis 1871 ließ sie das Schloss nach dem Vorbild von Windsor Castle umbauen, und so sieht es bis heute aus.",
+          "In den Räumen sehen Sie Gemälde europäischer Meister, farbige Glasfenster, Delfter Keramik und Möbel mit Intarsien. Der größte Raum ist die Bibliothek. Rund um das Schloss liegt ein Landschaftspark."
+        ],
+        "ru": [
+          "Шварценберги купили Глубоку в 1661 году и владели ею до XX века. В 1841–1871 годах они перестроили замок по образцу английского Виндзора, и таким он остаётся до сих пор.",
+          "В залах собраны картины европейских мастеров, витражи, дельфтская керамика и мебель с инкрустацией. Самое большое помещение — библиотека. Вокруг замка разбит пейзажный парк."
+        ],
+        "uk": [
+          "Шварценберги купили Глибоку 1661 року й володіли нею до XX століття. У 1841–1871 роках вони перебудували замок за зразком англійського Віндзора, і таким він залишається досі.",
+          "У залах зібрані картини європейських майстрів, вітражі, дельфтська кераміка та меблі з інкрустацією. Найбільше приміщення — бібліотека. Навколо замку розкинувся пейзажний парк."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Krumlov Castle and the Cloak Bridge",
+        "cs": "Krumlovský zámek a Plášťový most",
+        "de": "Schloss Krumlov und die Mantelbrücke",
+        "ru": "Крумловский замок и Плащевой мост",
+        "uk": "Крумловський замок і Плащовий міст"
+      },
+      "paragraphs": {
+        "en": [
+          "The castle above the river was first mentioned in 1253 and is the second-largest castle complex in the country after Prague Castle. A round painted tower rises over its courtyards.",
+          "The Cloak Bridge crosses a deep moat on high stone arches, with covered passages one above another. It links the castle with its Baroque theatre, one of the best preserved in the world, and with the gardens."
+        ],
+        "cs": [
+          "Zámek nad řekou je poprvé doložen v roce 1253 a po Pražském hradě je druhým největším zámeckým areálem v zemi. Nad nádvořími se zvedá kulatá malovaná věž.",
+          "Plášťový most překonává hluboký příkop na vysokých kamenných obloucích a nese několik krytých chodeb nad sebou. Spojuje zámek se zahradami a s barokním divadlem, jedním z nejlépe dochovaných na světě."
+        ],
+        "de": [
+          "Das Schloss über dem Fluss wurde 1253 erstmals erwähnt und ist nach der Prager Burg die zweitgrößte Schlossanlage des Landes. Über den Höfen ragt ein runder, bemalter Turm auf.",
+          "Die Mantelbrücke überspannt auf hohen Steinbögen einen tiefen Graben und trägt mehrere überdachte Gänge übereinander. Sie verbindet das Schloss mit den Gärten und mit dem Barocktheater, einem der am besten erhaltenen der Welt."
+        ],
+        "ru": [
+          "Замок над рекой впервые упоминается в 1253 году и считается вторым по величине замковым комплексом страны после Пражского Града. Над его дворами поднимается круглая расписная башня.",
+          "Плащевой мост стоит над глубоким рвом на высоких каменных арках, а крытые галереи идут по нему одна над другой. Он соединяет замок с садами и барочным театром, одним из лучше всего сохранившихся в мире."
+        ],
+        "uk": [
+          "Замок над річкою вперше згадано 1253 року, і після Празького Граду це другий за величиною замковий комплекс країни. Над його дворами здіймається кругла розписана вежа.",
+          "Плащовий міст стоїть над глибоким ровом на високих кам’яних арках, а криті галереї йдуть ним одна над одною. Він сполучає замок із садами та бароковим театром, одним із найкраще збережених у світі."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The old town",
+        "cs": "Historické centrum",
+        "de": "Die Altstadt",
+        "ru": "Старый город",
+        "uk": "Старе місто"
+      },
+      "paragraphs": {
+        "en": [
+          "On the other side of the river, narrow lanes lead to Svornosti Square with its Renaissance and Baroque house fronts. Above the roofs stands the Church of St Vitus, a Gothic building from 1407-1438 with a slender tower."
+        ],
+        "cs": [
+          "Na druhém břehu vedou úzké uličky na náměstí Svornosti s renesančními a barokními průčelími. Nad střechami stojí kostel svatého Víta, gotická stavba z let 1407 až 1438 se štíhlou věží."
+        ],
+        "de": [
+          "Auf der anderen Seite des Flusses führen enge Gassen zum Platz Náměstí Svornosti mit seinen Renaissance- und Barockfassaden. Über den Dächern steht die Kirche St. Veit, ein gotischer Bau aus den Jahren 1407 bis 1438 mit schlankem Turm."
+        ],
+        "ru": [
+          "На другом берегу узкие улочки ведут к площади Согласия с ренессансными и барочными фасадами. Над крышами возвышается готический храм Святого Вита со стройной башней, построенный в 1407–1438 годах."
+        ],
+        "uk": [
+          "На іншому березі вузькі вулички ведуть до площі Згоди з ренесансними й бароковими фасадами. Над дахами височіє готичний храм Святого Віта зі стрункою вежею, збудований у 1407–1438 роках."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. It is a long day with several hours on the road, and the times depend on traffic. Wear comfortable shoes, because the lanes in Krumlov are cobbled and partly steep. The rooms open to visitors at Hluboka change with the season."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Čeká vás dlouhý den s několika hodinami na cestě a časy závisí na provozu. Vezměte si pohodlné boty, uličky v Krumlově jsou dlážděné a místy strmé. Přístupné místnosti na Hluboké se mění podle sezony."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Es ist ein langer Tag mit mehreren Stunden Fahrt, und die Zeiten hängen vom Verkehr ab. Tragen Sie bequeme Schuhe, denn die Gassen in Krumlov haben Kopfsteinpflaster und sind teils steil. Welche Räume in Hluboká geöffnet sind, hängt von der Saison ab."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Это долгий день, несколько часов вы проведёте в дороге, а время зависит от пробок. Наденьте удобную обувь: улочки Крумлова вымощены брусчаткой и местами круто поднимаются. Какие залы открыты в Глубоке, зависит от сезона."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Це довгий день, кілька годин ви проведете в дорозі, а час залежить від заторів. Взуйте зручне взуття: вулички Крумлова вимощені бруківкою й місцями круті. Які зали відкриті у Глибокій, залежить від сезону."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting for South Bohemia",
+        "cs": "Sraz před cestou na jih Čech",
+        "de": "Treffen für Südböhmen",
+        "ru": "Сбор перед поездкой в Южную Чехию",
+        "uk": "Збір перед поїздкою до Південної Чехії"
+      },
+      "description": {
+        "en": [
+          "The group meets early on Sunday morning, at the meeting point in Karlovy Vary shown on the map."
+        ],
+        "cs": [
+          "Skupina se schází v neděli brzy ráno na místě setkání v Karlových Varech, které najdete na mapě."
+        ],
+        "de": [
+          "Die Gruppe trifft sich am frühen Sonntagmorgen an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist."
+        ],
+        "ru": [
+          "Группа собирается в воскресенье рано утром на месте встречи в Карловых Варах, отмеченном на карте."
+        ],
+        "uk": [
+          "Група збирається в неділю рано-вранці на місці зустрічі в Карлових Варах, позначеному на карті."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Drive to Hluboka",
+        "cs": "Cesta na Hlubokou",
+        "de": "Fahrt nach Hluboká",
+        "ru": "Дорога в Глубоку",
+        "uk": "Дорога до Глибокої"
+      },
+      "description": {
+        "en": [
+          "You travel with the group to South Bohemia. The drive takes about three hours."
+        ],
+        "cs": [
+          "Jedete s celou skupinou na jih Čech. Cesta trvá asi tři hodiny."
+        ],
+        "de": [
+          "Sie fahren mit der Gruppe nach Südböhmen. Die Fahrt dauert etwa drei Stunden."
+        ],
+        "ru": [
+          "Вы едете вместе с группой в Южную Чехию. Дорога занимает около трёх часов."
+        ],
+        "uk": [
+          "Ви їдете разом із групою до Південної Чехії. Дорога триває близько трьох годин."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 300,
+      "title": {
+        "en": "Hluboka Castle and Cesky Krumlov",
+        "cs": "Zámek Hluboká a Český Krumlov",
+        "de": "Schloss Hluboká und Český Krumlov",
+        "ru": "Замок Глубока и Чешский Крумлов",
+        "uk": "Замок Глибока і Чеський Крумлов"
+      },
+      "description": {
+        "en": [
+          "First you tour Hluboka Castle. Then you travel 34 km to Cesky Krumlov.",
+          "There you walk with the guide past Krumlov Castle, the Cloak Bridge, the Church of St Vitus and Svornosti Square. In Krumlov the buildings are seen from outside."
+        ],
+        "cs": [
+          "Nejprve si prohlédnete zámek Hluboká. Potom přejedete 34 km do Českého Krumlova.",
+          "Tam s průvodcem uvidíte krumlovský zámek, Plášťový most, kostel svatého Víta a náměstí Svornosti. Stavby v Krumlově si prohlédnete zvenčí."
+        ],
+        "de": [
+          "Zuerst besichtigen Sie Schloss Hluboká. Danach fahren Sie 34 km nach Český Krumlov.",
+          "Dort gehen Sie mit dem Guide zu Schloss Krumlov, zur Mantelbrücke, zur Kirche St. Veit und zum Platz Náměstí Svornosti. Die Gebäude in Krumlov sehen Sie von außen."
+        ],
+        "ru": [
+          "Сначала вы осматриваете замок Глубока. Затем группа переезжает в Чешский Крумлов, до него 34 км.",
+          "Там вы увидите с гидом Крумловский замок, Плащевой мост, храм Святого Вита и площадь Согласия. Здания в Крумлове осматриваются снаружи."
+        ],
+        "uk": [
+          "Спочатку ви оглядаєте замок Глибока. Потім група переїжджає до Чеського Крумлова, до нього 34 км.",
+          "Там ви побачите з гідом Крумловський замок, Плащовий міст, храм Святого Віта та площу Згоди. Будівлі в Крумлові оглядають зовні."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Lunch in Cesky Krumlov",
+        "cs": "Oběd v Českém Krumlově",
+        "de": "Mittagessen in Český Krumlov",
+        "ru": "Обед в Чешском Крумлове",
+        "uk": "Обід у Чеському Крумлові"
+      },
+      "description": {
+        "en": [
+          "After the walk there is a late lunch in an old restaurant in the town."
+        ],
+        "cs": [
+          "Po prohlídce následuje pozdní oběd ve staré krumlovské restauraci."
+        ],
+        "de": [
+          "Nach dem Rundgang gibt es ein spätes Mittagessen in einem alten Gasthaus der Stadt."
+        ],
+        "ru": [
+          "После прогулки — поздний обед в старинном ресторане города."
+        ],
+        "uk": [
+          "Після прогулянки — пізній обід у старовинному ресторані міста."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Cesta zpět do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Дорога обратно в Карловы Вары",
+        "uk": "Дорога назад до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The group gathers after lunch and travels straight back to Karlovy Vary."
+        ],
+        "cs": [
+          "Po obědě se skupina sejde a jede přímo zpět do Karlových Varů."
+        ],
+        "de": [
+          "Nach dem Mittagessen trifft sich die Gruppe und fährt direkt zurück nach Karlsbad."
+        ],
+        "ru": [
+          "После обеда группа собирается и едет прямо в Карловы Вары."
+        ],
+        "uk": [
+          "Після обіду група збирається та їде просто до Карлових Вар."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The day trip ends back at the meeting point."
+        ],
+        "cs": [
+          "Výlet končí opět na místě setkání."
+        ],
+        "de": [
+          "Der Tagesausflug endet wieder am Treffpunkt."
+        ],
+        "ru": [
+          "Экскурсия завершается на месте встречи, где и начиналась."
+        ],
+        "uk": [
+          "Екскурсія завершується на місці зустрічі, де й починалася."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Transport",
+        "cs": "Doprava",
+        "de": "Fahrt",
+        "ru": "Трансфер",
+        "uk": "Трансфер"
+      },
+      "text": {
+        "en": "From Karlovy Vary to Hluboka and Cesky Krumlov and back",
+        "cs": "Z Karlových Varů na Hlubokou, do Českého Krumlova a zpět",
+        "de": "Von Karlsbad nach Hluboká und Český Krumlov und zurück",
+        "ru": "Из Карловых Вар в Глубоку и Чешский Крумлов и обратно",
+        "uk": "З Карлових Вар до Глибокої та Чеського Крумлова й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "de": "Guide",
+        "ru": "Гид",
+        "uk": "Гід"
+      },
+      "text": {
+        "en": "Certified Russian-speaking guide. By minivan, your guide meets the group at Hluboka; by coach, the guide travels with the group and leads the tour on arrival.",
+        "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká na Hluboké, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Hluboká, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Глубоке, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
+        "uk": "Сертифікований російськомовний гід. Під час поїздки мінівеном гід зустрічає групу у Глибокій, а під час поїздки туристичним автобусом супроводжує її в дорозі та проводить екскурсію після прибуття."
+      }
+    },
+    {
+      "title": {
+        "en": "Audio receiver and earphones",
+        "cs": "Audiozařízení",
+        "de": "Audioempfänger und Ohrhörer",
+        "ru": "Аудиооборудование",
+        "uk": "Аудіообладнання"
+      },
+      "text": {
+        "en": "When you travel by coach, you get a small receiver with earphones, so you can hear your guide clearly even from a distance.",
+        "cs": "Při cestě zájezdovým autobusem dostanete malý přijímač se sluchátky, abyste průvodce dobře slyšeli i z větší vzdálenosti.",
+        "de": "Bei der Fahrt im Reisebus erhalten Sie einen kleinen Empfänger mit Ohrhörern, damit Sie Ihren Guide auch aus einiger Entfernung gut hören.",
+        "ru": "При поездке на туристическом автобусе вы получите небольшой приёмник с наушниками, чтобы хорошо слышать гида даже на расстоянии.",
+        "uk": "Під час поїздки туристичним автобусом ви отримаєте невеликий приймач із навушниками, щоб добре чути гіда навіть на відстані."
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Hluboka Castle ticket",
+        "cs": "Vstupenka na zámek Hluboká",
+        "de": "Eintrittskarte für Schloss Hluboká",
+        "ru": "Билет в замок Глубока",
+        "uk": "Квиток до замку Глибока"
+      },
+      "text": {
+        "en": "Admission to the castle is paid separately.",
+        "cs": "Vstup do zámku se platí zvlášť.",
+        "de": "Der Eintritt ins Schloss ist extra zu bezahlen.",
+        "ru": "Вход в замок оплачивается отдельно.",
+        "uk": "Вхід до замку оплачується окремо."
+      }
+    },
+    {
+      "title": {
+        "en": "Lunch",
+        "cs": "Oběd",
+        "de": "Mittagessen",
+        "ru": "Обед",
+        "uk": "Обід"
+      },
+      "text": {
+        "en": "You pay for your food and drinks at the restaurant yourself.",
+        "cs": "Jídlo a pití v restauraci si platíte sami.",
+        "de": "Essen und Getränke im Restaurant bezahlen Sie selbst.",
+        "ru": "Еду и напитки в ресторане вы оплачиваете сами.",
+        "uk": "Їжу та напої в ресторані ви оплачуєте самі."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-cesky-krumlov-castle-sunset.jpg",
+      "shows": "Krumlov Castle with its tower and St Jost tower above the roofs at sunset",
+      "alt": "Cesky Krumlov Castle and its round tower above the old town roofs at sunset",
+      "source": "https://unsplash.com/photos/b8X6tYaXL6Q",
+      "photographer": "Leonhard Niederwimmer",
+      "license": "Unsplash License",
+      "size": "2144x1608"
+    },
+    {
+      "file": "02-hluboka-castle-rose-garden.jpg",
+      "shows": "Front of Hluboka Castle with roses in the foreground",
+      "alt": "White Hluboka Castle in South Bohemia behind a garden with pink roses",
+      "source": "https://unsplash.com/photos/7iaqC5LrllQ",
+      "photographer": "Nick Night",
+      "license": "Unsplash License",
+      "size": "2137x1603"
+    },
+    {
+      "file": "03-cesky-krumlov-st-vitus-church-river.jpg",
+      "shows": "Church of St Vitus above the Vltava",
+      "alt": "Gothic Church of St Vitus above the Vltava river in Cesky Krumlov",
+      "source": "https://unsplash.com/photos/HnEUebJ-0w0",
+      "photographer": "Andreas Weilguny",
+      "license": "Unsplash License",
+      "size": "2136x1602"
+    },
+    {
+      "file": "04-cesky-krumlov-vltava-bend.jpg",
+      "shows": "Old town inside the river bend",
+      "alt": "Red roofs of Cesky Krumlov old town in a bend of the Vltava river",
+      "source": "https://unsplash.com/photos/GGJoejbTQmg",
+      "photographer": "Vlad Kiselov",
+      "license": "Unsplash License",
+      "size": "1908x1431"
+    },
+    {
+      "file": "05-hluboka-castle-park.jpg",
+      "shows": "Hluboka Castle from the park, with the iron veranda",
+      "alt": "Hluboka Castle with its tower and iron veranda seen from the park",
+      "source": "https://unsplash.com/photos/vFP7fMq856s",
+      "photographer": "Jan Melzer",
+      "license": "Unsplash License",
+      "size": "2207x1655"
+    },
+    {
+      "file": "06-cesky-krumlov-old-town-street.jpg",
+      "shows": "Cobbled street in the old town",
+      "alt": "Cobbled lane between old houses in the centre of Cesky Krumlov",
+      "source": "https://unsplash.com/photos/Iypm3kDe5fs",
+      "photographer": "Anna Gru",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    }
+  ]
+}

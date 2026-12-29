@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Saxon Switzerland",
+    "cs": "Saské Švýcarsko",
+    "de": "Sächsische Schweiz",
+    "ru": "Саксонская Швейцария",
+    "uk": "Саксонська Швейцарія"
+  },
+  "description": {
+    "en": "A region of sandstone cliffs in the Elbe valley in Saxony, known for the Bastei Bridge and Konigstein Fortress.",
+    "cs": "Kraj pískovcových skal v údolí Labe v Sasku, známý mostem Bastei a pevností Königstein.",
+    "de": "Region mit Sandsteinfelsen im sächsischen Elbtal, bekannt für die Basteibrücke und die Festung Königstein.",
+    "ru": "Край песчаниковых скал в долине Эльбы в Саксонии, известный мостом Бастай и крепостью Кёнигштайн.",
+    "uk": "Край пісковикових скель у долині Ельби в Саксонії, відомий мостом Бастай і фортецею Кенігштайн."
+  },
+  "images": [
+    {
+      "file": "01-saxon-switzerland-bastei-rocks.jpg",
+      "source": "https://unsplash.com/photos/NOArAvdUq4w",
+      "photographer": "Paul Meckes",
+      "license": "Unsplash License, checked on 2026-12-29",
+      "alt": "Bastei Bridge between tall sandstone rocks in Saxon Switzerland"
+    }
+  ],
+  "verify": []
+}

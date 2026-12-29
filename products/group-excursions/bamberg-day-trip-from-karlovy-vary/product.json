@@ -1,0 +1,508 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "bamberg"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "minivan",
+    "coach"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 82,
+    "USD": 91,
+    "CZK": 2000
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Sunday",
+        "departureTime": "09:00"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Bamberg day trip from Karlovy Vary",
+    "cs": "výlet do Bamberku z Karlových Varů",
+    "de": "Tagesausflug nach Bamberg ab Karlsbad",
+    "ru": "экскурсия в Бамберг из Карловых Вар",
+    "uk": "екскурсія до Бамберга з Карлових Вар"
+  },
+  "name": {
+    "en": "Bamberg Day Trip from Karlovy Vary: UNESCO Old Town",
+    "cs": "Výlet do Bamberku z Karlových Varů: staré město UNESCO",
+    "de": "Tagesausflug nach Bamberg ab Karlsbad: UNESCO-Altstadt",
+    "ru": "Экскурсия в Бамберг из Карловых Вар: город ЮНЕСКО",
+    "uk": "Екскурсія до Бамберга з Карлових Вар: місто ЮНЕСКО"
+  },
+  "shortDescription": {
+    "en": "Bamberg day trip from Karlovy Vary: a walk with a Russian-speaking guide to the cathedral, the Old Town Hall above the river and Little Venice, plus over two hours of free time.",
+    "cs": "Výlet do Bamberku z Karlových Varů: s rusky mluvícím průvodcem ke katedrále, Staré radnici nad řekou a do Malých Benátek, potom více než dvě hodiny volného času.",
+    "de": "Tagesausflug von Karlsbad nach Bamberg: mit russischsprachigem Guide zum Dom, zum Alten Rathaus über dem Fluss und nach Klein-Venedig, dazu über zwei Stunden freie Zeit.",
+    "ru": "Экскурсия в Бамберг из Карловых Вар: с русскоязычным гидом к собору, Старой ратуше над рекой и в Маленькую Венецию, а затем больше двух часов свободного времени.",
+    "uk": "Екскурсія до Бамберга з Карлових Вар: з російськомовним гідом до собору, Старої ратуші над річкою та Маленької Венеції, а потім понад дві години вільного часу."
+  },
+  "seoDescription": {
+    "en": "Bamberg day trip from Karlovy Vary: explore a UNESCO-listed old town in Bavaria, from the Imperial Cathedral to the Old Town Hall in the river. Book your seat.",
+    "cs": "Výlet do Bamberku z Karlových Varů: staré město na seznamu UNESCO, císařská katedrála, radnice uprostřed řeky a kouřové pivo. Rezervujte si místo.",
+    "de": "Tagesausflug nach Bamberg ab Karlsbad: UNESCO-Altstadt in Franken mit Kaiserdom, dem Rathaus mitten im Fluss und Rauchbier. Jetzt Platz buchen.",
+    "ru": "Экскурсия в Бамберг из Карловых Вар: Старый город из списка ЮНЕСКО, императорский собор, ратуша посреди реки и копчёное пиво. Забронируйте место.",
+    "uk": "Екскурсія до Бамберга з Карлових Вар: Старе місто зі списку ЮНЕСКО, імператорський собор, ратуша посеред річки та копчене пиво. Забронюйте місце."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Bamberg day trip from Karlovy Vary takes you to Franconia, in the north of Bavaria. The town came through the Second World War with little damage, so its medieval street plan and old houses have survived. The old town has been a UNESCO World Heritage Site since 1993.",
+          "Like Rome, Bamberg is built on seven hills, which is why it is sometimes called the Franconian Rome. You walk through it with a guide for two and a half hours, then you have over two hours to yourself."
+        ],
+        "cs": [
+          "Výlet do Bamberku z Karlových Varů vede do Franků na severu Bavorska. Město přečkalo druhou světovou válku jen s malými škodami, a tak se dochovaly středověké ulice i staré domy. Staré město je od roku 1993 na seznamu světového dědictví UNESCO.",
+          "Bamberk leží stejně jako Řím na sedmi pahorcích, proto se mu někdy říká Franský Řím. Dvě a půl hodiny ho procházíte s průvodcem, potom máte více než dvě hodiny pro sebe."
+        ],
+        "de": [
+          "Der Tagesausflug nach Bamberg ab Karlsbad (Karlovy Vary) führt Sie nach Franken, in den Norden Bayerns. Die Stadt überstand den Zweiten Weltkrieg mit geringen Schäden, deshalb sind die mittelalterlichen Straßen und die alten Häuser erhalten. Die Altstadt gehört seit 1993 zum UNESCO-Welterbe.",
+          "Wie Rom liegt Bamberg auf sieben Hügeln und heißt deshalb auch Fränkisches Rom. Zweieinhalb Stunden gehen Sie mit einem Guide durch die Stadt, danach haben Sie über zwei Stunden für sich."
+        ],
+        "ru": [
+          "Экскурсия в Бамберг из Карловых Вар ведёт во Франконию, на север Баварии. Город почти не пострадал во Второй мировой войне, поэтому здесь сохранились средневековые улицы и старые дома. С 1993 года Старый город входит в список Всемирного наследия ЮНЕСКО.",
+          "Как и Рим, Бамберг стоит на семи холмах, поэтому его иногда называют Франконским Римом. Два с половиной часа вы гуляете по нему с гидом, а потом у вас больше двух часов свободного времени."
+        ],
+        "uk": [
+          "Екскурсія до Бамберга з Карлових Вар веде до Франконії, на північ Баварії. Місто майже не постраждало у Другій світовій війні, тому тут збереглися середньовічні вулиці та старі будинки. З 1993 року Старе місто входить до списку Світової спадщини ЮНЕСКО.",
+          "Як і Рим, Бамберг стоїть на семи пагорбах, тому його іноді називають Франконським Римом. Дві з половиною години ви гуляєте ним із гідом, а потім маєте понад дві години вільного часу."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The cathedral and the bishops' residences",
+        "cs": "Katedrála a biskupské rezidence",
+        "de": "Dom und Bischofsresidenzen",
+        "ru": "Собор и резиденции епископов",
+        "uk": "Собор і резиденції єпископів"
+      },
+      "paragraphs": {
+        "en": [
+          "The cathedral with its four towers was consecrated in 1237. Inside are the tomb of Emperor Henry II and his wife Kunigunde, carved by Tilman Riemenschneider, and the grave of Pope Clement II, the only papal grave in Germany. The Bamberg Horseman, a stone rider from the 13th century, is still a mystery: nobody knows for certain who he is.",
+          "The bishops first lived next to the cathedral in the Old Court. In the 17th century they moved across the square to the New Residence. Its rose garden looks out over the roofs of the town."
+        ],
+        "cs": [
+          "Katedrála se čtyřmi věžemi byla vysvěcena v roce 1237. Uvnitř je náhrobek císaře Jindřicha II. a jeho ženy Kunhuty od Tilmana Riemenschneidera a hrob papeže Klementa II., jediný papežský hrob v Německu. Bamberský jezdec, kamenná socha ze 13. století, je dodnes záhadou: nikdo s jistotou neví, koho představuje.",
+          "Biskupové nejprve sídlili vedle katedrály ve Starém dvoře. V 17. století se přestěhovali na druhou stranu náměstí do Nové rezidence. Z její růžové zahrady je výhled na střechy města."
+        ],
+        "de": [
+          "Der Dom mit seinen vier Türmen wurde 1237 geweiht. Innen befinden sich das Grabmal Kaiser Heinrichs II. und seiner Frau Kunigunde von Tilman Riemenschneider und das Grab von Papst Clemens II., das einzige Papstgrab in Deutschland. Der Bamberger Reiter, eine Steinfigur aus dem 13. Jahrhundert, gibt bis heute Rätsel auf: Niemand weiß sicher, wen er darstellt.",
+          "Die Bischöfe wohnten zuerst neben dem Dom in der Alten Hofhaltung. Im 17. Jahrhundert zogen sie auf die andere Seite des Platzes in die Neue Residenz. Von deren Rosengarten blicken Sie über die Dächer der Stadt."
+        ],
+        "ru": [
+          "Собор с четырьмя башнями освятили в 1237 году. Внутри находятся гробница императора Генриха II и его жены Кунигунды работы Тильмана Рименшнайдера и могила папы Климента II, единственная папская могила в Германии. Бамбергский всадник, каменная статуя XIII века, до сих пор остаётся загадкой: никто точно не знает, кого она изображает.",
+          "Сначала епископы жили рядом с собором, в Старой резиденции. В XVII веке они перебрались на другую сторону площади, в Новую резиденцию. Из её розария видны крыши города."
+        ],
+        "uk": [
+          "Собор із чотирма вежами освятили 1237 року. Усередині розташовані гробниця імператора Генріха II та його дружини Кунігунди роботи Тільмана Ріменшнайдера й могила папи Климента II, єдина папська могила в Німеччині. Бамберзький вершник, кам’яна статуя XIII століття, досі залишається загадкою: ніхто достеменно не знає, кого вона зображує.",
+          "Спочатку єпископи жили поруч із собором, у Старій резиденції. У XVII столітті вони перебралися на інший бік площі, до Нової резиденції. З її трояндового саду видно дахи міста."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Old Town Hall and Little Venice",
+        "cs": "Stará radnice a Malé Benátky",
+        "de": "Altes Rathaus und Klein-Venedig",
+        "ru": "Старая ратуша и Маленькая Венеция",
+        "uk": "Стара ратуша й Маленька Венеція"
+      },
+      "paragraphs": {
+        "en": [
+          "The Old Town Hall stands in the middle of the river Regnitz, between two bridges. It was built in the 15th century, and its walls were covered with paintings in 1755. A small half-timbered house hangs over the water at one end.",
+          "A little further along the bank is Little Venice, a row of old fishermen's houses with small gardens and boat landings."
+        ],
+        "cs": [
+          "Stará radnice stojí uprostřed řeky Regnitz mezi dvěma mosty. Pochází z 15. století a v roce 1755 dostala malby na fasádách. Na jednom konci visí nad vodou malý hrázděný domek.",
+          "O kousek dál po břehu jsou Malé Benátky, řada starých rybářských domků se zahrádkami a přístavišti pro loďky."
+        ],
+        "de": [
+          "Das Alte Rathaus steht mitten in der Regnitz zwischen zwei Brücken. Es stammt aus dem 15. Jahrhundert, die Fassaden wurden 1755 bemalt. An einem Ende ragt ein kleines Fachwerkhaus über das Wasser.",
+          "Ein Stück weiter am Ufer liegt Klein-Venedig, eine Reihe alter Fischerhäuser mit kleinen Gärten und Bootsanlegern."
+        ],
+        "ru": [
+          "Старая ратуша стоит посреди реки Регниц, между двумя мостами. Её построили в XV веке, а в 1755 году стены покрыли росписью. С одного конца над водой нависает маленький фахверковый домик.",
+          "Чуть дальше по берегу начинается Маленькая Венеция — ряд старых рыбацких домов с садиками и лодочными причалами."
+        ],
+        "uk": [
+          "Стара ратуша стоїть посеред річки Регніц, між двома мостами. Її збудували в XV столітті, а 1755 року стіни вкрили розписом. З одного кінця над водою нависає маленький фахверковий будиночок.",
+          "Трохи далі вздовж берега починається Маленька Венеція — ряд старих рибальських будинків із садочками та причалами для човнів."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Smoked beer and famous residents",
+        "cs": "Kouřové pivo a slavní obyvatelé",
+        "de": "Rauchbier und berühmte Bamberger",
+        "ru": "Копчёное пиво и знаменитые жители",
+        "uk": "Копчене пиво та відомі мешканці"
+      },
+      "paragraphs": {
+        "en": [
+          "Bamberg is known for Rauchbier, a dark beer that tastes of smoke because the malt is dried over a beechwood fire. The best-known brewery tavern is Schlenkerla. The writer E. T. A. Hoffmann, author of The Nutcracker, worked at the town's theatre from 1808, and the aircraft designer Willy Messerschmitt grew up here."
+        ],
+        "cs": [
+          "Bamberk proslavilo Rauchbier, tmavé pivo s kouřovou chutí, protože se slad suší nad ohněm z bukového dřeva. Nejznámější pivovarská hospoda je Schlenkerla. Od roku 1808 působil ve zdejším divadle spisovatel E. T. A. Hoffmann, autor Louskáčka, a vyrůstal tu letecký konstruktér Willy Messerschmitt."
+        ],
+        "de": [
+          "Bamberg ist für sein Rauchbier bekannt, ein dunkles Bier mit Raucharoma, weil das Malz über Buchenholzfeuer getrocknet wird. Das bekannteste Brauereigasthaus ist das Schlenkerla. Der Schriftsteller E. T. A. Hoffmann, Autor des Nussknackers, arbeitete ab 1808 am Bamberger Theater, und der Flugzeugbauer Willy Messerschmitt wuchs hier auf."
+        ],
+        "ru": [
+          "Бамберг известен копчёным пивом Rauchbier: солод для него сушат над огнём из буковых дров, поэтому тёмное пиво пахнет дымом. Самая известная пивоварня с рестораном — Schlenkerla. С 1808 года в местном театре работал писатель Э. Т. А. Гофман, автор «Щелкунчика», а авиаконструктор Вилли Мессершмитт провёл здесь детство."
+        ],
+        "uk": [
+          "Бамберг відомий копченим пивом Rauchbier: солод для нього сушать над вогнем із букових дров, тому темне пиво пахне димом. Найвідоміша броварня з рестораном — Schlenkerla. З 1808 року в місцевому театрі працював письменник Е. Т. А. Гофман, автор «Лускунчика», а авіаконструктор Віллі Мессершмітт провів тут дитинство."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The drive takes about two hours each way, and the times depend on traffic. Wear comfortable shoes, because the streets are cobbled and lead uphill to the cathedral. Most shops are closed on Sundays. You cross the German border, so pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Cesta trvá asi dvě hodiny každým směrem a časy závisí na provozu. Vezměte si pohodlné boty, ulice jsou dlážděné a ke katedrále vedou do kopce. Většina obchodů má v neděli zavřeno. Přejíždíte německou hranici, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Die Fahrt dauert pro Strecke etwa zwei Stunden, und die Zeiten hängen vom Verkehr ab. Tragen Sie bequeme Schuhe, denn die Straßen haben Kopfsteinpflaster und führen zum Dom bergauf. Die meisten Geschäfte sind sonntags geschlossen. Sie fahren über die deutsche Grenze, nehmen Sie also Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Дорога в одну сторону занимает около двух часов, время зависит от пробок. Наденьте удобную обувь: улицы вымощены брусчаткой, а к собору нужно подниматься в гору. По воскресеньям большинство магазинов закрыто. Вы пересекаете границу Германии, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Дорога в один бік триває близько двох годин, час залежить від заторів. Взуйте зручне взуття: вулиці вимощені бруківкою, а до собору треба підніматися вгору. У неділю більшість крамниць зачинена. Ви перетинаєте кордон Німеччини, тому візьміть із собою паспорт, а громадянам ЄС достатньо посвідчення особи."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting for Bamberg",
+        "cs": "Sraz před cestou do Bamberku",
+        "de": "Treffen für Bamberg",
+        "ru": "Сбор перед поездкой в Бамберг",
+        "uk": "Збір перед поїздкою до Бамберга"
+      },
+      "description": {
+        "en": [
+          "Come to the meeting point in Karlovy Vary shown on the map on Sunday morning. From there the group leaves for Bamberg."
+        ],
+        "cs": [
+          "V neděli ráno přijďte na místo setkání v Karlových Varech, které najdete na mapě. Odtud skupina vyráží do Bamberku."
+        ],
+        "de": [
+          "Kommen Sie am Sonntagmorgen zu dem Treffpunkt in Karlsbad, der auf der Karte markiert ist. Von dort fährt die Gruppe nach Bamberg."
+        ],
+        "ru": [
+          "В воскресенье утром приходите на место встречи в Карловых Варах, отмеченное на карте. Оттуда группа отправляется в Бамберг."
+        ],
+        "uk": [
+          "У неділю вранці приходьте на місце зустрічі в Карлових Варах, позначене на карті. Звідти група вирушає до Бамберга."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Drive to Bamberg",
+        "cs": "Cesta do Bamberku",
+        "de": "Fahrt nach Bamberg",
+        "ru": "Дорога в Бамберг",
+        "uk": "Дорога до Бамберга"
+      },
+      "description": {
+        "en": [
+          "You travel with the group across the border to Bavaria. The drive takes about two hours."
+        ],
+        "cs": [
+          "Jedete s celou skupinou přes hranici do Bavorska. Cesta trvá asi dvě hodiny."
+        ],
+        "de": [
+          "Sie fahren mit der Gruppe über die Grenze nach Bayern. Die Fahrt dauert etwa zwei Stunden."
+        ],
+        "ru": [
+          "Вы едете вместе с группой через границу в Баварию. Дорога занимает около двух часов."
+        ],
+        "uk": [
+          "Ви їдете разом із групою через кордон до Баварії. Дорога триває близько двох годин."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 150,
+      "title": {
+        "en": "Guided walk through Bamberg",
+        "cs": "Prohlídka Bamberku s průvodcem",
+        "de": "Rundgang mit Guide durch Bamberg",
+        "ru": "Прогулка по Бамбергу с гидом",
+        "uk": "Прогулянка Бамбергом із гідом"
+      },
+      "description": {
+        "en": [
+          "In two and a half hours you see the cathedral, the Old Court and the New Residence, the Old Town Hall and the lanes with half-timbered houses. The buildings are seen from outside."
+        ],
+        "cs": [
+          "Za dvě a půl hodiny uvidíte katedrálu, Starý dvůr a Novou rezidenci, Starou radnici a uličky s hrázděnými domy. Stavby si prohlédnete zvenčí."
+        ],
+        "de": [
+          "In zweieinhalb Stunden sehen Sie den Dom, die Alte Hofhaltung und die Neue Residenz, das Alte Rathaus und die Gassen mit Fachwerkhäusern. Die Gebäude sehen Sie von außen."
+        ],
+        "ru": [
+          "За два с половиной часа вы увидите собор, Старую и Новую резиденции епископов, Старую ратушу и улочки с фахверковыми домами. Здания осматриваются снаружи."
+        ],
+        "uk": [
+          "За дві з половиною години ви побачите собор, Стару й Нову резиденції єпископів, Стару ратушу та вулички з фахверковими будинками. Будівлі оглядають зовні."
+        ]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 140,
+      "title": {
+        "en": "Free time in Bamberg",
+        "cs": "Volný čas v Bamberku",
+        "de": "Freie Zeit in Bamberg",
+        "ru": "Свободное время в Бамберге",
+        "uk": "Вільний час у Бамберзі"
+      },
+      "description": {
+        "en": [
+          "After the walk you have two hours and twenty minutes for lunch, a stroll by the river or a glass of smoked beer in a brewery tavern."
+        ],
+        "cs": [
+          "Po prohlídce máte dvě hodiny a dvacet minut na oběd, procházku u řeky nebo sklenici kouřového piva v pivovarské hospodě."
+        ],
+        "de": [
+          "Nach dem Rundgang haben Sie zwei Stunden und zwanzig Minuten zum Mittagessen, für einen Spaziergang am Fluss oder ein Rauchbier im Brauereigasthaus."
+        ],
+        "ru": [
+          "После прогулки у вас два часа двадцать минут, чтобы пообедать, погулять у реки или попробовать копчёное пиво в пивоварне."
+        ],
+        "uk": [
+          "Після прогулянки у вас дві години двадцять хвилин, щоб пообідати, погуляти біля річки або скуштувати копчене пиво в броварні."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 130,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Cesta zpět do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Дорога обратно в Карловы Вары",
+        "uk": "Дорога назад до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The group gathers after the free time and sets off. The journey takes about two hours."
+        ],
+        "cs": [
+          "Po volném čase se skupina sejde a vyrazí na cestu. Cesta trvá asi dvě hodiny."
+        ],
+        "de": [
+          "Nach der freien Zeit trifft sich die Gruppe und fährt los. Die Fahrt dauert etwa zwei Stunden."
+        ],
+        "ru": [
+          "После свободного времени группа собирается и отправляется в путь. Дорога занимает около двух часов."
+        ],
+        "uk": [
+          "Після вільного часу група збирається й вирушає в дорогу. Дорога триває близько двох годин."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The day trip ends back at the meeting point."
+        ],
+        "cs": [
+          "Výlet končí opět na místě setkání."
+        ],
+        "de": [
+          "Der Tagesausflug endet wieder am Treffpunkt."
+        ],
+        "ru": [
+          "Экскурсия завершается на месте встречи, где и начиналась."
+        ],
+        "uk": [
+          "Екскурсія завершується на місці зустрічі, де й починалася."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Transport",
+        "cs": "Doprava",
+        "de": "Fahrt",
+        "ru": "Трансфер",
+        "uk": "Трансфер"
+      },
+      "text": {
+        "en": "From Karlovy Vary to Bamberg and back",
+        "cs": "Z Karlových Varů do Bamberku a zpět",
+        "de": "Von Karlsbad nach Bamberg und zurück",
+        "ru": "Из Карловых Вар в Бамберг и обратно",
+        "uk": "З Карлових Вар до Бамберга й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "de": "Guide",
+        "ru": "Гид",
+        "uk": "Гід"
+      },
+      "text": {
+        "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Bamberg; by coach, the guide travels with the group and leads the tour on arrival.",
+        "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Bamberku, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Bamberg, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Бамберге, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
+        "uk": "Сертифікований російськомовний гід. Під час поїздки мінівеном гід зустрічає групу у Бамберзі, а під час поїздки туристичним автобусом супроводжує її в дорозі та проводить екскурсію після прибуття."
+      }
+    },
+    {
+      "title": {
+        "en": "Audio receiver and earphones",
+        "cs": "Audiozařízení",
+        "de": "Audioempfänger und Ohrhörer",
+        "ru": "Аудиооборудование",
+        "uk": "Аудіообладнання"
+      },
+      "text": {
+        "en": "When you travel by coach, you get a small receiver with earphones, so you can hear your guide clearly even from a distance.",
+        "cs": "Při cestě zájezdovým autobusem dostanete malý přijímač se sluchátky, abyste průvodce dobře slyšeli i z větší vzdálenosti.",
+        "de": "Bei der Fahrt im Reisebus erhalten Sie einen kleinen Empfänger mit Ohrhörern, damit Sie Ihren Guide auch aus einiger Entfernung gut hören.",
+        "ru": "При поездке на туристическом автобусе вы получите небольшой приёмник с наушниками, чтобы хорошо слышать гида даже на расстоянии.",
+        "uk": "Під час поїздки туристичним автобусом ви отримаєте невеликий приймач із навушниками, щоб добре чути гіда навіть на відстані."
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Entrance tickets",
+        "cs": "Vstupenky",
+        "de": "Eintrittskarten",
+        "ru": "Входные билеты",
+        "uk": "Вхідні квитки"
+      },
+      "text": {
+        "en": "You don't need any for the tour. Museums you visit in your free time are paid separately.",
+        "cs": "Na prohlídku žádné nepotřebujete. Muzea, která navštívíte ve volném čase, se platí zvlášť.",
+        "de": "Für die Tour brauchen Sie keine. Museen, die Sie in der freien Zeit besuchen, sind extra zu bezahlen.",
+        "ru": "Для экскурсии они не нужны. Музеи, которые вы посетите в свободное время, оплачиваются отдельно.",
+        "uk": "Для екскурсії вони не потрібні. Музеї, які ви відвідаєте у вільний час, оплачуються окремо."
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You choose and pay for your meal yourself during the free time.",
+        "cs": "Jídlo si vyberete a zaplatíte sami během volného času.",
+        "de": "Sie wählen und bezahlen Ihr Essen in der freien Zeit selbst.",
+        "ru": "Еду вы выбираете и оплачиваете сами в свободное время.",
+        "uk": "Їжу ви вибираєте й оплачуєте самі у вільний час."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-bamberg-old-town-hall-regnitz.jpg",
+      "shows": "Old Town Hall between its bridges",
+      "alt": "Old Town Hall of Bamberg with its half-timbered house in the middle of the river Regnitz",
+      "source": "https://unsplash.com/photos/QJSn7S-2Xyk",
+      "photographer": "Siegfried Poepperl",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "02-bamberg-little-venice-flowers.jpg",
+      "shows": "Little Venice with flowers in front",
+      "alt": "Fishermen's houses of Little Venice in Bamberg along the river, with flowers in front",
+      "source": "https://unsplash.com/photos/e28dmgC12Co",
+      "photographer": "Raelinn Doty Schmitt",
+      "license": "Unsplash License",
+      "size": "2400x1800"
+    },
+    {
+      "file": "03-bamberg-cathedral-towers.jpg",
+      "shows": "Cathedral towers above the town",
+      "alt": "Four towers of Bamberg Cathedral above the roofs of the town",
+      "source": "https://unsplash.com/photos/7HQwAqfjhQM",
+      "photographer": "Ben sen",
+      "license": "Unsplash License",
+      "size": "2085x1564"
+    },
+    {
+      "file": "04-bamberg-cathedral-portal.jpg",
+      "shows": "Cathedral side with a Romanesque portal and the Old Court",
+      "alt": "Romanesque portal and stone walls of Bamberg Cathedral next to the Old Court",
+      "source": "https://unsplash.com/photos/orQsagzZ7i8",
+      "photographer": "Soma Laszlo",
+      "license": "Unsplash License",
+      "size": "2400x1800"
+    },
+    {
+      "file": "05-bamberg-little-venice-boats.jpg",
+      "shows": "Boats in front of Little Venice",
+      "alt": "Boats on the Regnitz in front of the Little Venice houses in Bamberg in autumn",
+      "source": "https://unsplash.com/photos/VrwbS6lCTpY",
+      "photographer": "Markus Spiske",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "06-bamberg-old-court.jpg",
+      "shows": "Renaissance gable of the Old Court",
+      "alt": "Renaissance gable of the Old Court on the cathedral square in Bamberg",
+      "source": "https://unsplash.com/photos/uU-Q9BT_1LY",
+      "photographer": "Benedikt Zinn",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    }
+  ]
+}

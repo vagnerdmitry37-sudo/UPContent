@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Garmisch-Partenkirchen",
+    "cs": "Garmisch-Partenkirchen",
+    "de": "Garmisch-Partenkirchen",
+    "ru": "Гармиш-Партенкирхен",
+    "uk": "Гарміш-Партенкірхен"
+  },
+  "description": {
+    "en": "A town in the Bavarian Alps at the foot of the Zugspitze, where the cogwheel train to the mountain starts.",
+    "cs": "Město v Bavorských Alpách na úpatí Zugspitze, odkud na horu vyjíždí zubačka.",
+    "de": "Ort in den Bayerischen Alpen am Fuß der Zugspitze, an dem die Zahnradbahn auf den Berg startet.",
+    "ru": "Город в Баварских Альпах у подножия Цугшпитце, откуда на гору отправляется поезд зубчатой железной дороги.",
+    "uk": "Місто в Баварських Альпах біля підніжжя Цугшпітце, звідки на гору вирушає поїзд зубчастої залізниці."
+  },
+  "images": [
+    {
+      "file": "01-garmisch-partenkirchen-valley.jpg",
+      "source": "https://unsplash.com/photos/TLR0UgCS9gQ",
+      "photographer": "Sandra Grünewald",
+      "license": "Unsplash License, checked on 2026-12-29",
+      "alt": "Garmisch-Partenkirchen in a green valley between the peaks of the Bavarian Alps"
+    }
+  ],
+  "verify": []
+}

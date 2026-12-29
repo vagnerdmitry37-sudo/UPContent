@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Neuschwanstein Castle",
+    "cs": "Neuschwanstein",
+    "de": "Schloss Neuschwanstein",
+    "ru": "Замок Нойшванштайн",
+    "uk": "Замок Нойшванштайн"
+  },
+  "description": {
+    "en": "King Ludwig II's castle on a rocky hill above Hohenschwangau in southern Bavaria, a UNESCO World Heritage Site since 2025.",
+    "cs": "Zámek krále Ludvíka II. na skalnatém kopci nad Hohenschwangau na jihu Bavorska, od roku 2025 na seznamu světového dědictví UNESCO.",
+    "de": "Das Schloss von König Ludwig II. auf einem Felsen über Hohenschwangau im Süden Bayerns, seit 2025 UNESCO-Welterbe.",
+    "ru": "Замок короля Людвига II на скале над Хоэншвангау на юге Баварии, с 2025 года в списке Всемирного наследия ЮНЕСКО.",
+    "uk": "Замок короля Людвіга II на скелі над Гогеншвангау на півдні Баварії, з 2025 року у списку Світової спадщини ЮНЕСКО."
+  },
+  "images": [
+    {
+      "file": "01-neuschwanstein-castle.jpg",
+      "source": "https://www.pexels.com/photo/stunning-view-of-neuschwanstein-castle-in-summer-32754163/",
+      "photographer": "Stephan Leuzinger",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-29",
+      "alt": "Neuschwanstein Castle on a wooded hill in Bavaria under a blue summer sky"
+    }
+  ],
+  "verify": []
+}

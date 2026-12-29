@@ -10,6 +10,7 @@ Taken from it: every day 14:00-17:00, 3 hours, 800 CZK / 33 EUR per person, tran
 
 ## To verify
 
+- Audio receivers only by coach, not by minivan (user, 2026-12-29).
 - **24-26 December:** the castle is open only 10:00-14:00, so the 14:00 tour cannot go inside. The schedule still runs every day; add an override if the tour does not run then.
 - **Repairs:** from November 2026 to February 2027 the wing by the tower (weapons), the captain's house and the east palace (festive hall) may be closed. The texts say so under Good to Know. **Remove that paragraph in March 2027.**
 - **Meeting point:** the page says "at the main entrance of Hotel Pavlov". The texts use the existing point, the concrete area near the hotel, which the user confirmed for the Prague day trip on 2026-12-18.

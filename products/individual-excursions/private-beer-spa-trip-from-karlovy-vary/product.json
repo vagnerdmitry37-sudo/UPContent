@@ -1,0 +1,404 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "chodova-plana"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": [
+    "standard-car",
+    "minivan"
+  ],
+  "attributes": [
+    {
+      "slug": "chodovar-program",
+      "isRequired": true
+    }
+  ],
+  "prices": {
+    "EUR": 100,
+    "USD": 111,
+    "CZK": 2500
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": []
+  },
+  "mainKeyword": {
+    "en": "beer spa trip from Karlovy Vary",
+    "cs": "pivní lázně Chodovar z Karlových Varů",
+    "de": "Bierbad Chodovar ab Karlsbad",
+    "ru": "пивное спа Chodovar из Карловых Вар",
+    "uk": "пивне спа Chodovar з Карлових Вар"
+  },
+  "name": {
+    "en": "Private Beer Spa Trip from Karlovy Vary: Chodovar Brewery",
+    "cs": "Soukromý výlet do pivních lázní Chodovar z Karlových Varů",
+    "de": "Privater Ausflug zum Bierbad Chodovar ab Karlsbad",
+    "ru": "Индивидуальная поездка в пивное спа Chodovar из Карловых Вар",
+    "uk": "Індивідуальна поїздка до пивного спа Chodovar з Карлових Вар"
+  },
+  "shortDescription": {
+    "en": "Private beer spa trip from Karlovy Vary to the Chodovar brewery, by car with driver. Choose a beer bath, a meal in the rock cellar restaurant Ve Skale, or both.",
+    "cs": "Soukromý výlet z Karlových Varů do pivovaru Chodovar, autem s řidičem. Vyberte si pivní koupel, jídlo v restauraci Ve Skále ve skalních sklepech, nebo obojí.",
+    "de": "Privater Ausflug von Karlsbad zur Brauerei Chodovar mit Auto und Fahrer. Sie wählen: Bierbad, Essen im Felsenkeller-Restaurant Ve Skále oder beides.",
+    "ru": "Индивидуальная поездка из Карловых Вар в пивоварню Chodovar на автомобиле с водителем. На выбор: пивная ванна, обед или ужин в ресторане «В скале» или всё вместе.",
+    "uk": "Індивідуальна поїздка з Карлових Вар до пивоварні Chodovar автомобілем із водієм. На вибір: пивна ванна, обід чи вечеря в ресторані «У скелі» або все разом."
+  },
+  "seoDescription": {
+    "en": "Beer spa trip from Karlovy Vary with hotel pickup: a warm beer bath at the Chodovar brewery, Czech food in its rock cellars, or both. Book your private car.",
+    "cs": "Pivní lázně Chodovar z Karlových Varů: odvoz od hotelu, teplá pivní koupel, česká kuchyně ve skalních sklepech, nebo obojí. Rezervujte si vůz s řidičem.",
+    "de": "Bierbad Chodovar ab Karlsbad mit Abholung am Hotel: warmes Bierbad, böhmische Küche im Felsenkeller oder beides. Jetzt Auto mit Fahrer buchen.",
+    "ru": "Пивное спа Chodovar из Карловых Вар: водитель заберёт вас у отеля. Тёплая пивная ванна, чешская кухня в скальных подвалах или всё вместе. Забронируйте.",
+    "uk": "Пивне спа Chodovar з Карлових Вар: водій забере вас біля готелю. Тепла пивна ванна, чеська кухня у скельних підвалах або все разом. Забронюйте."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This private beer spa trip from Karlovy Vary takes you to Chodova Plana, a small town near Marianske Lazne. The Chodovar family brewery has its own beer spa there and a restaurant in cellars cut into the rock.",
+          "You decide what the trip looks like: only the beer spa, only the restaurant, or first the bath and then a meal. The car and driver are only for you and your travel companions, so everyone can have a beer."
+        ],
+        "cs": [
+          "Soukromý výlet do pivních lázní Chodovar z Karlových Varů vede do Chodové Plané, městyse nedaleko Mariánských Lázní. Rodinný pivovar Chodovar tu má vlastní pivní lázně a restauraci ve sklepech vytesaných do skály.",
+          "Program si zvolíte sami: jen pivní lázně, jen restauraci, nebo nejdřív koupel a potom jídlo. Auto s řidičem je jen pro vás a vaše spolucestující, takže pivo si může dát každý."
+        ],
+        "de": [
+          "Der private Ausflug zum Bierbad Chodovar ab Karlsbad (Karlovy Vary) führt Sie nach Chodová Planá, einen kleinen Ort bei Marienbad. Die Familienbrauerei Chodovar hat dort ein eigenes Bierbad und ein Restaurant in Kellern, die in den Fels gehauen sind.",
+          "Sie bestimmen das Programm: nur das Bierbad, nur das Restaurant oder erst das Bad und dann das Essen. Auto und Fahrer sind nur für Sie und Ihre Mitreisenden da, also können alle ein Bier trinken."
+        ],
+        "ru": [
+          "Индивидуальная поездка в пивное спа Chodovar из Карловых Вар приведёт вас в Ходова-Плану, небольшой посёлок недалеко от Марианске-Лазне. У семейной пивоварни Chodovar здесь есть собственное пивное спа и ресторан в подвалах, вырубленных в скале.",
+          "Программу выбираете вы: только пивное спа, только ресторан или сначала ванна, а потом обед или ужин. Автомобиль с водителем забронирован только для вас и ваших спутников, поэтому пиво могут попробовать все."
+        ],
+        "uk": [
+          "Індивідуальна поїздка до пивного спа Chodovar з Карлових Вар приведе вас до Ходової Планої, невеликого містечка неподалік від Маріанських Лазень. Сімейна пивоварня Chodovar має тут власне пивне спа й ресторан у підвалах, вирубаних у скелі.",
+          "Програму обираєте ви: лише пивне спа, лише ресторан або спершу ванна, а потім обід чи вечеря. Автомобіль із водієм заброньовано лише для вас і ваших супутників, тому пиво можуть скуштувати всі."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "What happens in the beer spa",
+        "cs": "Jak probíhá pivní koupel",
+        "de": "So läuft das Bierbad ab",
+        "ru": "Как проходит пивная ванна",
+        "uk": "Як проходить пивна ванна"
+      },
+      "paragraphs": {
+        "en": [
+          "The beer spa is at the brewery's Hotel U Sladka. You lie for 20 minutes in a tub of water and mineral water at 34 degrees Celsius, mixed with dark bath beer, yeast, hops and herbs, under a layer of beer foam.",
+          "Afterwards you rest for at least 20 minutes, wrapped in a sheet and a blanket. There are tubs for one person and for two."
+        ],
+        "cs": [
+          "Pivní lázně najdete v pivovarském hotelu U Sládka. Dvacet minut ležíte ve vaně s vodou a minerální vodou o teplotě 34 °C, do které se přidává tmavé koupelové pivo, kvasnice, chmel a bylinky. Hladinu pokrývá pivní pěna.",
+          "Potom nejméně 20 minut odpočíváte zabalení do prostěradla a deky. K dispozici jsou vany pro jednu osobu i pro dva."
+        ],
+        "de": [
+          "Das Bierbad befindet sich im brauereieigenen Hotel U Sládka. Sie liegen 20 Minuten in einer Wanne mit 34 °C warmem Wasser und Mineralwasser, dunklem Badebier, Hefe, Hopfen und Kräutern, bedeckt von Bierschaum.",
+          "Danach ruhen Sie mindestens 20 Minuten, in Laken und Decke gehüllt. Es gibt Wannen für eine Person und für zwei."
+        ],
+        "ru": [
+          "Пивное спа находится в отеле пивоварни U Sládka («У Сладка»). Двадцать минут вы лежите в ванне с водой и минеральной водой температурой 34 °C, куда добавляют тёмное пиво для ванн, дрожжи, хмель и травы, а сверху — слой пивной пены.",
+          "После ванны вы не меньше 20 минут отдыхаете, укутавшись в простыню и одеяло. Есть ванны на одного и на двоих."
+        ],
+        "uk": [
+          "Пивне спа розташоване в готелі пивоварні U Sládka («У Сладка»). Двадцять хвилин ви лежите у ванні з водою та мінеральною водою температурою 34 °C, куди додають темне пиво для ванн, дріжджі, хміль і трави, а зверху — шар пивної піни.",
+          "Після ванни ви щонайменше 20 хвилин відпочиваєте, загорнувшись у простирадло й ковдру. Є ванни для одного й для двох."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Ve Skale, the restaurant in the rock",
+        "cs": "Restaurace Ve Skále",
+        "de": "Ve Skále, das Restaurant im Fels",
+        "ru": "Ресторан Ve Skále («В скале»)",
+        "uk": "Ресторан Ve Skále («У скелі»)"
+      },
+      "paragraphs": {
+        "en": [
+          "The restaurant is close to the hotel, in part of the brewery's old rock cellars, next to a small brewery museum. It serves Czech dishes such as roast pork knuckle, duck with red cabbage and dumplings, and Chodovar goulash, with beer brewed on the spot."
+        ],
+        "cs": [
+          "Restaurace je kousek od hotelu v části starých skalních sklepů pivovaru, hned vedle malého pivovarského muzea. Vaří se tu česká jídla, například pečené vepřové koleno, kachna s červeným zelím a knedlíky nebo guláš Chodovar, a čepuje se místní pivo."
+        ],
+        "de": [
+          "Das Restaurant liegt ganz in der Nähe des Hotels in einem Teil der alten Felsenkeller, neben einem kleinen Brauereimuseum. Auf der Karte stehen böhmische Gerichte wie gebratene Schweinshaxe, Ente mit Rotkohl und Knödeln oder Gulasch Chodovar, dazu Bier aus der eigenen Brauerei."
+        ],
+        "ru": [
+          "Ресторан находится рядом с отелем, в части старых скальных подвалов пивоварни, по соседству с небольшим музеем пивоварения. Здесь подают чешские блюда: запечённую свиную рульку, утку с краснокочанной капустой и кнедликами, гуляш Chodovar — и пиво, сваренное тут же."
+        ],
+        "uk": [
+          "Ресторан розташований поруч із готелем, у частині старих скельних підвалів пивоварні, поряд із невеликим музеєм пивоваріння. Тут подають чеські страви: запечену свинячу рульку, качку з червоною капустою та кнедликами, гуляш Chodovar — і пиво, зварене тут же."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The beer spa is open daily from 9:00 to 17:00 and the restaurant from 11:00 to 22:00, except on some holidays. Places in the beer spa are limited, so tell us when you book how many people want a bath.",
+          "The brewery does not recommend the beer bath for people with high blood pressure, after heart surgery, for women from the third month of pregnancy or for children under 15. Alcohol is served only to guests aged 18 and over."
+        ],
+        "cs": [
+          "Pivní lázně mají otevřeno denně od 9 do 17 hodin a restaurace od 11 do 22 hodin, kromě některých svátků. Míst v lázních je omezený počet, proto nám při rezervaci napište, kolik osob má o koupel zájem.",
+          "Pivní koupel podle pivovaru není vhodná pro osoby s vysokým krevním tlakem, po operaci srdce, pro ženy od 3. měsíce těhotenství a pro děti do 15 let. Alkohol se podává jen hostům od 18 let."
+        ],
+        "de": [
+          "Das Bierbad ist täglich von 9 bis 17 Uhr geöffnet, das Restaurant von 11 bis 22 Uhr, außer an einigen Feiertagen. Die Plätze im Bierbad sind begrenzt. Teilen Sie uns deshalb bei der Buchung mit, wie viele Personen baden möchten.",
+          "Laut Brauerei ist das Bierbad nicht geeignet bei Bluthochdruck, nach Herzoperationen, für Schwangere ab dem 3. Monat und für Kinder unter 15 Jahren. Alkohol wird nur an Gäste ab 18 Jahren ausgeschenkt."
+        ],
+        "ru": [
+          "Пивное спа открыто ежедневно с 9:00 до 17:00, ресторан — с 11:00 до 22:00, кроме некоторых праздников. Число мест в спа ограничено, поэтому при бронировании сообщите, сколько человек хотят принять ванну.",
+          "По информации пивоварни, пивная ванна не подходит людям с высоким давлением, после операций на сердце, женщинам с третьего месяца беременности и детям до 15 лет. Алкоголь подают только гостям старше 18 лет."
+        ],
+        "uk": [
+          "Пивне спа відчинене щодня з 9:00 до 17:00, ресторан — з 11:00 до 22:00, крім деяких свят. Кількість місць у спа обмежена, тому під час бронювання повідомте, скільки людей хочуть прийняти ванну.",
+          "За інформацією пивоварні, пивна ванна не підходить людям із високим тиском, після операцій на серці, жінкам із третього місяця вагітності та дітям до 15 років. Алкоголь подають лише гостям від 18 років."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "durationMinutes": 0,
+      "title": {
+        "en": "Pickup at your hotel in Karlovy Vary",
+        "cs": "Vyzvednutí v hotelu v Karlových Varech",
+        "de": "Abholung an Ihrem Hotel in Karlsbad",
+        "ru": "Встреча у отеля в Карловых Варах",
+        "uk": "Зустріч біля готелю в Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "Your driver picks you up at your hotel or another address in Karlovy Vary."
+        ],
+        "cs": [
+          "Řidič vás vyzvedne u hotelu nebo na jiné adrese v Karlových Varech."
+        ],
+        "de": [
+          "Ihr Fahrer holt Sie an Ihrem Hotel oder einer anderen Adresse in Karlsbad ab."
+        ],
+        "ru": [
+          "Водитель заберёт вас у отеля или по другому адресу в Карловых Варах."
+        ],
+        "uk": [
+          "Водій забере вас біля готелю або за іншою адресою в Карлових Варах."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Drive to Chodova Plana",
+        "cs": "Cesta do Chodové Plané",
+        "de": "Fahrt nach Chodová Planá",
+        "ru": "Дорога в Ходова-Плану",
+        "uk": "Дорога до Ходової Планої"
+      },
+      "description": {
+        "en": [
+          "The drive is about 62 km and takes about an hour, depending on traffic."
+        ],
+        "cs": [
+          "Cesta měří asi 62 km a podle provozu trvá asi hodinu."
+        ],
+        "de": [
+          "Die Strecke ist etwa 62 km lang, die Fahrt dauert je nach Verkehr etwa eine Stunde."
+        ],
+        "ru": [
+          "Дорога составляет около 62 км и занимает около часа, в зависимости от движения."
+        ],
+        "uk": [
+          "Дорога становить близько 62 км і триває близько години, залежно від руху."
+        ]
+      }
+    },
+    {
+      "icon": "map-marker",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Beer spa at Hotel U Sladka",
+        "cs": "Pivní lázně v hotelu U Sládka",
+        "de": "Bierbad im Hotel U Sládka",
+        "ru": "Пивное спа в отеле U Sládka",
+        "uk": "Пивне спа в готелі U Sládka"
+      },
+      "description": {
+        "en": [
+          "If you chose the beer spa, your driver takes you to the hotel for your bath and rest. If you chose only the restaurant, you go straight there. Allow about an hour: 20 minutes in the tub, 20 minutes of rest and time to change."
+        ],
+        "cs": [
+          "Pokud jste si vybrali pivní lázně, řidič vás doveze k hotelu na koupel a odpočinek. Pokud chcete jen do restaurace, jedete rovnou tam. Počítejte asi s hodinou: 20 minut ve vaně, 20 minut odpočinku a čas na převlečení."
+        ],
+        "de": [
+          "Wenn Sie das Bierbad gewählt haben, bringt Ihr Fahrer Sie zum Hotel, wo Sie baden und ruhen. Möchten Sie nur ins Restaurant, fahren Sie direkt dorthin. Planen Sie etwa eine Stunde ein: 20 Minuten in der Wanne, 20 Minuten Ruhe und Zeit zum Umziehen."
+        ],
+        "ru": [
+          "Если вы выбрали пивное спа, водитель привезёт вас к отелю, где вас ждут ванна и отдых. Если только ресторан, вы поедете сразу туда. Пивное спа займёт около часа: 20 минут в ванне, 20 минут отдыха и время переодеться."
+        ],
+        "uk": [
+          "Якщо ви обрали пивне спа, водій привезе вас до готелю, де на вас чекають ванна й відпочинок. Якщо лише ресторан, ви поїдете одразу туди. Пивне спа триватиме близько години: 20 хвилин у ванні, 20 хвилин відпочинку та час перевдягнутися."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Restaurant Ve Skale",
+        "cs": "Restaurace Ve Skále",
+        "de": "Restaurant Ve Skále",
+        "ru": "Ресторан Ve Skále («В скале»)",
+        "uk": "Ресторан Ve Skále («У скелі»)"
+      },
+      "description": {
+        "en": [
+          "If you chose the restaurant, you have a meal and a beer in the rock cellars. You order what you like from the menu. You have about two hours."
+        ],
+        "cs": [
+          "Pokud jste si vybrali restauraci, čeká vás jídlo a pivo ve skalních sklepech. Objednáte si z jídelního lístku podle chuti. Máte na to asi dvě hodiny."
+        ],
+        "de": [
+          "Wenn Sie das Restaurant gewählt haben, essen und trinken Sie im Felsenkeller. Sie bestellen nach Lust und Laune von der Karte. Dafür haben Sie etwa zwei Stunden."
+        ],
+        "ru": [
+          "Если вы выбрали ресторан, вас ждут обед или ужин и пиво в скальных подвалах. Блюда вы заказываете по меню на свой вкус. У вас будет около двух часов."
+        ],
+        "uk": [
+          "Якщо ви обрали ресторан, на вас чекають обід чи вечеря та пиво у скельних підвалах. Страви ви замовляєте з меню на свій смак. Ви матимете близько двох годин."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Return to your hotel",
+        "cs": "Návrat do hotelu",
+        "de": "Rückfahrt zum Hotel",
+        "ru": "Возвращение в отель",
+        "uk": "Повернення до готелю"
+      },
+      "description": {
+        "en": [
+          "Your driver takes you back to your hotel in Karlovy Vary. With both stops the trip takes about 5 hours, with only one it is shorter."
+        ],
+        "cs": [
+          "Řidič vás odveze zpět k hotelu v Karlových Varech. S oběma zastávkami trvá výlet asi 5 hodin, jen s jednou je kratší."
+        ],
+        "de": [
+          "Ihr Fahrer bringt Sie zurück zu Ihrem Hotel in Karlsbad. Mit beiden Stationen dauert der Ausflug etwa 5 Stunden, mit nur einer ist er kürzer."
+        ],
+        "ru": [
+          "Водитель отвезёт вас обратно в ваш отель в Карловых Варах. Поездка с обеими остановками занимает около 5 часов, с одной — меньше."
+        ],
+        "uk": [
+          "Водій відвезе вас назад до вашого готелю в Карлових Варах. Поїздка з обома зупинками триває близько 5 годин, з однією — менше."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to the beer spa, the restaurant or both, and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech do pivních lázní, restaurace nebo na obě místa a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad zum Bierbad, zum Restaurant oder zu beiden und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах до пивного спа, ресторана или обоих мест и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до пивного спа, ресторану чи обох місць і назад"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Beer bath",
+        "cs": "Pivní koupel",
+        "de": "Bierbad",
+        "ru": "Пивная ванна",
+        "uk": "Пивна ванна"
+      },
+      "text": {
+        "en": "750 CZK for a single tub, 1500 CZK for a tub for two. Two small beers (0.3 l) are part of the brewery's price.",
+        "cs": "750 Kč za vanu pro jednu osobu, 1500 Kč za vanu pro dva. V ceně pivovaru jsou dvě malá piva (0,3 l).",
+        "de": "750 CZK für eine Einzelwanne, 1500 CZK für eine Wanne für zwei. Zwei kleine Biere (0,3 l) sind im Preis der Brauerei enthalten.",
+        "ru": "750 крон за ванну на одного, 1500 крон за ванну на двоих. В цену пивоварни входят два маленьких пива (0,3 л).",
+        "uk": "750 крон за ванну для одного, 1500 крон за ванну для двох. У ціну пивоварні входять два маленькі пива (0,3 л)."
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You pay for what you order at the restaurant.",
+        "cs": "V restauraci platíte to, co si objednáte.",
+        "de": "Im Restaurant bezahlen Sie, was Sie bestellen.",
+        "ru": "В ресторане вы оплачиваете то, что закажете.",
+        "uk": "У ресторані ви оплачуєте те, що замовите."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-chodovar-trip-czech-beer-mug.jpg",
+      "shows": "Pale beer with foam in a Czech dimpled mug (generic, not taken at Chodovar)",
+      "alt": "Czech glass mug of pale lager with thick foam on a wooden bar",
+      "source": "https://unsplash.com/photos/a-mug-of-beer-on-a-bar-vexrSwTropM",
+      "photographer": "Kratky Jaromir",
+      "license": "Unsplash License",
+      "size": "2400x1800"
+    },
+    {
+      "file": "02-chodovar-trip-pork-knuckle-dumpling.jpg",
+      "shows": "Roast pork knuckle with cabbage and a dumpling (generic)",
+      "alt": "Crispy roast pork knuckle with cabbage, a dumpling and dark gravy on a plate",
+      "source": "https://unsplash.com/photos/roasted-pork-knuckle-with-sauerkraut-and-dumpling-B6DonTedkck",
+      "photographer": "Luyi He",
+      "license": "Unsplash License",
+      "size": "2016x1512"
+    },
+    {
+      "file": "03-chodovar-trip-dark-beer.jpg",
+      "shows": "Amber beer in a frosted mug (generic)",
+      "alt": "Frosted glass mug of dark amber beer on a dark table",
+      "source": "https://unsplash.com/photos/brown-liquid-on-clear-glass-mug-rrvAuudnAfg",
+      "photographer": "Patrick Fore",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    },
+    {
+      "file": "04-chodovar-trip-roast-pork-knuckle.jpg",
+      "shows": "Glazed roast pork knuckle on a wooden board (generic)",
+      "alt": "Glazed roast pork knuckle on a wooden board in warm light",
+      "source": "https://www.pexels.com/photo/roasted-meat-with-bone-14007234/",
+      "photographer": "Vinicius Caricatte",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    }
+  ]
+}

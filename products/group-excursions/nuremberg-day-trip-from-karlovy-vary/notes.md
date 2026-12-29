@@ -14,6 +14,7 @@ Timetable on the page:
 
 ## To confirm
 
+- Audio receivers only by coach, not by minivan (user, 2026-12-29).
 - **Plan durations:** a product has one Plan, and the website works out each step's clock time for every departure from it. The user decided on 2026-12-22 to use the 10-hour Thursday timetable for both days: 120 + 150 + 120 + 210 minutes. So the Saturday tab shows 08:00-18:00, while the reference page says 08:00-20:00 with longer free time. If Saturday really runs 12 hours, split the product or give the API a Plan per departure.
 - **Inside or outside:** the page does not say whether the group goes into the castle, the churches or Durer's House. The texts only name them. If they are seen only from outside, say so in the Plan and add the tickets to Not included.
 - **Vehicle:** Minivan and Coach, confirmed by the user on 2026-12-22; the texts say "drive", not "bus". Group size is not in the texts (the vehicle is shown on the page).

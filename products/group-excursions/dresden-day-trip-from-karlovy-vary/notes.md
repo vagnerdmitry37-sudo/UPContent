@@ -10,6 +10,7 @@ Taken from it: Saturdays; 12 hours; 11:00-12:30 guided tour, 12:30-14:00 gallery
 
 ## Decisions
 
+- Audio receivers only by coach, not by minivan (user, 2026-12-29).
 - Departure 08:00: the user's header. The page's 07:00-08:00 also covers pickups in Marianske Lazne and Frantiskovy Lazne, which are not offered here.
 - Plan: 180 + 90 + 90 + 180 + 180 minutes = 08:00-20:00. The ten minutes of gathering at 17:00 are in the last journey.
 - Meeting point: the existing concrete area near Hotel Pavlov, as for the other tours. Vehicles: Minivan and Coach, as for the other day trips.

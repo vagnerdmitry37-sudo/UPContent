@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Zugspitze",
+    "cs": "Zugspitze",
+    "de": "Zugspitze",
+    "ru": "Цугшпитце",
+    "uk": "Цугшпітце"
+  },
+  "description": {
+    "en": "Germany's highest mountain at 2,962 metres, above Garmisch-Partenkirchen and Lake Eibsee, with a cogwheel train and cable cars to the top.",
+    "cs": "Nejvyšší hora Německa (2 962 m) nad Garmisch-Partenkirchenem a jezerem Eibsee, na kterou vede zubačka a lanovky.",
+    "de": "Der höchste Berg Deutschlands (2.962 m) über Garmisch-Partenkirchen und dem Eibsee, mit Zahnradbahn und Seilbahnen.",
+    "ru": "Самая высокая гора Германии (2962 м) над Гармиш-Партенкирхеном и озером Айбзе, с зубчатой железной дорогой и канатными дорогами.",
+    "uk": "Найвища гора Німеччини (2962 м) над Гарміш-Партенкірхеном і озером Айбзе, із зубчастою залізницею та канатними дорогами."
+  },
+  "images": [
+    {
+      "file": "01-zugspitze-eibsee.jpg",
+      "source": "https://www.pexels.com/photo/eibsee-27384266/",
+      "photographer": "Ahmed Kadri",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-29",
+      "alt": "The snowy Zugspitze above the turquoise water of Lake Eibsee"
+    }
+  ],
+  "verify": []
+}

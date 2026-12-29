@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Cesky Krumlov",
+    "cs": "Český Krumlov",
+    "de": "Český Krumlov",
+    "ru": "Чешский Крумлов",
+    "uk": "Чеський Крумлов"
+  },
+  "description": {
+    "en": "A historic town in South Bohemia in a bend of the Vltava river, known for its large castle and UNESCO-listed old town.",
+    "cs": "Historické město na jihu Čech v ohybu Vltavy, známé rozsáhlým zámkem a centrem na seznamu UNESCO.",
+    "de": "Historische Stadt in Südböhmen in einer Moldauschleife, bekannt für ihr großes Schloss und die Altstadt auf der UNESCO-Liste.",
+    "ru": "Исторический город в Южной Чехии в излучине Влтавы, известный большим замком и Старым городом из списка ЮНЕСКО.",
+    "uk": "Історичне місто в Південній Чехії у закруті Влтави, відоме великим замком і Старим містом зі списку ЮНЕСКО."
+  },
+  "images": [
+    {
+      "file": "01-cesky-krumlov-st-vitus-church-old-town.jpg",
+      "source": "https://unsplash.com/photos/xzGgJ7AJvZw",
+      "photographer": "Nick Night",
+      "license": "Unsplash License, checked on 2026-12-29",
+      "alt": "Church of St Vitus and the castle above the roofs of Cesky Krumlov"
+    }
+  ],
+  "verify": []
+}

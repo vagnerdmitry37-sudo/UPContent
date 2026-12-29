@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Hluboka nad Vltavou",
+    "cs": "Hluboká nad Vltavou",
+    "de": "Hluboká nad Vltavou",
+    "ru": "Глубока-над-Влтавой",
+    "uk": "Глибока-над-Влтавою"
+  },
+  "description": {
+    "en": "A town in South Bohemia with a white castle rebuilt in the 19th century in the style of Windsor Castle.",
+    "cs": "Město na jihu Čech s bílým zámkem, který byl v 19. století přestavěn podle anglického Windsoru.",
+    "de": "Stadt in Südböhmen mit einem weißen Schloss, das im 19. Jahrhundert nach dem Vorbild von Windsor Castle umgebaut wurde.",
+    "ru": "Город в Южной Чехии с белым замком, перестроенным в XIX веке по образцу английского Виндзора.",
+    "uk": "Місто в Південній Чехії з білим замком, перебудованим у XIX столітті за зразком англійського Віндзора."
+  },
+  "images": [
+    {
+      "file": "01-hluboka-castle-gardens.jpg",
+      "source": "https://unsplash.com/photos/iqurIqHBrV8",
+      "photographer": "Leonhard Niederwimmer",
+      "license": "Unsplash License, checked on 2026-12-29",
+      "alt": "White Hluboka Castle with its towers above a green lawn"
+    }
+  ],
+  "verify": []
+}

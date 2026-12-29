@@ -1,0 +1,490 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "berlin"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "minivan"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 122,
+    "CZK": 3000
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Sunday",
+        "departureTime": "07:30"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Berlin day trip from Karlovy Vary",
+    "cs": "výlet do Berlína z Karlových Varů",
+    "de": "Tagesausflug nach Berlin ab Karlsbad",
+    "ru": "экскурсия в Берлин из Карловых Вар",
+    "uk": "екскурсія до Берліна з Карлових Вар"
+  },
+  "name": {
+    "en": "Berlin Day Trip from Karlovy Vary with a Sightseeing Tour",
+    "cs": "Výlet do Berlína z Karlových Varů s okružní prohlídkou",
+    "de": "Tagesausflug nach Berlin ab Karlsbad mit Stadtrundfahrt",
+    "ru": "Экскурсия в Берлин из Карловых Вар на один день",
+    "uk": "Екскурсія до Берліна з Карлових Вар на один день"
+  },
+  "shortDescription": {
+    "en": "Berlin day trip from Karlovy Vary: a three-hour sightseeing tour with a Russian-speaking guide, from Treptower Park to the Brandenburg Gate, and an hour and a half of free time.",
+    "cs": "Výlet do Berlína z Karlových Varů: tříhodinová okružní prohlídka s rusky mluvícím průvodcem od Treptower Parku po Braniborskou bránu a hodina a půl volného času.",
+    "de": "Tagesausflug von Karlsbad nach Berlin: drei Stunden Stadtrundfahrt mit russischsprachigem Guide, vom Treptower Park bis zum Brandenburger Tor, dazu anderthalb Stunden freie Zeit.",
+    "ru": "Экскурсия в Берлин из Карловых Вар: три часа обзорной экскурсии с русскоязычным гидом, от Трептов-парка до Бранденбургских ворот, и полтора часа свободного времени.",
+    "uk": "Екскурсія до Берліна з Карлових Вар: три години оглядової екскурсії з російськомовним гідом, від Трептов-парку до Бранденбурзьких воріт, і півтори години вільного часу."
+  },
+  "seoDescription": {
+    "en": "Berlin day trip from Karlovy Vary: see the Brandenburg Gate, the Berlin Wall, Museum Island and Alexanderplatz with a guide in one Sunday. Book your place.",
+    "cs": "Výlet do Berlína z Karlových Varů: Braniborská brána, Berlínská zeď, Muzejní ostrov a Alexanderplatz s průvodcem za jednu neděli. Rezervujte si místo.",
+    "de": "Tagesausflug nach Berlin ab Karlsbad: Brandenburger Tor, Berliner Mauer, Museumsinsel und Alexanderplatz mit Guide an einem Sonntag. Jetzt Platz buchen.",
+    "ru": "Экскурсия в Берлин из Карловых Вар: Бранденбургские ворота, Берлинская стена, Музейный остров и Александерплац с гидом за одно воскресенье. Забронируйте место.",
+    "uk": "Екскурсія до Берліна з Карлових Вар: Бранденбурзькі ворота, Берлінський мур, Музейний острів та Александерплац із гідом за одну неділю. Забронюйте місце."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Berlin day trip from Karlovy Vary shows you the German capital in one long Sunday. For three hours a guide takes you to the sights that tell the city's story, from Prussian kings to the divided city of the Cold War. Then you have an hour and a half on your own.",
+          "From 1961 to 1989 the Wall ran through the middle of Berlin. You see landmarks from both sides of the old border."
+        ],
+        "cs": [
+          "Výlet do Berlína z Karlových Varů vám ukáže hlavní město Německa za jednu dlouhou neděli. Tři hodiny vás průvodce provází po místech, která vyprávějí příběh města od pruských králů po rozdělený Berlín studené války. Potom máte hodinu a půl pro sebe.",
+          "V letech 1961 až 1989 vedla středem Berlína zeď. Uvidíte památky z obou stran bývalé hranice."
+        ],
+        "de": [
+          "Der Tagesausflug nach Berlin ab Karlsbad (Karlovy Vary) zeigt Ihnen die deutsche Hauptstadt an einem langen Sonntag. Drei Stunden lang führt Sie ein Guide zu Orten, die von der Geschichte der Stadt erzählen, von den preußischen Königen bis zur geteilten Stadt im Kalten Krieg. Danach haben Sie anderthalb Stunden für sich.",
+          "Von 1961 bis 1989 verlief die Mauer mitten durch Berlin. Sie sehen Sehenswürdigkeiten auf beiden Seiten der früheren Grenze."
+        ],
+        "ru": [
+          "Экскурсия в Берлин из Карловых Вар знакомит со столицей Германии за одно долгое воскресенье. Три часа гид показывает места, по которым можно проследить историю города: от прусских королей до разделённого Берлина времён холодной войны. Потом у вас будет полтора часа свободного времени.",
+          "С 1961 по 1989 год через центр Берлина проходила стена. Вы увидите достопримечательности по обе стороны бывшей границы."
+        ],
+        "uk": [
+          "Екскурсія до Берліна з Карлових Вар знайомить зі столицею Німеччини за одну довгу неділю. Три години гід показує місця, за якими можна простежити історію міста: від прусських королів до розділеного Берліна часів холодної війни. Потім ви матимете півтори години вільного часу.",
+          "З 1961 до 1989 року центром Берліна проходив мур. Ви побачите пам’ятки по обидва боки колишнього кордону."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Brandenburg Gate and the Berlin Wall",
+        "cs": "Braniborská brána a Berlínská zeď",
+        "de": "Brandenburger Tor und Berliner Mauer",
+        "ru": "Бранденбургские ворота и Берлинская стена",
+        "uk": "Бранденбурзькі ворота і Берлінський мур"
+      },
+      "paragraphs": {
+        "en": [
+          "The Brandenburg Gate was built between 1788 and 1791 for King Frederick William II of Prussia. On top stands a chariot drawn by four horses. While Berlin was divided, the gate stood in the closed border zone; today it is the symbol of the reunited country.",
+          "The longest surviving stretch of the Wall is the East Side Gallery, 1.3 km long. In 1990, 118 artists from 21 countries covered it with paintings."
+        ],
+        "cs": [
+          "Braniborská brána vznikla v letech 1788 až 1791 pro pruského krále Fridricha Viléma II. Na vrcholu stojí vůz tažený čtyřmi koňmi. V rozděleném Berlíně byla brána v uzavřeném hraničním pásmu, dnes je symbolem sjednocené země.",
+          "Nejdelší dochovaný úsek zdi je East Side Gallery, dlouhá 1,3 km. V roce 1990 ji pomalovalo 118 umělců z 21 zemí."
+        ],
+        "de": [
+          "Das Brandenburger Tor entstand von 1788 bis 1791 für den preußischen König Friedrich Wilhelm II. Oben steht die Quadriga, ein Wagen mit vier Pferden. Im geteilten Berlin lag das Tor im Sperrgebiet, heute ist es das Symbol des wiedervereinigten Landes.",
+          "Das längste erhaltene Stück der Mauer ist die East Side Gallery mit 1,3 km. 1990 bemalten sie 118 Künstlerinnen und Künstler aus 21 Ländern."
+        ],
+        "ru": [
+          "Бранденбургские ворота построили в 1788–1791 годах для прусского короля Фридриха Вильгельма II. Наверху стоит колесница, запряжённая четвёркой коней. В разделённом Берлине ворота оказались в закрытой пограничной зоне, а сегодня это символ объединённой страны.",
+          "Самый длинный сохранившийся участок стены — Ист-Сайд-Гэллери, 1,3 км. В 1990 году его расписали 118 художников из 21 страны."
+        ],
+        "uk": [
+          "Бранденбурзькі ворота збудували в 1788–1791 роках для прусського короля Фрідріха Вільгельма II. Угорі стоїть колісниця, запряжена четвіркою коней. У розділеному Берліні ворота опинилися в закритій прикордонній зоні, а сьогодні це символ об’єднаної країни.",
+          "Найдовша збережена ділянка муру — Іст-Сайд-Гелері, 1,3 км. 1990 року її розписали 118 художників із 21 країни."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Alexanderplatz and Museum Island",
+        "cs": "Alexanderplatz a Muzejní ostrov",
+        "de": "Alexanderplatz und Museumsinsel",
+        "ru": "Александерплац и Музейный остров",
+        "uk": "Александерплац і Музейний острів"
+      },
+      "paragraphs": {
+        "en": [
+          "Alexanderplatz was the centre of East Berlin. The TV Tower next to it opened in 1969 and, at 368 metres, is still the tallest structure in Germany. The nearby Red Town Hall owes its name to its brick walls from the 1860s and is the seat of the mayor.",
+          "Five museums stand together on an island in the river Spree. The ensemble has been a UNESCO World Heritage Site since 1999."
+        ],
+        "cs": [
+          "Alexanderplatz byl centrem východního Berlína. Vedlejší televizní věž byla otevřena v roce 1969 a se svými 368 metry je dodnes nejvyšší stavbou Německa. Nedaleká Červená radnice má jméno podle cihlových zdí ze 60. let 19. století a sídlí v ní starosta.",
+          "Na ostrově v řece Sprévě stojí pohromadě pět muzeí. Celý soubor je od roku 1999 na seznamu světového dědictví UNESCO."
+        ],
+        "de": [
+          "Der Alexanderplatz war das Zentrum Ost-Berlins. Der Fernsehturm daneben wurde 1969 eröffnet und ist mit 368 Metern bis heute das höchste Bauwerk Deutschlands. Das nahe Rote Rathaus verdankt seinen Namen den Backsteinmauern aus den 1860er-Jahren und ist Sitz des Stadtoberhaupts.",
+          "Auf einer Insel in der Spree stehen fünf Museen beieinander. Das Ensemble gehört seit 1999 zum UNESCO-Welterbe."
+        ],
+        "ru": [
+          "Александерплац был центром Восточного Берлина. Телебашня рядом с площадью открылась в 1969 году и при высоте 368 метров остаётся самым высоким сооружением Германии. Красная ратуша неподалёку получила имя за кирпичные стены 1860-х годов; в ней работает бургомистр.",
+          "На острове посреди реки Шпрее стоят рядом пять музеев. С 1999 года этот ансамбль входит в список Всемирного наследия ЮНЕСКО."
+        ],
+        "uk": [
+          "Александерплац був центром Східного Берліна. Телевежа поруч із площею відкрилася 1969 року й заввишки 368 метрів досі є найвищою спорудою Німеччини. Червона ратуша неподалік отримала назву за цегляні стіни 1860-х років; у ній працює бургомістр.",
+          "На острові посеред річки Шпрее стоять поруч п’ять музеїв. Із 1999 року цей ансамбль входить до списку Світової спадщини ЮНЕСКО."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Treptower Park",
+        "cs": "Treptower Park",
+        "de": "Treptower Park",
+        "ru": "Трептов-парк",
+        "uk": "Трептов-парк"
+      },
+      "paragraphs": {
+        "en": [
+          "The Soviet war memorial opened on 8 May 1949 and is also a cemetery: thousands of soldiers who fell in the Battle of Berlin are buried here. At its end stands a 12-metre bronze statue of a soldier with a rescued child in his arm."
+        ],
+        "cs": [
+          "Sovětský válečný památník byl otevřen 8. května 1949 a je zároveň hřbitovem: leží tu tisíce vojáků padlých v bitvě o Berlín. Na jeho konci stojí dvanáctimetrová bronzová socha vojáka se zachráněným dítětem v náručí."
+        ],
+        "de": [
+          "Das Sowjetische Ehrenmal wurde am 8. Mai 1949 eröffnet und ist zugleich ein Friedhof: Tausende Soldaten, die in der Schlacht um Berlin fielen, sind hier begraben. Am Ende der Anlage steht die 12 Meter hohe Bronzefigur eines Soldaten mit einem geretteten Kind auf dem Arm."
+        ],
+        "ru": [
+          "Советский военный мемориал открыли 8 мая 1949 года. Это и кладбище: здесь похоронены тысячи солдат, погибших в битве за Берлин. В конце аллеи стоит двенадцатиметровая бронзовая фигура солдата со спасённым ребёнком на руках."
+        ],
+        "uk": [
+          "Радянський військовий меморіал відкрили 8 травня 1949 року. Це і кладовище: тут поховані тисячі солдатів, які загинули в битві за Берлін. У кінці алеї стоїть дванадцятиметрова бронзова фігура солдата з урятованою дитиною на руках."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The drive takes about four hours to Berlin, the way back can take longer, and the times depend on traffic. Wear comfortable shoes. Most shops in Berlin are closed on Sundays. You cross the German border, so pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Cesta do Berlína trvá asi čtyři hodiny, zpět to může být déle a časy závisí na provozu. Vezměte si pohodlné boty. Většina obchodů v Berlíně má v neděli zavřeno. Přejíždíte německou hranici, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Die Hinfahrt dauert etwa vier Stunden, die Rückfahrt kann länger dauern, und die Zeiten hängen vom Verkehr ab. Tragen Sie bequeme Schuhe. Die meisten Geschäfte in Berlin sind sonntags geschlossen. Sie fahren über die deutsche Grenze, nehmen Sie also Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Дорога до Берлина занимает около четырёх часов, обратная может быть дольше, время зависит от пробок. Наденьте удобную обувь. По воскресеньям большинство магазинов в Берлине закрыто. Вы пересекаете границу Германии, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Дорога до Берліна триває близько чотирьох годин, назад може бути довше, час залежить від заторів. Взуйте зручне взуття. У неділю більшість крамниць у Берліні зачинена. Ви перетинаєте кордон Німеччини, тому візьміть із собою паспорт, а громадянам ЄС достатньо посвідчення особи."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting for Berlin",
+        "cs": "Sraz před cestou do Berlína",
+        "de": "Treffen für Berlin",
+        "ru": "Сбор перед поездкой в Берлин",
+        "uk": "Збір перед поїздкою до Берліна"
+      },
+      "description": {
+        "en": [
+          "The Sunday in Berlin begins in the morning at the meeting point in Karlovy Vary shown on the map."
+        ],
+        "cs": [
+          "Neděle v Berlíně začíná ráno na místě setkání v Karlových Varech, které najdete na mapě."
+        ],
+        "de": [
+          "Der Sonntag in Berlin beginnt morgens an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist."
+        ],
+        "ru": [
+          "Воскресенье в Берлине начинается утром на месте встречи в Карловых Варах, отмеченном на карте."
+        ],
+        "uk": [
+          "Неділя в Берліні починається вранці на місці зустрічі в Карлових Варах, позначеному на карті."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 240,
+      "title": {
+        "en": "Drive to Berlin",
+        "cs": "Cesta do Berlína",
+        "de": "Fahrt nach Berlin",
+        "ru": "Дорога в Берлин",
+        "uk": "Дорога до Берліна"
+      },
+      "description": {
+        "en": [
+          "You travel with the group across the border to Germany. The drive takes about four hours."
+        ],
+        "cs": [
+          "Jedete s celou skupinou přes hranici do Německa. Cesta trvá asi čtyři hodiny."
+        ],
+        "de": [
+          "Sie fahren mit der Gruppe über die Grenze nach Deutschland. Die Fahrt dauert etwa vier Stunden."
+        ],
+        "ru": [
+          "Вы едете вместе с группой через границу в Германию. Дорога занимает около четырёх часов."
+        ],
+        "uk": [
+          "Ви їдете разом із групою через кордон до Німеччини. Дорога триває близько чотирьох годин."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Sightseeing tour of Berlin",
+        "cs": "Okružní prohlídka Berlína",
+        "de": "Stadtrundfahrt durch Berlin",
+        "ru": "Обзорная экскурсия по Берлину",
+        "uk": "Оглядова екскурсія Берліном"
+      },
+      "description": {
+        "en": [
+          "In three hours the guide shows you Treptower Park, Alexanderplatz with the TV Tower, the Red Town Hall, Museum Island, the Berlin Wall and the Brandenburg Gate. The buildings are seen from outside."
+        ],
+        "cs": [
+          "Za tři hodiny vám průvodce ukáže Treptower Park, Alexanderplatz s televizní věží, Červenou radnici, Muzejní ostrov, Berlínskou zeď a Braniborskou bránu. Stavby si prohlédnete zvenčí."
+        ],
+        "de": [
+          "In drei Stunden zeigt Ihnen der Guide den Treptower Park, den Alexanderplatz mit dem Fernsehturm, das Rote Rathaus, die Museumsinsel, die Berliner Mauer und das Brandenburger Tor. Die Gebäude sehen Sie von außen."
+        ],
+        "ru": [
+          "За три часа гид покажет вам Трептов-парк, Александерплац с Телебашней, Красную ратушу, Музейный остров, Берлинскую стену и Бранденбургские ворота. Здания осматриваются снаружи."
+        ],
+        "uk": [
+          "За три години гід покаже вам Трептов-парк, Александерплац із Телевежею, Червону ратушу, Музейний острів, Берлінський мур і Бранденбурзькі ворота. Будівлі оглядають зовні."
+        ]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Free time in Berlin",
+        "cs": "Volný čas v Berlíně",
+        "de": "Freie Zeit in Berlin",
+        "ru": "Свободное время в Берлине",
+        "uk": "Вільний час у Берліні"
+      },
+      "description": {
+        "en": [
+          "After the tour you have an hour and a half for a meal or a walk in the city centre."
+        ],
+        "cs": [
+          "Po prohlídce máte hodinu a půl na jídlo nebo procházku centrem města."
+        ],
+        "de": [
+          "Nach der Tour haben Sie anderthalb Stunden zum Essen oder für einen Spaziergang im Zentrum."
+        ],
+        "ru": [
+          "После экскурсии у вас есть полтора часа, чтобы поесть или погулять по центру города."
+        ],
+        "uk": [
+          "Після екскурсії у вас є півтори години, щоб поїсти або погуляти центром міста."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 330,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Cesta zpět do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Дорога обратно в Карловы Вары",
+        "uk": "Дорога назад до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The group gathers and leaves Berlin half an hour after the free time ends. You are back in the evening."
+        ],
+        "cs": [
+          "Skupina se sejde a půl hodiny po konci volného času odjíždí z Berlína. Zpět jste večer."
+        ],
+        "de": [
+          "Die Gruppe trifft sich und fährt eine halbe Stunde nach dem Ende der freien Zeit in Berlin ab. Am Abend sind Sie zurück."
+        ],
+        "ru": [
+          "Группа собирается и через полчаса после окончания свободного времени выезжает из Берлина. Вечером вы возвращаетесь."
+        ],
+        "uk": [
+          "Група збирається й за пів години після завершення вільного часу виїжджає з Берліна. Увечері ви повертаєтеся."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The day trip ends back at the meeting point."
+        ],
+        "cs": [
+          "Výlet končí opět na místě setkání."
+        ],
+        "de": [
+          "Der Tagesausflug endet wieder am Treffpunkt."
+        ],
+        "ru": [
+          "Экскурсия завершается на месте встречи, где и начиналась."
+        ],
+        "uk": [
+          "Екскурсія завершується на місці зустрічі, де й починалася."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Transport",
+        "cs": "Doprava",
+        "de": "Fahrt",
+        "ru": "Трансфер",
+        "uk": "Трансфер"
+      },
+      "text": {
+        "en": "From Karlovy Vary to Berlin and back",
+        "cs": "Z Karlových Varů do Berlína a zpět",
+        "de": "Von Karlsbad nach Berlin und zurück",
+        "ru": "Из Карловых Вар в Берлин и обратно",
+        "uk": "З Карлових Вар до Берліна й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "de": "Guide",
+        "ru": "Гид",
+        "uk": "Гід"
+      },
+      "text": {
+        "en": "Certified Russian-speaking guide, who meets the group in Berlin and leads the sightseeing tour.",
+        "cs": "Certifikovaný rusky mluvící průvodce, který se s vámi setká v Berlíně a vede okružní prohlídku.",
+        "de": "Zertifizierter russischsprachiger Guide, der die Gruppe in Berlin trifft und die Stadtrundfahrt leitet.",
+        "ru": "Сертифицированный русскоязычный гид встречает группу в Берлине и проводит обзорную экскурсию.",
+        "uk": "Сертифікований російськомовний гід зустрічає групу в Берліні та проводить оглядову екскурсію."
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Entrance tickets",
+        "cs": "Vstupenky",
+        "de": "Eintrittskarten",
+        "ru": "Входные билеты",
+        "uk": "Вхідні квитки"
+      },
+      "text": {
+        "en": "You don't need any for the tour. Museums you visit in your free time are paid separately.",
+        "cs": "Na prohlídku žádné nepotřebujete. Muzea, která navštívíte ve volném čase, se platí zvlášť.",
+        "de": "Für die Tour brauchen Sie keine. Museen, die Sie in der freien Zeit besuchen, sind extra zu bezahlen.",
+        "ru": "Для экскурсии они не нужны. Музеи, которые вы посетите в свободное время, оплачиваются отдельно.",
+        "uk": "Для екскурсії вони не потрібні. Музеї, які ви відвідаєте у вільний час, оплачуються окремо."
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You choose and pay for your meal yourself during the free time.",
+        "cs": "Jídlo si vyberete a zaplatíte sami během volného času.",
+        "de": "Sie wählen und bezahlen Ihr Essen in der freien Zeit selbst.",
+        "ru": "Еду вы выбираете и оплачиваете сами в свободное время.",
+        "uk": "Їжу ви вибираєте й оплачуєте самі у вільний час."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-berlin-brandenburg-gate-blue-hour.jpg",
+      "shows": "Brandenburg Gate lit up in the evening",
+      "alt": "Brandenburg Gate in Berlin lit up against a deep blue evening sky",
+      "source": "https://unsplash.com/photos/uFGi0_YciE0",
+      "photographer": "Florian Wehde",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "02-berlin-museum-island-bode-museum.jpg",
+      "shows": "Bode Museum on Museum Island, TV Tower behind",
+      "alt": "Bode Museum on Berlin's Museum Island by the river Spree in autumn",
+      "source": "https://unsplash.com/photos/Lrc7QxUWjq4",
+      "photographer": "detait",
+      "license": "Unsplash License",
+      "size": "2135x1601"
+    },
+    {
+      "file": "03-berlin-tv-tower-sunset.jpg",
+      "shows": "TV Tower above the city",
+      "alt": "Berlin TV Tower rising above the city at sunset",
+      "source": "https://unsplash.com/photos/pN684G33h_M",
+      "photographer": "Claudio Schwarz",
+      "license": "Unsplash License",
+      "size": "2135x1601"
+    },
+    {
+      "file": "04-berlin-red-town-hall.jpg",
+      "shows": "Red Town Hall with its tower",
+      "alt": "Red Town Hall in Berlin with its brick clock tower",
+      "source": "https://unsplash.com/photos/31ap_OAT0Y0",
+      "photographer": "Denisa-Elena Ficau",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "05-berlin-wall-east-side-gallery.jpg",
+      "shows": "Painted section of the Wall",
+      "alt": "Colourful mural on the Berlin Wall at the East Side Gallery",
+      "source": "https://unsplash.com/photos/zSi9Z6QeCQQ",
+      "photographer": "Rikin Katyal",
+      "license": "Unsplash License",
+      "size": "2400x1800"
+    },
+    {
+      "file": "06-berlin-treptower-park-memorial.jpg",
+      "shows": "Central avenue of the Soviet memorial",
+      "alt": "Soviet war memorial in Berlin's Treptower Park at sunset",
+      "source": "https://unsplash.com/photos/XTXMXskf2UQ",
+      "photographer": "Michael Brooks Jr.",
+      "license": "Unsplash License",
+      "size": "2049x1537"
+    }
+  ]
+}

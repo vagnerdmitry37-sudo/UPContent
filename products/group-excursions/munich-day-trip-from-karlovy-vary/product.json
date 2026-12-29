@@ -333,11 +333,11 @@
     {
       "title": { "en": "Audio receiver and earphones", "cs": "Audiozařízení", "de": "Audioempfänger und Ohrhörer", "ru": "Аудиооборудование", "uk": "Аудіообладнання" },
       "text": {
-        "en": "So you can hear the guide clearly in the group",
-        "cs": "Abyste průvodce ve skupině dobře slyšeli",
-        "de": "Damit Sie den Guide in der Gruppe gut hören",
-        "ru": "Чтобы хорошо слышать гида в группе",
-        "uk": "Щоб добре чути гіда в групі"
+        "en": "When you travel by coach, you get a small receiver with earphones, so you can hear your guide clearly even from a distance.",
+        "cs": "Při cestě zájezdovým autobusem dostanete malý přijímač se sluchátky, abyste průvodce dobře slyšeli i z větší vzdálenosti.",
+        "de": "Bei der Fahrt im Reisebus erhalten Sie einen kleinen Empfänger mit Ohrhörern, damit Sie Ihren Guide auch aus einiger Entfernung gut hören.",
+        "ru": "При поездке на туристическом автобусе вы получите небольшой приёмник с наушниками, чтобы хорошо слышать гида даже на расстоянии.",
+        "uk": "Під час поїздки туристичним автобусом ви отримаєте невеликий приймач із навушниками, щоб добре чути гіда навіть на відстані."
       }
     }
   ],

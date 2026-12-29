@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Ingolstadt",
+    "cs": "Ingolstadt",
+    "de": "Ingolstadt",
+    "ru": "Ингольштадт",
+    "uk": "Інгольштадт"
+  },
+  "description": {
+    "en": "A city on the Danube in Upper Bavaria with a historic old town. The designer outlet Ingolstadt Village is on its outskirts.",
+    "cs": "Město na Dunaji v Horním Bavorsku s historickým centrem. Na jeho okraji leží outlet Ingolstadt Village.",
+    "de": "Stadt an der Donau in Oberbayern mit historischer Altstadt. Am Stadtrand liegt das Designer-Outlet Ingolstadt Village.",
+    "ru": "Город на Дунае в Верхней Баварии с историческим центром. На его окраине находится аутлет Ingolstadt Village.",
+    "uk": "Місто на Дунаї у Верхній Баварії з історичним центром. На його околиці розташований аутлет Ingolstadt Village."
+  },
+  "images": [
+    {
+      "file": "01-ingolstadt-old-town-roofs.jpg",
+      "source": "https://pixabay.com/photos/ingolstadt-city-germany-vacation-6874282/",
+      "photographer": "inkognito-photography",
+      "license": "Pixabay Content License, checked on the photo page on 2026-12-29",
+      "alt": "Red roofs and church towers of the old town of Ingolstadt seen from above"
+    }
+  ],
+  "verify": []
+}

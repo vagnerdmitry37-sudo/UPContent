@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Berlin",
+    "cs": "Berlín",
+    "de": "Berlin",
+    "ru": "Берлин",
+    "uk": "Берлін"
+  },
+  "description": {
+    "en": "The capital of Germany, known for the Brandenburg Gate, the remains of the Berlin Wall and Museum Island.",
+    "cs": "Hlavní město Německa, známé Braniborskou bránou, zbytky Berlínské zdi a Muzejním ostrovem.",
+    "de": "Hauptstadt Deutschlands, bekannt für das Brandenburger Tor, die Reste der Berliner Mauer und die Museumsinsel.",
+    "ru": "Столица Германии, известная Бранденбургскими воротами, остатками Берлинской стены и Музейным островом.",
+    "uk": "Столиця Німеччини, відома Бранденбурзькими воротами, залишками Берлінського муру та Музейним островом."
+  },
+  "images": [
+    {
+      "file": "01-berlin-skyline-tv-tower.jpg",
+      "source": "https://unsplash.com/photos/o2kT3cHuyzI",
+      "photographer": "Gerald Schömbs",
+      "license": "Unsplash License, checked on 2026-12-29",
+      "alt": "Berlin skyline with the TV Tower and the Red Town Hall"
+    }
+  ],
+  "verify": []
+}

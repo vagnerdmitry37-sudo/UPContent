@@ -1,0 +1,484 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "neuschwanstein-castle",
+    "garmisch-partenkirchen",
+    "zugspitze"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": [
+    "standard-car",
+    "minivan"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 1100,
+    "USD": 1222,
+    "CZK": 27345
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": [
+      "06:00"
+    ],
+    "activeFrom": "2027-06-13",
+    "activeTo": "2027-10-23"
+  },
+  "mainKeyword": {
+    "en": "private Neuschwanstein and Zugspitze tour from Karlovy Vary",
+    "cs": "soukromý zájezd Neuschwanstein a Zugspitze z Karlových Varů",
+    "de": "private Reise nach Neuschwanstein und zur Zugspitze ab Karlsbad",
+    "ru": "индивидуальная экскурсия в Нойшванштайн и на Цугшпитце из Карловых Вар",
+    "uk": "індивідуальна екскурсія до Нойшванштайна і на Цугшпітце з Карлових Вар"
+  },
+  "name": {
+    "en": "Private 2-Day Neuschwanstein & Zugspitze Tour from Karlovy Vary",
+    "cs": "Neuschwanstein a Zugspitze z Karlových Varů: soukromě na 2 dny",
+    "de": "Private 2-Tage-Reise ab Karlsbad: Neuschwanstein und Zugspitze",
+    "ru": "Нойшванштайн и Цугшпитце: индивидуальная экскурсия из Карловых Вар",
+    "uk": "Нойшванштайн і Цугшпітце: індивідуальна екскурсія з Карлових Вар"
+  },
+  "shortDescription": {
+    "en": "Private two-day tour from Karlovy Vary to Bavaria: Neuschwanstein Castle, a night in Garmisch-Partenkirchen at the foot of the Alps and the cogwheel train up the Zugspitze.",
+    "cs": "Soukromý dvoudenní zájezd z Karlových Varů do Bavorska: zámek Neuschwanstein, noc v Garmisch-Partenkirchenu na úpatí Alp a zubačkou na Zugspitze.",
+    "de": "Private 2-Tage-Reise ab Karlsbad nach Bayern: Schloss Neuschwanstein, eine Nacht in Garmisch-Partenkirchen am Fuß der Alpen und mit der Zahnradbahn auf die Zugspitze.",
+    "ru": "Индивидуальная экскурсия на 2 дня из Карловых Вар в Баварию: замок Нойшванштайн, ночь в Гармиш-Партенкирхене у подножия Альп и поезд к вершине Цугшпитце.",
+    "uk": "Індивідуальна екскурсія на 2 дні з Карлових Вар до Баварії: замок Нойшванштайн, ніч у Гарміш-Партенкірхені біля підніжжя Альп і поїзд до вершини Цугшпітце."
+  },
+  "seoDescription": {
+    "en": "Neuschwanstein and Zugspitze tour from Karlovy Vary: two days by private car, a night in Garmisch and the cogwheel train up Germany's highest mountain.",
+    "cs": "Neuschwanstein a Zugspitze z Karlových Varů: dva dny soukromým vozem, noc v Garmisch-Partenkirchenu a zubačkou na nejvyšší horu Německa.",
+    "de": "Neuschwanstein und Zugspitze ab Karlsbad: zwei Tage im privaten Auto, eine Nacht in Garmisch und mit der Zahnradbahn auf Deutschlands höchsten Berg.",
+    "ru": "Нойшванштайн и Цугшпитце из Карловых Вар: два дня на автомобиле с водителем, ночь в Гармиш-Партенкирхене и поезд на высочайшую гору Германии.",
+    "uk": "Нойшванштайн і Цугшпітце з Карлових Вар: два дні приватним автомобілем із водієм, ніч у Гарміш-Партенкірхені та поїзд на найвищу гору Німеччини."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This private Neuschwanstein and Zugspitze tour from Karlovy Vary takes you to Neuschwanstein, the castle of King Ludwig II, and to the top of Germany's highest mountain. You travel for two days in a car reserved only for you and your travel companions, and spend the night in Garmisch-Partenkirchen, a town at the foot of the Alps."
+        ],
+        "cs": [
+          "Tento soukromý zájezd z Karlových Varů vás zavede na Neuschwanstein, zámek krále Ludvíka II., a na vrchol nejvyšší hory Německa. Dva dny cestujete vozem, který je jen pro vás a vaše spolucestující, a přespíte v Garmisch-Partenkirchenu, městě na úpatí Alp."
+        ],
+        "de": [
+          "Diese private Reise ab Karlsbad (Karlovy Vary) führt Sie zum Schloss Neuschwanstein von König Ludwig II. und auf den höchsten Berg Deutschlands. Sie sind zwei Tage in einem Auto unterwegs, das nur für Sie und Ihre Mitreisenden reserviert ist, und übernachten in Garmisch-Partenkirchen am Fuß der Alpen."
+        ],
+        "ru": [
+          "Эта индивидуальная экскурсия из Карловых Вар приведёт вас в Нойшванштайн, замок короля Людвига II, и на вершину самой высокой горы Германии. Два дня вы путешествуете на автомобиле, который забронирован только для вас и ваших спутников, а ночуете в Гармиш-Партенкирхене, городе у подножия Альп."
+        ],
+        "uk": [
+          "Ця індивідуальна екскурсія з Карлових Вар приведе вас до Нойшванштайна, замку короля Людвіга II, і на вершину найвищої гори Німеччини. Два дні ви подорожуєте автомобілем, заброньованим лише для вас і ваших супутників, а ночуєте в Гарміш-Партенкірхені, місті біля підніжжя Альп."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Neuschwanstein Castle",
+        "cs": "Zámek Neuschwanstein",
+        "de": "Schloss Neuschwanstein",
+        "ru": "Замок Нойшванштайн",
+        "uk": "Замок Нойшванштайн"
+      },
+      "paragraphs": {
+        "en": [
+          "Neuschwanstein stands on a rocky hill above the village of Hohenschwangau. Ludwig II had it built in the 19th century in the style of a medieval knight's castle, and it was still unfinished when he died in 1886. Inside, a tour of about 30 minutes leads through the royal rooms. It has been a UNESCO World Heritage Site since 2025, together with the king's other palaces."
+        ],
+        "cs": [
+          "Neuschwanstein stojí na skalnatém kopci nad vesnicí Hohenschwangau. Ludvík II. ho nechal postavit v 19. století v podobě středověkého rytířského hradu, a když roku 1886 zemřel, stavba ještě nebyla hotová. Prohlídka královských komnat trvá asi 30 minut. Spolu s dalšími královými zámky je od roku 2025 na seznamu světového dědictví UNESCO."
+        ],
+        "de": [
+          "Neuschwanstein steht auf einem Felsen über dem Dorf Hohenschwangau. Ludwig II. ließ es im 19. Jahrhundert im Stil einer mittelalterlichen Ritterburg bauen, und bei seinem Tod 1886 war es noch nicht fertig. Eine etwa 30-minütige Führung zeigt die königlichen Räume. Seit 2025 gehört es zusammen mit weiteren Schlössern des Königs zum UNESCO-Welterbe."
+        ],
+        "ru": [
+          "Нойшванштайн стоит на скале над деревней Хоэншвангау. Людвиг II строил его в XIX веке в стиле средневекового рыцарского замка, и к смерти короля в 1886 году работы ещё не закончились. Экскурсия по королевским покоям длится около 30 минут. С 2025 года он вместе с другими дворцами короля входит в список Всемирного наследия ЮНЕСКО."
+        ],
+        "uk": [
+          "Нойшванштайн стоїть на скелі над селом Гогеншвангау. Людвіг II будував його в XIX столітті у стилі середньовічного лицарського замку, і на час смерті короля 1886 року роботи ще не завершилися. Екскурсія королівськими покоями триває близько 30 хвилин. З 2025 року він разом з іншими палацами короля входить до списку Світової спадщини ЮНЕСКО."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "By Cogwheel Train to the Zugspitze",
+        "cs": "Zubačkou na Zugspitze",
+        "de": "Mit der Zahnradbahn auf die Zugspitze",
+        "ru": "На поезде к вершине Цугшпитце",
+        "uk": "Поїздом до вершини Цугшпітце"
+      },
+      "paragraphs": {
+        "en": [
+          "At 2,962 metres, the Zugspitze is the highest mountain in Germany. The cogwheel train from Garmisch-Partenkirchen climbs past Lake Eibsee and through a 4.5 km tunnel to the plateau below the summit in about 75 minutes. A short cable car ride takes you the rest of the way.",
+          "In clear weather you see the peaks of the Alps on all sides. On the way down, a second cable car takes you directly to Lake Eibsee."
+        ],
+        "cs": [
+          "Zugspitze je se svými 2 962 metry nejvyšší hora Německa. Zubačka z Garmisch-Partenkirchenu stoupá kolem jezera Eibsee a tunelem dlouhým 4,5 km na plošinu pod vrcholem, cesta trvá asi 75 minut. Zbytek výstupu zvládnete krátkou jízdou lanovkou.",
+          "Za jasného počasí vidíte vrcholy Alp na všech stranách. Dolů vás druhá lanovka sveze přímo k jezeru Eibsee."
+        ],
+        "de": [
+          "Die Zugspitze ist mit 2.962 Metern der höchste Berg Deutschlands. Die Zahnradbahn fährt von Garmisch-Partenkirchen am Eibsee vorbei und durch einen 4,5 km langen Tunnel in etwa 75 Minuten auf das Plateau unter dem Gipfel. Das letzte Stück legen Sie mit einer kurzen Seilbahnfahrt zurück.",
+          "Bei klarem Wetter sehen Sie ringsum die Gipfel der Alpen. Hinunter bringt Sie eine zweite Seilbahn direkt zum Eibsee."
+        ],
+        "ru": [
+          "Цугшпитце высотой 2962 метра — самая высокая гора Германии. Поезд зубчатой железной дороги идёт из Гармиш-Партенкирхена мимо озера Айбзе и через туннель длиной 4,5 км и примерно за 75 минут поднимается на плато под вершиной. Оставшийся путь вы проедете на канатной дороге.",
+          "В ясную погоду со всех сторон видны вершины Альп. Вниз вторая канатная дорога доставит вас прямо к озеру Айбзе."
+        ],
+        "uk": [
+          "Цугшпітце заввишки 2962 метри — найвища гора Німеччини. Поїзд зубчастої залізниці їде з Гарміш-Партенкірхена повз озеро Айбзе та крізь тунель завдовжки 4,5 км і приблизно за 75 хвилин піднімається на плато під вершиною. Решту шляху ви проїдете канатною дорогою.",
+          "У ясну погоду з усіх боків видно вершини Альп. Униз друга канатна дорога доставить вас просто до озера Айбзе."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "Neuschwanstein can be visited inside only on a tour run by the castle, at a set time. From Hohenschwangau it is a steep walk of 30-40 minutes up to Neuschwanstein. Bring comfortable shoes and a warm jacket, because it is cold on the Zugspitze even in summer. Pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Neuschwanstein si uvnitř prohlédnete jen s místní prohlídkou v určený čas. Z Hohenschwangau se k zámku jde 30-40 minut do prudkého kopce. Vezměte si pohodlné boty a teplou bundu, na Zugspitze je zima i v létě. Nezapomeňte na cestovní pas, nebo jste-li občanem EU, na občanský průkaz."
+        ],
+        "de": [
+          "Neuschwanstein ist innen nur bei einer Führung des Schlosses zu einer festen Uhrzeit zu besichtigen. Von Hohenschwangau gehen Sie 30-40 Minuten steil bergauf zum Schloss. Nehmen Sie bequeme Schuhe und eine warme Jacke mit, denn auf der Zugspitze ist es auch im Sommer kalt. Denken Sie an Ihren Reisepass oder als EU-Bürger an Ihren Personalausweis."
+        ],
+        "ru": [
+          "Внутрь Нойшванштайна можно попасть только с местной экскурсией в назначенное время. Подъём от Хоэншвангау к замку крутой и занимает пешком 30-40 минут. Возьмите удобную обувь и тёплую куртку: на Цугшпитце холодно даже летом. Не забудьте паспорт (гражданам ЕС достаточно удостоверения личности)."
+        ],
+        "uk": [
+          "Усередину Нойшванштайна можна потрапити лише з місцевою екскурсією у призначений час. Підйом від Гогеншвангау до замку крутий і займає пішки 30-40 хвилин. Візьміть зручне взуття та теплу куртку: на Цугшпітце холодно навіть улітку. Не забудьте паспорт (громадянам ЄС достатньо посвідчення особи)."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "title": {
+        "en": "Pickup in Karlovy Vary",
+        "cs": "Vyzvednutí v Karlových Varech",
+        "de": "Abholung in Karlsbad",
+        "ru": "Встреча в Карловых Варах",
+        "uk": "Зустріч у Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "Your two days in Bavaria start early in the morning at your hotel or another address in Karlovy Vary, where your driver picks you up."
+        ],
+        "cs": [
+          "Dva dny v Bavorsku začínají brzy ráno u vašeho hotelu nebo na jiné adrese v Karlových Varech, kde vás vyzvedne řidič."
+        ],
+        "de": [
+          "Ihre zwei Tage in Bayern beginnen früh am Morgen an Ihrem Hotel oder einer anderen Adresse in Karlsbad, wo Ihr Fahrer Sie abholt."
+        ],
+        "ru": [
+          "Два дня в Баварии начинаются рано утром у вашего отеля или по другому адресу в Карловых Варах, где вас заберёт водитель."
+        ],
+        "uk": [
+          "Два дні в Баварії починаються рано вранці біля вашого готелю або за іншою адресою в Карлових Варах, де вас забере водій."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 300,
+      "title": {
+        "en": "Drive to Neuschwanstein",
+        "cs": "Cesta k Neuschwansteinu",
+        "de": "Fahrt nach Neuschwanstein",
+        "ru": "Дорога к Нойшванштайну",
+        "uk": "Дорога до Нойшванштайна"
+      },
+      "description": {
+        "en": [
+          "You cross Bavaria from north to south, about 425 km, with a break along the way."
+        ],
+        "cs": [
+          "Projedete Bavorskem ze severu na jih, asi 425 km, s přestávkou cestou."
+        ],
+        "de": [
+          "Sie fahren von Norden nach Süden durch Bayern, etwa 425 km, mit einer Pause unterwegs."
+        ],
+        "ru": [
+          "Вы проезжаете Баварию с севера на юг, около 425 км, с остановкой по пути."
+        ],
+        "uk": [
+          "Ви проїжджаєте Баварію з півночі на південь, близько 425 км, із зупинкою дорогою."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 240,
+      "title": {
+        "en": "Day 1: Neuschwanstein Castle",
+        "cs": "1. den: zámek Neuschwanstein",
+        "de": "Tag 1: Schloss Neuschwanstein",
+        "ru": "День 1: замок Нойшванштайн",
+        "uk": "День 1: замок Нойшванштайн"
+      },
+      "description": {
+        "en": [
+          "You go up to the castle, see the royal rooms on the castle's own tour and have time for photos and a meal in Hohenschwangau."
+        ],
+        "cs": [
+          "Vyjdete k zámku, s místní prohlídkou si projdete královské komnaty a máte čas na fotografie i jídlo v Hohenschwangau."
+        ],
+        "de": [
+          "Sie gehen zum Schloss hinauf, sehen bei der Schlossführung die königlichen Räume und haben Zeit für Fotos und ein Essen in Hohenschwangau."
+        ],
+        "ru": [
+          "Вы поднимаетесь к замку, осматриваете королевские покои с местной экскурсией, а затем есть время на фотографии и обед или перекус в Хоэншвангау."
+        ],
+        "uk": [
+          "Ви піднімаєтеся до замку, оглядаєте королівські покої з місцевою екскурсією, а потім маєте час на фотографії та їжу в Гогеншвангау."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Drive to Garmisch-Partenkirchen",
+        "cs": "Cesta do Garmisch-Partenkirchenu",
+        "de": "Fahrt nach Garmisch-Partenkirchen",
+        "ru": "Дорога в Гармиш-Партенкирхен",
+        "uk": "Дорога до Гарміш-Партенкірхена"
+      },
+      "description": {
+        "en": [
+          "A drive of about an hour along the edge of the Alps takes you to the town below the Zugspitze."
+        ],
+        "cs": [
+          "Asi hodinová cesta po okraji Alp vás dovede do města pod Zugspitze."
+        ],
+        "de": [
+          "In etwa einer Stunde fahren Sie am Alpenrand entlang in die Stadt unterhalb der Zugspitze."
+        ],
+        "ru": [
+          "Примерно за час вы доезжаете вдоль Альп до города у подножия Цугшпитце."
+        ],
+        "uk": [
+          "Приблизно за годину ви доїжджаєте вздовж Альп до міста біля підніжжя Цугшпітце."
+        ]
+      }
+    },
+    {
+      "icon": "building",
+      "durationMinutes": 960,
+      "title": {
+        "en": "Evening and night in Garmisch-Partenkirchen",
+        "cs": "Večer a noc v Garmisch-Partenkirchenu",
+        "de": "Abend und Nacht in Garmisch-Partenkirchen",
+        "ru": "Вечер и ночь в Гармиш-Партенкирхене",
+        "uk": "Вечір і ніч у Гарміш-Партенкірхені"
+      },
+      "description": {
+        "en": [
+          "You check in at the hotel, and the rest of the day is free for a walk through the town and dinner."
+        ],
+        "cs": [
+          "Ubytujete se v hotelu a zbytek dne máte volno na procházku městem a večeři."
+        ],
+        "de": [
+          "Sie checken im Hotel ein, und der Rest des Tages ist frei für einen Spaziergang durch die Stadt und das Abendessen."
+        ],
+        "ru": [
+          "Вы заселяетесь в отель, а остаток дня свободен для прогулки по городу и ужина."
+        ],
+        "uk": [
+          "Ви заселяєтеся в готель, а решта дня вільна для прогулянки містом і вечері."
+        ]
+      }
+    },
+    {
+      "icon": "ticket",
+      "durationMinutes": 270,
+      "title": {
+        "en": "Day 2: by train up the Zugspitze",
+        "cs": "2. den: vlakem na Zugspitze",
+        "de": "Tag 2: mit der Bahn auf die Zugspitze",
+        "ru": "День 2: на поезде к вершине Цугшпитце",
+        "uk": "День 2: поїздом до вершини Цугшпітце"
+      },
+      "description": {
+        "en": [
+          "The cogwheel train takes you from Garmisch-Partenkirchen to the plateau in about 75 minutes, and a cable car goes on to the summit. After your time at the top, you take the cable car down to Lake Eibsee, where your driver is waiting."
+        ],
+        "cs": [
+          "Zubačka vás z Garmisch-Partenkirchenu vyveze asi za 75 minut na plošinu a odtud jede lanovka na vrchol. Potom sjedete lanovkou k jezeru Eibsee, kde čeká řidič."
+        ],
+        "de": [
+          "Die Zahnradbahn bringt Sie von Garmisch-Partenkirchen in etwa 75 Minuten auf das Plateau, und eine Seilbahn fährt weiter zum Gipfel. Nach Ihrer Zeit oben fahren Sie mit der Seilbahn hinunter zum Eibsee, wo Ihr Fahrer wartet."
+        ],
+        "ru": [
+          "Поезд зубчатой железной дороги примерно за 75 минут поднимает вас из Гармиш-Партенкирхена на плато, а оттуда канатная дорога идёт на вершину. Затем вы спускаетесь по канатной дороге к озеру Айбзе, где вас ждёт водитель."
+        ],
+        "uk": [
+          "Поїзд зубчастої залізниці приблизно за 75 хвилин піднімає вас із Гарміш-Партенкірхена на плато, а звідти канатна дорога йде на вершину. Потім ви спускаєтеся канатною дорогою до озера Айбзе, де на вас чекає водій."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 290,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Návrat do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Возвращение в Карловы Вары",
+        "uk": "Повернення до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "From Lake Eibsee your driver takes you back to your hotel or address in Karlovy Vary, about 400 km. The arrival time depends on traffic."
+        ],
+        "cs": [
+          "Od jezera Eibsee vás řidič odveze zpět k hotelu nebo na vaši adresu v Karlových Varech, asi 400 km. Čas příjezdu závisí na provozu."
+        ],
+        "de": [
+          "Vom Eibsee bringt Ihr Fahrer Sie zurück zu Ihrem Hotel oder Ihrer Adresse in Karlsbad, etwa 400 km. Die Ankunftszeit hängt vom Verkehr ab."
+        ],
+        "ru": [
+          "От озера Айбзе водитель отвозит вас обратно к отелю или по вашему адресу в Карловых Варах, около 400 км. Время прибытия зависит от дорожной ситуации."
+        ],
+        "uk": [
+          "Від озера Айбзе водій відвозить вас назад до готелю або за вашою адресою в Карлових Варах, близько 400 км. Час прибуття залежить від дорожньої ситуації."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions for both days, from your hotel or another address in Karlovy Vary and back",
+        "cs": "Jen pro vás a vaše spolucestující po oba dny, od hotelu nebo z jiné adresy v Karlových Varech a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden an beiden Tagen, ab Ihrem Hotel oder einer anderen Adresse in Karlsbad und zurück",
+        "ru": "Только для вас и ваших спутников на оба дня: от отеля или другого адреса в Карловых Варах и обратно",
+        "uk": "Лише для вас і ваших супутників на обидва дні: від готелю або іншої адреси в Карлових Варах і назад"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Tickets",
+        "cs": "Vstupenky a jízdenky",
+        "de": "Eintritts- und Fahrkarten",
+        "ru": "Билеты",
+        "uk": "Квитки"
+      },
+      "text": {
+        "en": "For the tour of Neuschwanstein and the train and cable cars on the Zugspitze",
+        "cs": "Na prohlídku Neuschwansteinu a na vlak a lanovky na Zugspitze",
+        "de": "Für die Führung in Neuschwanstein sowie die Bahn und die Seilbahnen auf die Zugspitze",
+        "ru": "На экскурсию в Нойшванштайне, поезд и канатные дороги на Цугшпитце",
+        "uk": "На екскурсію в Нойшванштайні, поїзд і канатні дороги на Цугшпітце"
+      }
+    },
+    {
+      "title": {
+        "en": "Hotel in Garmisch-Partenkirchen",
+        "cs": "Hotel v Garmisch-Partenkirchenu",
+        "de": "Hotel in Garmisch-Partenkirchen",
+        "ru": "Отель в Гармиш-Партенкирхене",
+        "uk": "Готель у Гарміш-Партенкірхені"
+      },
+      "text": {
+        "en": "You pay for your overnight stay between the two days separately",
+        "cs": "Nocleh mezi oběma dny si platíte zvlášť",
+        "de": "Die Übernachtung zwischen den beiden Tagen zahlen Sie separat",
+        "ru": "Ночёвка между двумя днями поездки оплачивается отдельно",
+        "uk": "Ночівля між двома днями поїздки оплачується окремо"
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You choose where to eat and pay for your meals yourself. Bring water and a snack for the drive.",
+        "cs": "Sami si vyberete, kde se najíte, a jídlo si platíte. Na cestu si vezměte vodu a svačinu.",
+        "de": "Sie wählen selbst, wo Sie essen, und zahlen dort. Nehmen Sie Wasser und einen Snack für die Fahrt mit.",
+        "ru": "Вы сами выбираете, где поесть, и платите за себя. Возьмите в дорогу воду и перекус.",
+        "uk": "Ви самі обираєте, де поїсти, і платите за себе. Візьміть у дорогу воду та перекус."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-neuschwanstein-castle-summer.jpg",
+      "shows": "Neuschwanstein Castle above the forest with the lakes and plain behind",
+      "alt": "Neuschwanstein Castle on a wooded hill in Bavaria under a blue summer sky",
+      "source": "https://www.pexels.com/photo/stunning-view-of-neuschwanstein-castle-in-summer-32754163/",
+      "photographer": "Stephan Leuzinger",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "02-zugspitze-lake-eibsee.jpg",
+      "shows": "Lake Eibsee with the mountains reflected in the water",
+      "alt": "Lake Eibsee near Garmisch-Partenkirchen with pink mountain peaks reflected in the water",
+      "source": "https://unsplash.com/photos/green-trees-near-lake-and-mountain-range-c9IVZkMmYp8",
+      "photographer": "Tobias Reich",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "03-zugspitze-summit-view.jpg",
+      "shows": "Rocky ridges and the valley seen from the Zugspitze summit",
+      "alt": "View from the Zugspitze summit over rocky Alpine ridges and a green valley",
+      "source": "https://www.pexels.com/photo/breathtaking-view-from-the-zugspitze-summit-33026596/",
+      "photographer": "Masood Aslami",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "04-zugspitze-summit-cross.jpg",
+      "shows": "Golden cross on the rocky Zugspitze summit",
+      "alt": "Golden summit cross on the rocky top of the Zugspitze under a blue sky",
+      "source": "https://unsplash.com/photos/LfcIi8yEf8g",
+      "photographer": "ser_vus_",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "05-garmisch-partenkirchen-sunset.jpg",
+      "shows": "Church tower and the town of Garmisch-Partenkirchen with the Alps at sunset",
+      "alt": "Garmisch-Partenkirchen at sunset with a church tower in front and the Alps behind",
+      "source": "https://www.pexels.com/photo/garmisch-partenkirchen-view-12568189/",
+      "photographer": "op23",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "06-neuschwanstein-castle-plain.jpg",
+      "shows": "Neuschwanstein Castle with the green plain and lakes behind",
+      "alt": "Neuschwanstein Castle above the trees with green fields and a lake behind",
+      "source": "https://unsplash.com/photos/hMDRIo93xb0",
+      "photographer": "Vinay Chavan",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    }
+  ]
+}

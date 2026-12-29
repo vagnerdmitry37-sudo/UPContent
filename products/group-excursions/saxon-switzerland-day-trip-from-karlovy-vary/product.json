@@ -1,0 +1,466 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "saxon-switzerland"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "minivan",
+    "coach"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 92,
+    "USD": 102,
+    "CZK": 2200
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Sunday",
+        "departureTime": "08:00"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Saxon Switzerland day trip from Karlovy Vary",
+    "cs": "výlet do Saského Švýcarska z Karlových Varů",
+    "de": "Tagesausflug in die Sächsische Schweiz ab Karlsbad",
+    "ru": "экскурсия в Саксонскую Швейцарию из Карловых Вар",
+    "uk": "екскурсія до Саксонської Швейцарії з Карлових Вар"
+  },
+  "name": {
+    "en": "Saxon Switzerland Day Trip from Karlovy Vary: Bastei Bridge",
+    "cs": "Výlet do Saského Švýcarska z Karlových Varů: most Bastei",
+    "de": "Tagesausflug in die Sächsische Schweiz ab Karlsbad",
+    "ru": "Экскурсия в Саксонскую Швейцарию из Карловых Вар",
+    "uk": "Екскурсія до Саксонської Швейцарії з Карлових Вар"
+  },
+  "shortDescription": {
+    "en": "Saxon Switzerland day trip from Karlovy Vary with a Russian-speaking guide: the Bastei Bridge among sandstone cliffs, Konigstein Fortress and views over the Elbe valley.",
+    "cs": "Výlet do Saského Švýcarska z Karlových Varů s rusky mluvícím průvodcem: most Bastei mezi pískovcovými skalami, pevnost Königstein a výhledy do údolí Labe.",
+    "de": "Tagesausflug von Karlsbad in die Sächsische Schweiz mit russischsprachigem Guide: Basteibrücke zwischen Sandsteinfelsen, Festung Königstein und Blicke ins Elbtal.",
+    "ru": "Экскурсия в Саксонскую Швейцарию из Карловых Вар с русскоязычным гидом: мост Бастай среди песчаниковых скал, крепость Кёнигштайн и виды на долину Эльбы.",
+    "uk": "Екскурсія до Саксонської Швейцарії з Карлових Вар із російськомовним гідом: міст Бастай серед пісковикових скель, фортеця Кенігштайн і краєвиди долини Ельби."
+  },
+  "seoDescription": {
+    "en": "Saxon Switzerland day trip from Karlovy Vary: walk across the Bastei Bridge high above the Elbe and explore Konigstein Fortress with a guide. Book your place.",
+    "cs": "Výlet do Saského Švýcarska z Karlových Varů: most Bastei vysoko nad Labem a pevnost Königstein na stolové hoře s průvodcem. Rezervujte si místo.",
+    "de": "Tagesausflug in die Sächsische Schweiz ab Karlsbad: Basteibrücke hoch über der Elbe und Festung Königstein auf dem Tafelberg mit Guide. Jetzt buchen.",
+    "ru": "Экскурсия в Саксонскую Швейцарию из Карловых Вар: мост Бастай высоко над Эльбой и крепость Кёнигштайн на вершине скалы с гидом. Забронируйте место.",
+    "uk": "Екскурсія до Саксонської Швейцарії з Карлових Вар: міст Бастай високо над Ельбою та фортеця Кенігштайн на вершині скелі з гідом. Забронюйте місце."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Saxon Switzerland day trip from Karlovy Vary is a day for rocks, forests and wide views. You cross the border to Saxony, where the river Elbe has cut a deep valley through sandstone. With a guide you see the Bastei rocks and Konigstein Fortress, then you have an hour and a half of free time.",
+          "There are no Alps here. The name goes back to two Swiss painters who came to work in Dresden in 1766 and were reminded of the hills of their homeland."
+        ],
+        "cs": [
+          "Výlet do Saského Švýcarska z Karlových Varů je den plný skal, lesů a dalekých výhledů. Přejedete hranici do Saska, kde si Labe prorazilo hluboké údolí v pískovci. S průvodcem uvidíte skály Bastei a pevnost Königstein, potom máte hodinu a půl volného času.",
+          "Alpy tu nehledejte. Název připomíná dva švýcarské malíře, kteří v roce 1766 přišli pracovat do Drážďan a krajina jim připomněla domov."
+        ],
+        "de": [
+          "Der Tagesausflug in die Sächsische Schweiz ab Karlsbad (Karlovy Vary) ist ein Tag für Felsen, Wälder und weite Blicke. Sie fahren über die Grenze nach Sachsen, wo sich die Elbe tief in den Sandstein eingeschnitten hat. Mit einem Guide sehen Sie die Bastei und die Festung Königstein, danach haben Sie anderthalb Stunden freie Zeit.",
+          "Alpen gibt es hier nicht. Der Name geht auf zwei Schweizer Maler zurück, die 1766 nach Dresden kamen und sich von der Landschaft an ihre Heimat erinnert fühlten."
+        ],
+        "ru": [
+          "Экскурсия в Саксонскую Швейцарию из Карловых Вар — это день среди скал, лесов и широких видов. Вы пересечёте границу Саксонии, где Эльба прорезала в песчанике глубокую долину. С гидом вы увидите скалы Бастай и крепость Кёнигштайн, а потом у вас будет полтора часа свободного времени.",
+          "Альп здесь нет. Название связывают с двумя швейцарскими художниками: в 1766 году они приехали работать в Дрезден, и здешние горы напомнили им родину."
+        ],
+        "uk": [
+          "Екскурсія до Саксонської Швейцарії з Карлових Вар — це день серед скель, лісів і широких краєвидів. Ви перетнете кордон Саксонії, де Ельба прорізала в пісковику глибоку долину. З гідом ви побачите скелі Бастай і фортецю Кенігштайн, а потім матимете півтори години вільного часу.",
+          "Альп тут немає. Назву пов’язують із двома швейцарськими художниками: 1766 року вони приїхали працювати до Дрездена, і тутешні гори нагадали їм батьківщину."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Bastei rocks and bridge",
+        "cs": "Skály a most Bastei",
+        "de": "Bastei und Basteibrücke",
+        "ru": "Скалы и мост Бастай",
+        "uk": "Скелі й міст Бастай"
+      },
+      "paragraphs": {
+        "en": [
+          "The Bastei cliffs rise 194 metres above the Elbe. Visitors came for the view as early as the 19th century, and a wooden bridge was built between the rocks in 1824. The stone bridge that replaced it in 1851 still stands: 76.5 metres long, with seven arches over a ravine 40 metres deep.",
+          "From the top you look down on the bends of the river and across to the Lilienstein, one of the flat-topped table mountains typical of the region."
+        ],
+        "cs": [
+          "Skály Bastei se zvedají 194 metrů nad Labem. Za výhledem se sem jezdilo už v 19. století a v roce 1824 spojil skály dřevěný most. V roce 1851 ho nahradil kamenný, který stojí dodnes: měří 76,5 metru a sedmi oblouky překlenuje rokli hlubokou 40 metrů.",
+          "Shora je vidět na ohyby řeky a na Lilienstein, jednu ze stolových hor, které jsou pro tento kraj typické."
+        ],
+        "de": [
+          "Die Felsen der Bastei ragen 194 Meter über der Elbe auf. Schon im 19. Jahrhundert kamen Besucher wegen der Aussicht, und 1824 verband eine Holzbrücke die Felsen. Die Steinbrücke, die sie 1851 ersetzte, steht bis heute: 76,5 Meter lang, mit sieben Bögen über einer 40 Meter tiefen Schlucht.",
+          "Von oben blicken Sie auf die Windungen des Flusses und hinüber zum Lilienstein, einem der Tafelberge, die für die Gegend typisch sind."
+        ],
+        "ru": [
+          "Скалы Бастай поднимаются на 194 метра над Эльбой. Любоваться видом сюда ездили уже в XIX веке, и в 1824 году между скалами построили деревянный мост. В 1851 году его заменил каменный, который стоит до сих пор: 76,5 метра в длину и семь арок над ущельем глубиной 40 метров.",
+          "Сверху видны изгибы реки и Лилиенштайн — одна из столовых гор с плоской вершиной, характерных для этих мест."
+        ],
+        "uk": [
+          "Скелі Бастай здіймаються на 194 метри над Ельбою. Милуватися краєвидом сюди їздили вже в XIX столітті, і 1824 року між скелями збудували дерев’яний міст. 1851 року його замінив кам’яний, який стоїть досі: 76,5 метра завдовжки та сім арок над ущелиною завглибшки 40 метрів.",
+          "Згори видно закрути річки та Лілієнштайн — одну зі столових гір із пласкою вершиною, характерних для цих місць."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Konigstein Fortress",
+        "cs": "Pevnost Königstein",
+        "de": "Festung Königstein",
+        "ru": "Крепость Кёнигштайн",
+        "uk": "Фортеця Кенігштайн"
+      },
+      "paragraphs": {
+        "en": [
+          "The fortress covers a whole table mountain, 240 metres above the Elbe. More than 50 buildings stand on the plateau, some over 400 years old. The well is 152.5 metres deep, dug in the 16th century to give the garrison its own water.",
+          "A monastery stood here for a few years from 1516. Later the Saxon rulers used the fortress as a refuge in times of war, as a state prison and as a safe store for Dresden's art treasures. In both world wars it held prisoners of war."
+        ],
+        "cs": [
+          "Pevnost zabírá celou stolovou horu 240 metrů nad Labem. Na plošině stojí více než 50 staveb, některé starší než 400 let. Studna je hluboká 152,5 metru a vznikla v 16. století, aby měla posádka vlastní vodu.",
+          "Od roku 1516 tu několik let fungoval klášter. Později pevnost sloužila saským panovníkům jako útočiště za války, státní vězení i bezpečný úkryt drážďanských uměleckých sbírek. V obou světových válkách tu byli drženi váleční zajatci."
+        ],
+        "de": [
+          "Die Festung nimmt einen ganzen Tafelberg 240 Meter über der Elbe ein. Auf dem Plateau stehen mehr als 50 Gebäude, manche über 400 Jahre alt. Der Brunnen ist 152,5 Meter tief und wurde im 16. Jahrhundert angelegt, damit die Besatzung eigenes Wasser hatte.",
+          "Ab 1516 bestand hier einige Jahre lang ein Kloster. Später diente die Festung den sächsischen Herrschern als Zuflucht im Krieg, als Staatsgefängnis und als sicherer Ort für die Dresdner Kunstschätze. In beiden Weltkriegen waren hier Kriegsgefangene untergebracht."
+        ],
+        "ru": [
+          "Крепость занимает целую столовую гору в 240 метрах над Эльбой. На плато стоит более 50 построек, некоторым больше 400 лет. Глубина колодца — 152,5 метра: его пробили в XVI веке, чтобы у гарнизона была своя вода.",
+          "С 1516 года здесь несколько лет действовал монастырь. Позже крепость служила саксонским правителям убежищем во время войн, государственной тюрьмой и надёжным хранилищем дрезденских художественных сокровищ. В обе мировые войны здесь держали военнопленных."
+        ],
+        "uk": [
+          "Фортеця займає цілу столову гору за 240 метрів над Ельбою. На плато стоїть понад 50 споруд, деяким більше ніж 400 років. Глибина колодязя — 152,5 метра: його пробили в XVI столітті, щоб гарнізон мав власну воду.",
+          "З 1516 року тут кілька років діяв монастир. Пізніше фортеця слугувала саксонським правителям прихистком під час воєн, державною в’язницею та надійним сховищем дрезденських мистецьких скарбів. В обидві світові війни тут тримали військовополонених."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The drive takes about three hours each way, and the times depend on traffic. Wear sturdy shoes and take a warm layer, because the paths are uneven and it is often windy at the top. You cross the German border, so pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Cesta trvá asi tři hodiny každým směrem a časy závisí na provozu. Vezměte si pevné boty a teplejší vrstvu, cesty jsou nerovné a nahoře často fouká. Přejíždíte německou hranici, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Die Fahrt dauert pro Strecke etwa drei Stunden, und die Zeiten hängen vom Verkehr ab. Tragen Sie feste Schuhe und nehmen Sie etwas Warmes mit, denn die Wege sind uneben und oben ist es oft windig. Sie fahren über die deutsche Grenze, nehmen Sie also Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Дорога в одну сторону занимает около трёх часов, время зависит от пробок. Наденьте устойчивую обувь и возьмите тёплую одежду: дорожки неровные, а наверху часто дует ветер. Вы пересекаете границу Германии, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Дорога в один бік триває близько трьох годин, час залежить від заторів. Взуйте міцне взуття й візьміть теплий одяг: стежки нерівні, а нагорі часто вітряно. Ви перетинаєте кордон Німеччини, тому візьміть із собою паспорт, а громадянам ЄС достатньо посвідчення особи."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting for Saxon Switzerland",
+        "cs": "Sraz před cestou do Saského Švýcarska",
+        "de": "Treffen für die Sächsische Schweiz",
+        "ru": "Сбор перед поездкой в Саксонскую Швейцарию",
+        "uk": "Збір перед поїздкою до Саксонської Швейцарії"
+      },
+      "description": {
+        "en": [
+          "The day among the rocks starts on Sunday morning at the meeting point in Karlovy Vary shown on the map."
+        ],
+        "cs": [
+          "Den mezi skalami začíná v neděli ráno na místě setkání v Karlových Varech, které najdete na mapě."
+        ],
+        "de": [
+          "Der Tag zwischen den Felsen beginnt am Sonntagmorgen an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist."
+        ],
+        "ru": [
+          "День среди скал начинается в воскресенье утром на месте встречи в Карловых Варах, отмеченном на карте."
+        ],
+        "uk": [
+          "День серед скель починається в неділю вранці на місці зустрічі в Карлових Варах, позначеному на карті."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Drive to Saxon Switzerland",
+        "cs": "Cesta do Saského Švýcarska",
+        "de": "Fahrt in die Sächsische Schweiz",
+        "ru": "Дорога в Саксонскую Швейцарию",
+        "uk": "Дорога до Саксонської Швейцарії"
+      },
+      "description": {
+        "en": [
+          "You travel with the group across the border to Saxony. The drive takes about three hours."
+        ],
+        "cs": [
+          "Jedete s celou skupinou přes hranici do Saska. Cesta trvá asi tři hodiny."
+        ],
+        "de": [
+          "Sie fahren mit der Gruppe über die Grenze nach Sachsen. Die Fahrt dauert etwa drei Stunden."
+        ],
+        "ru": [
+          "Вы едете вместе с группой через границу в Саксонию. Дорога занимает около трёх часов."
+        ],
+        "uk": [
+          "Ви їдете разом із групою через кордон до Саксонії. Дорога триває близько трьох годин."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 210,
+      "title": {
+        "en": "The Bastei and Konigstein Fortress",
+        "cs": "Bastei a pevnost Königstein",
+        "de": "Bastei und Festung Königstein",
+        "ru": "Бастай и крепость Кёнигштайн",
+        "uk": "Бастай і фортеця Кенігштайн"
+      },
+      "description": {
+        "en": [
+          "In three and a half hours you see the Bastei rocks and bridge with your guide and visit Konigstein Fortress."
+        ],
+        "cs": [
+          "Za tři a půl hodiny uvidíte s průvodcem skály a most Bastei a navštívíte pevnost Königstein."
+        ],
+        "de": [
+          "In dreieinhalb Stunden sehen Sie mit Ihrem Guide die Felsen und die Brücke der Bastei und besuchen die Festung Königstein."
+        ],
+        "ru": [
+          "За три с половиной часа вы увидите с гидом скалы и мост Бастай и посетите крепость Кёнигштайн."
+        ],
+        "uk": [
+          "За три з половиною години ви побачите з гідом скелі й міст Бастай і відвідаєте фортецю Кенігштайн."
+        ]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Free time in Saxon Switzerland",
+        "cs": "Volný čas v Saském Švýcarsku",
+        "de": "Freie Zeit in der Sächsischen Schweiz",
+        "ru": "Свободное время в Саксонской Швейцарии",
+        "uk": "Вільний час у Саксонській Швейцарії"
+      },
+      "description": {
+        "en": [
+          "After the tour you have an hour and a half for a meal, a walk or photos of the valley."
+        ],
+        "cs": [
+          "Po prohlídce máte hodinu a půl na jídlo, procházku nebo fotografování údolí."
+        ],
+        "de": [
+          "Nach der Tour haben Sie anderthalb Stunden zum Essen, Spazieren oder Fotografieren."
+        ],
+        "ru": [
+          "После экскурсии у вас есть полтора часа, чтобы поесть, погулять или сфотографировать долину."
+        ],
+        "uk": [
+          "Після екскурсії у вас є півтори години, щоб поїсти, погуляти або сфотографувати долину."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Cesta zpět do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Дорога обратно в Карловы Вары",
+        "uk": "Дорога назад до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The group gathers after the free time and sets off. The journey takes about three hours."
+        ],
+        "cs": [
+          "Po volném čase se skupina sejde a vyrazí na cestu. Cesta trvá asi tři hodiny."
+        ],
+        "de": [
+          "Nach der freien Zeit trifft sich die Gruppe und fährt los. Die Fahrt dauert etwa drei Stunden."
+        ],
+        "ru": [
+          "После свободного времени группа собирается и отправляется в путь. Дорога занимает около трёх часов."
+        ],
+        "uk": [
+          "Після вільного часу група збирається й вирушає в дорогу. Дорога триває близько трьох годин."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The day trip ends back at the meeting point."
+        ],
+        "cs": [
+          "Výlet končí opět na místě setkání."
+        ],
+        "de": [
+          "Der Tagesausflug endet wieder am Treffpunkt."
+        ],
+        "ru": [
+          "Экскурсия завершается на месте встречи, где и начиналась."
+        ],
+        "uk": [
+          "Екскурсія завершується на місці зустрічі, де й починалася."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Transport",
+        "cs": "Doprava",
+        "de": "Fahrt",
+        "ru": "Трансфер",
+        "uk": "Трансфер"
+      },
+      "text": {
+        "en": "From Karlovy Vary to Saxon Switzerland and back",
+        "cs": "Z Karlových Varů do Saského Švýcarska a zpět",
+        "de": "Von Karlsbad in die Sächsische Schweiz und zurück",
+        "ru": "Из Карловых Вар в Саксонскую Швейцарию и обратно",
+        "uk": "З Карлових Вар до Саксонської Швейцарії й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "de": "Guide",
+        "ru": "Гид",
+        "uk": "Гід"
+      },
+      "text": {
+        "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Saxon Switzerland; by coach, the guide travels with the group and leads the tour on arrival.",
+        "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Saském Švýcarsku, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in der Sächsischen Schweiz, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Саксонской Швейцарии, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
+        "uk": "Сертифікований російськомовний гід. Під час поїздки мінівеном гід зустрічає групу у Саксонській Швейцарії, а під час поїздки туристичним автобусом супроводжує її в дорозі та проводить екскурсію після прибуття."
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Fortress ticket",
+        "cs": "Vstupenka do pevnosti",
+        "de": "Eintrittskarte für die Festung",
+        "ru": "Билет в крепость",
+        "uk": "Квиток до фортеці"
+      },
+      "text": {
+        "en": "Admission to Konigstein Fortress is paid separately.",
+        "cs": "Vstup do pevnosti Königstein se platí zvlášť.",
+        "de": "Der Eintritt in die Festung Königstein ist extra zu bezahlen.",
+        "ru": "Вход в крепость Кёнигштайн оплачивается отдельно.",
+        "uk": "Вхід до фортеці Кенігштайн оплачується окремо."
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You choose and pay for your meal yourself during the free time.",
+        "cs": "Jídlo si vyberete a zaplatíte sami během volného času.",
+        "de": "Sie wählen und bezahlen Ihr Essen in der freien Zeit selbst.",
+        "ru": "Еду вы выбираете и оплачиваете сами в свободное время.",
+        "uk": "Їжу ви вибираєте й оплачуєте самі у вільний час."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-saxon-switzerland-bastei-bridge-autumn.jpg",
+      "shows": "Bastei Bridge among rocks and autumn trees",
+      "alt": "Bastei Bridge between sandstone cliffs and golden autumn trees in Saxon Switzerland",
+      "source": "https://unsplash.com/photos/jPnndQ1w_oo",
+      "photographer": "Cezar Sampaio",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "02-konigstein-fortress-wall.jpg",
+      "shows": "Fortress wall on the cliff with a corner turret",
+      "alt": "Wall of Konigstein Fortress on a sheer cliff above the forested valley",
+      "source": "https://unsplash.com/photos/aWAM2wO2DrI",
+      "photographer": "Tobias",
+      "license": "Unsplash License",
+      "size": "2136x1602"
+    },
+    {
+      "file": "03-saxon-switzerland-bastei-bridge-lilienstein.jpg",
+      "shows": "Bastei Bridge with the Lilienstein behind",
+      "alt": "Stone arches of the Bastei Bridge with the Lilienstein table mountain behind",
+      "source": "https://unsplash.com/photos/g5XbD9Aes2A",
+      "photographer": "Piotr Musioł",
+      "license": "Unsplash License",
+      "size": "2129x1597"
+    },
+    {
+      "file": "04-saxon-switzerland-elbe-bend.jpg",
+      "shows": "Bend of the Elbe seen from the Bastei",
+      "alt": "Bend of the river Elbe with a village below the Bastei in Saxon Switzerland",
+      "source": "https://unsplash.com/photos/KP7pTuLyj8w",
+      "photographer": "Piotr Musioł",
+      "license": "Unsplash License",
+      "size": "2169x1627"
+    },
+    {
+      "file": "05-saxon-switzerland-sandstone-rocks.jpg",
+      "shows": "Sandstone towers above the forest",
+      "alt": "Sandstone rock towers above green forest near the Bastei",
+      "source": "https://unsplash.com/photos/D_FdCAaVwLI",
+      "photographer": "Artists Eyes",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "06-saxon-switzerland-elbe-valley.jpg",
+      "shows": "Elbe valley near Konigstein",
+      "alt": "Elbe valley with forests and fields near Konigstein in Saxony",
+      "source": "https://unsplash.com/photos/dVvIMVZT1I4",
+      "photographer": "Tobias",
+      "license": "Unsplash License",
+      "size": "2136x1602"
+    }
+  ]
+}

@@ -35,6 +35,7 @@ Write English, Czech, German, Russian and Ukrainian from the same facts, not wor
 - Measurements, opening and reconstruction can change: check them with an official source, or list them under "To verify".
 - A reference page or an outside review is a source of questions, not of facts. Check each point against our texts, the website and the user before changing anything. A correct simplification is not an error.
 - Name equipment by what the guest gets ("Audio receiver and earphones"), not by a vague or misleading term ("Audio guide system" sounds like a recording).
+- **Audio receivers only by coach** (user, 2026-12-29): on trips by Minivan guests get none. An excursion that offers both vehicles says so in the Included audio item ("When you travel by coach, you get a small receiver with earphones, so you can hear your guide clearly even from a distance."; RU: "При поездке на туристическом автобусе вы получите небольшой приёмник с наушниками, чтобы хорошо слышать гида даже на расстоянии."), as a friendly full sentence about what the guest gets, not as a restriction ("Only when..."). An excursion by Minivan only never lists them. The Karlovy Vary walking tour has no vehicle and keeps them.
 
 ## 5. Words to use
 

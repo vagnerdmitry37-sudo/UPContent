@@ -10,6 +10,7 @@ Taken from it: Fridays 14:00, 850 CZK / 36 EUR per person, transport there and b
 
 ## Confirmed by the user (2026-12-22)
 
+- Audio receivers only by coach, not by minivan (user, 2026-12-29).
 - Duration 6 hours, 14:00-20:00 (the page also says 14:00-18:00 / ~4 hours).
 - Beer tasting is not included.
 - Vehicles: Minivan and Coach.

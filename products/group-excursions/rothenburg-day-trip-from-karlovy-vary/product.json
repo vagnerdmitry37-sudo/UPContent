@@ -1,0 +1,487 @@
+{
+  "type": "GroupExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "rothenburg-ob-der-tauber"
+  ],
+  "meetingPoints": [
+    "karlovy-vary-hotel-pavlov-concrete-area"
+  ],
+  "dropoffPoints": [],
+  "vehicles": [
+    "minivan",
+    "coach"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 115,
+    "USD": 128,
+    "CZK": 2800
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "weekdayDepartures": [
+      {
+        "day": "Saturday",
+        "departureTime": "08:00"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Rothenburg ob der Tauber day trip from Karlovy Vary",
+    "cs": "výlet do Rothenburgu z Karlových Varů",
+    "de": "Tagesausflug nach Rothenburg ob der Tauber ab Karlsbad",
+    "ru": "экскурсия в Ротенбург из Карловых Вар",
+    "uk": "екскурсія до Ротенбурга з Карлових Вар"
+  },
+  "name": {
+    "en": "Rothenburg ob der Tauber Day Trip from Karlovy Vary",
+    "cs": "Výlet do Rothenburgu ob der Tauber z Karlových Varů",
+    "de": "Tagesausflug nach Rothenburg ob der Tauber ab Karlsbad",
+    "ru": "Экскурсия в Ротенбург-на-Таубере из Карловых Вар",
+    "uk": "Екскурсія до Ротенбурга-на-Таубері з Карлових Вар"
+  },
+  "shortDescription": {
+    "en": "Rothenburg ob der Tauber day trip from Karlovy Vary: a three-hour walk with a Russian-speaking guide among half-timbered houses and medieval towers, plus two hours of free time.",
+    "cs": "Výlet do Rothenburgu ob der Tauber z Karlových Varů: tři hodiny s rusky mluvícím průvodcem mezi hrázděnými domy a středověkými věžemi a dvě hodiny volného času.",
+    "de": "Tagesausflug von Karlsbad nach Rothenburg ob der Tauber: drei Stunden Rundgang mit russischsprachigem Guide zwischen Fachwerkhäusern und Türmen, dazu zwei Stunden freie Zeit.",
+    "ru": "Экскурсия в Ротенбург-на-Таубере из Карловых Вар: три часа с русскоязычным гидом среди фахверковых домов и средневековых башен и два часа свободного времени.",
+    "uk": "Екскурсія до Ротенбурга-на-Таубері з Карлових Вар: три години з російськомовним гідом серед фахверкових будинків і середньовічних веж та дві години вільного часу."
+  },
+  "seoDescription": {
+    "en": "Rothenburg ob der Tauber day trip from Karlovy Vary: a guided walk through a walled medieval town in Bavaria, then two hours on your own. Book your place.",
+    "cs": "Výlet do Rothenburgu z Karlových Varů: s průvodcem po středověkém městě za hradbami v Bavorsku a dvě hodiny volna. Rezervujte si místo.",
+    "de": "Tagesausflug nach Rothenburg ob der Tauber ab Karlsbad: mit Guide durch die mittelalterliche Altstadt, dann zwei Stunden freie Zeit. Jetzt Platz buchen.",
+    "ru": "Экскурсия в Ротенбург из Карловых Вар: прогулка с гидом по средневековому городу за крепостной стеной и два часа свободного времени. Забронируйте место.",
+    "uk": "Екскурсія до Ротенбурга з Карлових Вар: прогулянка з гідом середньовічним містом за міським муром і дві години вільного часу. Забронюйте місце."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Rothenburg ob der Tauber day trip from Karlovy Vary takes you to a medieval town in Franconia, in the north of Bavaria. You spend five hours there: three with a guide and two on your own.",
+          "The name means \"red castle above the Tauber\", because the town stands on a plateau over the river. It was a free imperial city from 1274 to 1803. In March 1945 an air raid destroyed about a third of its houses. The town was rebuilt with donations from all over the world, and bricks in the town wall still carry the donors' names."
+        ],
+        "cs": [
+          "Výlet do Rothenburgu ob der Tauber z Karlových Varů vede do středověkého města ve Francích na severu Bavorska. Strávíte tu pět hodin: tři s průvodcem a dvě podle svého.",
+          "Název znamená „červený hrad nad Tauberou“, protože město leží na plošině nad řekou. V letech 1274 až 1803 bylo svobodným říšským městem. V březnu 1945 zničil nálet asi třetinu domů. Na obnovu přispěli dárci z celého světa a jejich jména dodnes nesou cihly v městských hradbách."
+        ],
+        "de": [
+          "Der Tagesausflug nach Rothenburg ob der Tauber ab Karlsbad (Karlovy Vary) führt Sie in eine mittelalterliche Stadt in Franken, im Norden Bayerns. Sie verbringen dort fünf Stunden: drei mit einem Guide und zwei auf eigene Faust.",
+          "Rothenburg liegt auf einer Hochfläche über der Tauber und war von 1274 bis 1803 freie Reichsstadt. Im März 1945 zerstörte ein Luftangriff etwa ein Drittel der Häuser. Für den Wiederaufbau kamen Spenden aus aller Welt, und Steine in der Stadtmauer tragen bis heute die Namen der Spender."
+        ],
+        "ru": [
+          "Экскурсия в Ротенбург-на-Таубере из Карловых Вар — это поездка в средневековый город во Франконии, на севере Баварии. Вы проведёте там пять часов: три с гидом и два самостоятельно.",
+          "Название означает «красная крепость над Таубером»: город стоит на плато над рекой. С 1274 по 1803 год он был вольным имперским городом. В марте 1945 года авианалёт разрушил около трети домов. Город восстановили на пожертвования со всего мира, и на кирпичах городской стены до сих пор видны имена жертвователей."
+        ],
+        "uk": [
+          "Екскурсія до Ротенбурга-на-Таубері з Карлових Вар веде до середньовічного міста у Франконії, на півночі Баварії. Ви проведете там п’ять годин: три з гідом і дві самостійно.",
+          "Назва означає «червона фортеця над Таубером»: місто стоїть на плато над річкою. З 1274 до 1803 року воно було вільним імперським містом. У березні 1945 року авіаналіт зруйнував близько третини будинків. Місто відбудували на пожертви з усього світу, і на цеглинах міського муру досі видно імена жертводавців."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Market Square and the Town Hall",
+        "cs": "Náměstí a radnice",
+        "de": "Marktplatz und Rathaus",
+        "ru": "Рыночная площадь и ратуша",
+        "uk": "Ринкова площа й ратуша"
+      },
+      "paragraphs": {
+        "en": [
+          "The Town Hall has two parts: a Gothic one at the back and a Renaissance one from the 1570s facing the square. On the building next to it, figures appear in the windows by the clock every hour during the day. They recall a legend from 1631: the mayor is said to have saved the town by emptying a huge tankard of wine, more than three litres, in front of General Tilly."
+        ],
+        "cs": [
+          "Radnice má dvě části: vzadu gotickou a směrem do náměstí renesanční ze 70. let 16. století. Na vedlejší budově se přes den každou hodinu objevují v oknech u hodin postavy. Připomínají pověst z roku 1631: starosta prý město zachránil tím, že před generálem Tillym vypil obrovský pohár vína, více než tři litry."
+        ],
+        "de": [
+          "Das Rathaus besteht aus zwei Teilen: hinten gotisch, zum Platz hin ein Renaissancebau aus den 1570er-Jahren. Am Gebäude daneben erscheinen tagsüber zu jeder vollen Stunde Figuren in den Fenstern neben der Uhr. Sie erinnern an die Legende vom Meistertrunk: 1631 soll der Bürgermeister die Stadt gerettet haben, indem er vor General Tilly einen Humpen mit mehr als drei Litern Wein leerte."
+        ],
+        "ru": [
+          "Ратуша состоит из двух частей: сзади готическая, а на площадь выходит ренессансная, 1570-х годов. На соседнем здании днём каждый час в окнах рядом с часами появляются фигуры. Они напоминают о легенде 1631 года: бургомистр будто бы спас город, выпив на глазах у генерала Тилли огромный кубок вина, больше трёх литров."
+        ],
+        "uk": [
+          "Ратуша складається з двох частин: позаду готична, а на площу виходить ренесансна, 1570-х років. На сусідній будівлі вдень щогодини у вікнах біля годинника з’являються фігури. Вони нагадують про легенду 1631 року: бургомістр нібито врятував місто, випивши на очах у генерала Тіллі величезний кубок вина, понад три літри."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Plonlein",
+        "cs": "Plönlein",
+        "de": "Das Plönlein",
+        "ru": "Плёнляйн",
+        "uk": "Пленляйн"
+      },
+      "paragraphs": {
+        "en": [
+          "The best-known view of Rothenburg is a small square where the street divides. A crooked half-timbered house stands in the middle with a fountain in front of it, between two gate towers, the Siebersturm and the Kobolzeller Tor."
+        ],
+        "cs": [
+          "Nejznámější pohled na Rothenburg nabízí malé náměstí, kde se ulice rozdvojuje. Uprostřed stojí křivý hrázděný dům s kašnou a po stranách dvě věže městských bran, Siebersturm a Kobolzeller Tor."
+        ],
+        "de": [
+          "Das bekannteste Fotomotiv Rothenburgs ist ein kleiner Platz, an dem sich die Straße gabelt. In der Mitte steht ein schiefes Fachwerkhaus mit einem Brunnen davor, links und rechts die Tortürme Siebersturm und Kobolzeller Tor."
+        ],
+        "ru": [
+          "Самый известный вид Ротенбурга — маленькая площадь, где улица раздваивается. Посередине стоит покосившийся фахверковый дом с фонтаном, а по сторонам — две надвратные башни, Зиберстурм и Кобольцеллер Тор."
+        ],
+        "uk": [
+          "Найвідоміший краєвид Ротенбурга — маленька площа, де вулиця роздвоюється. Посередині стоїть похилений фахверковий будинок із фонтаном, а обабіч — дві надбрамні вежі, Зіберстурм і Кобольцеллер Тор."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The town wall and St James's Church",
+        "cs": "Hradby a kostel svatého Jakuba",
+        "de": "Stadtmauer und St. Jakob",
+        "ru": "Городская стена и церковь Святого Иакова",
+        "uk": "Міський мур і церква Святого Якова"
+      },
+      "paragraphs": {
+        "en": [
+          "The old town is still enclosed by its medieval wall with towers and gates, and visitors can walk along the top of it. The Castle Garden looks out over the southern part of the town and the Tauber valley.",
+          "St James's Church was built between 1311 and 1484. Inside is the Holy Blood altarpiece, carved by Tilman Riemenschneider in the early 16th century."
+        ],
+        "cs": [
+          "Staré město dodnes obklopují středověké hradby s věžemi a branami a dá se po nich projít. Ze zámecké zahrady je výhled na jižní část města a údolí řeky Taubery.",
+          "Kostel svatého Jakuba se stavěl v letech 1311 až 1484. Uvnitř je oltář Svaté krve, který na začátku 16. století vyřezal Tilman Riemenschneider."
+        ],
+        "de": [
+          "Die Altstadt ist bis heute von der mittelalterlichen Stadtmauer mit Türmen und Toren umgeben, und der Wehrgang ist begehbar. Vom Burggarten blicken Sie auf den südlichen Teil der Stadt und ins Taubertal.",
+          "Die Kirche St. Jakob wurde von 1311 bis 1484 gebaut. Innen steht der Heilig-Blut-Altar, den Tilman Riemenschneider Anfang des 16. Jahrhunderts schnitzte."
+        ],
+        "ru": [
+          "Старый город до сих пор окружён средневековой стеной с башнями и воротами, и по ней можно пройти. Из Замкового сада открывается вид на южную часть города и долину Таубера.",
+          "Церковь Святого Иакова строили с 1311 по 1484 год. Внутри находится алтарь Святой Крови, который в начале XVI века вырезал Тильман Рименшнайдер."
+        ],
+        "uk": [
+          "Старе місто досі оточене середньовічним муром із вежами та брамами, і ним можна пройтися. Із Замкового саду відкривається краєвид на південну частину міста й долину Таубера.",
+          "Церкву Святого Якова будували з 1311 до 1484 року. Усередині стоїть вівтар Святої Крові, який на початку XVI століття вирізьбив Тільман Ріменшнайдер."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The tour is in Russian. The drive takes about three and a half hours each way, and the times depend on traffic. Wear comfortable shoes, because the old streets are cobbled. In your free time try a Schneeball, the local fried pastry shaped like a snowball. You cross the German border, so pack your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Výlet je v ruštině. Cesta trvá asi tři a půl hodiny každým směrem a časy závisí na provozu. Vezměte si pohodlné boty, staré ulice jsou dlážděné. Ve volném čase ochutnejte Schneeball, místní smažené pečivo ve tvaru sněhové koule. Přejíždíte německou hranici, proto si s sebou vezměte cestovní pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "de": [
+          "Die Tour ist auf Russisch. Die Fahrt dauert pro Strecke etwa dreieinhalb Stunden, und die Zeiten hängen vom Verkehr ab. Tragen Sie bequeme Schuhe, denn die alten Straßen haben Kopfsteinpflaster. Probieren Sie in der freien Zeit einen Schneeball, das örtliche Schmalzgebäck. Sie fahren über die deutsche Grenze, nehmen Sie also Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis."
+        ],
+        "ru": [
+          "Экскурсия проходит на русском языке. Дорога в одну сторону занимает около трёх с половиной часов, время зависит от пробок. Наденьте удобную обувь: старые улицы вымощены брусчаткой. В свободное время попробуйте шнеебаллен, местную жареную выпечку в форме снежка. Вы пересекаете границу Германии, поэтому возьмите с собой паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ],
+        "uk": [
+          "Екскурсія проходить російською мовою. Дорога в один бік триває близько трьох з половиною годин, час залежить від заторів. Взуйте зручне взуття: старі вулиці вимощені бруківкою. У вільний час скуштуйте шнеебален, місцеву смажену випічку у формі сніжки. Ви перетинаєте кордон Німеччини, тому візьміть із собою паспорт, а громадянам ЄС достатньо посвідчення особи."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "users",
+      "title": {
+        "en": "Meeting for Rothenburg",
+        "cs": "Sraz před cestou do Rothenburgu",
+        "de": "Treffen für Rothenburg",
+        "ru": "Сбор перед поездкой в Ротенбург",
+        "uk": "Збір перед поїздкою до Ротенбурга"
+      },
+      "description": {
+        "en": [
+          "The group meets on Saturday morning at the meeting point in Karlovy Vary shown on the map and sets off for Franconia."
+        ],
+        "cs": [
+          "Skupina se schází v sobotu ráno na místě setkání v Karlových Varech, které najdete na mapě, a vyráží do Franků."
+        ],
+        "de": [
+          "Die Gruppe trifft sich am Samstagmorgen an dem Treffpunkt in Karlsbad, der auf der Karte markiert ist, und fährt nach Franken."
+        ],
+        "ru": [
+          "Группа собирается в субботу утром на месте встречи в Карловых Варах, отмеченном на карте, и отправляется во Франконию."
+        ],
+        "uk": [
+          "Група збирається в суботу вранці на місці зустрічі в Карлових Варах, позначеному на карті, і вирушає до Франконії."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 210,
+      "title": {
+        "en": "Drive to Rothenburg",
+        "cs": "Cesta do Rothenburgu",
+        "de": "Fahrt nach Rothenburg",
+        "ru": "Дорога в Ротенбург",
+        "uk": "Дорога до Ротенбурга"
+      },
+      "description": {
+        "en": [
+          "You travel with the group. The drive takes about three and a half hours."
+        ],
+        "cs": [
+          "Jedete s celou skupinou. Cesta trvá asi tři a půl hodiny."
+        ],
+        "de": [
+          "Sie fahren mit der Gruppe. Die Fahrt dauert etwa dreieinhalb Stunden."
+        ],
+        "ru": [
+          "Вы едете вместе с группой. Дорога занимает около трёх с половиной часов."
+        ],
+        "uk": [
+          "Ви їдете разом із групою. Дорога триває близько трьох з половиною годин."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Guided walk through Rothenburg",
+        "cs": "Prohlídka Rothenburgu s průvodcem",
+        "de": "Rundgang mit Guide durch Rothenburg",
+        "ru": "Прогулка по Ротенбургу с гидом",
+        "uk": "Прогулянка Ротенбургом із гідом"
+      },
+      "description": {
+        "en": [
+          "For three hours you walk through the medieval old town with your guide, among half-timbered houses, towers and gates. The buildings are seen from outside."
+        ],
+        "cs": [
+          "Tři hodiny procházíte s průvodcem středověkým starým městem mezi hrázděnými domy, věžemi a branami. Stavby si prohlédnete zvenčí."
+        ],
+        "de": [
+          "Drei Stunden lang gehen Sie mit Ihrem Guide durch die mittelalterliche Altstadt mit ihren Fachwerkhäusern, Türmen und Toren. Die Gebäude sehen Sie von außen."
+        ],
+        "ru": [
+          "Три часа вы гуляете с гидом по средневековому Старому городу среди фахверковых домов, башен и ворот. Здания осматриваются снаружи."
+        ],
+        "uk": [
+          "Три години ви гуляєте з гідом середньовічним Старим містом серед фахверкових будинків, веж і брам. Будівлі оглядають зовні."
+        ]
+      }
+    },
+    {
+      "icon": "compass",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Free time in Rothenburg",
+        "cs": "Volný čas v Rothenburgu",
+        "de": "Freie Zeit in Rothenburg",
+        "ru": "Свободное время в Ротенбурге",
+        "uk": "Вільний час у Ротенбурзі"
+      },
+      "description": {
+        "en": [
+          "After the walk you have two hours to yourself for a meal, the shops or a stroll through the lanes."
+        ],
+        "cs": [
+          "Po prohlídce máte dvě hodiny pro sebe na jídlo, obchody nebo procházku uličkami."
+        ],
+        "de": [
+          "Nach dem Rundgang haben Sie zwei Stunden für sich, zum Essen, für die Läden oder einen Bummel durch die Gassen."
+        ],
+        "ru": [
+          "После экскурсии у вас есть два часа, чтобы поесть, зайти в магазины или погулять по улочкам."
+        ],
+        "uk": [
+          "Після екскурсії у вас є дві години, щоб поїсти, зайти до крамниць або погуляти вуличками."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 210,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Cesta zpět do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Дорога обратно в Карловы Вары",
+        "uk": "Дорога назад до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The group gathers after the free time and sets off. The journey takes about three and a half hours."
+        ],
+        "cs": [
+          "Po volném čase se skupina sejde a vyrazí na cestu. Cesta trvá asi tři a půl hodiny."
+        ],
+        "de": [
+          "Nach der freien Zeit trifft sich die Gruppe und fährt los. Die Fahrt dauert etwa dreieinhalb Stunden."
+        ],
+        "ru": [
+          "После свободного времени группа собирается и отправляется в путь. Дорога занимает около трёх с половиной часов."
+        ],
+        "uk": [
+          "Після вільного часу група збирається й вирушає в дорогу. Дорога триває близько трьох з половиною годин."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "title": {
+        "en": "Arrival in Karlovy Vary",
+        "cs": "Příjezd do Karlových Varů",
+        "de": "Ankunft in Karlsbad",
+        "ru": "Прибытие в Карловы Вары",
+        "uk": "Прибуття до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "The day trip ends back at the meeting point."
+        ],
+        "cs": [
+          "Výlet končí opět na místě setkání."
+        ],
+        "de": [
+          "Der Tagesausflug endet wieder am Treffpunkt."
+        ],
+        "ru": [
+          "Экскурсия завершается на месте встречи, где и начиналась."
+        ],
+        "uk": [
+          "Екскурсія завершується на місці зустрічі, де й починалася."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Transport",
+        "cs": "Doprava",
+        "de": "Fahrt",
+        "ru": "Трансфер",
+        "uk": "Трансфер"
+      },
+      "text": {
+        "en": "From Karlovy Vary to Rothenburg and back",
+        "cs": "Z Karlových Varů do Rothenburgu a zpět",
+        "de": "Von Karlsbad nach Rothenburg und zurück",
+        "ru": "Из Карловых Вар в Ротенбург и обратно",
+        "uk": "З Карлових Вар до Ротенбурга й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "de": "Guide",
+        "ru": "Гид",
+        "uk": "Гід"
+      },
+      "text": {
+        "en": "Certified Russian-speaking guide. By minivan, your guide meets the group in Rothenburg; by coach, the guide travels with the group and leads the tour on arrival.",
+        "cs": "Certifikovaný rusky mluvící průvodce. Při cestě minivanem se s vámi průvodce setká v Rothenburgu, při cestě zájezdovým autobusem skupinu doprovází na cestě a po příjezdu vede prohlídku.",
+        "de": "Zertifizierter russischsprachiger Guide. Bei der Fahrt im Kleinbus trifft er die Gruppe in Rothenburg, bei der Fahrt im Reisebus begleitet er sie unterwegs und leitet die Tour nach der Ankunft.",
+        "ru": "Сертифицированный русскоязычный гид. При поездке на минивэне гид встречает группу в Ротенбурге, а при поездке на туристическом автобусе сопровождает её в пути и проводит экскурсию по прибытии.",
+        "uk": "Сертифікований російськомовний гід. Під час поїздки мінівеном гід зустрічає групу в Ротенбурзі, а під час поїздки туристичним автобусом супроводжує її в дорозі та проводить екскурсію після прибуття."
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Entrance tickets",
+        "cs": "Vstupenky",
+        "de": "Eintrittskarten",
+        "ru": "Входные билеты",
+        "uk": "Вхідні квитки"
+      },
+      "text": {
+        "en": "You don't need any for the tour. Museums you visit in your free time are paid separately.",
+        "cs": "Na prohlídku žádné nepotřebujete. Muzea, která navštívíte ve volném čase, se platí zvlášť.",
+        "de": "Für den Rundgang brauchen Sie keine. Museen, die Sie in der freien Zeit besuchen, sind extra zu bezahlen.",
+        "ru": "Для экскурсии они не нужны. Музеи, которые вы посетите в свободное время, оплачиваются отдельно.",
+        "uk": "Для екскурсії вони не потрібні. Музеї, які ви відвідаєте у вільний час, оплачуються окремо."
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You choose and pay for your meal yourself during the free time.",
+        "cs": "Jídlo si vyberete a zaplatíte sami během volného času.",
+        "de": "Sie wählen und bezahlen Ihr Essen in der freien Zeit selbst.",
+        "ru": "Еду вы выбираете и оплачиваете сами в свободное время.",
+        "uk": "Їжу ви вибираєте й оплачуєте самі у вільний час."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-rothenburg-plonlein-siebers-tower.jpg",
+      "shows": "Plonlein with the crooked half-timbered house, Siebersturm on the left and Kobolzeller Tor on the right",
+      "alt": "Plonlein in Rothenburg ob der Tauber with a yellow half-timbered house between two gate towers",
+      "source": "https://unsplash.com/photos/xN2tUVF78Bw",
+      "photographer": "Ben sen",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    },
+    {
+      "file": "02-rothenburg-markus-tower-flowers.jpg",
+      "shows": "Markus Tower and Roder Arch at the end of a street, flowers in front",
+      "alt": "Street with half-timbered houses and flowers leading to the Markus Tower in Rothenburg",
+      "source": "https://unsplash.com/photos/g_gwdpsCVAY",
+      "photographer": "Roman Kraft",
+      "license": "Unsplash License",
+      "size": "2136x1602"
+    },
+    {
+      "file": "03-rothenburg-town-hall-market-square.jpg",
+      "shows": "Renaissance front of the Town Hall on the market square",
+      "alt": "Renaissance Town Hall with arcades on the cobbled market square in Rothenburg ob der Tauber",
+      "source": "https://www.pexels.com/photo/people-walking-near-brown-concrete-building-5840768/",
+      "photographer": "Herbert Georg",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "04-rothenburg-tower-dusk.jpg",
+      "shows": "Medieval tower and houses on the town wall at dusk",
+      "alt": "Medieval stone tower above the wall and roofs of Rothenburg ob der Tauber at dusk",
+      "source": "https://www.pexels.com/photo/picturesque-rothenburg-ob-der-tauber-skyline-at-dusk-30844129/",
+      "photographer": "Sabine Freiberger",
+      "license": "Pexels License (Free)",
+      "size": "2240x1680"
+    },
+    {
+      "file": "05-rothenburg-st-james-church-street.jpg",
+      "shows": "St James's Church with the street passing under it, corner oriel on the right",
+      "alt": "St James's Church above a street of colourful houses in Rothenburg ob der Tauber",
+      "source": "https://unsplash.com/photos/HLCrdqJHxG8",
+      "photographer": "Shpetim Ujkani",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    },
+    {
+      "file": "06-rothenburg-town-wall.jpg",
+      "shows": "Town wall with its covered walkway, towers and a half-timbered house",
+      "alt": "Medieval town wall with a covered walkway and towers in Rothenburg ob der Tauber",
+      "source": "https://unsplash.com/photos/61Aso9pzsQo",
+      "photographer": "Shpetim Ujkani",
+      "license": "Unsplash License",
+      "size": "2132x1599"
+    }
+  ]
+}

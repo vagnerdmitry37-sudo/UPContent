@@ -219,19 +219,23 @@
       "title": { "en": "Who we are", "cs": "Kdo jsme", "de": "Wer wir sind", "ru": "Кто мы" },
       "paragraphs": {
         "en": [
-          "The tours and transfers on this website are sold by Elena Aleynicheva, a sole trader, company ID 01160991, entered in the Czech Trade Register. She is not a VAT payer. The address, email and phone number are at the end of this page.",
+          "This website is run by Elena Aleynicheva, a sole trader, company ID 01160991, entered in the Czech Trade Register. She is not a VAT payer. The address, email and phone number are at the end of this page.",
+          "We run the transfers ourselves. Tours and day trips are run by other companies, the organisers, and we sell them on their behalf. The organiser of your tour is named on the page of the tour and in your booking confirmation.",
           "These terms apply to every booking made through this website. The version that applies is the one published here when you send your request."
         ],
         "cs": [
-          "Výlety, prohlídky a transfery na tomto webu prodává Elena Aleynicheva, podnikající fyzická osoba zapsaná v živnostenském rejstříku, IČO 01160991. Není plátcem DPH. Adresu, e-mail a telefon najdete na konci této stránky.",
+          "Tento web provozuje Elena Aleynicheva, podnikající fyzická osoba zapsaná v živnostenském rejstříku, IČO 01160991. Není plátcem DPH. Adresu, e-mail a telefon najdete na konci této stránky.",
+          "Transfery zajišťujeme sami. Výlety a prohlídky pořádají jiné společnosti (pořadatelé) a my je prodáváme jejich jménem. Pořadatele najdete na stránce výletu a v potvrzení rezervace.",
           "Tyto podmínky platí pro každou rezervaci provedenou přes tento web. Rozhodující je znění zveřejněné zde v okamžiku, kdy žádost odešlete."
         ],
         "de": [
-          "Die Touren und Transfers auf dieser Website verkauft Elena Aleynicheva, Einzelunternehmerin, Identifikationsnummer 01160991, eingetragen im tschechischen Gewerberegister. Sie ist nicht umsatzsteuerpflichtig. Adresse, E-Mail und Telefonnummer finden Sie am Ende dieser Seite.",
+          "Diese Website betreibt Elena Aleynicheva, Einzelunternehmerin, Identifikationsnummer 01160991, eingetragen im tschechischen Gewerberegister. Sie ist nicht umsatzsteuerpflichtig. Adresse, E-Mail und Telefonnummer finden Sie am Ende dieser Seite.",
+          "Die Transfers führen wir selbst durch. Touren und Tagesausflüge werden von anderen Unternehmen (den Veranstaltern) durchgeführt, und wir verkaufen sie in deren Namen. Den Veranstalter Ihrer Tour finden Sie auf der Seite der Tour und in Ihrer Buchungsbestätigung.",
           "Diese Bedingungen gelten für jede Buchung über diese Website. Es gilt die Fassung, die hier veröffentlicht ist, wenn Sie Ihre Anfrage senden."
         ],
         "ru": [
-          "Экскурсии и трансферы на этом сайте продаёт Elena Aleynicheva, индивидуальный предприниматель, регистрационный номер (IČO) 01160991, запись в реестре предпринимателей Чехии. Плательщиком НДС не является. Адрес, электронная почта и телефон указаны в конце этой страницы.",
+          "Владелец этого сайта — Elena Aleynicheva, индивидуальный предприниматель, регистрационный номер (IČO) 01160991, запись в реестре предпринимателей Чехии. Плательщиком НДС не является. Адрес, электронная почта и телефон указаны в конце этой страницы.",
+          "Трансферы мы выполняем сами. Экскурсии проводят другие компании (организаторы), а мы продаём их от имени организаторов. Организатор указан на странице экскурсии и в подтверждении бронирования.",
           "Эти условия действуют для каждого бронирования через этот сайт. Применяется та версия, которая опубликована здесь в момент отправки заявки."
         ]
       }
@@ -240,32 +244,32 @@
       "title": { "en": "How booking works", "cs": "Jak rezervace probíhá", "de": "So läuft die Buchung ab", "ru": "Как проходит бронирование" },
       "paragraphs": {
         "en": [
-          "1. You choose a trip, date and time and send a booking request. The request is not a booking yet.\n2. We check that the trip is available and contact you.\n3. We send you a booking confirmation by email. The contract between us is concluded at that moment.",
+          "1. You choose a trip, date and time and send a booking request. The request is not a booking yet.\n2. We check that the trip is available and contact you.\n3. We send you a booking confirmation by email. The contract is concluded at that moment: for a transfer with us, for a tour with its organiser.",
           "If we cannot offer the trip, we tell you and no contract is concluded. You pay nothing.",
           "Until we confirm the booking, you can withdraw your request at any time and free of charge.",
           "Please check the confirmation. If the date, time, address or number of passengers is wrong, tell us straight away.",
-          "We conclude contracts in English, Czech and Russian and keep the booking. You can ask us for a copy."
+          "We conclude contracts in English, Czech, German and Russian and keep the booking. You can ask us for a copy."
         ],
         "cs": [
-          "1. Vyberete si výlet nebo transfer, datum a čas a odešlete žádost o rezervaci. Žádost ještě není rezervace.\n2. Ověříme, že je termín volný, a ozveme se vám.\n3. Pošleme vám e-mailem potvrzení rezervace. Tím je mezi námi uzavřena smlouva.",
+          "1. Vyberete si výlet nebo transfer, datum a čas a odešlete žádost o rezervaci. Žádost ještě není rezervace.\n2. Ověříme, že je termín volný, a ozveme se vám.\n3. Pošleme vám e-mailem potvrzení rezervace. Tím je uzavřena smlouva: u transferu s námi, u výletu s jeho pořadatelem.",
           "Pokud termín nabídnout nemůžeme, dáme vám vědět a smlouva nevznikne. Nic neplatíte.",
           "Dokud rezervaci nepotvrdíme, můžete žádost kdykoli bezplatně vzít zpět.",
           "Potvrzení si prosím zkontrolujte. Pokud nesouhlasí datum, čas, adresa nebo počet cestujících, hned nám to napište.",
-          "Smlouvy uzavíráme v češtině, angličtině a ruštině a rezervaci uchováváme. Na požádání vám pošleme kopii."
+          "Smlouvy uzavíráme v češtině, angličtině, němčině a ruštině a rezervaci uchováváme. Na požádání vám pošleme kopii."
         ],
         "de": [
-          "1. Sie wählen Reise, Datum und Uhrzeit und senden eine Buchungsanfrage. Die Anfrage ist noch keine Buchung.\n2. Wir prüfen, ob die Reise verfügbar ist, und melden uns bei Ihnen.\n3. Wir senden Ihnen eine Buchungsbestätigung per E-Mail. In diesem Moment kommt der Vertrag zwischen uns zustande.",
+          "1. Sie wählen Reise, Datum und Uhrzeit und senden eine Buchungsanfrage. Die Anfrage ist noch keine Buchung.\n2. Wir prüfen, ob die Reise verfügbar ist, und melden uns bei Ihnen.\n3. Wir senden Ihnen eine Buchungsbestätigung per E-Mail. In diesem Moment kommt der Vertrag zustande: bei einem Transfer mit uns, bei einer Tour mit ihrem Veranstalter.",
           "Wenn wir die Reise nicht anbieten können, sagen wir Ihnen Bescheid, und es kommt kein Vertrag zustande. Sie zahlen nichts.",
           "Bis wir die Buchung bestätigen, können Sie Ihre Anfrage jederzeit kostenlos zurückziehen.",
           "Bitte prüfen Sie die Bestätigung. Wenn Datum, Uhrzeit, Adresse oder Personenzahl nicht stimmen, sagen Sie uns sofort Bescheid.",
-          "Wir schließen Verträge auf Englisch, Tschechisch und Russisch und bewahren die Buchung auf. Sie können uns um eine Kopie bitten."
+          "Wir schließen Verträge auf Deutsch, Englisch, Tschechisch und Russisch und bewahren die Buchung auf. Sie können uns um eine Kopie bitten."
         ],
         "ru": [
-          "1. Вы выбираете поездку, дату и время и отправляете заявку на бронирование. Заявка ещё не является бронированием.\n2. Мы проверяем, есть ли места, и связываемся с вами.\n3. Мы отправляем вам подтверждение бронирования по электронной почте. В этот момент между нами заключён договор.",
+          "1. Вы выбираете поездку, дату и время и отправляете заявку на бронирование. Заявка ещё не является бронированием.\n2. Мы проверяем, есть ли места, и связываемся с вами.\n3. Мы отправляем вам подтверждение бронирования по электронной почте. В этот момент заключён договор: на трансфер — с нами, на экскурсию — с её организатором.",
           "Если мы не можем предложить поездку, мы сообщим об этом, и договор не заключается. Вы ничего не платите.",
           "Пока мы не подтвердили бронирование, вы можете бесплатно отозвать заявку в любой момент.",
           "Пожалуйста, проверьте подтверждение. Если дата, время, адрес или число пассажиров указаны неверно, сразу сообщите нам.",
-          "Мы заключаем договоры на русском, английском и чешском языках и храним бронирование. По запросу мы пришлём вам копию."
+          "Мы заключаем договоры на русском, английском, чешском и немецком языках и храним бронирование. По запросу мы пришлём вам копию."
         ]
       }
     },
@@ -337,25 +341,25 @@
       }
     },
     {
-      "title": { "en": "Changes and cancellation by us", "cs": "Změna a zrušení z naší strany", "de": "Änderung und Absage durch uns", "ru": "Изменение и отмена с нашей стороны" },
+      "title": { "en": "Changes and cancellation by us or the organiser", "cs": "Změna a zrušení z naší strany nebo ze strany pořadatele", "de": "Änderung und Absage durch uns oder den Veranstalter", "ru": "Изменение и отмена с нашей стороны или со стороны организатора" },
       "paragraphs": {
         "en": [
-          "If we have to cancel your trip, we tell you as soon as we can. You pay nothing, and we refund everything you have already paid.",
+          "If we or the organiser have to cancel your trip, we tell you as soon as we can. You pay nothing, and we refund everything you have already paid.",
           "The driver or guide may adjust the route or the order of stops when traffic, weather, a closure or safety requires it. If we have to change an important part of the trip, such as the date or the main destination, we ask you first. If you do not agree, you can cancel free of charge.",
           "Travel times are estimates. If you have a flight, train or other fixed plan after the trip, leave enough time."
         ],
         "cs": [
-          "Pokud musíme cestu zrušit, dáme vám vědět co nejdříve. Nic neplatíte a vrátíme vám vše, co jste už zaplatili.",
+          "Pokud cestu musíme zrušit my nebo pořadatel, dáme vám vědět co nejdříve. Nic neplatíte a vrátíme vám vše, co jste už zaplatili.",
           "Řidič nebo průvodce může upravit trasu nebo pořadí zastávek, vyžaduje-li to doprava, počasí, uzavírka nebo bezpečnost. Pokud musíme změnit důležitou část cesty, například datum nebo hlavní cíl, nejdříve se vás zeptáme. Nebudete-li souhlasit, můžete ji zdarma zrušit.",
           "Doby jízdy jsou orientační. Pokud na cestu navazuje let, vlak nebo jiný pevný program, nechte si dostatečnou rezervu."
         ],
         "de": [
-          "Wenn wir Ihre Reise absagen müssen, sagen wir Ihnen so früh wie möglich Bescheid. Sie zahlen nichts, und bereits gezahlte Beträge erstatten wir vollständig.",
+          "Wenn wir oder der Veranstalter Ihre Reise absagen müssen, sagen wir Ihnen so früh wie möglich Bescheid. Sie zahlen nichts, und bereits gezahlte Beträge erstatten wir vollständig.",
           "Der Fahrer oder Guide darf die Route oder die Reihenfolge der Stopps anpassen, wenn Verkehr, Wetter, eine Sperrung oder die Sicherheit es erfordern. Wenn wir einen wichtigen Teil der Reise ändern müssen, zum Beispiel das Datum oder das Hauptziel, fragen wir Sie vorher. Wenn Sie nicht einverstanden sind, können Sie kostenlos stornieren.",
           "Fahrzeiten sind Schätzungen. Wenn Sie nach der Reise einen Flug, Zug oder anderen festen Termin haben, planen Sie genug Zeit ein."
         ],
         "ru": [
-          "Если нам придётся отменить поездку, мы сообщим вам как можно скорее. Вы ничего не платите, а всё уже оплаченное мы вернём.",
+          "Если нам или организатору придётся отменить поездку, мы сообщим вам как можно скорее. Вы ничего не платите, а всё уже оплаченное мы вернём.",
           "Водитель или гид может изменить маршрут или порядок остановок, если этого требуют движение, погода, закрытие дорог или объектов либо безопасность. Если нужно изменить важную часть поездки, например дату или главное место назначения, мы сначала спросим вас. Если вы не согласны, вы можете отменить поездку бесплатно.",
           "Время в пути указано приблизительно. Если после поездки у вас самолёт, поезд или другие планы на точное время, оставьте достаточный запас."
         ]
@@ -386,26 +390,30 @@
       "title": { "en": "If something goes wrong", "cs": "Když něco není v pořádku", "de": "Wenn etwas schiefgeht", "ru": "Если что-то пошло не так" },
       "paragraphs": {
         "en": [
-          "We are responsible for providing the trip as agreed. If there is a problem, tell the driver or guide straight away so that we can fix it on the spot.",
+          "We are responsible for providing a transfer as agreed. For a tour, this is the responsibility of its organiser; we are responsible for giving you correct information and passing on your booking correctly. If there is a problem, tell the driver or guide straight away so that we can fix it on the spot.",
           "You can also send a complaint to the email address below. Give your booking number, say what went wrong and what you want us to do. We confirm that we have received it and settle it within 30 days, unless we agree a longer time with you.",
+          "If your complaint is about a tour, we handle it together with the organiser.",
           "If your complaint is justified, you have the rights given by law, such as a reasonable price reduction.",
           "Nothing in these terms limits your rights as a consumer or our liability where the law does not allow it to be limited."
         ],
         "cs": [
-          "Odpovídáme za to, že cesta proběhne podle dohody. Pokud nastane problém, řekněte to hned řidiči nebo průvodci, abychom ho mohli vyřešit na místě.",
+          "Odpovídáme za to, že transfer proběhne podle dohody. Za průběh výletu odpovídá jeho pořadatel; my odpovídáme za správné informace a za správné předání vaší rezervace. Pokud nastane problém, řekněte to hned řidiči nebo průvodci, abychom ho mohli vyřešit na místě.",
           "Reklamaci můžete také poslat na e-mail uvedený níže. Uveďte číslo rezervace, co nebylo v pořádku a jaké řešení požadujete. Přijetí vám potvrdíme a reklamaci vyřídíme do 30 dnů, pokud se s vámi nedohodneme na delší lhůtě.",
+          "Týká-li se reklamace výletu, řešíme ji společně s pořadatelem.",
           "Je-li reklamace oprávněná, máte práva, která vám dává zákon, například na přiměřenou slevu z ceny.",
           "Nic v těchto podmínkách neomezuje vaše spotřebitelská práva ani naši odpovědnost tam, kde ji podle zákona omezit nelze."
         ],
         "de": [
-          "Wir sind dafür verantwortlich, dass die Reise wie vereinbart stattfindet. Wenn es ein Problem gibt, sagen Sie es sofort dem Fahrer oder Guide, damit wir es vor Ort lösen können.",
+          "Wir sind dafür verantwortlich, dass ein Transfer wie vereinbart stattfindet. Bei einer Tour ist dafür ihr Veranstalter verantwortlich; wir sind für richtige Informationen und die richtige Weitergabe Ihrer Buchung verantwortlich. Wenn es ein Problem gibt, sagen Sie es sofort dem Fahrer oder Guide, damit wir es vor Ort lösen können.",
           "Sie können auch eine Reklamation an die unten angegebene E-Mail-Adresse senden. Nennen Sie Ihre Buchungsnummer, was schiefgegangen ist und was Sie von uns erwarten. Wir bestätigen den Eingang und erledigen die Reklamation innerhalb von 30 Tagen, außer wir vereinbaren mit Ihnen eine längere Frist.",
+          "Wenn Ihre Reklamation eine Tour betrifft, bearbeiten wir sie gemeinsam mit dem Veranstalter.",
           "Wenn Ihre Reklamation berechtigt ist, haben Sie die gesetzlichen Rechte, zum Beispiel auf eine angemessene Preisminderung.",
           "Nichts in diesen Bedingungen beschränkt Ihre Rechte als Verbraucher oder unsere Haftung, soweit das Gesetz eine Beschränkung nicht erlaubt."
         ],
         "ru": [
-          "Мы отвечаем за то, чтобы поездка прошла так, как договорились. Если возникла проблема, сразу скажите об этом водителю или гиду, чтобы мы могли решить её на месте.",
+          "Мы отвечаем за то, чтобы трансфер прошёл так, как договорились. За проведение экскурсии отвечает её организатор, а мы — за верную информацию и правильную передачу вашего бронирования. Если возникла проблема, сразу скажите об этом водителю или гиду, чтобы мы могли решить её на месте.",
           "Вы также можете отправить претензию на адрес электронной почты, указанный ниже. Укажите номер бронирования, что было не так и какого решения вы хотите. Мы подтвердим получение и рассмотрим претензию в течение 30 дней, если не договоримся с вами о более долгом сроке.",
+          "Если претензия касается экскурсии, мы рассматриваем её вместе с организатором.",
           "Если претензия обоснована, у вас есть права, предусмотренные законом, например на соразмерное снижение цены.",
           "Эти условия не ограничивают ваши права потребителя и нашу ответственность там, где закон не позволяет её ограничить."
         ]

@@ -1,0 +1,437 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "nuremberg"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": [
+    "standard-car",
+    "minivan"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 350,
+    "USD": 389,
+    "CZK": 8700
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": []
+  },
+  "mainKeyword": {
+    "en": "private Nuremberg day trip from Karlovy Vary",
+    "cs": "soukromý výlet do Norimberku z Karlových Varů",
+    "de": "privater Tagesausflug nach Nürnberg ab Karlsbad",
+    "ru": "индивидуальная экскурсия в Нюрнберг из Карловых Вар",
+    "uk": "індивідуальна екскурсія до Нюрнберга з Карлових Вар"
+  },
+  "name": {
+    "en": "Private Nuremberg Day Trip from Karlovy Vary: Car & Driver",
+    "cs": "Soukromý výlet do Norimberku z Karlových Varů: vůz s řidičem",
+    "de": "Privater Tagesausflug nach Nürnberg ab Karlsbad mit Fahrer",
+    "ru": "Индивидуальная экскурсия в Нюрнберг из Карловых Вар на автомобиле",
+    "uk": "Індивідуальна екскурсія до Нюрнберга з Карлових Вар автомобілем"
+  },
+  "shortDescription": {
+    "en": "Covered bridges, a lane of tanners' houses and grilled sausages as short as a finger.",
+    "cs": "Kryté mosty, ulička koželuhů a grilované klobásky dlouhé jako prst.",
+    "de": "Überdachte Brücken, eine Gasse der Gerber und Rostbratwürste so kurz wie ein Finger.",
+    "ru": "Крытые мосты, улочка кожевников и жареные колбаски длиной с палец.",
+    "uk": "Криті мости, вуличка чинбарів і смажені ковбаски завдовжки з палець."
+  },
+  "seoDescription": {
+    "en": "Private Nuremberg day trip from Karlovy Vary: car with driver, hotel pickup and six hours for the Imperial Castle and the old town. Private guide optional.",
+    "cs": "Soukromý výlet do Norimberku z Karlových Varů: vůz s řidičem, vyzvednutí u hotelu a šest hodin na císařský hrad a staré město. Průvodce za příplatek.",
+    "de": "Privater Tagesausflug nach Nürnberg ab Karlsbad: Auto mit Fahrer, Abholung am Hotel und sechs Stunden für Kaiserburg und Altstadt. Guide gegen Aufpreis.",
+    "ru": "Индивидуальная экскурсия в Нюрнберг из Карловых Вар: автомобиль с водителем, встреча у отеля, шесть часов в городе. Гид за доплату. Забронируйте поездку.",
+    "uk": "Індивідуальна екскурсія до Нюрнберга з Карлових Вар: автомобіль із водієм, зустріч біля готелю, шість годин у місті. Гід за доплату. Забронюйте поїздку."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "On this private Nuremberg day trip from Karlovy Vary, a car with a driver is yours for the whole day. The driver meets you at your hotel, takes you to the old imperial city in Franconia, waits for you there and brings you back.",
+          "You have six hours in Nuremberg. The old town is compact enough to explore on foot without a guide. If you would like one, you can add a private guide at extra cost: three hours of guided walk and three hours of free time."
+        ],
+        "cs": [
+          "Na soukromém výletu do Norimberku z Karlových Varů máte vůz s řidičem k dispozici celý den. Řidič vás vyzvedne v hotelu, doveze do starého císařského města ve Francích, počká tam na vás a přiveze vás zpět.",
+          "V Norimberku máte šest hodin. Staré město je tak akorát velké, abyste ho prošli pěšky i bez průvodce. Pokud o něj stojíte, můžete si za příplatek objednat soukromého: tři hodiny prohlídky a tři hodiny volna."
+        ],
+        "de": [
+          "Bei diesem privaten Tagesausflug nach Nürnberg ab Karlsbad (Karlovy Vary) steht Ihnen den ganzen Tag ein Auto mit Fahrer zur Verfügung. Er holt Sie am Hotel ab, bringt Sie in die alte Kaiserstadt in Franken, wartet dort auf Sie und fährt Sie zurück.",
+          "In Nürnberg haben Sie sechs Stunden Zeit. Die Altstadt lässt sich gut zu Fuß und ohne Guide erkunden. Wenn Sie einen möchten, buchen Sie gegen Aufpreis einen privaten Guide dazu: drei Stunden Rundgang und drei Stunden freie Zeit."
+        ],
+        "ru": [
+          "На индивидуальной экскурсии в Нюрнберг из Карловых Вар автомобиль с водителем в вашем распоряжении весь день. Водитель встретит вас у отеля, привезёт в старый имперский город во Франконии, подождёт там и отвезёт обратно.",
+          "В Нюрнберге у вас шесть часов. Старый город небольшой, его легко обойти пешком и без гида. Если гид нужен, его можно взять за доплату: три часа экскурсии и три часа свободного времени."
+        ],
+        "uk": [
+          "Під час індивідуальної екскурсії до Нюрнберга з Карлових Вар автомобіль із водієм у вашому розпорядженні весь день. Водій зустріне вас біля готелю, привезе до старого імперського міста у Франконії, зачекає там і відвезе назад.",
+          "У Нюрнберзі ви маєте шість годин. Старе місто невелике, його легко обійти пішки й без гіда. Якщо гід потрібен, його можна взяти за доплату: три години екскурсії та три години вільного часу."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Castle on the Rock",
+        "cs": "Hrad na skále",
+        "de": "Die Burg auf dem Felsen",
+        "ru": "Крепость на скале",
+        "uk": "Фортеця на скелі"
+      },
+      "paragraphs": {
+        "en": [
+          "The Imperial Castle looks down on the old town from its sandstone rock. The emperors of the Holy Roman Empire stayed here, and the crown jewels were kept in the city for more than 350 years. In the courtyard stands the round Sinwell Tower, and the terraces give you a wide view over the red roofs. Just below, the half-timbered house of the painter Albrecht Durer is open as a museum."
+        ],
+        "cs": [
+          "Císařský hrad shlíží na staré město z pískovcové skály. Pobývali v něm císaři Svaté říše římské a říšské klenoty byly ve městě uloženy více než 350 let. Na nádvoří stojí kulatá věž Sinwellturm a z teras je široký výhled na červené střechy. Hned pod hradem najdete hrázděný dům malíře Albrechta Dürera, dnes muzeum."
+        ],
+        "de": [
+          "Die Kaiserburg blickt von ihrem Sandsteinfelsen auf die Altstadt. Hier wohnten die Kaiser des Heiligen Römischen Reiches, und mehr als 350 Jahre lang lagen die Reichskleinodien in der Stadt. Im Hof steht der runde Sinwellturm, und von den Terrassen sehen Sie weit über die roten Dächer. Gleich darunter ist das Fachwerkhaus des Malers Albrecht Dürer als Museum geöffnet."
+        ],
+        "ru": [
+          "Императорская крепость смотрит на Старый город с песчаниковой скалы. Здесь останавливались императоры Священной Римской империи, а имперские регалии хранились в городе более 350 лет. Во дворе стоит круглая башня Зинвелль, а с террас открывается широкий вид на красные крыши. Сразу под крепостью — фахверковый дом художника Альбрехта Дюрера, где сейчас музей."
+        ],
+        "uk": [
+          "Імператорська фортеця дивиться на Старе місто з піщаникової скелі. Тут зупинялися імператори Священної Римської імперії, а імперські регалії зберігалися в місті понад 350 років. У дворі стоїть кругла вежа Зінвелль, а з терас відкривається широкий краєвид на червоні дахи. Одразу під фортецею — фахверковий будинок художника Альбрехта Дюрера, де тепер музей."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Tanners' Lane and the Pegnitz",
+        "cs": "Ulička koželuhů a řeka Pegnitz",
+        "de": "Weißgerbergasse und Pegnitz",
+        "ru": "Улица кожевников и река Пегниц",
+        "uk": "Вулиця чинбарів і річка Пегніц"
+      },
+      "paragraphs": {
+        "en": [
+          "Weissgerbergasse, the lane of the tanners, has the largest group of old half-timbered houses in the city. Its craftsmen grew rich on fine leather, and today there are cafes and bars behind the painted beams. From here it is a short walk to the river Pegnitz and the Hangman's Bridge, a covered wooden walkway beside the tower where the town's executioner once lived."
+        ],
+        "cs": [
+          "Ve Weissgerbergasse, uličce koželuhů, stojí nejvíc starých hrázděných domů ve městě pohromadě. Řemeslníci tu zbohatli na jemné kůži a dnes jsou za malovanými trámy kavárny a bary. Odtud je to kousek k řece Pegnitz a ke Katovu mostu, kryté dřevěné lávce u věže, kde kdysi bydlel městský kat."
+        ],
+        "de": [
+          "In der Weißgerbergasse steht das größte Ensemble alter Fachwerkhäuser der Stadt. Die Gerber wurden hier mit feinem Leder wohlhabend, heute gibt es hinter den bemalten Balken Cafés und Bars. Von hier ist es nicht weit zur Pegnitz und zum Henkersteg, einem überdachten Holzsteg neben dem Turm, in dem einst der Henker der Stadt wohnte."
+        ],
+        "ru": [
+          "На Вайсгербергассе, улице кожевников, сохранилась самая большая в городе группа старых фахверковых домов. Мастера разбогатели здесь на тонкой коже, а сейчас за расписными балками работают кафе и бары. Отсюда недалеко до реки Пегниц и моста Палача, крытого деревянного перехода у башни, где когда-то жил городской палач."
+        ],
+        "uk": [
+          "На Вайсгербергассе, вулиці чинбарів, збереглася найбільша в місті група старих фахверкових будинків. Майстри розбагатіли тут на тонкій шкірі, а тепер за розписаними балками працюють кафе та бари. Звідси недалеко до річки Пегніц і мосту Ката, критого дерев’яного переходу біля вежі, де колись жив міський кат."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Main Market and Local Food",
+        "cs": "Hlavní trh a místní kuchyně",
+        "de": "Hauptmarkt und fränkische Küche",
+        "ru": "Рыночная площадь и местная кухня",
+        "uk": "Ринкова площа та місцева кухня"
+      },
+      "paragraphs": {
+        "en": [
+          "On the main market square, look for the brass ring in the railing of the Beautiful Fountain: turning it is said to bring luck. Every day at noon the seven electors on the clock of the Church of Our Lady parade around the emperor. For lunch, try the small Nuremberg sausages, grilled and served with sauerkraut or in a bread roll. Gingerbread, the other speciality of the city, is easy to take home."
+        ],
+        "cs": [
+          "Na Hlavním trhu najděte mosazný kruh v mříži Krásné kašny: kdo jím otočí, bude mít prý štěstí. Každý den v poledne obchází na hodinách kostela Panny Marie sedm kurfiřtů císaře. K obědu ochutnejte malé norimberské klobásky z grilu, podávají se s kysaným zelím nebo v housce. Druhou místní specialitu, perník, si snadno odvezete domů."
+        ],
+        "de": [
+          "Suchen Sie am Hauptmarkt den Messingring im Gitter des Schönen Brunnens: Wer daran dreht, soll Glück haben. Jeden Tag um 12 Uhr ziehen an der Uhr der Frauenkirche die sieben Kurfürsten um den Kaiser. Probieren Sie zum Mittagessen die kleinen Nürnberger Rostbratwürste, mit Sauerkraut oder im Brötchen. Lebkuchen, die andere Spezialität der Stadt, lassen sich gut mitnehmen."
+        ],
+        "ru": [
+          "На Главной рыночной площади найдите латунное кольцо в решётке Прекрасного фонтана: говорят, если его повернуть, повезёт. Каждый день в полдень на часах церкви Богоматери семь курфюрстов проходят вокруг императора. На обед попробуйте маленькие нюрнбергские колбаски на гриле, с квашеной капустой или в булочке. Второе местное лакомство, пряники, удобно взять с собой."
+        ],
+        "uk": [
+          "На Головній ринковій площі знайдіть латунне кільце в решітці Прекрасного фонтана: кажуть, якщо його повернути, пощастить. Щодня опівдні на годиннику церкви Богоматері семеро курфюрстів проходять навколо імператора. На обід скуштуйте маленькі нюрнберзькі ковбаски на грилі, з квашеною капустою або в булочці. Інші місцеві ласощі, пряники, зручно взяти із собою."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The drive takes about two and a half hours each way, depending on traffic. Wear comfortable shoes: the old town is cobbled, and the way up to the castle is steep. You need a passport or, as an EU citizen, an identity card to cross the German border. Most shops are closed on Sundays."
+        ],
+        "cs": [
+          "Cesta trvá podle provozu asi dvě a půl hodiny každým směrem. Vezměte si pohodlné boty: staré město je dlážděné a cesta k hradu vede do prudkého kopce. Na cestu přes německou hranici potřebujete pas, občanům EU stačí občanský průkaz. V neděli je většina obchodů zavřená."
+        ],
+        "de": [
+          "Die Fahrt dauert je nach Verkehr etwa zweieinhalb Stunden pro Strecke. Tragen Sie bequeme Schuhe: Die Altstadt hat Kopfsteinpflaster, und der Weg zur Burg ist steil. Für die deutsche Grenze brauchen Sie einen Reisepass oder als EU-Bürger einen Personalausweis. Sonntags sind die meisten Geschäfte geschlossen."
+        ],
+        "ru": [
+          "Дорога в одну сторону занимает около двух с половиной часов в зависимости от движения. Наденьте удобную обувь: в Старом городе брусчатка, а подъём к крепости крутой. Для пересечения границы Германии нужен паспорт, гражданам ЕС достаточно удостоверения личности. По воскресеньям большинство магазинов закрыто."
+        ],
+        "uk": [
+          "Дорога в один бік триває близько двох з половиною годин залежно від руху. Взуйте зручне взуття: у Старому місті бруківка, а підйом до фортеці крутий. Щоб перетнути кордон Німеччини, потрібен паспорт, громадянам ЄС достатньо посвідчення особи. У неділю більшість магазинів зачинено."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "durationMinutes": 0,
+      "title": {
+        "en": "Pickup at your hotel in Karlovy Vary",
+        "cs": "Vyzvednutí v hotelu v Karlových Varech",
+        "de": "Abholung an Ihrem Hotel in Karlsbad",
+        "ru": "Встреча у отеля в Карловых Варах",
+        "uk": "Зустріч біля готелю в Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "Your driver meets you at your hotel or another address in Karlovy Vary, and you set off for Nuremberg."
+        ],
+        "cs": [
+          "Řidič vás vyzvedne u hotelu nebo na jiné adrese v Karlových Varech a vyrazíte do Norimberku."
+        ],
+        "de": [
+          "Ihr Fahrer holt Sie an Ihrem Hotel oder einer anderen Adresse in Karlsbad ab, und die Fahrt nach Nürnberg beginnt."
+        ],
+        "ru": [
+          "Водитель встретит вас у отеля или по другому адресу в Карловых Варах, и вы отправитесь в Нюрнберг."
+        ],
+        "uk": [
+          "Водій зустріне вас біля готелю або за іншою адресою в Карлових Варах, і ви вирушите до Нюрнберга."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 150,
+      "title": {
+        "en": "Private drive to Nuremberg",
+        "cs": "Soukromá cesta do Norimberku",
+        "de": "Private Fahrt nach Nürnberg",
+        "ru": "Индивидуальная поездка в Нюрнберг",
+        "uk": "Індивідуальна поїздка до Нюрнберга"
+      },
+      "description": {
+        "en": [
+          "You travel about 210 km across the border to Franconia. The drive takes about two and a half hours, depending on traffic."
+        ],
+        "cs": [
+          "Čeká vás asi 210 km přes hranici do Franků. Podle provozu trvá cesta přibližně dvě a půl hodiny."
+        ],
+        "de": [
+          "Es sind etwa 210 km über die Grenze nach Franken. Je nach Verkehr dauert die Fahrt etwa zweieinhalb Stunden."
+        ],
+        "ru": [
+          "Вас ждёт около 210 км пути через границу во Франконию. Дорога занимает примерно два с половиной часа в зависимости от движения."
+        ],
+        "uk": [
+          "На вас чекає близько 210 км шляху через кордон до Франконії. Дорога триває приблизно дві з половиною години залежно від руху."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 360,
+      "title": {
+        "en": "Six hours in Nuremberg, with or without a guide",
+        "cs": "Šest hodin v Norimberku, s průvodcem nebo bez něj",
+        "de": "Sechs Stunden in Nürnberg, mit oder ohne Guide",
+        "ru": "Шесть часов в Нюрнберге с гидом или без него",
+        "uk": "Шість годин у Нюрнберзі з гідом або без нього"
+      },
+      "description": {
+        "en": [
+          "Explore the castle, the old town and the banks of the Pegnitz on your own for six hours. With a private guide, at extra cost, you have a three-hour guided walk and three hours of free time. Your driver waits for you in both cases."
+        ],
+        "cs": [
+          "Hrad, staré město a nábřeží řeky Pegnitz si šest hodin procházíte sami. Se soukromým průvodcem za příplatek máte tři hodiny prohlídky a tři hodiny volna. Řidič na vás počká v obou případech."
+        ],
+        "de": [
+          "Entdecken Sie Burg, Altstadt und das Ufer der Pegnitz sechs Stunden lang auf eigene Faust. Mit einem privaten Guide gegen Aufpreis machen Sie einen dreistündigen Rundgang und haben drei Stunden freie Zeit. Ihr Fahrer wartet in beiden Fällen auf Sie."
+        ],
+        "ru": [
+          "Шесть часов вы самостоятельно осматриваете крепость, Старый город и берега Пегница. С личным гидом за доплату у вас три часа экскурсии и три часа свободного времени. Водитель подождёт вас в обоих случаях."
+        ],
+        "uk": [
+          "Шість годин ви самостійно оглядаєте фортецю, Старе місто та береги Пегніцу. З особистим гідом за доплату у вас три години екскурсії та три години вільного часу. Водій зачекає на вас в обох випадках."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 150,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Návrat do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Возвращение в Карловы Вары",
+        "uk": "Повернення до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "Your driver takes you back to your hotel in Karlovy Vary. The whole trip takes about 11 hours."
+        ],
+        "cs": [
+          "Řidič vás odveze zpět do hotelu v Karlových Varech. Celý výlet trvá přibližně 11 hodin."
+        ],
+        "de": [
+          "Ihr Fahrer bringt Sie zurück zu Ihrem Hotel in Karlsbad. Der ganze Ausflug dauert etwa 11 Stunden."
+        ],
+        "ru": [
+          "Водитель отвезёт вас обратно в отель в Карловых Варах. Вся поездка занимает около 11 часов."
+        ],
+        "uk": [
+          "Водій відвезе вас назад до готелю в Карлових Варах. Уся поїздка триває близько 11 годин."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to Nuremberg and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech do Norimberku a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad nach Nürnberg und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах до Нюрнберга и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до Нюрнберга й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "6 hours in Nuremberg",
+        "cs": "6 hodin v Norimberku",
+        "de": "6 Stunden in Nürnberg",
+        "ru": "6 часов в Нюрнберге",
+        "uk": "6 годин у Нюрнберзі"
+      },
+      "text": {
+        "en": "The driver's waiting time is in the price, so nothing is added while you see the city",
+        "cs": "Čekání řidiče je v ceně, za čas strávený ve městě nic nepřiplácíte",
+        "de": "Die Wartezeit des Fahrers ist im Preis enthalten, für Ihre Zeit in der Stadt zahlen Sie nichts extra",
+        "ru": "Ожидание водителя входит в цену: за время в городе доплачивать не нужно",
+        "uk": "Очікування водія входить у ціну: за час у місті доплачувати не потрібно"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Private guide",
+        "cs": "Soukromý průvodce",
+        "de": "Privater Guide",
+        "ru": "Личный гид",
+        "uk": "Особистий гід"
+      },
+      "text": {
+        "en": "A three-hour walk in Nuremberg just for your party, at extra cost",
+        "cs": "Tříhodinová prohlídka Norimberku pěšky jen pro vaši skupinu, za příplatek",
+        "de": "Dreistündiger Rundgang in Nürnberg nur für Ihre Gruppe, gegen Aufpreis",
+        "ru": "Трёхчасовая пешая экскурсия по Нюрнбергу только для вашей компании, за доплату",
+        "uk": "Тригодинна піша екскурсія Нюрнбергом лише для вашої компанії, за доплату"
+      }
+    },
+    {
+      "title": {
+        "en": "Entrance tickets",
+        "cs": "Vstupenky",
+        "de": "Eintrittskarten",
+        "ru": "Входные билеты",
+        "uk": "Вхідні квитки"
+      },
+      "text": {
+        "en": "For the Imperial Castle, Durer's House and other paid sights",
+        "cs": "Na císařský hrad, do Dürerova domu a dalších placených památek",
+        "de": "Für die Kaiserburg, das Albrecht-Dürer-Haus und andere kostenpflichtige Sehenswürdigkeiten",
+        "ru": "В Императорскую крепость, дом Дюрера и другие платные места",
+        "uk": "До Імператорської фортеці, будинку Дюрера та інших платних місць"
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a nápoje",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You choose where to eat in Nuremberg and pay for it yourself",
+        "cs": "Kam v Norimberku zajdete na jídlo, si vyberete a zaplatíte sami",
+        "de": "Wo Sie in Nürnberg essen, entscheiden und bezahlen Sie selbst",
+        "ru": "Где поесть в Нюрнберге, вы выбираете сами и платите за себя",
+        "uk": "Де поїсти в Нюрнберзі, ви обираєте самі й платите за себе"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-nuremberg-pegnitz-hangmans-bridge-autumn.jpg",
+      "shows": "Pegnitz with the Hangman's Bridge and Water Tower, autumn, blue sky",
+      "alt": "Hangman's Bridge and the Water Tower reflected in the Pegnitz in Nuremberg on a sunny autumn day",
+      "source": "https://www.pexels.com/photo/34785149/",
+      "photographer": "Fiona Proll",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "02-nuremberg-houses-and-st-sebald.jpg",
+      "shows": "Old town houses with the towers of St Sebald behind",
+      "alt": "Colourful old town houses in Nuremberg with the towers of St Sebald Church behind them",
+      "source": "https://www.pexels.com/photo/41217321/",
+      "photographer": "Fabio Linhares",
+      "license": "Pexels License (Free)",
+      "size": "2121x1591"
+    },
+    {
+      "file": "03-nuremberg-half-timbered-houses.jpg",
+      "shows": "Red half-timbered houses and tiled roofs",
+      "alt": "Red half-timbered houses with tiled roofs in the old town of Nuremberg",
+      "source": "https://www.pexels.com/photo/34270709/",
+      "photographer": "0xd1ma",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "04-nuremberg-pegnitz-evening-light.jpg",
+      "shows": "Houses along the Pegnitz in warm light",
+      "alt": "Old houses along the Pegnitz river in Nuremberg in warm autumn light",
+      "source": "https://www.pexels.com/photo/36798963/",
+      "photographer": "Sergei Gussev",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "05-nuremberg-st-sebald-old-town.jpg",
+      "shows": "St Sebald and the roofs of the old town from the castle",
+      "alt": "Green spires of St Sebald Church above the red roofs of Nuremberg",
+      "source": "https://unsplash.com/photos/RM7sI75n7GU",
+      "photographer": "Sven Masuhr",
+      "license": "Unsplash License",
+      "size": "1796x1347"
+    },
+    {
+      "file": "06-nuremberg-covered-bridge-sunset-clouds.jpg",
+      "shows": "Covered wooden footbridge over the Pegnitz, evening clouds",
+      "alt": "Covered wooden footbridge over the Pegnitz in Nuremberg under glowing evening clouds",
+      "source": "https://unsplash.com/photos/qPuQb0rdfX8",
+      "photographer": "Ashish Giri",
+      "license": "Unsplash License",
+      "size": "2400x1800"
+    }
+  ]
+}

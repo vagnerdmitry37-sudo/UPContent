@@ -1,0 +1,437 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "munich"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": [
+    "standard-car",
+    "minivan"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 450,
+    "USD": 500,
+    "CZK": 11190
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": []
+  },
+  "mainKeyword": {
+    "en": "private Munich day trip from Karlovy Vary",
+    "cs": "soukromý výlet do Mnichova z Karlových Varů",
+    "de": "privater Tagesausflug nach München ab Karlsbad",
+    "ru": "индивидуальная экскурсия в Мюнхен из Карловых Вар",
+    "uk": "індивідуальна екскурсія до Мюнхена з Карлових Вар"
+  },
+  "name": {
+    "en": "Private Munich Day Trip from Karlovy Vary: Car & Driver",
+    "cs": "Soukromý výlet do Mnichova z Karlových Varů: vůz s řidičem",
+    "de": "Privater Tagesausflug nach München ab Karlsbad mit Fahrer",
+    "ru": "Индивидуальная экскурсия в Мюнхен из Карловых Вар на автомобиле",
+    "uk": "Індивідуальна екскурсія до Мюнхена з Карлових Вар автомобілем"
+  },
+  "shortDescription": {
+    "en": "A beer garden around a wooden pagoda, streams in a vast park and no fixed programme.",
+    "cs": "Pivní zahrada u dřevěné pagody, potoky v obrovském parku a žádný pevný program.",
+    "de": "Biergarten an einer hölzernen Pagode, Bäche im riesigen Park und kein festes Programm.",
+    "ru": "Пивной сад у деревянной пагоды, ручьи в огромном парке и никакой жёсткой программы.",
+    "uk": "Пивний сад біля дерев’яної пагоди, струмки у величезному парку й жодних рамок."
+  },
+  "seoDescription": {
+    "en": "Private Munich day trip from Karlovy Vary: car with driver, hotel pickup and six hours for Marienplatz, the Residenz and the English Garden. Guide optional.",
+    "cs": "Soukromý výlet do Mnichova z Karlových Varů: vůz s řidičem, vyzvednutí u hotelu a šest hodin na Marienplatz a Anglickou zahradu. Průvodce za příplatek.",
+    "de": "Privater Tagesausflug nach München ab Karlsbad: Auto mit Fahrer, Abholung am Hotel, sechs Stunden für Marienplatz und Englischen Garten. Guide gegen Aufpreis.",
+    "ru": "Индивидуальная экскурсия в Мюнхен из Карловых Вар: автомобиль с водителем, встреча у отеля и шесть часов в городе. Гид за доплату. Забронируйте поездку.",
+    "uk": "Індивідуальна екскурсія до Мюнхена з Карлових Вар: автомобіль із водієм, зустріч біля готелю та шість годин у місті. Гід за доплату. Забронюйте поїздку."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This private Munich day trip from Karlovy Vary takes you to the capital of Bavaria in a car reserved only for you and your travel companions. Your driver picks you up at your hotel, waits while you are in the city and drives you back in the evening.",
+          "You have six hours in Munich. Spend them on your own or, at extra cost, add a private guide: you then have a three-hour guided walk and three hours of free time."
+        ],
+        "cs": [
+          "Soukromý výlet do Mnichova z Karlových Varů vás doveze do hlavního města Bavorska vozem, který je rezervován jen pro vás a vaše spolucestující. Řidič vás vyzvedne v hotelu, během pobytu ve městě na vás počká a večer vás odveze zpět.",
+          "V Mnichově máte šest hodin. Můžete je strávit po svém, nebo si za příplatek přibrat soukromého průvodce: pak vás čekají tři hodiny prohlídky a tři hodiny volna."
+        ],
+        "de": [
+          "Dieser private Tagesausflug nach München ab Karlsbad (Karlovy Vary) bringt Sie in die bayerische Hauptstadt, in einem Auto nur für Sie und Ihre Mitreisenden. Ihr Fahrer holt Sie am Hotel ab, wartet, während Sie in der Stadt sind, und fährt Sie am Abend zurück.",
+          "In München haben Sie sechs Stunden Zeit. Sie können sie frei gestalten oder gegen Aufpreis einen privaten Guide dazubuchen: Dann machen Sie einen dreistündigen Rundgang und haben drei Stunden für sich."
+        ],
+        "ru": [
+          "Индивидуальная экскурсия в Мюнхен из Карловых Вар — это поездка в столицу Баварии на автомобиле, который забронирован только для вас и ваших спутников. Водитель заберёт вас из отеля, подождёт, пока вы гуляете по городу, и вечером отвезёт обратно.",
+          "В Мюнхене у вас шесть часов. Их можно провести самостоятельно или за доплату взять личного гида: тогда три часа займёт экскурсия, а ещё три останутся на свободное время."
+        ],
+        "uk": [
+          "Індивідуальна екскурсія до Мюнхена з Карлових Вар — це поїздка до столиці Баварії автомобілем, заброньованим лише для вас і ваших супутників. Водій забере вас із готелю, зачекає, поки ви гуляєте містом, і ввечері відвезе назад.",
+          "У Мюнхені ви маєте шість годин. Їх можна провести самостійно або за доплату взяти особистого гіда: тоді три години триватиме екскурсія, а ще три залишаться на вільний час."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Around Marienplatz",
+        "cs": "Kolem náměstí Marienplatz",
+        "de": "Rund um den Marienplatz",
+        "ru": "Вокруг Мариенплац",
+        "uk": "Навколо Марієнплац"
+      },
+      "paragraphs": {
+        "en": [
+          "Most walks through Munich begin on Marienplatz, the city's central square since 1158. At 11 am and noon, and from March to October also at 5 pm, the figures in the tower of the New Town Hall dance to the sound of bells. The two domed towers above the roofs belong to the Frauenkirche, a brick church from the 15th century. A few minutes away, the stalls of the Viktualienmarkt sell cheese, bread and sausages for a quick lunch."
+        ],
+        "cs": [
+          "Procházka Mnichovem obvykle začíná na Marienplatzu, který je středem města od roku 1158. V 11 a ve 12 hodin, od března do října také v 17 hodin, tančí ve věži Nové radnice figurky za zvuku zvonů. Dvě věže s kupolemi nad střechami patří cihlovému kostelu Frauenkirche z 15. století. O pár minut dál prodávají stánky na trhu Viktualienmarkt sýry, pečivo a klobásy na rychlý oběd."
+        ],
+        "de": [
+          "Die meisten Spaziergänge durch München beginnen am Marienplatz, seit 1158 die Mitte der Stadt. Um 11 und 12 Uhr, von März bis Oktober auch um 17 Uhr, tanzen die Figuren im Turm des Neuen Rathauses zum Klang der Glocken. Die beiden Kuppeltürme über den Dächern gehören zur Frauenkirche, einer Backsteinkirche aus dem 15. Jahrhundert. Wenige Minuten entfernt gibt es an den Ständen des Viktualienmarkts Käse, Brot und Würste für ein schnelles Mittagessen."
+        ],
+        "ru": [
+          "Прогулки по Мюнхену обычно начинаются на Мариенплац, которая служит центром города с 1158 года. В 11 и 12 часов, а с марта по октябрь и в 17 часов, фигуры на башне Новой ратуши танцуют под звон колоколов. Две башни с куполами, которые видны над крышами, — это Фрауэнкирхе, кирпичная церковь XV века. В нескольких минутах ходьбы, на рынке Виктуалиенмаркт, продают сыры, хлеб и колбасы: здесь удобно быстро пообедать."
+        ],
+        "uk": [
+          "Прогулянки Мюнхеном зазвичай починаються на Марієнплац, що є центром міста з 1158 року. Об 11 і 12 годині, а з березня до жовтня й о 17 годині, фігури на вежі Нової ратуші танцюють під дзвін. Дві вежі з куполами, які видно над дахами, — це Фрауенкірхе, цегляна церква XV століття. За кілька хвилин ходьби, на ринку Віктуалієнмаркт, продають сири, хліб і ковбаси: тут зручно швидко пообідати."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Residenz",
+        "cs": "Rezidence",
+        "de": "Die Residenz",
+        "ru": "Резиденция",
+        "uk": "Резиденція"
+      },
+      "paragraphs": {
+        "en": [
+          "The Residenz was the home of Bavaria's rulers until 1918 and is the largest city palace in Germany. Today it is a museum where you walk through the state rooms at your own speed. Outside, Odeonsplatz and the yellow Theatine Church look as if they had been brought here from Italy."
+        ],
+        "cs": [
+          "V Rezidenci žili bavorští panovníci až do roku 1918 a žádné německé město nemá větší palác. Dnes je v ní muzeum a reprezentačními sály projdete vlastním tempem. Venku na vás čeká náměstí Odeonsplatz se žlutým kostelem Theatinerkirche, které jako by sem někdo přenesl z Itálie."
+        ],
+        "de": [
+          "In der Residenz lebten Bayerns Herrscher bis 1918, sie ist das größte Stadtschloss Deutschlands. Heute ist sie ein Museum, durch dessen Prunkräume Sie in Ihrem Tempo gehen. Draußen wirken der Odeonsplatz und die gelbe Theatinerkirche wie ein Stück Italien."
+        ],
+        "ru": [
+          "В Резиденции баварские правители жили до 1918 года, и это крупнейший городской дворец Германии. Сейчас здесь музей, и по парадным залам можно ходить в своём темпе. Рядом площадь Одеонсплац с жёлтой Театинеркирхе, которые словно перенесли сюда из Италии."
+        ],
+        "uk": [
+          "У Резиденції баварські правителі жили до 1918 року, і це найбільший міський палац Німеччини. Тепер тут музей, і парадними залами можна ходити у своєму темпі. Поруч площа Одеонсплац із жовтою Театинеркірхе, які наче перенесли сюди з Італії."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The English Garden",
+        "cs": "Anglická zahrada",
+        "de": "Der Englische Garten",
+        "ru": "Английский сад",
+        "uk": "Англійський сад"
+      },
+      "paragraphs": {
+        "en": [
+          "Six hours also leave time for the English Garden, which begins close to the Residenz. It was laid out from 1789 as a park for everyone and covers more than 370 hectares, which makes it one of the largest city parks in the world. Paths follow the streams to the Monopteros, a round Greek-style temple on a hill, and to the Chinese Tower, a 25-metre wooden pagoda with a beer garden at its foot."
+        ],
+        "cs": [
+          "Za šest hodin stihnete i Anglickou zahradu, která začíná nedaleko Rezidence. Vznikala od roku 1789 jako park pro všechny a s rozlohou přes 370 hektarů patří k největším městským parkům na světě. Cesty vedou podél potoků k Monopteru, kruhovému chrámku v řeckém stylu na kopci, a k Čínské věži, 25 metrů vysoké dřevěné pagodě s pivní zahradou."
+        ],
+        "de": [
+          "Sechs Stunden reichen auch für den Englischen Garten, der nahe der Residenz beginnt. Er wurde ab 1789 als Park für alle angelegt und gehört mit mehr als 370 Hektar zu den größten Stadtparks der Welt. Wege führen an den Bächen entlang zum Monopteros, einem Rundtempel im griechischen Stil auf einem Hügel, und zum Chinesischen Turm, einer 25 Meter hohen Holzpagode mit Biergarten."
+        ],
+        "ru": [
+          "За шесть часов можно успеть и в Английский сад, который начинается недалеко от Резиденции. Его разбивали с 1789 года как парк для всех, и сейчас, при площади более 370 гектаров, это один из крупнейших городских парков мира. Дорожки вдоль ручьёв ведут к Моноптеру, круглому храму в греческом стиле на холме, и к Китайской башне, деревянной пагоде высотой 25 метров с пивным садом."
+        ],
+        "uk": [
+          "За шість годин можна встигнути й до Англійського саду, що починається неподалік від Резиденції. Його створювали з 1789 року як парк для всіх, і тепер, маючи площу понад 370 гектарів, це один із найбільших міських парків світу. Доріжки вздовж струмків ведуть до Моноптера, круглого храму в грецькому стилі на пагорбі, і до Китайської вежі, дерев’яної пагоди заввишки 25 метрів із пивним садом."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The drive takes about three and a half hours each way, so an early start gives you the best of the day. You cross the German border: pack your passport or, if you are an EU citizen, your identity card. On Sundays most shops in Germany are closed, so choose another day if you want to go shopping."
+        ],
+        "cs": [
+          "Cesta trvá asi tři a půl hodiny každým směrem, proto se vyplatí vyjet brzy ráno. Přejíždíte německou hranici: vezměte si pas, nebo jste-li občanem EU, občanský průkaz. V neděli je většina obchodů v Německu zavřená, na nákupy si tedy vyberte jiný den."
+        ],
+        "de": [
+          "Die Fahrt dauert pro Strecke etwa dreieinhalb Stunden, ein früher Start lohnt sich also. Sie fahren über die deutsche Grenze: Nehmen Sie Ihren Reisepass mit oder als EU-Bürger Ihren Personalausweis. Sonntags sind die meisten Geschäfte in Deutschland geschlossen, wählen Sie zum Einkaufen also einen anderen Tag."
+        ],
+        "ru": [
+          "Дорога в одну сторону занимает около трёх с половиной часов, поэтому лучше выехать рано утром. Вы пересекаете границу Германии: возьмите паспорт, а гражданам ЕС достаточно удостоверения личности. По воскресеньям большинство магазинов в Германии закрыто, поэтому для покупок выберите другой день."
+        ],
+        "uk": [
+          "Дорога в один бік триває близько трьох з половиною годин, тому краще виїхати рано вранці. Ви перетинаєте кордон Німеччини: візьміть паспорт, а громадянам ЄС достатньо посвідчення особи. У неділю більшість магазинів у Німеччині зачинено, тому для покупок оберіть інший день."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "durationMinutes": 0,
+      "title": {
+        "en": "Pickup at your hotel in Karlovy Vary",
+        "cs": "Vyzvednutí v hotelu v Karlových Varech",
+        "de": "Abholung an Ihrem Hotel in Karlsbad",
+        "ru": "Встреча у отеля в Карловых Варах",
+        "uk": "Зустріч біля готелю в Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "Your day in Munich starts at your hotel or another address in Karlovy Vary, where your driver picks you up."
+        ],
+        "cs": [
+          "Den v Mnichově začíná u vašeho hotelu nebo na jiné adrese v Karlových Varech, kde vás vyzvedne řidič."
+        ],
+        "de": [
+          "Ihr Tag in München beginnt an Ihrem Hotel oder einer anderen Adresse in Karlsbad, wo Ihr Fahrer Sie abholt."
+        ],
+        "ru": [
+          "День в Мюнхене начинается у вашего отеля или по другому адресу в Карловых Варах, где вас заберёт водитель."
+        ],
+        "uk": [
+          "День у Мюнхені починається біля вашого готелю або за іншою адресою в Карлових Варах, де вас забере водій."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 210,
+      "title": {
+        "en": "Private drive to Munich",
+        "cs": "Soukromá cesta do Mnichova",
+        "de": "Private Fahrt nach München",
+        "ru": "Индивидуальная поездка в Мюнхен",
+        "uk": "Індивідуальна поїздка до Мюнхена"
+      },
+      "description": {
+        "en": [
+          "The route is about 300 km long and runs mostly on German motorways. It takes about three and a half hours, depending on traffic."
+        ],
+        "cs": [
+          "Trasa měří asi 300 km a vede převážně po německých dálnicích. Podle provozu trvá přibližně tři a půl hodiny."
+        ],
+        "de": [
+          "Die Strecke ist etwa 300 km lang und führt größtenteils über deutsche Autobahnen. Je nach Verkehr dauert die Fahrt etwa dreieinhalb Stunden."
+        ],
+        "ru": [
+          "Маршрут длиной около 300 км проходит в основном по немецким автобанам. Дорога занимает примерно три с половиной часа в зависимости от движения."
+        ],
+        "uk": [
+          "Маршрут завдовжки близько 300 км пролягає переважно німецькими автобанами. Дорога триває приблизно три з половиною години залежно від руху."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 360,
+      "title": {
+        "en": "Six hours in Munich, with or without a guide",
+        "cs": "Šest hodin v Mnichově, s průvodcem nebo bez něj",
+        "de": "Sechs Stunden in München, mit oder ohne Guide",
+        "ru": "Шесть часов в Мюнхене с гидом или без него",
+        "uk": "Шість годин у Мюнхені з гідом або без нього"
+      },
+      "description": {
+        "en": [
+          "Without a guide, all six hours are yours for the old town, the Residenz or the English Garden. If you add a private guide at extra cost, you have a three-hour guided walk and three hours of free time. Your driver waits for you in both cases."
+        ],
+        "cs": [
+          "Bez průvodce máte všech šest hodin pro sebe: na staré město, Rezidenci nebo Anglickou zahradu. Se soukromým průvodcem za příplatek vás čekají tři hodiny prohlídky a tři hodiny volna. Řidič na vás počká v obou případech."
+        ],
+        "de": [
+          "Ohne Guide gehören alle sechs Stunden Ihnen, für die Altstadt, die Residenz oder den Englischen Garten. Mit einem privaten Guide gegen Aufpreis machen Sie einen dreistündigen Rundgang und haben drei Stunden freie Zeit. Ihr Fahrer wartet in beiden Fällen auf Sie."
+        ],
+        "ru": [
+          "Без гида все шесть часов ваши: на Старый город, Резиденцию или Английский сад. С личным гидом за доплату вас ждут три часа экскурсии и три часа свободного времени. Водитель подождёт вас в обоих случаях."
+        ],
+        "uk": [
+          "Без гіда всі шість годин ваші: на Старе місто, Резиденцію чи Англійський сад. З особистим гідом за доплату на вас чекають три години екскурсії та три години вільного часу. Водій зачекає на вас в обох випадках."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 210,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Návrat do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Возвращение в Карловы Вары",
+        "uk": "Повернення до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "Your driver takes you back to your hotel in Karlovy Vary. The whole trip takes about 13 hours."
+        ],
+        "cs": [
+          "Řidič vás odveze zpět do hotelu v Karlových Varech. Celý výlet trvá přibližně 13 hodin."
+        ],
+        "de": [
+          "Ihr Fahrer bringt Sie zurück zu Ihrem Hotel in Karlsbad. Der ganze Ausflug dauert etwa 13 Stunden."
+        ],
+        "ru": [
+          "Водитель отвезёт вас обратно в отель в Карловых Варах. Вся поездка занимает около 13 часов."
+        ],
+        "uk": [
+          "Водій відвезе вас назад до готелю в Карлових Варах. Уся поїздка триває близько 13 годин."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to Munich and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech do Mnichova a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad nach München und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах до Мюнхена и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до Мюнхена й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "6 hours in Munich",
+        "cs": "6 hodin v Mnichově",
+        "de": "6 Stunden in München",
+        "ru": "6 часов в Мюнхене",
+        "uk": "6 годин у Мюнхені"
+      },
+      "text": {
+        "en": "The driver's waiting time is in the price, so nothing is added while you see the city",
+        "cs": "Čekání řidiče je v ceně, za čas strávený ve městě nic nepřiplácíte",
+        "de": "Die Wartezeit des Fahrers ist im Preis enthalten, für Ihre Zeit in der Stadt zahlen Sie nichts extra",
+        "ru": "Ожидание водителя входит в цену: за время в городе доплачивать не нужно",
+        "uk": "Очікування водія входить у ціну: за час у місті доплачувати не потрібно"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Private guide",
+        "cs": "Soukromý průvodce",
+        "de": "Privater Guide",
+        "ru": "Личный гид",
+        "uk": "Особистий гід"
+      },
+      "text": {
+        "en": "A three-hour walk in Munich just for your party, at extra cost",
+        "cs": "Tříhodinová prohlídka Mnichova pěšky jen pro vaši skupinu, za příplatek",
+        "de": "Dreistündiger Rundgang in München nur für Ihre Gruppe, gegen Aufpreis",
+        "ru": "Трёхчасовая пешая экскурсия по Мюнхену только для вашей компании, за доплату",
+        "uk": "Тригодинна піша екскурсія Мюнхеном лише для вашої компанії, за доплату"
+      }
+    },
+    {
+      "title": {
+        "en": "Entrance tickets",
+        "cs": "Vstupenky",
+        "de": "Eintrittskarten",
+        "ru": "Входные билеты",
+        "uk": "Вхідні квитки"
+      },
+      "text": {
+        "en": "For the Residenz, church towers and other paid sights",
+        "cs": "Do Rezidence, na kostelní věže a do dalších placených památek",
+        "de": "Für die Residenz, Kirchtürme und andere kostenpflichtige Sehenswürdigkeiten",
+        "ru": "В Резиденцию, на церковные башни и в другие платные места",
+        "uk": "До Резиденції, на церковні вежі та до інших платних місць"
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a nápoje",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You choose where to eat in Munich and pay for it yourself",
+        "cs": "Kam v Mnichově zajdete na jídlo, si vyberete a zaplatíte sami",
+        "de": "Wo Sie in München essen, entscheiden und bezahlen Sie selbst",
+        "ru": "Где поесть в Мюнхене, вы выбираете сами и платите за себя",
+        "uk": "Де поїсти в Мюнхені, ви обираєте самі й платите за себе"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-munich-frauenkirche-alps-golden-light.jpg",
+      "shows": "Frauenkirche and the city roofs in low sunlight, snowy Alps behind",
+      "alt": "The Frauenkirche in Munich in golden light with the snow-covered Alps on the horizon",
+      "source": "https://unsplash.com/photos/MrAG_PvHRI8",
+      "photographer": "Julian Ostarek",
+      "license": "Unsplash License",
+      "size": "2400x1800"
+    },
+    {
+      "file": "02-munich-new-town-hall-and-frauenkirche.jpg",
+      "shows": "New Town Hall and Frauenkirche from the tower of St Peter's",
+      "alt": "New Town Hall on Marienplatz and the red-roofed Frauenkirche in Munich under a blue sky",
+      "source": "https://unsplash.com/photos/WJsGUDk-x74",
+      "photographer": "Anastasiya Dalenka",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "03-munich-st-peters-church-sunset.jpg",
+      "shows": "St Peter's Church and the Old Town Hall at sunset",
+      "alt": "St Peter's Church and the Old Town Hall above Marienplatz in Munich at sunset",
+      "source": "https://unsplash.com/photos/MEUvVqkU3QI",
+      "photographer": "ian kelsall",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "04-munich-isar-st-maximilian.jpg",
+      "shows": "Church of St Maximilian beside the Isar from above",
+      "alt": "Church of St Maximilian and the green banks of the Isar river in Munich from above",
+      "source": "https://www.pexels.com/photo/view-of-munich-from-above-19493188/",
+      "photographer": "Fich View Studio",
+      "license": "Pexels License (Free)",
+      "size": "1800x1350"
+    },
+    {
+      "file": "05-munich-town-hall-tower-dusk.jpg",
+      "shows": "Tower of the New Town Hall at dusk",
+      "alt": "Tower of the New Town Hall in Munich above the lights of the old town at dusk",
+      "source": "https://www.pexels.com/photo/marienplatz-in-munich-4213371/",
+      "photographer": "Anastasia Shuraeva",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "06-munich-old-town-roofs-evening.jpg",
+      "shows": "Roofs of the centre at sunset, autumn",
+      "alt": "Roofs and lit windows in the centre of Munich on an autumn evening",
+      "source": "https://www.pexels.com/photo/aerial-view-of-city-buildings-4213372/",
+      "photographer": "Anastasia Shuraeva",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    }
+  ]
+}

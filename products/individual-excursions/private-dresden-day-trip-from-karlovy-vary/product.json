@@ -1,0 +1,437 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "dresden"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": [
+    "standard-car",
+    "minivan"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 350,
+    "USD": 389,
+    "CZK": 8700
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": []
+  },
+  "mainKeyword": {
+    "en": "private Dresden day trip from Karlovy Vary",
+    "cs": "soukromý výlet do Drážďan z Karlových Varů",
+    "de": "privater Tagesausflug nach Dresden ab Karlsbad",
+    "ru": "индивидуальная экскурсия в Дрезден из Карловых Вар",
+    "uk": "індивідуальна екскурсія до Дрездена з Карлових Вар"
+  },
+  "name": {
+    "en": "Private Dresden Day Trip from Karlovy Vary: Car & Driver",
+    "cs": "Soukromý výlet do Drážďan z Karlových Varů: vůz s řidičem",
+    "de": "Privater Tagesausflug nach Dresden ab Karlsbad mit Fahrer",
+    "ru": "Индивидуальная экскурсия в Дрезден из Карловых Вар на автомобиле",
+    "uk": "Індивідуальна екскурсія до Дрездена з Карлових Вар автомобілем"
+  },
+  "shortDescription": {
+    "en": "Old steamers on the Elbe, a royal treasure chamber and a church raised from rubble.",
+    "cs": "Staré parníky na Labi, královská klenotnice a kostel, který vstal z trosek.",
+    "de": "Alte Dampfer auf der Elbe, eine königliche Schatzkammer und eine Kirche aus Trümmern.",
+    "ru": "Старые пароходы на Эльбе, королевская сокровищница и церковь, поднятая из руин.",
+    "uk": "Старі пароплави на Ельбі, королівська скарбниця та церква, що постала з руїн."
+  },
+  "seoDescription": {
+    "en": "Private Dresden day trip from Karlovy Vary: car with driver, hotel pickup and six hours for the Zwinger, the Frauenkirche and the museums. Guide optional.",
+    "cs": "Soukromý výlet do Drážďan z Karlových Varů: vůz s řidičem, vyzvednutí u hotelu a šest hodin na Zwinger, Frauenkirche a muzea. Průvodce za příplatek.",
+    "de": "Privater Tagesausflug nach Dresden ab Karlsbad: Auto mit Fahrer, Abholung am Hotel, sechs Stunden für Zwinger, Frauenkirche und Museen. Guide gegen Aufpreis.",
+    "ru": "Индивидуальная экскурсия в Дрезден из Карловых Вар: автомобиль с водителем, встреча у отеля и шесть часов в городе. Гид за доплату. Забронируйте поездку.",
+    "uk": "Індивідуальна екскурсія до Дрездена з Карлових Вар: автомобіль із водієм, зустріч біля готелю та шість годин у місті. Гід за доплату. Забронюйте поїздку."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "A private Dresden day trip from Karlovy Vary lets you see the capital of Saxony by your own clock. The car carries only you and your travel companions, the driver picks you up at your hotel, and after six hours in the city you are driven back to the door.",
+          "How you use those six hours is up to you. You can go from museum to museum on your own or, at extra cost, book a private guide for a three-hour walk and keep the other three hours free."
+        ],
+        "cs": [
+          "Na soukromém výletu do Drážďan z Karlových Varů poznáte hlavní město Saska podle vlastních hodinek. Vůz veze jen vás a vaše spolucestující, řidič vás vyzvedne v hotelu a po šesti hodinách ve městě vás odveze zpět až ke dveřím.",
+          "Jak těch šest hodin využijete, je na vás. Můžete sami chodit z muzea do muzea, nebo si za příplatek objednat soukromého průvodce na tříhodinovou prohlídku a zbylé tři hodiny si nechat volné."
+        ],
+        "de": [
+          "Bei einem privaten Tagesausflug nach Dresden ab Karlsbad (Karlovy Vary) erleben Sie die sächsische Landeshauptstadt nach Ihrer eigenen Uhr. Im Auto sitzen nur Sie und Ihre Mitreisenden, der Fahrer holt Sie am Hotel ab, und nach sechs Stunden in der Stadt bringt er Sie bis vor die Tür zurück.",
+          "Wie Sie die sechs Stunden nutzen, entscheiden Sie. Sie können auf eigene Faust von Museum zu Museum gehen oder gegen Aufpreis einen privaten Guide für einen dreistündigen Rundgang buchen und die übrigen drei Stunden frei gestalten."
+        ],
+        "ru": [
+          "Индивидуальная экскурсия в Дрезден из Карловых Вар позволяет увидеть столицу Саксонии по собственному расписанию. В автомобиле едете только вы и ваши спутники, водитель заберёт вас из отеля, а после шести часов в городе отвезёт обратно до самых дверей.",
+          "Как провести эти шесть часов, решаете вы. Можно самостоятельно ходить из музея в музей или за доплату взять личного гида на трёхчасовую экскурсию, а остальные три часа оставить свободными."
+        ],
+        "uk": [
+          "Індивідуальна екскурсія до Дрездена з Карлових Вар дає змогу побачити столицю Саксонії за власним розкладом. В автомобілі їдете лише ви та ваші супутники, водій забере вас із готелю, а після шести годин у місті відвезе назад до самих дверей.",
+          "Як провести ці шість годин, вирішуєте ви. Можна самостійно ходити з музею до музею або за доплату взяти особистого гіда на тригодинну екскурсію, а решту три години залишити вільними."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Zwinger and Its Paintings",
+        "cs": "Zwinger a jeho obrazy",
+        "de": "Der Zwinger und seine Gemälde",
+        "ru": "Цвингер и его картины",
+        "uk": "Цвінгер і його картини"
+      },
+      "paragraphs": {
+        "en": [
+          "Augustus the Strong, Elector of Saxony and King of Poland, had the Zwinger built at the start of the 18th century as a setting for court festivities. Its courtyard is framed by Baroque pavilions and galleries. In one wing hangs Raphael's Sistine Madonna, the star of the Old Masters Gallery, with the two pensive angels known from countless postcards."
+        ],
+        "cs": [
+          "Zwinger nechal na začátku 18. století postavit saský kurfiřt a polský král August Silný jako kulisu pro dvorské slavnosti. Nádvoří lemují barokní pavilony a galerie. V jednom z křídel visí Raffaelova Sixtinská madona, chlouba Galerie starých mistrů, se dvěma zamyšlenými andílky, které znáte z pohlednic."
+        ],
+        "de": [
+          "August der Starke, Kurfürst von Sachsen und König von Polen, ließ den Zwinger Anfang des 18. Jahrhunderts als Kulisse für Hoffeste bauen. Barocke Pavillons und Galerien rahmen den Hof. In einem Flügel hängt Raffaels Sixtinische Madonna, der Star der Gemäldegalerie Alte Meister, mit den beiden nachdenklichen Engeln, die man von Postkarten kennt."
+        ],
+        "ru": [
+          "Цвингер построил в начале XVIII века Август Сильный, курфюрст Саксонии и король Польши: здесь проходили придворные праздники. Двор окружают барочные павильоны и галереи. В одном из крыльев висит «Сикстинская Мадонна» Рафаэля, главная картина Галереи старых мастеров, с двумя задумчивыми ангелочками, знакомыми по открыткам."
+        ],
+        "uk": [
+          "Цвінгер збудував на початку XVIII століття Август Сильний, курфюрст Саксонії та король Польщі: тут відбувалися придворні свята. Двір оточують барокові павільйони та галереї. В одному з крил висить «Сікстинська Мадонна» Рафаеля, головна картина Галереї старих майстрів, із двома замисленими янголятами, знайомими з листівок."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Green Vault",
+        "cs": "Zelená klenba",
+        "de": "Das Grüne Gewölbe",
+        "ru": "Зелёные своды",
+        "uk": "Зелене склепіння"
+      },
+      "paragraphs": {
+        "en": [
+          "The Royal Palace holds the treasure chamber of the Saxon rulers, the Green Vault. Gold, ivory, amber and jewels fill two exhibitions, the Historic and the New Green Vault. Tickets for the historic rooms are worth booking in advance."
+        ],
+        "cs": [
+          "V Rezidenčním zámku se nachází klenotnice saských panovníků zvaná Zelená klenba (Grünes Gewölbe). Zlato, slonovina, jantar a šperky zaplňují dvě expozice, Historickou a Novou Zelenou klenbu. Vstupenky do historických sálů se vyplatí koupit předem."
+        ],
+        "de": [
+          "Im Residenzschloss liegt die Schatzkammer der sächsischen Herrscher, das Grüne Gewölbe. Gold, Elfenbein, Bernstein und Juwelen füllen zwei Ausstellungen, das Historische und das Neue Grüne Gewölbe. Karten für die historischen Räume sollten Sie besser im Voraus buchen."
+        ],
+        "ru": [
+          "В Дворце-резиденции находится сокровищница саксонских правителей «Зелёные своды». Золото, слоновая кость, янтарь и драгоценности занимают две экспозиции: Исторические и Новые Зелёные своды. Билеты в исторические залы лучше купить заранее."
+        ],
+        "uk": [
+          "У Палаці-резиденції розташована скарбниця саксонських правителів «Зелене склепіння». Золото, слонова кістка, бурштин і коштовності займають дві експозиції: Історичне та Нове Зелене склепіння. Квитки до історичних залів краще придбати заздалегідь."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Frauenkirche and the Elbe",
+        "cs": "Frauenkirche a Labe",
+        "de": "Frauenkirche und Elbe",
+        "ru": "Фрауэнкирхе и Эльба",
+        "uk": "Фрауенкірхе та Ельба"
+      },
+      "paragraphs": {
+        "en": [
+          "The Frauenkirche collapsed after the air raid of February 1945 and stood in ruins for decades. Since 2005 its stone dome has crowned the skyline again. From the church it is a few steps to Bruhl's Terrace, the promenade above the Elbe where historic paddle steamers moor. On the way, look for the Procession of Princes, a porcelain mural about 102 metres long."
+        ],
+        "cs": [
+          "Kostel Frauenkirche se po náletu v únoru 1945 zřítil a desítky let zůstával v troskách. Od roku 2005 jeho kamenná kupole znovu vévodí městu. Od kostela je to pár kroků na Brühlovu terasu, promenádu nad Labem, kde kotví historické kolesové parníky. Cestou si všimněte Průvodu knížat, asi 102 metrů dlouhého obrazu z porcelánu."
+        ],
+        "de": [
+          "Die Frauenkirche stürzte nach dem Luftangriff vom Februar 1945 ein und blieb jahrzehntelang eine Ruine. Seit 2005 prägt ihre steinerne Kuppel wieder das Stadtbild. Von der Kirche sind es nur wenige Schritte zur Brühlschen Terrasse, der Promenade über der Elbe, an der historische Raddampfer anlegen. Achten Sie unterwegs auf den Fürstenzug, ein rund 102 Meter langes Wandbild aus Porzellan."
+        ],
+        "ru": [
+          "Фрауэнкирхе рухнула после авианалёта в феврале 1945 года и десятилетиями лежала в руинах. С 2005 года её каменный купол снова возвышается над городом. От церкви несколько шагов до террасы Брюля, набережной над Эльбой, у которой стоят исторические колёсные пароходы. По пути обратите внимание на «Шествие князей», панно из фарфора длиной около 102 метров."
+        ],
+        "uk": [
+          "Фрауенкірхе обвалилася після авіанальоту в лютому 1945 року й десятиліттями лежала в руїнах. З 2005 року її кам’яний купол знову височіє над містом. Від церкви кілька кроків до тераси Брюля, набережної над Ельбою, біля якої стоять історичні колісні пароплави. Дорогою зверніть увагу на «Процесію князів», порцелянове панно завдовжки близько 102 метрів."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "Plan the day around the museums: the Old Masters Gallery is closed on Mondays and the Green Vault on Tuesdays. Most shops are closed on Sundays. The drive takes about two and a half hours each way, and you cross the German border, so bring your passport or, if you are an EU citizen, your identity card."
+        ],
+        "cs": [
+          "Den si vyberte podle muzeí: Galerie starých mistrů má zavřeno v pondělí a Zelená klenba v úterý. V neděli je zavřená většina obchodů. Cesta trvá asi dvě a půl hodiny každým směrem a vede přes německou hranici, vezměte si proto pas, nebo jste-li občanem EU, občanský průkaz."
+        ],
+        "de": [
+          "Wählen Sie den Tag nach den Museen: Die Gemäldegalerie Alte Meister ist montags geschlossen, das Grüne Gewölbe dienstags. Sonntags haben die meisten Geschäfte zu. Die Fahrt dauert pro Strecke etwa zweieinhalb Stunden und führt über die deutsche Grenze, nehmen Sie also Ihren Reisepass oder als EU-Bürger Ihren Personalausweis mit."
+        ],
+        "ru": [
+          "Выбирайте день с учётом музеев: Галерея старых мастеров закрыта по понедельникам, а «Зелёные своды» — по вторникам. По воскресеньям закрыто большинство магазинов. Дорога в одну сторону занимает около двух с половиной часов и идёт через границу Германии, поэтому возьмите паспорт, а гражданам ЕС достаточно удостоверения личности."
+        ],
+        "uk": [
+          "Обирайте день з огляду на музеї: Галерея старих майстрів зачинена в понеділок, а «Зелене склепіння» — у вівторок. У неділю зачинено більшість магазинів. Дорога в один бік триває близько двох з половиною годин і пролягає через кордон Німеччини, тому візьміть паспорт, а громадянам ЄС достатньо посвідчення особи."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "durationMinutes": 0,
+      "title": {
+        "en": "Pickup at your hotel in Karlovy Vary",
+        "cs": "Vyzvednutí v hotelu v Karlových Varech",
+        "de": "Abholung an Ihrem Hotel in Karlsbad",
+        "ru": "Встреча у отеля в Карловых Варах",
+        "uk": "Зустріч біля готелю в Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "The trip to Dresden begins where it suits you: at your hotel or another address in Karlovy Vary."
+        ],
+        "cs": [
+          "Výlet do Drážďan začíná tam, kde se vám to hodí: u vašeho hotelu nebo na jiné adrese v Karlových Varech."
+        ],
+        "de": [
+          "Der Ausflug nach Dresden beginnt dort, wo es Ihnen passt: an Ihrem Hotel oder einer anderen Adresse in Karlsbad."
+        ],
+        "ru": [
+          "Поездка в Дрезден начинается там, где вам удобно: у отеля или по другому адресу в Карловых Варах."
+        ],
+        "uk": [
+          "Поїздка до Дрездена починається там, де вам зручно: біля готелю або за іншою адресою в Карлових Варах."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 150,
+      "title": {
+        "en": "Private drive to Dresden",
+        "cs": "Soukromá cesta do Drážďan",
+        "de": "Private Fahrt nach Dresden",
+        "ru": "Индивидуальная поездка в Дрезден",
+        "uk": "Індивідуальна поїздка до Дрездена"
+      },
+      "description": {
+        "en": [
+          "Your driver takes you across the Ore Mountains to Saxony. The route is about 170 km long and takes about two and a half hours, depending on traffic."
+        ],
+        "cs": [
+          "Řidič vás doveze přes Krušné hory do Saska. Trasa měří asi 170 km a podle provozu trvá přibližně dvě a půl hodiny."
+        ],
+        "de": [
+          "Ihr Fahrer bringt Sie über das Erzgebirge nach Sachsen. Die Strecke ist etwa 170 km lang, die Fahrt dauert je nach Verkehr etwa zweieinhalb Stunden."
+        ],
+        "ru": [
+          "Водитель повезёт вас через Рудные горы в Саксонию. Маршрут длиной около 170 км занимает примерно два с половиной часа в зависимости от движения."
+        ],
+        "uk": [
+          "Водій повезе вас через Рудні гори до Саксонії. Маршрут завдовжки близько 170 км триває приблизно дві з половиною години залежно від руху."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 360,
+      "title": {
+        "en": "Six hours in Dresden, with or without a guide",
+        "cs": "Šest hodin v Drážďanech, s průvodcem nebo bez něj",
+        "de": "Sechs Stunden in Dresden, mit oder ohne Guide",
+        "ru": "Шесть часов в Дрездене с гидом или без него",
+        "uk": "Шість годин у Дрездені з гідом або без нього"
+      },
+      "description": {
+        "en": [
+          "Six hours are enough for the Old Town and a museum or two on your own. If you add a private guide at extra cost, you have a three-hour guided walk and three hours of free time. Your driver waits for you in both cases."
+        ],
+        "cs": [
+          "Za šest hodin sami stihnete staré město a jedno nebo dvě muzea. Se soukromým průvodcem za příplatek máte tři hodiny prohlídky a tři hodiny volna. Řidič na vás počká v obou případech."
+        ],
+        "de": [
+          "Sechs Stunden reichen für die Altstadt und ein oder zwei Museen auf eigene Faust. Mit einem privaten Guide gegen Aufpreis machen Sie einen dreistündigen Rundgang und haben drei Stunden freie Zeit. Ihr Fahrer wartet in beiden Fällen auf Sie."
+        ],
+        "ru": [
+          "За шесть часов можно самостоятельно осмотреть Старый город и один-два музея. С личным гидом за доплату у вас три часа экскурсии и три часа свободного времени. Водитель подождёт вас в обоих случаях."
+        ],
+        "uk": [
+          "За шість годин можна самостійно оглянути Старе місто та один-два музеї. З особистим гідом за доплату у вас три години екскурсії та три години вільного часу. Водій зачекає на вас в обох випадках."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 150,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Návrat do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Возвращение в Карловы Вары",
+        "uk": "Повернення до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "Your driver takes you back to your hotel in Karlovy Vary. The whole trip takes about 11 hours."
+        ],
+        "cs": [
+          "Řidič vás odveze zpět do hotelu v Karlových Varech. Celý výlet trvá přibližně 11 hodin."
+        ],
+        "de": [
+          "Ihr Fahrer bringt Sie zurück zu Ihrem Hotel in Karlsbad. Der ganze Ausflug dauert etwa 11 Stunden."
+        ],
+        "ru": [
+          "Водитель отвезёт вас обратно в отель в Карловых Варах. Вся поездка занимает около 11 часов."
+        ],
+        "uk": [
+          "Водій відвезе вас назад до готелю в Карлових Варах. Уся поїздка триває близько 11 годин."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to Dresden and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech do Drážďan a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad nach Dresden und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах до Дрездена и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до Дрездена й назад"
+      }
+    },
+    {
+      "title": {
+        "en": "6 hours in Dresden",
+        "cs": "6 hodin v Drážďanech",
+        "de": "6 Stunden in Dresden",
+        "ru": "6 часов в Дрездене",
+        "uk": "6 годин у Дрездені"
+      },
+      "text": {
+        "en": "The driver's waiting time is in the price, so nothing is added while you see the city",
+        "cs": "Čekání řidiče je v ceně, za čas strávený ve městě nic nepřiplácíte",
+        "de": "Die Wartezeit des Fahrers ist im Preis enthalten, für Ihre Zeit in der Stadt zahlen Sie nichts extra",
+        "ru": "Ожидание водителя входит в цену: за время в городе доплачивать не нужно",
+        "uk": "Очікування водія входить у ціну: за час у місті доплачувати не потрібно"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Private guide",
+        "cs": "Soukromý průvodce",
+        "de": "Privater Guide",
+        "ru": "Личный гид",
+        "uk": "Особистий гід"
+      },
+      "text": {
+        "en": "A three-hour walk in Dresden just for your party, at extra cost",
+        "cs": "Tříhodinová prohlídka Drážďan pěšky jen pro vaši skupinu, za příplatek",
+        "de": "Dreistündiger Rundgang in Dresden nur für Ihre Gruppe, gegen Aufpreis",
+        "ru": "Трёхчасовая пешая экскурсия по Дрездену только для вашей компании, за доплату",
+        "uk": "Тригодинна піша екскурсія Дрезденом лише для вашої компанії, за доплату"
+      }
+    },
+    {
+      "title": {
+        "en": "Entrance tickets",
+        "cs": "Vstupenky",
+        "de": "Eintrittskarten",
+        "ru": "Входные билеты",
+        "uk": "Вхідні квитки"
+      },
+      "text": {
+        "en": "For the Old Masters Gallery, the Green Vault and other paid sights",
+        "cs": "Do Galerie starých mistrů, Zelené klenby a dalších placených památek",
+        "de": "Für die Gemäldegalerie Alte Meister, das Grüne Gewölbe und andere kostenpflichtige Sehenswürdigkeiten",
+        "ru": "В Галерею старых мастеров, «Зелёные своды» и другие платные места",
+        "uk": "До Галереї старих майстрів, «Зеленого склепіння» та інших платних місць"
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a nápoje",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You choose where to eat in Dresden and pay for it yourself",
+        "cs": "Kam v Drážďanech zajdete na jídlo, si vyberete a zaplatíte sami",
+        "de": "Wo Sie in Dresden essen, entscheiden und bezahlen Sie selbst",
+        "ru": "Где поесть в Дрездене, вы выбираете сами и платите за себя",
+        "uk": "Де поїсти в Дрездені, ви обираєте самі й платите за себе"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-dresden-elbe-steamers-sunset.jpg",
+      "shows": "Steamers on the Elbe with the Old Town skyline at sunset",
+      "alt": "Historic steamers on the Elbe below the Dresden Old Town skyline at sunset",
+      "source": "https://unsplash.com/photos/6YXk-vk6vcY",
+      "photographer": "Oliver Guhr",
+      "license": "Unsplash License",
+      "size": "2400x1800"
+    },
+    {
+      "file": "02-dresden-frauenkirche-dome.jpg",
+      "shows": "Dome of the Frauenkirche above Bruhl's Terrace",
+      "alt": "Stone dome of the Frauenkirche in Dresden against a summer sky",
+      "source": "https://www.pexels.com/photo/frauenkirche-in-dresden-cityscape-during-summer-40127693/",
+      "photographer": "Lajos Kristof Kantor",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "03-dresden-semperoper-king-john-statue.jpg",
+      "shows": "Semperoper with the statue of King John on Theaterplatz",
+      "alt": "Semperoper in Dresden with the equestrian statue of King John under a blue sky",
+      "source": "https://unsplash.com/photos/AWsHiWrNGkE",
+      "photographer": "Henry Mollers",
+      "license": "Unsplash License",
+      "size": "2133x1600"
+    },
+    {
+      "file": "04-dresden-elbe-from-above.jpg",
+      "shows": "Glass dome of the Academy of Fine Arts and the Elbe from above",
+      "alt": "Elbe river and the glass dome of the Academy of Fine Arts in Dresden from above",
+      "source": "https://www.pexels.com/photo/aerial-view-of-dresden-germany-and-elbe-river-35854157/",
+      "photographer": "Guo Haitao",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "05-dresden-old-town-elbe-reflection.jpg",
+      "shows": "Old Town reflected in the Elbe, early light",
+      "alt": "Dresden Old Town with the Frauenkirche reflected in the calm Elbe",
+      "source": "https://www.pexels.com/photo/buildings-by-river-in-dresden-18873633/",
+      "photographer": "Levent Simsek",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "06-dresden-augustus-bridge-sunset.jpg",
+      "shows": "Old Town and Augustus Bridge at sunset",
+      "alt": "Dresden skyline and Augustus Bridge by the Elbe under glowing sunset clouds",
+      "source": "https://www.pexels.com/photo/sunset-view-of-dresden-skyline-at-elbe-river-35497804/",
+      "photographer": "Vorname Nachname",
+      "license": "Pexels License (Free)",
+      "size": "2132x1599"
+    }
+  ]
+}

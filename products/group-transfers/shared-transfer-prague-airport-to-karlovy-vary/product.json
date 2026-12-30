@@ -129,6 +129,7 @@
     },
     {
       "icon": "clock",
+      "durationMinutes": 30,
       "title": {
         "en": "Meeting the other passengers",
         "cs": "Setkání s ostatními cestujícími",
@@ -156,6 +157,7 @@
     },
     {
       "icon": "car",
+      "durationMinutes": 90,
       "title": {
         "en": "Journey to Karlovy Vary",
         "cs": "Cesta do Karlových Varů",

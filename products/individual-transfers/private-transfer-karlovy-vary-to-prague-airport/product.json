@@ -151,6 +151,7 @@
     },
     {
       "icon": "car",
+      "durationMinutes": 90,
       "title": {
         "en": "Your private journey",
         "cs": "Vaše soukromá cesta",

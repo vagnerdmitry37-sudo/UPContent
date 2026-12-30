@@ -151,6 +151,7 @@
     },
     {
       "icon": "car",
+      "durationMinutes": 120,
       "title": {
         "en": "Journey to Prague Airport",
         "cs": "Cesta na letiště Praha",

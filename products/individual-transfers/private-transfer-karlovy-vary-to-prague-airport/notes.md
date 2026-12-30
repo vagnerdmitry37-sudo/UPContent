@@ -8,6 +8,7 @@ Transfers get **one photo of the starting point**. It is the same photo as the p
 
 ## To verify
 
+- Duration: 1.5 hours, set on the journey step (user, 2026-12-30).
 - Price: 120 EUR, 133 USD, 3000 CZK, confirmed by the user on 2026-12-19.
 - Confirmed by the user on 2026-12-17: private transfer, pickup at the client's hotel or another address in Karlovy Vary. Meeting points is `none`, so the booking form asks for the pickup address.
 - Assumed from the Prague Airport to Karlovy Vary transfer, please verify: both vehicles, every day with no fixed start time, flight number required (here it tells the driver the terminal).

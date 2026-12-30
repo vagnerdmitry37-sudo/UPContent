@@ -15,8 +15,11 @@ Any free text about the product, and its name (the card title): notes, supplier 
 ## Rules
 1. **Hard limit: 90 characters including spaces, in every language.** Shorter is fine.
 2. **Do not repeat the title**: no route, no "day trip from Karlovy Vary", no sight that the title names, unless the sentence needs it.
-3. **Say what the title does not**: the guide's language, one or two top sights, free time, hotel pickup, what is chosen or paid separately.
-4. **Facts first**, in one or two short sentences. Usual start for a guided tour: "With a Russian-speaking guide: ..." (CS "S rusky mluvícím průvodcem: ...", DE "Mit russischsprachigem Guide: ...", RU "С русскоязычным гидом: ...", UK "З російськомовним гідом: ...").
+3. **Say what the title does not**: a legend, a taste, a view, an odd fact, one or two top sights, free time, what is chosen or paid separately.
+4. **Every card has its own opening** (user, 2026-12-30). The cards stand side by side, so the same phrase on many of them looks like a template. Start with what only this trip has ("A town hall in the middle of a river..."), in a warm, vivid tone, and vary the sentence form.
+   - No standard opening such as "With a Russian-speaking guide: ..." or "By car with driver: ...". The guide's language is in the description and in the Included list. Name it on a card only when it is the point of the product; today only the two Karlovy Vary city tours do.
+   - Vivid, but true: every image comes from the product's own description or Plan. Do not suggest that something paid separately is included.
+   - Before saving, list the short descriptions of all products of the same type and check that no opening or phrase repeats.
 5. **No SEO keyword needed.** It is in the title and the SEO description. The website's text search reads only the name, the SEO description and this text, so prefer a sight that the other two do not mention.
 6. **Do not include** the price, meeting point, booking or cancellation terms, or contact details. Those belong in other fields.
 7. **No clickbait**: no ALL CAPS, no "!!!", no empty superlatives. No emoji unless the user asks for them.

@@ -14,7 +14,7 @@ Given by the user on 2026-12-25: Pilsen, walk round the town, tour of the Pilsne
 - **Plan:** the drive is assumed at 75 minutes each way (about 85 km); the 270 minutes in Pilsen are the 7 hours minus both drives, so the walk and the brewery are one step. The official brewery tour takes 100 minutes. Free time, if any, is not known.
 - **Walk:** the texts say the cathedral, town hall and synagogue are seen from outside. Confirm; if the group goes inside or up the cathedral tower, the tickets need a line.
 - **Tasting:** only for guests 18 and over (official page). Children may join the tour without beer; ask whether there is a child ticket.
-- USD price: not given, so the API converts it from EUR.
+- USD price: 45 USD (user, 2026-12-29).
 
 ## Photos
 

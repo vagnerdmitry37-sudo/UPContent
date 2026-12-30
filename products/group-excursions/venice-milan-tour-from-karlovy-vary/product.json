@@ -7,7 +7,9 @@
   "vehicles": ["coach"],
   "attributes": [],
   "prices": {
-    "EUR": 380
+    "EUR": 380,
+    "USD": 423,
+    "CZK": 9450
   },
   "schedule": {
     "availability": "DaysOfWeek",

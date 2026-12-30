@@ -18,7 +18,7 @@ Text pasted by the user on 2026-12-21: sightseeing tour of the town by bus with 
 - **Language and guide:** Russian and certified, from the general part of the list page, not from this tour's entry.
 - **Vehicle:** Coach, from "by bus". Confirm whether Minivan is possible too, as for Loket.
 - Group size, minimum age and audio equipment: not known, not in the texts.
-- USD price: not given, so the API converts it from EUR.
+- USD price: 17 USD, converted from EUR with our rate and rounded (2026-12-29).
 
 ## Facts
 

@@ -10,7 +10,7 @@ Not for publication. The product itself is in [product.json](product.json).
 - Museum pass, paid extra, for both tours: 96 EUR for EU residents, 105 EUR for people staying in the EU on a visa.
 - The tour runs in English, Czech and Russian.
 - Departure every Friday at 17:30. Day 3 is a Sunday, so the Louvre and Fontainebleau (closed on Tuesdays) are open.
-- Price per person: 270 EUR, 6700 CZK. USD is converted by the API (about 300). **It was set when the hotel was included**, see below.
+- Price per person: 270 EUR, 6700 CZK. USD: 300 USD, converted from EUR with our rate and rounded (2026-12-29). **It was set when the hotel was included**, see below.
 
 ## Taken from the MegaTour page
 

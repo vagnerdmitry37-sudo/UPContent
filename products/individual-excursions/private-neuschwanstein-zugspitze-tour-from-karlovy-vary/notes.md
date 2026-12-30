@@ -11,7 +11,7 @@ Given by the user on 2026-12-29: a pasted two-day itinerary (06:00 start, Neusch
 - **Route (user, 2026-12-29):** only Neuschwanstein, Garmisch-Partenkirchen and the Zugspitze. Herrenchiemsee was removed from the first version.
 - **Times:** the Plan adds up to 35 h 20 min, 06:00 to 17:20 the next day. Day 1: Neuschwanstein 11:00-15:00, Garmisch 16:00. Day 2: 08:00 start for the 08:15 train, Eibsee 12:30, home 17:20. The pasted text had 10:15 at Neuschwanstein, which is too early (see Drives).
 - **Season 13 June to 23 October 2027:** the last cogwheel train closure ends on 13 June. The end date came from Herrenchiemsee's opening hours, so it can be later now; check the winter timetable first (Neuschwanstein is open 10:00-16:00 from 16 October).
-- **Price:** 1100 EUR (user, 2026-12-29), per group like the other private trips. 1222 USD and 27345 CZK are converted with our rates and rounded.
+- **Price:** 1100 EUR (user, 2026-12-29), per group like the other private trips. 1223 USD is converted with our rate and rounded up; 27350 CZK (user).
 - **Not included:** tickets, food and drinks, as in the private Prague trip, and the guests' hotel in Garmisch-Partenkirchen (user, 2026-12-29).
 
 ## Open questions

@@ -17,7 +17,7 @@ Taken from it: Fridays 13:00-20:00, 7 hours, 1200 CZK / 50 EUR per person, trans
 - **Drop-off and pickup spot in Bayreuth:** not known. The texts don't name one.
 - **End:** the return to the meeting point is an assumption from "transport there and back".
 - **Passport:** the texts ask guests to take a passport because the trip crosses into Germany; confirm.
-- USD price: not given, so the API converts it from EUR.
+- USD price: 56 USD, converted from EUR with our rate and rounded (2026-12-29).
 
 ## Left out
 

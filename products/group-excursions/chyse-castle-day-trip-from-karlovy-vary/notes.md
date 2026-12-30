@@ -23,7 +23,7 @@ Taken from it: Fridays 14:00, 850 CZK / 36 EUR per person, transport there and b
 - **Plan:** the 230 minutes at the castle, park and brewery are the 6 hours minus two 35-minute drives and the hour of free time. The split between castle tour, park and brewery is not known, so it is one step.
 - **End:** the return to the meeting point is an assumption from "transport there and back".
 - **Meeting point:** the page says "Hotel Pavlov"; the texts use the existing point, the concrete area near the hotel.
-- USD price: not given, so the API converts it from EUR.
+- USD price: 40 USD, converted from EUR with our rate and rounded (2026-12-29).
 
 ## Facts changed or left out
 

@@ -7,7 +7,9 @@
   "vehicles": ["minivan", "coach"],
   "attributes": [],
   "prices": {
-    "EUR": 350
+    "EUR": 350,
+    "USD": 389,
+    "CZK": 8700
   },
   "schedule": {
     "availability": "DaysOfWeek",

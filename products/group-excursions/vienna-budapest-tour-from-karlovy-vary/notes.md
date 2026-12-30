@@ -19,7 +19,7 @@ Taken from it: 350 EUR per person; Saturdays; 06:00 departure, 13:00 arrival in 
 - **Vehicles:** Minivan and Coach as for the other trips; the group of 7-15 is more than a minivan's 8 seats, so maybe Coach only, or a larger van.
 - **Meals:** only breakfast is confirmed; other meals are under Not included as an assumption.
 - **Route:** "through Austria and Hungary" for the passport line; confirm the passport wording.
-- Price in CZK and USD: not given, so the API converts it from EUR.
+- Price: 350 EUR and 8700 CZK (user, 2026-12-29). USD: 389 USD, converted from EUR with our rate and rounded (2026-12-29).
 
 ## Facts changed or left out
 

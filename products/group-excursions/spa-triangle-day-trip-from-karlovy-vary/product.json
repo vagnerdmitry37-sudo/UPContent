@@ -19,6 +19,7 @@
   "attributes": [],
   "prices": {
     "EUR": 40,
+    "USD": 45,
     "CZK": 999
   },
   "schedule": {

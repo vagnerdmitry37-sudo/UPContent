@@ -19,7 +19,7 @@ Taken from it: every day 14:00-17:00, 3 hours, 800 CZK / 33 EUR per person, tran
 - **Ticket price:** the texts under Not included give the castle's price for a tour with a guide in a foreign language: adults 220 CZK / 10 EUR, children, students and seniors 190 CZK / 8 EUR (price list pasted by the user on 2026-12-21, same on the castle website). The reference page says 12 EUR. To confirm: that our groups pay this rate and not the text-guide one (145 CZK / 7 EUR), since our own guide leads the tour. Check the prices again each year.
 - **Plan:** 140 minutes at the castle is the 3 hours minus two 20-minute drives. Whether the group also walks through the town is not known, so it is not promised.
 - **Crafts exhibition:** the page lists it as part of the tour, but the castle charges extra for it. Left out.
-- USD price: not given, so the API converts it from EUR.
+- USD price: 37 USD, converted from EUR with our rate and rounded (2026-12-29).
 
 ## Facts changed or left out
 

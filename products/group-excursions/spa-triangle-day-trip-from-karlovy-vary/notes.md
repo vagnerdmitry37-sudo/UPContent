@@ -21,7 +21,7 @@ Taken from it: Wednesday and Saturday, departure 13:00, 999 CZK / 40 EUR per per
 - **Audio equipment:** not mentioned on the page, so not included.
 - **Singing Fountain:** plays from 30 April to the end of October (Marianske Lazne tourist site), so the text says "from spring to the end of October".
 - **Winter:** no season was given; the schedule runs all year.
-- USD price: not given, so the API converts it from EUR.
+- USD price: 45 USD (user, 2026-12-29).
 
 ## Facts changed or left out
 

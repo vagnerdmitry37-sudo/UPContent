@@ -21,7 +21,7 @@ Timetable on the page:
 - **Language:** Russian, from the general part of the page.
 - **Meeting point and end:** the page says Hotel Pavlov; the existing point near the hotel is used, as for the other tours. The return there is an assumption.
 - **Not included:** food and drinks follow from the page's list of what is included.
-- USD price: not given, so the API converts it from EUR.
+- USD price: 110 USD, converted from EUR with our rate and rounded (2026-12-29).
 
 ## Facts changed or left out
 

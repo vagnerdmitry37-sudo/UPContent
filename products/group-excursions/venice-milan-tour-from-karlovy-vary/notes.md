@@ -21,7 +21,7 @@ Taken from the page: start and end in Karlovy Vary, night journey in a comfortab
 - **Inside or outside:** the texts say the sights are seen from outside, and entrance tickets are under Not included. Confirm.
 - **Venice access fee:** Venice charges day visitors an access fee on certain days (in 2025 mainly Friday-Sunday, April-July). Check whether it applies to this group and who pays it.
 - **Boat ride:** the page lists the Grand Canal as a programme item; it is not clear whether a vaporetto or boat ride is included. The texts only say guests see the Grand Canal.
-- **Price:** the page says "from 380 EUR" and a separate child rate (up to 12). Only 380 EUR is set; CZK and USD are converted by the API.
+- **Price:** the page says "from 380 EUR" and a separate child rate (up to 12). Set: 380 EUR and 9450 CZK (user, 2026-12-29); USD: 423 USD (user, 2026-12-29).
 - **Pickups:** the page offers a transfer to the start from Frantiskovy Lazne, Marianske Lazne and Jachymov. Not in the product.
 - **Guide:** the page says "Russian-speaking", not "certified", so the texts don't say certified.
 - **Route:** "through Germany and Austria" is the usual road route, not confirmed.

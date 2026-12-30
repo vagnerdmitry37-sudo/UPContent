@@ -23,7 +23,7 @@ Taken from it: 13:00-22:00, 1350 CZK / 55 EUR per person, Old Town, New Town and
 - **Vehicle:** Coach, as for the daytime trip.
 - **Language and guide:** Russian and certified, from the general part of the page.
 - Group size, minimum age and audio equipment: not known, not in the texts.
-- USD price: not given, so the API converts it from EUR.
+- USD price: 62 USD, converted from EUR with our rate and rounded up (2026-12-29).
 - "Lights along the river": in summer it is still light for much of the evening.
 
 ## Photos

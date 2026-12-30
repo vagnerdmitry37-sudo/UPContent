@@ -23,7 +23,7 @@ Taken from it: Sundays 07:00-20:00, 2600 CZK / 108 EUR per person, castle ticket
 - **In Krumlov** the Plan says the buildings are seen from outside; the page does not say it.
 - **Taken from the other day trips, not on the page:** vehicles Minivan and Coach (the page says buses, groups of 10-40), return to the meeting point, meeting at the concrete area near Hotel Pavlov (the page says "Hotel Pavlov").
 - **Language:** Russian, from the general part of the page.
-- **USD price:** not given, so the API converts it from EUR.
+- **USD price:** 120 USD, converted from EUR with our rate and rounded (2026-12-29).
 
 ## Facts changed or left out
 

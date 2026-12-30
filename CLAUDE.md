@@ -23,7 +23,7 @@ Each product is one folder: `products/<type>/<slug>/` containing `product.json` 
 | `dropoffPoints` | Where the trip ends, also slugs from `meeting-points/`; `[]` = the customer gives the drop-off address for a transfer, and nothing is asked for an excursion |
 | `vehicles` | Slugs from `vehicles/`; `[]` = none |
 | `attributes` | `[{ "slug": "flight-number", "isRequired": true }]` from `attributes/`; `[]` = none |
-| `prices` | Fixed prices by currency code, e.g. `{ "EUR": 120, "USD": 133, "CZK": 3000 }`. A currency left out is converted from the base currency (EUR) by the API; leave the whole field out while the price is unknown. Always whole numbers: round a converted price to the nearest unit, e.g. 102.12 USD to 102 (user, 2026-12-29) |
+| `prices` | Fixed prices by currency code, e.g. `{ "EUR": 120, "USD": 133, "CZK": 3000 }`. A currency left out is converted from the base currency (EUR) by the API; leave the whole field out while the price is unknown. Always whole numbers: round a converted price up to the next unit, e.g. 161.11 USD to 162, and a converted CZK price to the nearest 10, e.g. 27345 to 27350 (user, 2026-12-29); a difference under 0.01 is only rate precision, e.g. 300.002 is 300. Prices the user gave stay as given |
 | `schedule` | When the product runs, see Schedule |
 | `mainKeyword` | SEO keyword per language, for the writing skills; not sent |
 | `name`, `shortDescription` (max 200), `seoDescription` (max 160) | One text per language |

@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Frankfurt Airport",
+    "cs": "Letiště Frankfurt",
+    "de": "Flughafen Frankfurt",
+    "ru": "Аэропорт Франкфурта",
+    "uk": "Аеропорт Франкфурта"
+  },
+  "description": {
+    "en": "Frankfurt Airport (FRA), the largest airport in Germany, on the southern edge of Frankfurt am Main.",
+    "cs": "Letiště Frankfurt (FRA), největší letiště v Německu, na jižním okraji Frankfurtu nad Mohanem.",
+    "de": "Der Flughafen Frankfurt (FRA), der größte Flughafen Deutschlands, am südlichen Stadtrand von Frankfurt am Main.",
+    "ru": "Аэропорт Франкфурта (FRA), крупнейший аэропорт Германии, на южной окраине Франкфурта-на-Майне.",
+    "uk": "Аеропорт Франкфурта (FRA), найбільший аеропорт Німеччини, на південній околиці Франкфурта-на-Майні."
+  },
+  "images": [
+    {
+      "file": "01-frankfurt-airport-terminal-sign.jpg",
+      "source": "https://www.pexels.com/photo/frankfurt-airport-terminal-with-airplane-wing-view-32527327/",
+      "photographer": "The Six",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-30",
+      "alt": "Frankfurt Airport terminal with its name on the roof, seen past an airplane wing under a blue sky"
+    }
+  ],
+  "verify": []
+}

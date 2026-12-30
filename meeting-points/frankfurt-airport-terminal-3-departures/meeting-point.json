@@ -1,0 +1,24 @@
+{
+  "name": {
+    "en": "Frankfurt Airport Terminal 3 – Departures",
+    "cs": "Letiště Frankfurt, Terminál 3 – odlety",
+    "de": "Flughafen Frankfurt, Terminal 3 – Abflug",
+    "ru": "Аэропорт Франкфурта, Терминал 3 – вылет",
+    "uk": "Аеропорт Франкфурта, Термінал 3 – виліт"
+  },
+  "description": {
+    "en": "Terminal 3 opened in 2026 and replaced Terminal 2, which is closed. Check the terminal on your ticket. Your driver will drop you off at the departures area.",
+    "cs": "Terminál 3 byl otevřen v roce 2026 a nahradil uzavřený Terminál 2. Svůj terminál najdete na letence. Řidič vás vysadí u odletové haly.",
+    "de": "Terminal 3 wurde 2026 eröffnet und ersetzt das geschlossene Terminal 2. Ihr Terminal steht auf Ihrem Ticket. Ihr Fahrer setzt Sie am Abflugbereich ab.",
+    "ru": "Терминал 3 открылся в 2026 году и заменил закрытый Терминал 2. Проверьте терминал в своём билете. Водитель высадит вас у зоны вылета.",
+    "uk": "Термінал 3 відкрився 2026 року й замінив закритий Термінал 2. Перевірте термінал у своєму квитку. Водій висадить вас біля зони вильоту."
+  },
+  "latitude": 50.0273348,
+  "longitude": 8.579786,
+  "images": [],
+  "verify": [
+    "Coordinates come from OpenStreetMap (2026-12-30), not from the user: the Terminal 3 departures road. The exact entrance where the driver stops is not confirmed.",
+    "No photo: take one of the departures entrance on site.",
+    "Terminal 2 closed on 9 June 2026 and is expected back in the 2030s. Check the text again then."
+  ]
+}

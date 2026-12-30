@@ -1,0 +1,335 @@
+{
+  "type": "IndividualTransfer",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "frankfurt-airport"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [
+    "frankfurt-airport-terminal-1-departures",
+    "frankfurt-airport-terminal-3-departures"
+  ],
+  "vehicles": [
+    "minivan",
+    "standard-car"
+  ],
+  "attributes": [
+    {
+      "slug": "flight-number",
+      "isRequired": true
+    }
+  ],
+  "prices": {
+    "EUR": 450,
+    "USD": 500,
+    "CZK": 11190
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": []
+  },
+  "mainKeyword": {
+    "en": "private transfer from Karlovy Vary to Frankfurt Airport",
+    "cs": "transfer z Karlových Varů na letiště Frankfurt",
+    "de": "Privattransfer von Karlsbad zum Flughafen Frankfurt",
+    "ru": "трансфер из Карловых Вар в аэропорт Франкфурта",
+    "uk": "трансфер із Карлових Вар до аеропорту Франкфурта"
+  },
+  "name": {
+    "en": "Private Transfer from Karlovy Vary to Frankfurt Airport",
+    "cs": "Soukromý transfer z Karlových Varů na letiště Frankfurt",
+    "de": "Privattransfer von Karlsbad zum Flughafen Frankfurt",
+    "ru": "Индивидуальный трансфер из Карловых Вар в аэропорт Франкфурта",
+    "uk": "Індивідуальний трансфер із Карлових Вар до аеропорту Франкфурта"
+  },
+  "shortDescription": {
+    "en": "The way home starts at your own door, with a pickup time planned around your flight.",
+    "cs": "Cesta domů začíná u vašich dveří a čas odjezdu plánujeme podle vašeho letu.",
+    "de": "Die Heimreise beginnt vor Ihrer Tür, zu einer Zeit, die zu Ihrem Flug passt.",
+    "ru": "Дорога домой начинается у ваших дверей, а время выезда подобрано под ваш рейс.",
+    "uk": "Дорога додому починається біля ваших дверей, а час виїзду підібрано під ваш рейс."
+  },
+  "seoDescription": {
+    "en": "Private transfer from Karlovy Vary to Frankfurt Airport: hotel pickup, a car only for your party and drop-off at Terminal 1 or 3. Book your transfer.",
+    "cs": "Soukromý transfer z Karlových Varů na letiště Frankfurt: vyzvednutí u hotelu, vůz jen pro vás a cesta až k Terminálu 1 nebo 3. Rezervujte si transfer.",
+    "de": "Privattransfer von Karlsbad zum Flughafen Frankfurt: Abholung am Hotel, ein Auto nur für Sie, Ausstieg an Terminal 1 oder 3. Jetzt buchen.",
+    "ru": "Трансфер из Карловых Вар в аэропорт Франкфурта: встреча у отеля, автомобиль только для вас, поездка к Терминалу 1 или 3. Забронируйте трансфер.",
+    "uk": "Трансфер із Карлових Вар до аеропорту Франкфурта: зустріч біля готелю, автомобіль лише для вас, поїздка до Термінала 1 або 3. Забронюйте трансфер."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Our Karlovy Vary to Frankfurt Airport transfer takes you by private car from your hotel, spa hotel or any other address in town to your terminal at FRA, the starting point of many long-haul flights.",
+          "The road is about 385 km long and runs mostly on motorways through Bavaria. The drive usually takes between four and four and a half hours, depending on traffic. We agree the pickup time with you in advance and leave a reserve before check-in.",
+          "The car and driver are only for you and your travel companions. Compared with the train, there are no connections to catch and no platforms to cross with suitcases. If you travel with children, ask us for child seats, which are free.",
+          "Book your private airport transfer from Karlovy Vary early, and enjoy the last day of your stay in peace."
+        ],
+        "cs": [
+          "Náš transfer z Karlových Varů na letiště Frankfurt vás soukromým vozem doveze od hotelu, lázeňského hotelu nebo z jiné adresy ve městě k vašemu terminálu na letišti FRA, odkud odlétá mnoho dálkových letů.",
+          "Cesta měří asi 385 km a vede většinou po dálnicích přes Bavorsko. Obvykle trvá čtyři až čtyři a půl hodiny podle provozu. Čas vyzvednutí s vámi domluvíme předem a počítáme s rezervou před odbavením.",
+          "Vůz i řidič jsou jen pro vás a vaše spolucestující. Na rozdíl od vlaku nemusíte stíhat přípoje ani přecházet s kufry mezi nástupišti. Pokud cestujete s dětmi, řekněte si o dětské sedačky, jsou zdarma.",
+          "Rezervujte si soukromý transfer na letiště včas a užijte si poslední den pobytu v klidu."
+        ],
+        "de": [
+          "Unser Transfer von Karlsbad (Karlovy Vary) zum Flughafen Frankfurt bringt Sie im privaten Auto von Ihrem Hotel, Kurhotel oder jeder anderen Adresse der Stadt zu Ihrem Terminal am Flughafen FRA, von dem viele Langstreckenflüge starten.",
+          "Die Strecke ist etwa 385 km lang und führt überwiegend über Autobahnen durch Bayern. Die Fahrt dauert je nach Verkehr meist vier bis viereinhalb Stunden. Die Abholzeit vereinbaren wir vorab mit Ihnen und planen eine Reserve vor dem Check-in ein.",
+          "Auto und Fahrer sind nur für Sie und Ihre Mitreisenden da. Anders als bei der Bahn müssen Sie keine Anschlüsse erreichen und keine Koffer von Gleis zu Gleis tragen. Wenn Sie mit Kindern reisen, fragen Sie uns nach Kindersitzen: Sie sind kostenlos.",
+          "Buchen Sie Ihren privaten Flughafentransfer ab Karlsbad rechtzeitig und genießen Sie den letzten Tag Ihres Aufenthalts in Ruhe."
+        ],
+        "ru": [
+          "Наш трансфер из Карловых Вар в аэропорт Франкфурта доставит вас на индивидуальном автомобиле от отеля, санатория или другого адреса в городе к вашему терминалу в аэропорту FRA, откуда вылетает много дальних рейсов.",
+          "Расстояние — около 385 км, в основном по автомагистралям через Баварию. Дорога обычно занимает от четырёх до четырёх с половиной часов в зависимости от движения. Время выезда мы согласуем с вами заранее и оставим запас до регистрации.",
+          "Автомобиль и водитель — только для вас и ваших спутников. В отличие от поезда, не нужно успевать на пересадки и носить чемоданы с платформы на платформу. Если вы едете с детьми, попросите детские кресла: они бесплатные.",
+          "Забронируйте индивидуальный трансфер в аэропорт заранее и спокойно проведите последний день пребывания."
+        ],
+        "uk": [
+          "Наш трансфер із Карлових Вар до аеропорту Франкфурта доставить вас індивідуальним автомобілем від готелю, санаторію або іншої адреси в місті до вашого термінала в аеропорту FRA, звідки вилітає багато далеких рейсів.",
+          "Відстань — близько 385 км, переважно автомагістралями через Баварію. Дорога зазвичай триває від чотирьох до чотирьох з половиною годин залежно від руху. Час виїзду ми узгодимо з вами заздалегідь і залишимо запас до реєстрації.",
+          "Автомобіль і водій — лише для вас і ваших супутників. На відміну від потяга, не потрібно встигати на пересадки й носити валізи з платформи на платформу. Якщо ви їдете з дітьми, попросіть дитячі крісла: вони безкоштовні.",
+          "Забронюйте індивідуальний трансфер до аеропорту заздалегідь і спокійно проведіть останній день перебування."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "title": {
+        "en": "Pickup at your address in Karlovy Vary",
+        "cs": "Vyzvednutí na vaší adrese v Karlových Varech",
+        "de": "Abholung an Ihrer Adresse in Karlsbad",
+        "ru": "Встреча по вашему адресу в Карловых Варах",
+        "uk": "Зустріч за вашою адресою в Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "At the agreed time your driver comes to your hotel, spa hotel or any other address in Karlovy Vary that you give us."
+        ],
+        "cs": [
+          "V dohodnutém čase přijede řidič k vašemu hotelu, lázeňskému hotelu nebo na jinou adresu v Karlových Varech, kterou nám sdělíte."
+        ],
+        "de": [
+          "Zur vereinbarten Zeit kommt Ihr Fahrer zu Ihrem Hotel, Kurhotel oder jeder anderen Adresse in Karlsbad, die Sie uns nennen."
+        ],
+        "ru": [
+          "В согласованное время водитель приедет к вашему отелю, санаторию или по другому адресу в Карловых Варах, который вы укажете."
+        ],
+        "uk": [
+          "В узгоджений час водій приїде до вашого готелю, санаторію або за іншою адресою в Карлових Варах, яку ви вкажете."
+        ]
+      }
+    },
+    {
+      "icon": "briefcase",
+      "title": {
+        "en": "Help with your luggage",
+        "cs": "Pomoc se zavazadly",
+        "de": "Hilfe mit dem Gepäck",
+        "ru": "Помощь с багажом",
+        "uk": "Допомога з багажем"
+      },
+      "description": {
+        "en": [
+          "Your driver helps you carry the suitcases to the car, so you can set off without a rush."
+        ],
+        "cs": [
+          "Řidič vám pomůže s kufry k vozu, takže vyrazíte bez spěchu."
+        ],
+        "de": [
+          "Ihr Fahrer hilft Ihnen, die Koffer zum Auto zu bringen, damit Sie ohne Eile losfahren."
+        ],
+        "ru": [
+          "Водитель поможет донести чемоданы до автомобиля, чтобы вы отправились в путь без спешки."
+        ],
+        "uk": [
+          "Водій допоможе донести валізи до автомобіля, щоб ви вирушили в дорогу без поспіху."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 270,
+      "title": {
+        "en": "Your private journey",
+        "cs": "Vaše soukromá cesta",
+        "de": "Ihre private Fahrt",
+        "ru": "Ваша индивидуальная поездка",
+        "uk": "Ваша індивідуальна поїздка"
+      },
+      "description": {
+        "en": [
+          "You travel straight to Frankfurt Airport, with no other passengers and no stops for them. Allow up to four and a half hours, depending on traffic. The pickup time already counts with this."
+        ],
+        "cs": [
+          "Jedete přímo na letiště Frankfurt, bez dalších cestujících a zastávek kvůli nim. Podle provozu počítejte až se čtyřmi a půl hodinami. Čas vyzvednutí s tím už počítá."
+        ],
+        "de": [
+          "Sie fahren direkt zum Flughafen Frankfurt, ohne andere Fahrgäste und ohne Stopps für sie. Rechnen Sie je nach Verkehr mit bis zu viereinhalb Stunden. Die Abholzeit berücksichtigt das bereits."
+        ],
+        "ru": [
+          "Вы едете прямо в аэропорт Франкфурта, без других пассажиров и остановок ради них. В зависимости от движения дорога займёт до четырёх с половиной часов. Время выезда уже это учитывает."
+        ],
+        "uk": [
+          "Ви їдете просто до аеропорту Франкфурта, без інших пасажирів і зупинок заради них. Залежно від руху дорога триватиме до чотирьох з половиною годин. Час виїзду вже це враховує."
+        ]
+      }
+    },
+    {
+      "icon": "send",
+      "title": {
+        "en": "Drop-off at Frankfurt Airport",
+        "cs": "Příjezd na letiště Frankfurt",
+        "de": "Ausstieg am Flughafen Frankfurt",
+        "ru": "Прибытие в аэропорт Франкфурта",
+        "uk": "Прибуття до аеропорту Франкфурта"
+      },
+      "description": {
+        "en": [
+          "The transfer ends at the departures area of your terminal, Terminal 1 or Terminal 3. You will find the terminal on your ticket. Your driver helps you unload the luggage."
+        ],
+        "cs": [
+          "Transfer končí u odletové haly vašeho terminálu, Terminálu 1 nebo Terminálu 3. Terminál najdete na letence. Řidič vám pomůže vyložit zavazadla."
+        ],
+        "de": [
+          "Der Transfer endet am Abflugbereich Ihres Terminals, Terminal 1 oder Terminal 3. Ihr Terminal steht auf dem Ticket. Ihr Fahrer hilft Ihnen beim Ausladen des Gepäcks."
+        ],
+        "ru": [
+          "Трансфер заканчивается у зоны вылета вашего терминала: Терминала 1 или Терминала 3. Терминал указан в билете. Водитель поможет выгрузить багаж."
+        ],
+        "uk": [
+          "Трансфер закінчується біля зони вильоту вашого термінала: Термінала 1 або Термінала 3. Термінал указано у квитку. Водій допоможе вивантажити багаж."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car",
+        "cs": "Soukromý vůz",
+        "de": "Privates Auto",
+        "ru": "Индивидуальный автомобиль",
+        "uk": "Індивідуальний автомобіль"
+      },
+      "text": {
+        "en": "Car and driver only for you and your travel companions",
+        "cs": "Vůz s řidičem pouze pro vás a vaše spolucestující",
+        "de": "Auto und Fahrer nur für Sie und Ihre Mitreisenden",
+        "ru": "Автомобиль с водителем только для вас и ваших спутников",
+        "uk": "Автомобіль із водієм лише для вас і ваших супутників"
+      }
+    },
+    {
+      "title": {
+        "en": "Pickup at your address",
+        "cs": "Vyzvednutí na adrese",
+        "de": "Abholung an Ihrer Adresse",
+        "ru": "Встреча по адресу",
+        "uk": "Зустріч за адресою"
+      },
+      "text": {
+        "en": "At your hotel or any other address in Karlovy Vary",
+        "cs": "U vašeho hotelu nebo na jiné adrese v Karlových Varech",
+        "de": "An Ihrem Hotel oder jeder anderen Adresse in Karlsbad",
+        "ru": "У вашего отеля или по другому адресу в Карловых Варах",
+        "uk": "Біля вашого готелю або за іншою адресою в Карлових Варах"
+      }
+    },
+    {
+      "title": {
+        "en": "Luggage help",
+        "cs": "Pomoc se zavazadly",
+        "de": "Hilfe mit dem Gepäck",
+        "ru": "Помощь с багажом",
+        "uk": "Допомога з багажем"
+      },
+      "text": {
+        "en": "At pickup in Karlovy Vary and on arrival at the airport",
+        "cs": "Při vyzvednutí v Karlových Varech i po příjezdu na letiště",
+        "de": "Bei der Abholung in Karlsbad und bei der Ankunft am Flughafen",
+        "ru": "При встрече в Карловых Варах и по прибытии в аэропорт",
+        "uk": "Під час зустрічі в Карлових Варах і після прибуття до аеропорту"
+      }
+    },
+    {
+      "title": {
+        "en": "Terminal drop-off",
+        "cs": "Odvoz k terminálu",
+        "de": "Ausstieg am Terminal",
+        "ru": "Поездка до терминала",
+        "uk": "Поїздка до термінала"
+      },
+      "text": {
+        "en": "At Terminal 1 or 3 of Frankfurt Airport (FRA)",
+        "cs": "K Terminálu 1 nebo 3 na letišti Frankfurt (FRA)",
+        "de": "An Terminal 1 oder 3 am Flughafen Frankfurt (FRA)",
+        "ru": "К Терминалу 1 или 3 аэропорта Франкфурта (FRA)",
+        "uk": "До Термінала 1 або 3 аеропорту Франкфурта (FRA)"
+      }
+    },
+    {
+      "title": {
+        "en": "Child seats",
+        "cs": "Dětské sedačky",
+        "de": "Kindersitze",
+        "ru": "Детские кресла",
+        "uk": "Дитячі крісла"
+      },
+      "text": {
+        "en": "Free of charge, on request",
+        "cs": "Zdarma, na vyžádání",
+        "de": "Kostenlos, auf Anfrage",
+        "ru": "Бесплатно, по запросу",
+        "uk": "Безкоштовно, на запит"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Route changes",
+        "cs": "Změny trasy",
+        "de": "Änderungen der Strecke",
+        "ru": "Изменение маршрута",
+        "uk": "Зміна маршруту"
+      },
+      "text": {
+        "en": "Contact us first to agree a detour or new destination and its extra cost",
+        "cs": "Zajížďku nebo jiný cíl během cesty nejprve domluvte s námi, včetně příplatku",
+        "de": "Sprechen Sie einen Umweg oder ein neues Ziel und die Mehrkosten vorher mit uns ab",
+        "ru": "Заезд по пути или новый пункт назначения сначала согласуйте с нами, включая доплату",
+        "uk": "Заїзд дорогою або новий пункт призначення спочатку узгодьте з нами, включно з доплатою"
+      }
+    },
+    {
+      "title": {
+        "en": "Tips",
+        "cs": "Spropitné",
+        "de": "Trinkgeld",
+        "ru": "Чаевые",
+        "uk": "Чайові"
+      },
+      "text": {
+        "en": "For your driver, optional and up to you",
+        "cs": "Pro řidiče, dobrovolné a podle vašeho uvážení",
+        "de": "Für Ihren Fahrer, freiwillig und nach Ihrem Ermessen",
+        "ru": "Для водителя, по вашему желанию",
+        "uk": "Для водія, за вашим бажанням"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-karlovy-vary-aerial-view-sunset.jpg",
+      "shows": "Karlovy Vary in its green valley from above, Hotel Imperial on the hill, evening light",
+      "alt": "Karlovy Vary from above in evening light, with the spa houses in a green valley",
+      "source": "https://unsplash.com/photos/aerial-view-of-buildings-surrounded-with-trees-09rBc5CI4dA",
+      "photographer": "Sergey Mind",
+      "license": "Unsplash License",
+      "size": "2400x1800"
+    }
+  ]
+}

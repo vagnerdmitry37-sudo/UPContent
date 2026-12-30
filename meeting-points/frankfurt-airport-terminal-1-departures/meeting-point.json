@@ -1,0 +1,24 @@
+{
+  "name": {
+    "en": "Frankfurt Airport Terminal 1 – Departures",
+    "cs": "Letiště Frankfurt, Terminál 1 – odlety",
+    "de": "Flughafen Frankfurt, Terminal 1 – Abflug",
+    "ru": "Аэропорт Франкфурта, Терминал 1 – вылет",
+    "uk": "Аеропорт Франкфурта, Термінал 1 – виліт"
+  },
+  "description": {
+    "en": "Terminal 1 is used by Lufthansa and other Star Alliance airlines, among others. Check the terminal on your ticket. Your driver will drop you off at the departures area.",
+    "cs": "Terminál 1 využívá mimo jiné Lufthansa a další letecké společnosti ze sdružení Star Alliance. Svůj terminál najdete na letence. Řidič vás vysadí u odletové haly.",
+    "de": "Terminal 1 nutzen unter anderem Lufthansa und weitere Fluggesellschaften der Star Alliance. Ihr Terminal steht auf Ihrem Ticket. Ihr Fahrer setzt Sie am Abflugbereich ab.",
+    "ru": "Терминалом 1 пользуются, в частности, Lufthansa и другие авиакомпании Star Alliance. Проверьте терминал в своём билете. Водитель высадит вас у зоны вылета.",
+    "uk": "Терміналом 1 користуються, зокрема, Lufthansa та інші авіакомпанії Star Alliance. Перевірте термінал у своєму квитку. Водій висадить вас біля зони вильоту."
+  },
+  "latitude": 50.0506146,
+  "longitude": 8.5733387,
+  "images": [],
+  "verify": [
+    "Coordinates come from OpenStreetMap (2026-12-30), not from the user: the terminal building. The exact entrance where the driver stops is not confirmed.",
+    "No photo: take one of the departures entrance on site.",
+    "Airlines: Lufthansa Group and Star Alliance partners stay in Terminal 1; Condor moves to Terminal 3 in summer 2027. Check again then."
+  ]
+}

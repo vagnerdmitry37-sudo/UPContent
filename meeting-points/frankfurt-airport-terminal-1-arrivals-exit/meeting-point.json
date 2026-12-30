@@ -1,0 +1,24 @@
+{
+  "name": {
+    "en": "Frankfurt Airport Terminal 1 – Arrivals Hall, Arrivals Exit",
+    "cs": "Letiště Frankfurt, Terminál 1 – příletová hala, východ z příletů",
+    "de": "Flughafen Frankfurt, Terminal 1 – Ankunftshalle, Ausgang Ankunft",
+    "ru": "Аэропорт Франкфурта, Терминал 1 – зал прилёта, выход из зоны прибытия",
+    "uk": "Аеропорт Франкфурта, Термінал 1 – зал прильоту, вихід із зони прибуття"
+  },
+  "description": {
+    "en": "After you collect your luggage, follow the exit signs into the public arrivals hall of Terminal 1. Your driver will be waiting right by the arrivals exit you come out of, holding a sign with your name.",
+    "cs": "Po vyzvednutí zavazadel pokračujte podle značení k východu do veřejné příletové haly Terminálu 1. Řidič na vás bude čekat hned u východu z příletů, kterým vyjdete, s cedulkou s vaším jménem.",
+    "de": "Wenn Sie Ihr Gepäck abgeholt haben, folgen Sie den Schildern zum Ausgang in die öffentliche Ankunftshalle von Terminal 1. Ihr Fahrer wartet direkt an dem Ausgang, aus dem Sie kommen, mit einem Schild mit Ihrem Namen auf Sie.",
+    "ru": "Получив багаж, следуйте указателям к выходу в общий зал прилёта Терминала 1. Водитель будет ждать вас сразу у того выхода из зоны прибытия, через который вы выйдете, с табличкой с вашим именем.",
+    "uk": "Отримавши багаж, ідіть за вказівниками до виходу в загальний зал прильоту Термінала 1. Водій чекатиме на вас одразу біля того виходу із зони прибуття, через який ви вийдете, з табличкою з вашим ім’ям."
+  },
+  "latitude": 50.0506146,
+  "longitude": 8.5733387,
+  "images": [],
+  "verify": [
+    "The spot 'by the arrivals exit' follows service-standards.md row 2; the user has not confirmed it for Frankfurt. Terminal 1 has several arrivals halls (A, B, C), so the driver finds the right one from the flight number. A fixed landmark would be clearer.",
+    "Coordinates come from OpenStreetMap (2026-12-30): the terminal building, not the exact exit.",
+    "No photo: take one on site, seen from the arrivals exit."
+  ]
+}

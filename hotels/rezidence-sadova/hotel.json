@@ -111,26 +111,26 @@
       },
       "paragraphs": {
         "en": [
-          "The Orthodox Church of St Peter and Paul is about 70 m away, and the Krále Jiřího bus stop is about an 8-minute walk. Grocery shops and restaurants are within 5 minutes on foot."
+          "The Orthodox Church of St Peter and Paul is about a 5-minute walk away, and the Krále Jiřího bus stop is about an 8-minute walk. There are restaurants within 5 minutes on foot, a small grocery shop about 6 minutes away and a supermarket about 12."
         ],
         "cs": [
-          "Pravoslavný kostel sv. Petra a Pavla je asi 70 m daleko a autobusová zastávka Krále Jiřího asi 8 minut chůze. Obchody s potravinami a restaurace jsou do 5 minut pěšky."
+          "Pravoslavný kostel sv. Petra a Pavla je asi 5 minut pěšky a autobusová zastávka Krále Jiřího asi 8 minut chůze. Restaurace jsou do 5 minut pěšky, malý obchod s potravinami asi 6 minut a supermarket asi 12 minut."
         ],
         "de": [
-          "Die orthodoxe Kirche St. Peter und Paul ist etwa 70 m entfernt, die Bushaltestelle Krále Jiřího erreichen Sie in etwa 8 Minuten zu Fuß. Lebensmittelläden und Restaurants liegen höchstens 5 Gehminuten entfernt."
+          "Die orthodoxe Kirche St. Peter und Paul ist etwa 5 Gehminuten entfernt, die Bushaltestelle Krále Jiřího erreichen Sie in etwa 8 Minuten zu Fuß. Restaurants liegen höchstens 5 Gehminuten entfernt, ein kleiner Lebensmittelladen etwa 6 und ein Supermarkt etwa 12."
         ],
         "ru": [
-          "Православный храм Святых Петра и Павла — примерно в 70 м, автобусная остановка «Краля Йиржиго» — примерно в 8 минутах ходьбы. Продуктовые магазины и рестораны — в пределах 5 минут пешком."
+          "Православный храм Святых Петра и Павла — примерно в 5 минутах пешком, автобусная остановка «Краля Йиржиго» — примерно в 8 минутах ходьбы. Рестораны — в пределах 5 минут пешком, небольшой продуктовый магазин — примерно в 6 минутах, супермаркет — примерно в 12."
         ],
         "uk": [
-          "Православний храм Святих Петра і Павла — приблизно за 70 м, автобусна зупинка «Краля Їржиго» — приблизно за 8 хвилин ходьби. Продуктові магазини та ресторани — у межах 5 хвилин пішки."
+          "Православний храм Святих Петра і Павла — приблизно за 5 хвилин пішки, автобусна зупинка «Краля Їржиго» — приблизно за 8 хвилин ходьби. Ресторани — у межах 5 хвилин пішки, невеликий продуктовий магазин — приблизно за 6 хвилин, супермаркет — приблизно за 12."
         ]
       }
     }
   ],
   "insights": [
     {
-      "category": "Location",
+      "category": "Springs",
       "title": {
         "en": "4 minutes to the springs",
         "cs": "4 minuty k pramenům",
@@ -139,11 +139,11 @@
         "uk": "4 хвилини до джерел"
       },
       "text": {
-        "en": "The hotel is just a 4-minute walk (or 30 seconds, if you’re Usain Bolt) from the Snake Spring and the Mill Colonnade, where you’ll find famous springs led by the Mill Spring, No. 6.",
-        "cs": "Hotel je jen 4 minuty chůze (nebo 30 sekund, pokud jste Usain Bolt) od Hadího pramene a Mlýnské kolonády, kde najdete slavné prameny v čele s Mlýnským pramenem č. 6.",
-        "de": "Vom Hotel sind es nur 4 Minuten zu Fuß (oder 30 Sekunden, falls Sie Usain Bolt sind) bis zur Schlangenquelle und zur Mühlbrunnkolonnade mit ihren berühmten Quellen, allen voran dem Mühlbrunnen, Nr. 6.",
-        "ru": "Всего 4 минуты пешком от отеля (или 30 секунд, если вы Усэйн Болт) до Змеиного источника и Мельничной колоннады, где бьют знаменитые источники во главе с Мельничным, № 6.",
-        "uk": "Лише 4 хвилини пішки від готелю (або 30 секунд, якщо ви Усейн Болт) до Зміїного джерела та Млинської колонади, де б’ють знамениті джерела на чолі з Млинським, № 6."
+        "en": "The Snake Spring is just a 4-minute walk from the hotel (or 30 seconds, if you’re Usain Bolt). About 8 minutes away is the Mill Colonnade with its famous springs, led by the Mill Spring, No. 6. The way back is uphill, with a climb of about 20 m.",
+        "cs": "K Hadímu prameni je to z hotelu jen 4 minuty chůze (nebo 30 sekund, pokud jste Usain Bolt). Asi 8 minut odtud je Mlýnská kolonáda se slavnými prameny v čele s Mlýnským pramenem č. 6. Cesta zpátky vede do kopce, vystoupáte asi 20 m.",
+        "de": "Zur Schlangenquelle sind es vom Hotel nur 4 Minuten zu Fuß (oder 30 Sekunden, falls Sie Usain Bolt sind). Etwa 8 Minuten entfernt liegt die Mühlbrunnkolonnade mit ihren berühmten Quellen, allen voran dem Mühlbrunnen, Nr. 6. Zurück geht es bergauf, etwa 20 Höhenmeter.",
+        "ru": "До Змеиного источника от отеля всего 4 минуты пешком (или 30 секунд, если вы Усэйн Болт). Примерно в 8 минутах — Мельничная колоннада, где бьют знаменитые источники во главе с Мельничным, № 6. Обратная дорога идёт в гору, подъём около 20 м.",
+        "uk": "До Зміїного джерела від готелю лише 4 хвилини пішки (або 30 секунд, якщо ви Усейн Болт). Приблизно за 8 хвилин — Млинська колонада, де б’ють знамениті джерела на чолі з Млинським, № 6. Дорога назад іде вгору, підйом близько 20 м."
       }
     },
     {
@@ -156,11 +156,11 @@
         "uk": "Одна з найкрасивіших вулиць міста"
       },
       "text": {
-        "en": "Sadová is, in our opinion, one of the most beautiful streets in Karlovy Vary: old spa villas on both sides and the Orthodox Church of St Peter and Paul with its golden domes just 70 m away. Even a walk to the shop feels like sightseeing.",
-        "cs": "Sadová je podle nás jedna z nejkrásnějších ulic v Karlových Varech: po obou stranách staré lázeňské vily a jen 70 m odtud pravoslavný kostel sv. Petra a Pavla se zlatými kopulemi. I cesta do obchodu tu působí jako prohlídka města.",
-        "de": "Die Sadová ist für uns eine der schönsten Straßen in Karlsbad: alte Kurvillen auf beiden Seiten und nur 70 m weiter die orthodoxe Kirche St. Peter und Paul mit ihren goldenen Kuppeln. Selbst der Weg zum Einkaufen fühlt sich wie ein Stadtrundgang an.",
-        "ru": "Садова, на наш взгляд, одна из самых красивых улиц Карловых Вар: по обе стороны старинные курортные виллы, а всего в 70 м православный храм Святых Петра и Павла с золотыми куполами. Даже поход в магазин здесь похож на экскурсию.",
-        "uk": "Садова, на нашу думку, одна з найкрасивіших вулиць Карлових Вар: обабіч старовинні курортні вілли, а лише за 70 м православний храм Святих Петра і Павла із золотими куполами. Навіть похід до магазину тут схожий на екскурсію."
+        "en": "Sadová is, in our opinion, one of the most beautiful streets in Karlovy Vary: old spa villas on both sides and the Orthodox Church of St Peter and Paul with its golden domes about 5 minutes away on foot. Even a walk to the shop feels like sightseeing.",
+        "cs": "Sadová je podle nás jedna z nejkrásnějších ulic v Karlových Varech: po obou stranách staré lázeňské vily a asi 5 minut pěšky odtud pravoslavný kostel sv. Petra a Pavla se zlatými kopulemi. I cesta do obchodu tu působí jako prohlídka města.",
+        "de": "Die Sadová ist für uns eine der schönsten Straßen in Karlsbad: alte Kurvillen auf beiden Seiten und etwa 5 Gehminuten weiter die orthodoxe Kirche St. Peter und Paul mit ihren goldenen Kuppeln. Selbst der Weg zum Einkaufen fühlt sich wie ein Stadtrundgang an.",
+        "ru": "Садова, на наш взгляд, одна из самых красивых улиц Карловых Вар: по обе стороны старинные курортные виллы, а примерно в 5 минутах пешком православный храм Святых Петра и Павла с золотыми куполами. Даже поход в магазин здесь похож на экскурсию.",
+        "uk": "Садова, на нашу думку, одна з найкрасивіших вулиць Карлових Вар: обабіч старовинні курортні вілли, а приблизно за 5 хвилин пішки православний храм Святих Петра і Павла із золотими куполами. Навіть похід до магазину тут схожий на екскурсію."
       }
     },
     {
@@ -173,11 +173,28 @@
         "uk": "Без сніданків: час стати шеф-кухарем"
       },
       "text": {
-        "en": "There's no breakfast or dinner at Rezidence Sadová, and no restaurant on site. The good news: some apartments come with their own kitchenette, so you can cook whatever you're craving (assuming you know your way around a kitchen). Not much of a chef? No worries: grocery stores and restaurants are less than a 5-minute walk away.",
-        "cs": "Se snídaní ani večeří tu nepočítejte, Rezidence Sadová nemá vlastní restauraci. Některé apartmány ale mají kuchyňku, takže si můžete uvařit přesně to, na co máte chuť (pokud tedy vaření patří mezi vaše silné stránky). A jestli ne, žádná tragédie: obchody s potravinami i restaurace jsou do 5 minut chůze.",
-        "de": "In der Rezidence Sadová gibt es weder Frühstück noch Abendessen und kein Restaurant im Haus. Die gute Nachricht: Einige Apartments haben eine eigene Küchenzeile, Sie können also kochen, worauf Sie Lust haben (vorausgesetzt, Sie kennen sich in einer Küche aus). Kochen ist nicht Ihr Ding? Kein Problem: Lebensmittelläden und Restaurants sind keine 5 Gehminuten entfernt.",
-        "ru": "В Rezidence Sadová не подают ни завтраки, ни ужины, да и собственного ресторана здесь нет. Зато в некоторых апартаментах есть кухня, где можно приготовить всё, что душе угодно (если, конечно, вы умеете готовить). Не дружите с плитой? Не беда: продуктовые магазины и рестораны всего в пяти минутах ходьбы.",
-        "uk": "У Rezidence Sadová не подають ні сніданків, ні вечерь, та й власного ресторану тут немає. Зате в деяких апартаментах є кухня, де можна приготувати все, чого душа забажає (якщо, звісно, ви вмієте готувати). Не дружите з плитою? Не біда: продуктові магазини та ресторани лише за п’ять хвилин ходьби."
+        "en": "There's no breakfast or dinner at Rezidence Sadová, and no restaurant on site. The good news: some apartments come with their own kitchenette, so you can cook whatever you're craving (assuming you know your way around a kitchen). Not much of a chef? No worries: there are restaurants less than a 5-minute walk away, a small grocery shop about 6 minutes away and a Billa supermarket about 12.",
+        "cs": "Se snídaní ani večeří tu nepočítejte, Rezidence Sadová nemá vlastní restauraci. Některé apartmány ale mají kuchyňku, takže si můžete uvařit přesně to, na co máte chuť (pokud tedy vaření patří mezi vaše silné stránky). A jestli ne, žádná tragédie: restaurace jsou do 5 minut chůze, malý obchod s potravinami asi 6 minut a supermarket Billa asi 12 minut.",
+        "de": "In der Rezidence Sadová gibt es weder Frühstück noch Abendessen und kein Restaurant im Haus. Die gute Nachricht: Einige Apartments haben eine eigene Küchenzeile, Sie können also kochen, worauf Sie Lust haben (vorausgesetzt, Sie kennen sich in einer Küche aus). Kochen ist nicht Ihr Ding? Kein Problem: Restaurants sind keine 5 Gehminuten entfernt, ein kleiner Lebensmittelladen etwa 6 und ein Billa-Supermarkt etwa 12.",
+        "ru": "В Rezidence Sadová не подают ни завтраки, ни ужины, да и собственного ресторана здесь нет. Зато в некоторых апартаментах есть кухня, где можно приготовить всё, что душе угодно (если, конечно, вы умеете готовить). Не дружите с плитой? Не беда: рестораны меньше чем в 5 минутах ходьбы, небольшой продуктовый магазин примерно в 6, а супермаркет Billa примерно в 12.",
+        "uk": "У Rezidence Sadová не подають ні сніданків, ні вечерь, та й власного ресторану тут немає. Зате в деяких апартаментах є кухня, де можна приготувати все, чого душа забажає (якщо, звісно, ви вмієте готувати). Не дружите з плитою? Не біда: ресторани менш ніж за 5 хвилин ходьби, невеликий продуктовий магазин приблизно за 6, а супермаркет Billa приблизно за 12."
+      }
+    },
+    {
+      "category": "Sights",
+      "title": {
+        "en": "Karl Marx is sitting 4 minutes away",
+        "cs": "Karel Marx sedí 4 minuty odtud",
+        "de": "Karl Marx sitzt 4 Minuten entfernt",
+        "ru": "В 4 минутах от отеля сидит Карл Маркс",
+        "uk": "За 4 хвилини від готелю сидить Карл Маркс"
+      },
+      "text": {
+        "en": "Karl Marx stayed at the Karlovy Vary spa three times, in 1874, 1875 and 1876. Today his larger-than-life statue sits in a small park near the Orthodox church, about 4 minutes on foot from the hotel. He wrote a whole book about capital, but visiting him is free.",
+        "cs": "Karel Marx byl v Karlových Varech v lázních třikrát: v letech 1874, 1875 a 1876. Dnes tu sedí v nadživotní velikosti v malém parku nedaleko pravoslavného kostela, asi 4 minuty pěšky od hotelu. Napsal sice celý Kapitál, ale návštěva u něj nestojí ani korunu.",
+        "de": "Karl Marx war dreimal zur Kur in Karlsbad: 1874, 1875 und 1876. Heute sitzt er überlebensgroß in einem kleinen Park nahe der orthodoxen Kirche, etwa 4 Gehminuten vom Hotel. „Das Kapital“ hat er zwar geschrieben, für einen Besuch bei ihm brauchen Sie aber keines.",
+        "ru": "Карл Маркс трижды приезжал в Карловы Вары на курорт: в 1874, 1875 и 1876 годах. Теперь он сидит здесь в виде памятника, заметно больше человеческого роста, в небольшом парке недалеко от православного храма, примерно в 4 минутах пешком от отеля. Автор «Капитала» принимает гостей бесплатно.",
+        "uk": "Карл Маркс тричі приїздив до Карлових Вар на курорт: у 1874, 1875 і 1876 роках. Тепер він сидить тут у вигляді пам’ятника, помітно більшого за людський зріст, у невеликому парку неподалік від православного храму, приблизно за 4 хвилини пішки від готелю. Щоб завітати до автора «Капіталу», капітал не потрібен."
       }
     }
   ],

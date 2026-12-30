@@ -20,7 +20,15 @@ Operator: Imperial Karlovy Vary a. s., IČO 45359318, U Imperiálu 7/31, Karlovy
 The user confirmed on 2026-12-25 that the property allows its photos to be used. The 8 photos in `images/` come from the official gallery https://www.spa-resort-sanssouci.cz/en/gallery/ (largest size offered, 1280 px wide), centre-cropped to 4:3. Food close-ups, people-only shots and the aerial map were left out.
 
 ## Local insights
-None yet: written by the user.
+Written 2026-12-30 with the `hotel-local-insights` skill. The user approved all six ideas the same day, without adding details. Walks are OpenStreetMap foot routes from the Green House (U Imperiálu 198/11).
+1. Walk: 1.2 km, 16 min to the Hot Spring Colonnade; about 30 m of height difference (EU-DEM: 427 m and 395 m). Humour: why people take the bus. The way back, in the same tip (joined by the user, 2026-12-30: both describe one situation): bus 2, Divadelní náměstí to Sanssouci in 5 min, https://www.dpkv.cz/_data/d-2/Linka2.pdf (valid from 1 December 2025). Check the current timetable.
+2. Location: "nothing special" is the user's opinion (2026-12-30), who also set its place right after the springs. No shops or cafes within about 350 m and the supermarket JIP (Na Vyhlídce 2025/52a, 930 m, 12 min on foot): OpenStreetMap and firmy.cz. The hotel's own restaurants and cafe are not meant. Humour: the wallet.
+3. Velkopopovická restaurace, Petřín 10: added by the user, who has eaten there and recommends it (2026-12-30). Family restaurant since 1991, Kozel and Pilsner: https://velkopopovicka.cz/o-nas/. Goulash in dark beer, duck leg and pork knuckle (approx. 1300 g): the English menu on https://velkopopovicka.cz/men/ (dishes can change, check now and then). 800 m, 11 min on foot; the restaurant stands about 20 m higher, with a short dip on the way (EU-DEM). Humour: the size of the knuckle.
+4. Quiet: several guest reviews (Tripadvisor, sanatoriums.com) praise quiet rooms with a forest view. Not known which building or side. Humour: the birds.
+5. Imperial funicular: opened 1907, tunnel, nickname "Karlovy Vary metro", restored and running again since 22 September 2026 (https://energozrouti.cz/clanek/podzemni-lanovka-imperial-v-karlovych-varech); 76 seconds (https://pardubice.rozhlas.cz/od-vridelni-kolonady-k-imperialu-za-76-vterin-karlovarska-lanovka-ukryva-ve-9640827); winter maintenance (https://www.karlovyvary.cz/cs/karlovarske-lanovky-ceka-zimni-odstavka); 11 min on foot from the top station. Humour: one line, two stations.
+6. Japanese garden: 1998, freely accessible, https://www.karlovyvary.cz/en/japanese-garden; 9 min on foot. Humour: the trip to Japan.
+
+Left out: the Dorotka Spring, 5 min on foot (pavilion closed, not a drinking spring, https://www.karlovyvary.cz/en/dorotka-spring). The user doubted that it is useful and asked to join it with the first tip (2026-12-30); a guest can neither see nor taste it. The first tip is now in the category Springs.
 
 ## Rights
 Only facts were taken, and all texts are our own.

@@ -14,6 +14,12 @@ The user confirmed on 2026-12-23 that the property allows its photos from Bookin
 ## Local insights
 Written by the user from local knowledge (2026-12-23): 4 minutes on foot to the Snake Spring and the Mill Colonnade (springs led by the Mill Spring, No. 6). The Usain Bolt line is intended humour. Food (2026-12-23, user): no breakfast or other meals in the house, only some apartments have a kitchenette (user's correction; Globostay implied all); the "if you can cook" line is intended humour; shops and restaurants within 5 min from Globostay. Location 2 (2026-12-23, user): Sadová is one of the most beautiful streets in town (the user's opinion, written as "in our opinion"); church 70 m from Globostay; golden domes and spa villas from general knowledge, to be confirmed by the user.
 
+Review (2026-12-30, fixes and the new tip approved by the user). Walks measured with the OpenStreetMap foot route from the hotel:
+- Springs (was Location): Snake Spring 289 m, 4 min; Mill Colonnade 556 m (near end) to 623 m (centre), 7-8 min, not 4. The climb back of about 20 m comes from an elevation model (407 m at the hotel, 385-388 m at the springs), so it is approximate.
+- Location: the church is about 140 m in a straight line and 385 m, 5 min by the route. Globostay's 70 m was wrong; corrected here and in the description. To be confirmed by the user: a shorter way, for example by stairs.
+- Food: the nearest grocery on the map is "Market" by Lazne III, 476 m, 6 min; Billa on T. G. Masaryka 874 m, 12 min. Restaurants on the map: Slovansky sklipek about 1 min. Globostay's "within 5 min" was wrong for groceries.
+- Sights (new), Karl Marx: three spa stays in 1874, 1875 and 1876 and the statue by Karel Kunes from 1988, https://www.karlovyvary.cz/en/karl-marxs-monument; seated and larger than life, https://www.e15.cz/magazin/navstivili-vary-a-nehybni-zustavaji-845965; 265 m, 4 min. The line about "Capital" is intended humour. The Russian consulate opposite is left out, because it may go stale.
+
 ## Rights
 Only facts were taken, and all texts are our own. Photos: see Photos above.
 

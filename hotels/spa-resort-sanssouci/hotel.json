@@ -185,6 +185,110 @@
       }
     }
   ],
+  "insights": [
+    {
+      "category": "Springs",
+      "title": {
+        "en": "Down to the springs on foot, back up by bus",
+        "cs": "K pramenům pěšky, zpátky autobusem",
+        "de": "Zu Fuß zu den Quellen, mit dem Bus zurück",
+        "ru": "К источникам пешком, обратно на автобусе",
+        "uk": "До джерел пішки, назад автобусом"
+      },
+      "text": {
+        "en": "The springs you can drink from are down at the colonnades. The walk to the Hot Spring Colonnade takes about 16 minutes (1.2 km), and the hotel stands about 30 m higher. On the way there you will wonder why anyone takes the bus; on the way back you will know. Bus No. 2 goes from Theatre Square (Divadelní náměstí), close to the colonnade, up to the Sanssouci stop in about 5 minutes.",
+        "cs": "Prameny, ze kterých se pije, najdete dole u kolonád. K Vřídelní kolonádě dojdete asi za 16 minut (1,2 km) a hotel stojí zhruba o 30 metrů výš. Cestou tam si budete říkat, proč lidé jezdí autobusem. Cestou zpátky to pochopíte. Autobus č. 2 vás z Divadelního náměstí, kousek od kolonády, vyveze na zastávku Sanssouci asi za 5 minut.",
+        "de": "Die Trinkquellen finden Sie unten an den Kolonnaden. Zur Sprudelkolonnade gehen Sie etwa 16 Minuten (1,2 km), das Hotel liegt rund 30 Meter höher. Auf dem Hinweg fragen Sie sich, wozu es hier einen Bus gibt. Auf dem Rückweg fragen Sie nur noch, wann er kommt. Die Linie 2 bringt Sie vom Theaterplatz (Divadelní náměstí), ganz in der Nähe der Kolonnade, in etwa 5 Minuten zur Haltestelle Sanssouci.",
+        "ru": "Питьевые источники находятся внизу, у колоннад. До Вржидельной колоннады около 16 минут пешком (1,2 км), а отель стоит примерно на 30 метров выше. По пути туда вы удивитесь, зачем здесь автобус. По пути обратно этот вопрос отпадёт. Автобус № 2 идёт от Театральной площади (Divadelní náměstí), рядом с колоннадой, до остановки Sanssouci примерно 5 минут.",
+        "uk": "Питні джерела розташовані внизу, біля колонад. До Вржидельної колонади близько 16 хвилин пішки (1,2 км), а готель стоїть приблизно на 30 метрів вище. Дорогою туди ви дивуватиметеся, навіщо тут автобус. Дорогою назад це питання зникне. Автобус № 2 їде від Театральної площі (Divadelní náměstí), поруч із колонадою, до зупинки Sanssouci приблизно 5 хвилин."
+      }
+    },
+    {
+      "category": "Location",
+      "title": {
+        "en": "Nothing special outside the door",
+        "cs": "Za dveřmi nic zvláštního",
+        "de": "Vor der Tür nichts Besonderes",
+        "ru": "За порогом ничего особенного",
+        "uk": "За порогом нічого особливого"
+      },
+      "text": {
+        "en": "In our opinion, the location is nothing special: a side of town with trees and other spa hotels, but no promenade, cafes or shops at the door. The nearest supermarket, JIP on Na Vyhlídce, is about 12 minutes on foot, so pick up water and snacks on your way back from town. Your wallet, at least, will get a proper rest here.",
+        "cs": "Poloha podle nás není ničím výjimečná: kolem jsou stromy a další lázeňské hotely, ale žádná promenáda, kavárny ani obchody hned za dveřmi. Nejbližší supermarket, JIP v ulici Na Vyhlídce, je asi 12 minut pěšky, takže vodu a něco k zakousnutí kupte cestou z města. Aspoň peněženka si tu pořádně odpočine.",
+        "de": "Die Lage ist aus unserer Sicht nichts Besonderes: ringsum Bäume und andere Kurhotels, aber keine Promenade, keine Cafés und keine Geschäfte direkt vor der Tür. Der nächste Supermarkt, JIP in der Straße Na Vyhlídce, ist etwa 12 Gehminuten entfernt. Bringen Sie Wasser und Snacks also am besten aus der Stadt mit. Immerhin: Ihr Portemonnaie erholt sich hier prächtig.",
+        "ru": "Расположение, на наш взгляд, самое обычное: вокруг деревья и другие курортные отели, но ни променада, ни кафе, ни магазинов прямо у входа. До ближайшего супермаркета JIP на улице Na Vyhlídce около 12 минут пешком, так что воду и перекус лучше захватить по дороге из центра. Зато кошелёк здесь отдохнёт как следует.",
+        "uk": "Розташування, на нашу думку, цілком звичайне: довкола дерева та інші курортні готелі, але ні променаду, ні кав’ярень, ні магазинів просто біля входу. До найближчого супермаркету JIP на вулиці Na Vyhlídce близько 12 хвилин пішки, тож воду й перекус краще прихопити дорогою з центру. Зате гаманець тут відпочине як слід."
+      }
+    },
+    {
+      "category": "Food",
+      "title": {
+        "en": "Czech dinner 11 minutes away",
+        "cs": "Na českou večeři 11 minut pěšky",
+        "de": "Tschechisch essen, 11 Minuten entfernt",
+        "ru": "Чешский ужин в 11 минутах от отеля",
+        "uk": "Чеська вечеря за 11 хвилин від готелю"
+      },
+      "text": {
+        "en": "We have eaten at Velkopopovická restaurace (Petřín 10) ourselves and think it is really good: a family-run Czech restaurant, open since 1991, with goulash in dark beer, roast duck, and Kozel and Pilsner beer. The roast pork knuckle weighs about 1.3 kg, so bring a friend. Or two. The way back to the hotel is mostly downhill.",
+        "cs": "Ve Velkopopovické restauraci (Petřín 10) jsme sami jedli a podle nás je opravdu dobrá: rodinná česká restaurace z roku 1991, guláš na černém pivu, pečená kachna, Kozel i Plzeň. Pečené koleno váží asi 1,3 kg, takže vezměte s sebou kamaráda. Nebo radši dva. Zpátky k hotelu se jde většinou z kopce.",
+        "de": "In der Velkopopovická restaurace (Petřín 10) haben wir selbst gegessen und finden sie richtig gut: ein tschechisches Familienrestaurant seit 1991, mit Gulasch in dunklem Bier, Entenkeule, Kozel und Pilsner. Die gebratene Schweinshaxe wiegt etwa 1,3 kg, bringen Sie also Verstärkung mit. Zurück zum Hotel geht es überwiegend bergab.",
+        "ru": "В Velkopopovická restaurace (Petřín 10) мы ели сами, и, на наш взгляд, там действительно вкусно: семейный чешский ресторан, открытый с 1991 года, гуляш на тёмном пиве, утка, «Козел» и пльзеньское пиво. Запечённая рулька весит около 1,3 кг, так что берите с собой друга. А лучше двух. Обратно к отелю дорога идёт в основном под горку.",
+        "uk": "У Velkopopovická restaurace (Petřín 10) ми їли самі, і, на нашу думку, там справді смачно: родинний чеський ресторан, що працює з 1991 року, гуляш на темному пиві, качка, «Козел» і пльзенське пиво. Запечена рулька важить близько 1,3 кг, тож беріть із собою друга. А краще двох. Назад до готелю дорога йде переважно згори вниз."
+      }
+    },
+    {
+      "category": "Quiet",
+      "title": {
+        "en": "Ask for a room facing the forest",
+        "cs": "Řekněte si o pokoj s výhledem do lesa",
+        "de": "Fragen Sie nach einem Zimmer zum Wald",
+        "ru": "Попросите номер с видом на лес",
+        "uk": "Попросіть номер із видом на ліс"
+      },
+      "text": {
+        "en": "The hotel stands above the busy spa centre, and guests especially praise the quiet rooms with a forest view. Not every room has one, so ask when you book. The only neighbours likely to wake you there have feathers, and they don't take complaints.",
+        "cs": "Hotel stojí nad rušným lázeňským centrem a hosté si chválí hlavně tiché pokoje s výhledem do lesa. Nemají ho všechny, proto si o něj řekněte už při rezervaci. Budit vás tam bude nanejvýš ptactvo, a to na stížnosti nereaguje.",
+        "de": "Das Hotel liegt oberhalb des belebten Kurzentrums, und Gäste loben besonders die ruhigen Zimmer mit Waldblick. Nicht jedes Zimmer hat ihn, fragen Sie also schon bei der Buchung danach. Wecken werden Sie dort höchstens die Vögel, und die nehmen keine Beschwerden an.",
+        "ru": "Отель стоит выше оживлённого курортного центра, и гости особенно хвалят тихие номера с видом на лес. Он есть не у всех, поэтому попросите о таком номере при бронировании. Разбудить вас там могут разве что птицы, а жалобы они не принимают.",
+        "uk": "Готель стоїть вище від жвавого курортного центру, і гості особливо хвалять тихі номери з видом на ліс. Він є не в усіх, тому попросіть про такий номер під час бронювання. Розбудити вас там можуть хіба що пташки, а скарг вони не приймають."
+      }
+    },
+    {
+      "category": "Sights",
+      "title": {
+        "en": "The Karlovy Vary metro: one line, two stations",
+        "cs": "Karlovarské metro: jedna trasa, dvě stanice",
+        "de": "Die Karlsbader U-Bahn: eine Linie, zwei Stationen",
+        "ru": "Карловарское метро: одна линия, две станции",
+        "uk": "Карловарське метро: одна лінія, дві станції"
+      },
+      "text": {
+        "en": "Locals jokingly call the Imperial funicular their metro: it opened in 1907 and climbs through a tunnel from Theatre Square in just over a minute. From the top station it is about 11 minutes on foot to the hotel. It closes for maintenance for a while in winter, so check before you go.",
+        "cs": "Lanovce Imperial se tu žertem říká karlovarské metro: jezdí od roku 1907 a tunelem vás z Divadelního náměstí vyveze za něco málo přes minutu. Přestupovat opravdu není kde. Z horní stanice je to k hotelu asi 11 minut pěšky. V zimě mívá odstávku kvůli údržbě, tak si provoz raději ověřte.",
+        "de": "Die Imperial-Standseilbahn heißt hier scherzhaft Karlsbader U-Bahn: 1907 eröffnet, fährt sie vom Theaterplatz in gut einer Minute durch einen Tunnel nach oben. Umsteigen müssen Sie garantiert nicht. Von der Bergstation sind es etwa 11 Gehminuten zum Hotel. Im Winter pausiert sie zeitweise zur Wartung, also vorher nachsehen.",
+        "ru": "Фуникулёр «Империал» здесь в шутку зовут карловарским метро: он открылся в 1907 году и за минуту с небольшим поднимает по туннелю от Театральной площади. Запутаться в пересадках не получится. От верхней станции до отеля около 11 минут пешком. Зимой его на время закрывают на техобслуживание, так что проверьте заранее.",
+        "uk": "Фунікулер «Імперіал» тут жартома називають карловарським метро: він відкрився 1907 року й за хвилину з гаком піднімає тунелем від Театральної площі. Заплутатися в пересадках не вийде. Від верхньої станції до готелю близько 11 хвилин пішки. Узимку його на певний час закривають на техобслуговування, тож перевірте заздалегідь."
+      }
+    },
+    {
+      "category": "Sights",
+      "title": {
+        "en": "Japan is 9 minutes away",
+        "cs": "Do Japonska je to 9 minut",
+        "de": "Nach Japan sind es 9 Minuten",
+        "ru": "До Японии 9 минут пешком",
+        "uk": "До Японії 9 хвилин пішки"
+      },
+      "text": {
+        "en": "In the park by the Parkhotel Richmond, about 9 minutes on foot from the hotel, there is a small Japanese stone garden from 1998, free to enter. It was made for sitting still and thinking of nothing. No jet lag, and nobody will ask for your passport.",
+        "cs": "V parku u Parkhotelu Richmond, asi 9 minut pěšky od hotelu, je od roku 1998 malá japonská kamenná zahrada s volným vstupem. Vznikla proto, abyste si sedli a chvíli nemysleli vůbec na nic. Pas ani dvanáctihodinový let k tomu nepotřebujete.",
+        "de": "Im Park am Parkhotel Richmond, etwa 9 Gehminuten vom Hotel, liegt seit 1998 ein kleiner japanischer Steingarten, der Eintritt ist frei. Er ist zum Stillsitzen und Nichtsdenken gemacht. Einen Reisepass brauchen Sie dafür nicht, und der Jetlag entfällt auch.",
+        "ru": "В парке у Parkhotel Richmond, примерно в 9 минутах пешком от отеля, с 1998 года есть небольшой японский сад камней, вход свободный. Он создан для того, чтобы посидеть в тишине и ни о чём не думать. Ни виза, ни двенадцать часов в самолёте не понадобятся.",
+        "uk": "У парку біля Parkhotel Richmond, приблизно за 9 хвилин пішки від готелю, з 1998 року є невеликий японський сад каменів, вхід вільний. Він створений для того, щоб посидіти в тиші й ні про що не думати. Ні віза, ні дванадцять годин у літаку не знадобляться."
+      }
+    }
+  ],
   "images": [
     {
       "file": "01-exterior.jpg",

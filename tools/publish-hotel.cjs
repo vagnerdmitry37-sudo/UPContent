@@ -11,7 +11,7 @@ const KINDS = ["MedicalSpa", "WellnessHotel", "Hotel", "Aparthotel", "Apartment"
 const FIELDS = ["kind", "place", "stars", "address", "latitude", "longitude", "website", "phone", "email", "name", "shortDescription", "seoDescription", "description", "insights", "images", "verify"];
 const TEXT_LIMITS = { name: 200, shortDescription: 90, seoDescription: 160 };
 const DESCRIPTION_LIMIT = 20000;
-const INSIGHT_CATEGORIES = ["Springs", "Treatment", "Location", "Quiet", "Food", "Rooms", "Practical"];
+const INSIGHT_CATEGORIES = ["Springs", "Treatment", "Location", "Quiet", "Food", "Rooms", "Practical", "Sights"];
 const INSIGHT_LIMITS = { title: 200, text: 2000 };
 
 const hotelDir = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--env");

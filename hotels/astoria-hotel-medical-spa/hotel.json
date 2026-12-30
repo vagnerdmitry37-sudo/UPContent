@@ -1,0 +1,317 @@
+{
+  "kind": "MedicalSpa",
+  "place": "karlovy-vary",
+  "stars": 4,
+  "address": "Vřídelní 92/21, 360 01 Karlovy Vary",
+  "latitude": 50.2254507,
+  "longitude": 12.8826507,
+  "website": "https://astoria-spa.cz/en",
+  "phone": "+420 353 335 111",
+  "email": "reservation@astoria-spa.cz",
+  "name": {
+    "en": "Astoria Hotel & Medical Spa",
+    "cs": "Astoria Hotel & Medical Spa",
+    "de": "Astoria Hotel & Medical Spa",
+    "ru": "Astoria Hotel & Medical Spa",
+    "uk": "Astoria Hotel & Medical Spa"
+  },
+  "shortDescription": {
+    "en": "Five historic houses opposite the Mill Colonnade. Doctors, a pool and three saunas.",
+    "cs": "Pět historických domů naproti Mlýnské kolonádě. Lékaři, bazén a tři sauny.",
+    "de": "Fünf historische Häuser gegenüber der Mühlbrunnkolonnade. Ärzte, Pool und drei Saunen.",
+    "ru": "Пять исторических домов напротив Мельничной колоннады. Врачи, бассейн и три сауны.",
+    "uk": "П’ять історичних будинків навпроти Млинської колонади. Лікарі, басейн і три сауни."
+  },
+  "seoDescription": {
+    "en": "Astoria Hotel & Medical Spa, Karlovy Vary: spa hotel opposite the Mill Colonnade with doctors, mineral water treatments, a pool, saunas and full board.",
+    "cs": "Astoria Hotel & Medical Spa, Karlovy Vary: lázeňský hotel naproti Mlýnské kolonádě s lékaři, procedurami s minerální vodou, bazénem a saunami.",
+    "de": "Astoria Hotel & Medical Spa in Karlsbad: Kurhotel gegenüber der Mühlbrunnkolonnade mit Ärzten, Mineralwasseranwendungen, Pool und Saunen.",
+    "ru": "Astoria Hotel & Medical Spa, Карловы Вары: курортный отель напротив Мельничной колоннады, врачи, процедуры с минеральной водой, бассейн и сауны.",
+    "uk": "Astoria Hotel & Medical Spa, Карлові Вари: курортний готель навпроти Млинської колонади, лікарі, процедури з мінеральною водою, басейн і сауни."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Astoria Hotel & Medical Spa stands at Vřídelní 92/21 in Karlovy Vary, directly opposite the Mill Colonnade and its springs. The main hotel is made up of five interconnected historic buildings, so rooms, restaurant and spa are all under one roof."
+        ],
+        "cs": [
+          "Astoria Hotel & Medical Spa stojí ve Vřídelní ulici 92/21 v Karlových Varech, přímo naproti Mlýnské kolonádě a jejím pramenům. Hlavní hotel tvoří pět propojených historických domů, takže pokoje, restaurace i lázně jsou pod jednou střechou."
+        ],
+        "de": [
+          "Das Astoria Hotel & Medical Spa steht in der Vřídelní 92/21 in Karlsbad (Karlovy Vary), direkt gegenüber der Mühlbrunnkolonnade und ihren Quellen. Das Haupthaus besteht aus fünf miteinander verbundenen historischen Gebäuden; Zimmer, Restaurant und Kurbereich liegen also unter einem Dach."
+        ],
+        "ru": [
+          "Astoria Hotel & Medical Spa находится на улице Vřídelní, 92/21, в Карловых Варах, прямо напротив Мельничной колоннады и её источников. Главный отель — это пять соединённых между собой исторических зданий, поэтому номера, ресторан и лечебный центр находятся под одной крышей."
+        ],
+        "uk": [
+          "Astoria Hotel & Medical Spa розташований на вулиці Vřídelní, 92/21, у Карлових Варах, просто навпроти Млинської колонади та її джерел. Головний готель — це п’ять з’єднаних між собою історичних будівель, тож номери, ресторан і лікувальний центр розміщені під одним дахом."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Medical care and treatments",
+        "cs": "Lékařská péče a procedury",
+        "de": "Medizinische Betreuung und Anwendungen",
+        "ru": "Врачи и процедуры",
+        "uk": "Лікарі та процедури"
+      },
+      "paragraphs": {
+        "en": [
+          "The hotel is a registered provider of spa and rehabilitation care with its own medical team. Doctors examine guests at the start and end of a spa stay and recommend treatments. These include baths in Karlovy Vary mineral water, physiotherapy, massages, inhalations, oxygen and carbon dioxide therapy, heat treatments and a salt cave."
+        ],
+        "cs": [
+          "Hotel je registrovaným poskytovatelem lázeňské a rehabilitační péče a má vlastní lékařský tým. Lékaři hosty na začátku i na konci léčebného pobytu vyšetří a doporučí jim procedury. Patří k nim koupele v karlovarské minerální vodě, fyzioterapie, masáže, inhalace, kyslíková a uhličitá terapie, tepelné procedury a solná jeskyně."
+        ],
+        "de": [
+          "Das Hotel ist ein registrierter Anbieter von Kur- und Rehabilitationsleistungen mit eigenem medizinischem Team. Ärzte untersuchen die Gäste zu Beginn und am Ende der Kur und empfehlen Anwendungen. Dazu gehören Bäder in Karlsbader Mineralwasser, Physiotherapie, Massagen, Inhalationen, Sauerstoff- und Kohlendioxidtherapie, Wärmeanwendungen und eine Salzgrotte."
+        ],
+        "ru": [
+          "Отель зарегистрирован как медицинское учреждение, которое оказывает курортную и реабилитационную помощь, и имеет свою команду врачей. Врачи осматривают гостей в начале и в конце лечения и рекомендуют процедуры: ванны с карловарской минеральной водой, физиотерапию, массажи, ингаляции, кислородную и углекислую терапию, тепловые процедуры и соляную пещеру."
+        ],
+        "uk": [
+          "Готель зареєстрований як медичний заклад, що надає курортну та реабілітаційну допомогу, і має власну команду лікарів. Лікарі оглядають гостей на початку та наприкінці лікування й рекомендують процедури: ванни з карловарською мінеральною водою, фізіотерапію, масажі, інгаляції, кисневу та вуглекислу терапію, теплові процедури й соляну печеру."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Who comes for treatment",
+        "cs": "S čím sem hosté jezdí",
+        "de": "Womit Gäste zur Kur kommen",
+        "ru": "С чем сюда приезжают",
+        "uk": "З чим сюди приїздять"
+      },
+      "paragraphs": {
+        "en": [
+          "According to the hotel, guests come mainly with digestive, metabolic and musculoskeletal problems, or to recover from exhaustion. Ask a doctor whether a spa stay is right for you."
+        ],
+        "cs": [
+          "Podle hotelu sem hosté jezdí hlavně s potížemi trávicího ústrojí, látkové výměny a pohybového aparátu nebo si odpočinout při vyčerpání. Zda je pro vás lázeňský pobyt vhodný, se poraďte s lékařem."
+        ],
+        "de": [
+          "Nach Angaben des Hotels kommen die Gäste vor allem mit Beschwerden der Verdauung, des Stoffwechsels und des Bewegungsapparats oder um sich von Erschöpfung zu erholen. Fragen Sie einen Arzt, ob eine Kur für Sie geeignet ist."
+        ],
+        "ru": [
+          "По словам отеля, сюда приезжают прежде всего с проблемами пищеварения, обмена веществ и опорно-двигательного аппарата или чтобы восстановиться после переутомления. Подходит ли вам курортное лечение, уточните у врача."
+        ],
+        "uk": [
+          "За словами готелю, сюди приїздять насамперед із проблемами травлення, обміну речовин та опорно-рухового апарату або щоб відновитися після перевтоми. Чи підходить вам курортне лікування, уточніть у лікаря."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Wellness",
+        "cs": "Wellness",
+        "de": "Wellness",
+        "ru": "Велнес",
+        "uk": "Велнес"
+      },
+      "paragraphs": {
+        "en": [
+          "The wellness centre has a counter-current pool with massage jets, a Finnish sauna, a steam bath, an aroma sauna, a Kneipp path and three relaxation rooms. The floor can be slippery, and the hotel recommends slippers with rubber soles."
+        ],
+        "cs": [
+          "Ve wellness centru je bazén s protiproudem a masážními tryskami, finská sauna, parní lázeň, aromasauna, Kneippův chodník a tři odpočívárny. Podlaha může klouzat, hotel proto doporučuje pantofle s gumovou podrážkou."
+        ],
+        "de": [
+          "Im Wellnesscenter gibt es einen Pool mit Gegenstromanlage und Massagedüsen, eine finnische Sauna, ein Dampfbad, eine Aromasauna, einen Kneippweg und drei Ruheräume. Der Boden kann rutschig sein, das Hotel empfiehlt Badeschuhe mit Gummisohle."
+        ],
+        "ru": [
+          "В велнес-центре есть бассейн с противотоком и массажными струями, финская сауна, паровая баня, аромасауна, тропа Кнейпа и три комнаты отдыха. Пол бывает скользким, поэтому отель советует взять тапочки на резиновой подошве."
+        ],
+        "uk": [
+          "У велнес-центрі є басейн із протитечією та масажними струменями, фінська сауна, парова лазня, аромасауна, стежка Кнейпа та три кімнати відпочинку. Підлога буває слизькою, тож готель радить узяти капці на гумовій підошві."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Rooms and meals",
+        "cs": "Pokoje a stravování",
+        "de": "Zimmer und Verpflegung",
+        "ru": "Номера и питание",
+        "uk": "Номери та харчування"
+      },
+      "paragraphs": {
+        "en": [
+          "The main hotel has 104 rooms: 19 singles, 79 doubles and 6 triples, and most of them look out on the Mill Colonnade. Breakfast, lunch and dinner are buffets with dietary and vegetarian dishes, served in a restaurant with a view of the colonnade. Tea is served daily in the hotel tea room."
+        ],
+        "cs": [
+          "Hlavní hotel má 104 pokojů: 19 jednolůžkových, 79 dvoulůžkových a 6 třílůžkových, a většina z nich má výhled na Mlýnskou kolonádu. Snídaně, obědy i večeře jsou formou bufetu s dietními a vegetariánskými jídly a podávají se v restauraci s výhledem na kolonádu. V hotelové čajovně se denně podává čaj."
+        ],
+        "de": [
+          "Das Haupthaus hat 104 Zimmer: 19 Einzel-, 79 Doppel- und 6 Dreibettzimmer, die meisten mit Blick auf die Mühlbrunnkolonnade. Frühstück, Mittag- und Abendessen gibt es vom Buffet mit Diät- und vegetarischen Gerichten, im Restaurant mit Blick auf die Kolonnade. In der Teestube des Hotels wird täglich Tee serviert."
+        ],
+        "ru": [
+          "В главном отеле 104 номера: 19 одноместных, 79 двухместных и 6 трёхместных, и окна большинства выходят на Мельничную колоннаду. Завтрак, обед и ужин — шведский стол с диетическими и вегетарианскими блюдами в ресторане с видом на колоннаду. В чайной комнате отеля каждый день подают чай."
+        ],
+        "uk": [
+          "У головному готелі 104 номери: 19 одномісних, 79 двомісних і 6 тримісних, і вікна більшості виходять на Млинську колонаду. Сніданок, обід і вечеря — шведський стіл із дієтичними та вегетаріанськими стравами в ресторані з видом на колонаду. У чайній кімнаті готелю щодня подають чай."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "Parking spaces are limited and must be reserved in advance. Pets are allowed in some rooms for a fee. The city tax is not included in the price of spa stays."
+        ],
+        "cs": [
+          "Parkovacích míst je málo a je nutné je rezervovat předem. Domácí zvířata jsou za poplatek povolena v některých pokojích. Místní poplatek není v ceně lázeňských pobytů."
+        ],
+        "de": [
+          "Parkplätze sind begrenzt und müssen im Voraus reserviert werden. Haustiere sind in einigen Zimmern gegen Gebühr erlaubt. Die Kurtaxe ist im Preis der Kuraufenthalte nicht enthalten."
+        ],
+        "ru": [
+          "Мест на парковке мало, их нужно бронировать заранее. С домашними животными можно поселиться в некоторых номерах за доплату. Курортный сбор в стоимость лечебных программ не входит."
+        ],
+        "uk": [
+          "Місць на парковці мало, їх потрібно бронювати заздалегідь. З домашніми тваринами можна оселитися в деяких номерах за доплату. Курортний збір у вартість лікувальних програм не входить."
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "category": "Springs",
+      "title": {
+        "en": "The first spring is a minute away",
+        "cs": "První pramen je minutu odtud",
+        "de": "Die erste Quelle ist eine Minute entfernt",
+        "ru": "До первого источника одна минута",
+        "uk": "До першого джерела одна хвилина"
+      },
+      "text": {
+        "en": "The Prince Wenceslas and Rusalka springs are at the Mill Colonnade, just across the river: 1-2 minutes on foot over the bridge. You can come back to your room between two cups.",
+        "cs": "Prameny Kníže Václav a Rusalka najdete u Mlýnské kolonády hned za řekou: přes most jste u nich za 1-2 minuty. Mezi dvěma pohárky se klidně můžete vrátit na pokoj.",
+        "de": "Die Fürst-Wenzel-Quelle und die Rusalka-Quelle liegen an der Mühlbrunnkolonnade gleich gegenüber am anderen Ufer: 1-2 Minuten zu Fuß über die Brücke. Zwischen zwei Bechern können Sie bequem ins Zimmer zurück.",
+        "ru": "Источники «Князь Вацлав» и «Русалка» находятся у Мельничной колоннады, сразу за рекой: 1-2 минуты пешком через мост. Между двумя кружками можно спокойно вернуться в номер.",
+        "uk": "Джерела «Князь Вацлав» і «Русалка» розташовані біля Млинської колонади, одразу за річкою: 1-2 хвилини пішки через міст. Між двома горнятками можна спокійно повернутися в номер."
+      }
+    },
+    {
+      "category": "Location",
+      "title": {
+        "en": "The town's main sight is across the river",
+        "cs": "Hlavní památka města hned za řekou",
+        "de": "Die Hauptsehenswürdigkeit gleich gegenüber",
+        "ru": "Главная достопримечательность прямо напротив",
+        "uk": "Головна пам’ятка міста просто навпроти"
+      },
+      "text": {
+        "en": "The Mill Colonnade, the town's main sight, stands right opposite, on the other bank of the Teplá, and most rooms in the main hotel look straight at it. We think few addresses in Karlovy Vary are better. If you can't sleep, count the columns instead of sheep: there are 124.",
+        "cs": "Mlýnská kolonáda, hlavní památka města, stojí přímo naproti na druhém břehu Teplé a většina pokojů v hlavním hotelu má výhled právě na ni. Lepší adresu byste podle nás v Karlových Varech hledali těžko. Když nebudete moct usnout, počítejte místo oveček sloupy: je jich 124.",
+        "de": "Die Mühlbrunnkolonnade, die wichtigste Sehenswürdigkeit der Stadt, steht direkt gegenüber am anderen Ufer der Teplá, und die meisten Zimmer im Haupthaus blicken genau darauf. Eine bessere Adresse findet man in Karlsbad unserer Meinung nach kaum. Wer nicht einschlafen kann, zählt statt Schäfchen die Säulen: Es sind 124.",
+        "ru": "Мельничная колоннада, главная достопримечательность города, стоит прямо напротив, на другом берегу Теплой, и на неё выходят окна большинства номеров главного отеля. По нашему мнению, адрес лучше в Карловых Варах ещё надо поискать. Не спится? Считайте вместо овец колонны: их 124.",
+        "uk": "Млинська колонада, головна пам’ятка міста, стоїть просто навпроти, на іншому березі Теплої, і на неї виходять вікна більшості номерів головного готелю. Кращу адресу в Карлових Варах, як на нас, ще треба пошукати. Не спиться? Рахуйте замість овець колони: їх 124."
+      }
+    },
+    {
+      "category": "Practical",
+      "title": {
+        "en": "Your car needs a reservation too",
+        "cs": "Rezervaci potřebuje i vaše auto",
+        "de": "Auch Ihr Auto braucht eine Reservierung",
+        "ru": "Машине тоже нужна бронь",
+        "uk": "Автомобілю теж потрібна бронь"
+      },
+      "text": {
+        "en": "The hotel has only a limited number of paid parking spaces, and you must reserve one in advance. If they are all taken, ask the reservation department for its parking guide: it lists other car parks nearby and around town. Your car may end up with a longer walk to the springs than you.",
+        "cs": "Hotel má jen omezený počet placených parkovacích míst a je nutné si je rezervovat předem. Když už jsou obsazená, řekněte si rezervačnímu oddělení o průvodce parkováním: najdete v něm další parkoviště v okolí i ve městě. Auto to pak možná bude mít k pramenům dál než vy.",
+        "de": "Das Hotel hat nur wenige kostenpflichtige Parkplätze, die Sie im Voraus reservieren müssen. Sind alle vergeben, fragen Sie die Reservierungsabteilung nach dem Parkplan: Darin stehen weitere Parkplätze in der Nähe und in der Stadt. Ihr Auto hat es dann vielleicht weiter zu den Quellen als Sie.",
+        "ru": "Платных мест на парковке отеля немного, и бронировать их нужно заранее. Если всё занято, попросите в отделе бронирования памятку о парковках: в ней указаны другие стоянки рядом и в городе. Правда, тогда машине до источников может оказаться дальше, чем вам.",
+        "uk": "Платних місць на парковці готелю небагато, і бронювати їх потрібно заздалегідь. Якщо все зайнято, попросіть у відділі бронювання пам’ятку про парковки: у ній указані інші стоянки поруч і в місті. Щоправда, тоді автомобілю до джерел може бути далі, ніж вам."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-astoria-hotel-karlovy-vary-street.jpg",
+      "shows": "Row of historic houses by the Tepla; the Astoria is the yellow house with flags on the left",
+      "alt": "Astoria Hotel with flags in a row of historic houses by the Tepla river in Karlovy Vary",
+      "source": "https://pixabay.com/photos/buildings-europe-czech-karlovy-vary-1207827/",
+      "photographer": "MonicaVolpin",
+      "license": "Pixabay Content License (Free)",
+      "size": "1137x853"
+    },
+    {
+      "file": "02-colonnade-view.jpg",
+      "shows": "Mill Colonnade and the promenade seen from a hotel balcony",
+      "alt": "View of the Mill Colonnade from a flower balcony at Astoria Hotel, Karlovy Vary",
+      "source": "https://astoria-spa.cz/en",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1066x800"
+    },
+    {
+      "file": "03-superior-double-room.jpg",
+      "shows": "Superior double room with a balcony door",
+      "alt": "Superior double room with a balcony door at Astoria Hotel, Karlovy Vary",
+      "source": "https://astoria-spa.cz/en/accomodation/astoria-hotel-medical-spa/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1066x800"
+    },
+    {
+      "file": "04-staircase-hall.jpg",
+      "shows": "Hall with wood panelling, a large painting and a staircase",
+      "alt": "Hall with wood panelling, a large painting and stairs at Astoria Hotel, Karlovy Vary",
+      "source": "https://astoria-spa.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1066x800"
+    },
+    {
+      "file": "05-pool.jpg",
+      "shows": "Indoor pool",
+      "alt": "Bright indoor pool with steps at Astoria Hotel, Karlovy Vary",
+      "source": "https://astoria-spa.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1066x800"
+    },
+    {
+      "file": "06-restaurant.jpg",
+      "shows": "Restaurant with laid tables",
+      "alt": "Restaurant with laid tables at Astoria Hotel, Karlovy Vary",
+      "source": "https://astoria-spa.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1600x1200"
+    },
+    {
+      "file": "07-tea-lounge.jpg",
+      "shows": "Tea lounge with samovars",
+      "alt": "Tea lounge with silver samovars and a green ceiling at Astoria Hotel, Karlovy Vary",
+      "source": "https://astoria-spa.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1945x1459"
+    },
+    {
+      "file": "08-sauna.jpg",
+      "shows": "Wooden sauna",
+      "alt": "Wooden sauna with wide benches at Astoria Hotel, Karlovy Vary",
+      "source": "https://astoria-spa.cz/en/gallery/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1066x800"
+    }
+  ],
+  "verify": [
+    "Stars: 4 according to Expedia and Hotels.com; no official classification found on the hotel's own site.",
+    "Coordinates come from OpenStreetMap; confirm the pin.",
+    "Check-in and check-out times are not on the pages read (booking sites say 15:00 and 11:00); left out.",
+    "The hotel also runs Art Deco Wolker and Family Apartments in other buildings; the room numbers are for the main hotel only.",
+    "Photos: from the hotel's official website, use permitted by the property (confirmed by the user, 2026-12-30)."
+  ]
+}

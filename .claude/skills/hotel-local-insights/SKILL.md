@@ -1,13 +1,13 @@
 ---
 name: hotel-local-insights
-description: Write the "Local insights" of a hotel - 3-6 short, funny tips built on real facts that only people living in Karlovy Vary know - in EN, CS, DE, RU and UK. Use when the user asks for local insights, local tips or "what only locals know" about a hotel, names a hotel that has none, or gives rough notes to turn into tips.
+description: Write the "Local insights" of a hotel - 3-6 short tips with a light touch of humour, built on real facts that only people living in Karlovy Vary know - in EN, CS, DE, RU and UK. Use when the user asks for local insights, local tips or "what only locals know" about a hotel, names a hotel that has none, or gives rough notes to turn into tips.
 ---
 
 # Local insights of a hotel
 
 **Read [WRITING.md](../../../WRITING.md) first** (languages, words, facts) and [examples.md](examples.md) (the approved tone).
 
-The hotel page shows the tips as cards under "Local insights - Tips from people who live in Karlovy Vary: what staying here is really like". They are the catalog's main selling point: booking sites don't have them. So each tip needs a real fact first and a smile second.
+The hotel page shows the tips as cards under "Local insights - Tips from people who live in Karlovy Vary: what staying here is really like". They are the catalog's main selling point: booking sites don't have them. So each tip needs a real fact first. A smile comes second, and only where it fits.
 
 ## Input
 The hotel's name or folder (`hotels/<slug>/`), with or without the user's rough notes in any language. If the hotel has no folder yet, say so: its `hotel.json` comes first.
@@ -51,19 +51,20 @@ Write 3-6 tips from the approved ideas. The tip about water and springs always c
 1. **Real facts only.** Never invent local knowledge, an anecdote or "locals say". What can't be checked is asked or left out.
 2. **Only a local knows.** A fact from the hotel's own page, or one that fits any hotel in town, is not a tip, unless the tip adds what it means in practice.
 3. **Form.** The title says the point ("4 minutes to the springs"). The text has 2-4 sentences, 170-330 characters: the fact, then what it means for the guest.
-4. **One light joke per tip**, about the situation. This is the one place where WRITING.md's plain style allows it. Never about the guest, their health, illness, weight or age, nationality, religion, or the hotel's staff. Cover the joke with your hand: the fact must still be complete.
+4. **A joke only where it comes naturally** (user, 2026-12-30): at most one light joke per tip, about the situation, and not always in the last sentence. In a hotel with three or more tips, at least one has no joke. When the joke needs effort, end on the useful fact. This is the one place where WRITING.md's plain style allows jokes. Never about the guest, their health, illness, weight or age, nationality, religion, or the hotel's staff. Cover the joke with your hand: the fact must still be complete.
 5. **A joke that works in each language.** Rewrite it natively; use another joke when it doesn't carry over. The facts stay the same in all five.
 6. **Honest about minuses.** Say it plainly, then give the way out. Be fair to the hotel: no mocking, and no complaint from a single review.
 7. **An opinion is marked as ours** ("in our opinion").
 8. **No medical promises or advice.** The doctor decides how much spring water to drink.
 9. **Nothing that goes stale**: no prices, opening hours or timetables. Name a business only when it is well established or the user confirms it.
 10. **Useful, not just curious** (user, 2026-12-30). A sight the guest can neither visit nor use, such as a closed spring, is not a tip.
-11. **No repeats**: no joke, opening or tip used for another hotel. Within a hotel, one situation is one tip (user, 2026-12-30): the walk down to the springs and the bus back up belong together, even when it takes up to about 400 characters.
+11. **No repeats**: no joke, opening, ending or tip used for another hotel. Within a hotel, one situation is one tip (user, 2026-12-30): the walk down to the springs and the bus back up belong together, even when it takes up to about 400 characters.
 12. **Letters.** Street and house names keep their Czech accents in English (Sadová), so guests can match them to signs. Everything else in English uses plain letters.
 
 ## Check before saving
 - [ ] Would someone who has only read the hotel's website and booking sites learn something new from each tip?
 - [ ] Is every fact checked or confirmed by the user, with the source in `notes.md`?
 - [ ] Is the fact clear without the joke, and is the joke kind?
+- [ ] Read all tips of the hotel in a row, then the first and last sentences of the other hotels' tips: is there a pattern (a joke at every end, "In our opinion" at every start)?
 - [ ] Do all five languages say the same facts, and does none sound translated?
 - [ ] Measured, not guessed: titles up to 200 characters, texts up to 2000 (aim for 170-330).

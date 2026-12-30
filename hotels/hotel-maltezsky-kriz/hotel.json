@@ -1,0 +1,231 @@
+{
+  "kind": "Hotel",
+  "place": "karlovy-vary",
+  "stars": 3,
+  "address": "Stará Louka 334/50, 360 01 Karlovy Vary",
+  "latitude": 50.2209715,
+  "longitude": 12.8797606,
+  "website": "https://www.hotelmaltezskykriz.cz/",
+  "phone": "+420 723 782 383",
+  "email": "hotel@hotelmaltezskykriz.cz",
+  "name": {
+    "en": "Hotel Maltézský Kříž",
+    "cs": "Hotel Maltézský Kříž",
+    "de": "Hotel Maltézský Kříž",
+    "ru": "Hotel Maltézský Kříž",
+    "uk": "Hotel Maltézský Kříž"
+  },
+  "shortDescription": {
+    "en": "Only 12 rooms in a Baroque spa house from 1706, with old frescoes and a lift.",
+    "cs": "Jen 12 pokojů v barokním lázeňském domě z roku 1706, s freskami a výtahem.",
+    "de": "Nur 12 Zimmer in einem barocken Kurhaus von 1706, mit alten Fresken und Aufzug.",
+    "ru": "Всего 12 номеров в барочном курортном доме 1706 года, со старинными фресками и лифтом.",
+    "uk": "Лише 12 номерів у бароковому курортному будинку 1706 року, зі старими фресками й ліфтом."
+  },
+  "seoDescription": {
+    "en": "Hotel Maltezsky Kriz (Maltese Cross), Karlovy Vary: small hotel on Stara Louka in a Baroque house from 1706, near the theatre and the Hot Spring Colonnade.",
+    "cs": "Hotel Maltézský Kříž, Karlovy Vary: malý hotel na Staré Louce v barokním domě z roku 1706, blízko divadla a Vřídelní kolonády, snídaně formou bufetu.",
+    "de": "Hotel Maltézský Kříž in Karlsbad: kleines Hotel an der Stará Louka in einem Barockhaus von 1706, nahe Theater und Sprudelkolonnade.",
+    "ru": "Hotel Maltézský Kříž, Карловы Вары: небольшой отель на Старой Лоуке в барочном доме 1706 года, рядом с театром и Вржидельной колоннадой.",
+    "uk": "Hotel Maltézský Kříž, Карлові Вари: невеликий готель на Старій Лоуці в бароковому будинку 1706 року, поруч із театром і Вржидельною колонадою."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Hotel Maltézský Kříž (Maltese Cross) is a small hotel at Stará Louka 334/50 in the centre of Karlovy Vary, on the left bank of the Teplá, near the town theatre. The Hot Spring (Vřídlo) is about 5 minutes away on foot."
+        ],
+        "cs": [
+          "Hotel Maltézský Kříž je malý hotel na adrese Stará Louka 334/50 v centru Karlových Varů, na levém břehu Teplé, nedaleko městského divadla. K Vřídlu je to asi 5 minut pěšky."
+        ],
+        "de": [
+          "Das Hotel Maltézský Kříž (Malteserkreuz) ist ein kleines Hotel an der Stará Louka 334/50 im Zentrum von Karlsbad (Karlovy Vary), am linken Ufer der Teplá, nahe dem Stadttheater. Zum Sprudel (Vřídlo) sind es etwa 5 Minuten zu Fuß."
+        ],
+        "ru": [
+          "Hotel Maltézský Kříž («Мальтийский крест») — небольшой отель по адресу Stará Louka, 334/50, в центре Карловых Вар, на левом берегу Теплой, недалеко от городского театра. До Гейзера (Вржидло) около 5 минут пешком."
+        ],
+        "uk": [
+          "Hotel Maltézský Kříž («Мальтійський хрест») — невеликий готель за адресою Stará Louka, 334/50, у центрі Карлових Вар, на лівому березі Теплої, неподалік від міського театру. До Гейзера (Вржидло) близько 5 хвилин пішки."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The house",
+        "cs": "Dům",
+        "de": "Das Haus",
+        "ru": "Здание",
+        "uk": "Будівля"
+      },
+      "paragraphs": {
+        "en": [
+          "The house was built in 1706. According to the hotel, it is the oldest surviving Baroque spa house on Stará Louka. After the full renovation in 2003 it kept its historic wall frescoes, half-timbered walls and typical shutters."
+        ],
+        "cs": [
+          "Dům byl postaven v roce 1706 a podle hotelu je to nejstarší dochovaný barokní lázeňský dům na Staré Louce. I po kompletní rekonstrukci v roce 2003 si zachoval historické nástěnné fresky, hrázděné zdivo a typické okenice."
+        ],
+        "de": [
+          "Das Haus wurde 1706 gebaut und ist nach Angaben des Hotels das älteste erhaltene barocke Kurhaus an der Stará Louka. Auch nach der vollständigen Renovierung im Jahr 2003 sind die historischen Wandfresken, das Fachwerk und die typischen Fensterläden erhalten."
+        ],
+        "ru": [
+          "Дом построен в 1706 году и, по словам отеля, это старейший сохранившийся барочный курортный дом на Старой Лоуке. После полной реконструкции в 2003 году в нём остались исторические настенные фрески, фахверковые стены и характерные ставни."
+        ],
+        "uk": [
+          "Будинок зведено 1706 року, і, за словами готелю, це найстаріший збережений бароковий курортний будинок на Старій Лоуці. Після повної реконструкції 2003 року в ньому залишилися історичні настінні фрески, фахверкові стіни та характерні віконниці."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Rooms and breakfast",
+        "cs": "Pokoje a snídaně",
+        "de": "Zimmer und Frühstück",
+        "ru": "Номера и завтрак",
+        "uk": "Номери та сніданок"
+      },
+      "paragraphs": {
+        "en": [
+          "The hotel has 12 rooms: a single, doubles, suites with a separate bedroom and a two-floor attic apartment with two bedrooms and its own kitchen. Most look out on Theatre Square and Stará Louka. All have a bathroom, satellite TV, minibar, desk, safe and free WiFi, and the house has a lift. There is no air conditioning; the hotel says the rooms stay pleasant all year. Breakfast is a buffet with hot and cold dishes."
+        ],
+        "cs": [
+          "Hotel má 12 pokojů: jednolůžkový, dvoulůžkové, apartmá s oddělenou ložnicí a dvoupatrový podkrovní apartmán se dvěma ložnicemi a vlastní kuchyní. Většina má výhled na Divadelní náměstí a Starou Louku. Všechny mají koupelnu, satelitní televizi, minibar, pracovní stůl, trezor a Wi-Fi zdarma a v domě je výtah. Klimatizace tu není; podle hotelu je v pokojích příjemně po celý rok. Snídaně je formou bufetu s teplými i studenými jídly."
+        ],
+        "de": [
+          "Das Hotel hat 12 Zimmer: ein Einzelzimmer, Doppelzimmer, Suiten mit separatem Schlafzimmer und ein zweistöckiges Dachapartment mit zwei Schlafzimmern und eigener Küche. Die meisten blicken auf den Theaterplatz und die Stará Louka. Alle haben Bad, Satelliten-TV, Minibar, Schreibtisch, Safe und kostenloses WLAN, und im Haus gibt es einen Aufzug. Eine Klimaanlage gibt es nicht; laut Hotel ist es in den Zimmern das ganze Jahr angenehm. Das Frühstück ist ein Buffet mit warmen und kalten Speisen."
+        ],
+        "ru": [
+          "В отеле 12 номеров: одноместный, двухместные, люксы с отдельной спальней и двухэтажные апартаменты в мансарде с двумя спальнями и своей кухней. Большинство выходит на Театральную площадь и Старую Лоуку. Во всех есть ванная комната, спутниковое телевидение, мини-бар, письменный стол, сейф и бесплатный Wi-Fi, в доме есть лифт. Кондиционера нет; по словам отеля, в номерах комфортно круглый год. Завтрак — шведский стол с горячими и холодными блюдами."
+        ],
+        "uk": [
+          "У готелі 12 номерів: одномісний, двомісні, люкси з окремою спальнею та двоповерхові апартаменти в мансарді з двома спальнями і власною кухнею. Більшість виходить на Театральну площу та Стару Лоуку. В усіх є ванна кімната, супутникове телебачення, мінібар, письмовий стіл, сейф і безкоштовний Wi-Fi, у будинку є ліфт. Кондиціонера немає; за словами готелю, у номерах комфортно цілий рік. Сніданок — шведський стіл із гарячими та холодними стравами."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "Parking is about 300 m from the hotel; ask about the options before you arrive. A city bus stop is 3 minutes away on foot. Children up to the age of two get a cot or extra bed free of charge, and pets are welcome."
+        ],
+        "cs": [
+          "Parkovat lze asi 300 m od hotelu, na možnosti se zeptejte před příjezdem. Zastávka městské dopravy je 3 minuty pěšky. Děti do dvou let mají dětskou postýlku nebo přistýlku zdarma a domácí mazlíčci jsou vítáni."
+        ],
+        "de": [
+          "Parkplätze gibt es etwa 300 m vom Hotel entfernt, erkundigen Sie sich am besten vor der Anreise. Eine Bushaltestelle ist 3 Gehminuten entfernt. Für Kinder bis zwei Jahre ist ein Kinder- oder Zustellbett kostenlos, und Haustiere sind willkommen."
+        ],
+        "ru": [
+          "Припарковаться можно примерно в 300 м от отеля, о вариантах лучше спросить до приезда. Остановка городского автобуса в 3 минутах пешком. Для детей до двух лет кроватка или дополнительное место бесплатно, с домашними животными принимают."
+        ],
+        "uk": [
+          "Припаркуватися можна приблизно за 300 м від готелю, про варіанти краще запитати до приїзду. Зупинка міського автобуса за 3 хвилини пішки. Для дітей до двох років ліжечко або додаткове місце безкоштовне, з домашніми тваринами приймають."
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "category": "Springs",
+      "title": {
+        "en": "Two springs, five minutes",
+        "cs": "Dva prameny, pět minut",
+        "de": "Zwei Quellen, fünf Minuten",
+        "ru": "Два источника в пяти минутах",
+        "uk": "Два джерела за п’ять хвилин"
+      },
+      "text": {
+        "en": "The Charles IV Spring in the Market Colonnade and the Hot Spring are both about 370 m from the hotel, 5 minutes on foot, so you can try two springs on one walk. Bring a cup with a handle: the water of the Charles IV Spring is about 65 °C.",
+        "cs": "Pramen Karla IV. v Tržní kolonádě i Vřídlo jsou od hotelu asi 370 m, tedy 5 minut pěšky, a při jedné procházce tak ochutnáte dva prameny. Vezměte si pohárek s ouškem: voda z Karla IV. má asi 65 °C.",
+        "de": "Die Quelle Karls IV. in der Marktkolonnade und der Sprudel sind beide etwa 370 m vom Hotel entfernt, 5 Minuten zu Fuß; auf einem Spaziergang probieren Sie also zwei Quellen. Nehmen Sie einen Becher mit Henkel mit: Das Wasser der Quelle Karls IV. ist etwa 65 °C heiß.",
+        "ru": "Источник Карла IV в Рыночной колоннаде и Гейзер находятся примерно в 370 м от отеля, это 5 минут пешком, так что за одну прогулку можно попробовать воду из двух источников. Возьмите кружку с ручкой: в источнике Карла IV вода около 65 °C.",
+        "uk": "Джерело Карла IV у Ринковій колонаді та Гейзер розташовані приблизно за 370 м від готелю, це 5 хвилин пішки, тож за одну прогулянку можна скуштувати воду з двох джерел. Візьміть горнятко з ручкою: у джерелі Карла IV вода близько 65 °C."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-exterior.jpg",
+      "shows": "Yellow hotel facade with green shutters and flowers",
+      "alt": "Yellow facade with green shutters and flowers of Hotel Maltezsky Kriz, Karlovy Vary",
+      "source": "https://www.hotelmaltezskykriz.cz/galerie/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "02-room-red-curtains.jpg",
+      "shows": "Spacious room with a double bed, desk and red curtains",
+      "alt": "Spacious room with a double bed, desk and red curtains at Hotel Maltezsky Kriz, Karlovy Vary",
+      "source": "https://www.hotelmaltezskykriz.cz/galerie/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "03-attic-bedroom.jpg",
+      "shows": "Bedroom under the sloping roof",
+      "alt": "Bedroom under a sloping roof with a small window at Hotel Maltezsky Kriz, Karlovy Vary",
+      "source": "https://www.hotelmaltezskykriz.cz/galerie/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "04-living-room.jpg",
+      "shows": "Living room with a blue sofa and patterned rug",
+      "alt": "Living room with a blue sofa and patterned rug at Hotel Maltezsky Kriz, Karlovy Vary",
+      "source": "https://www.hotelmaltezskykriz.cz/galerie/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "05-bedroom.jpg",
+      "shows": "Bedroom with a double bed and wooden floor",
+      "alt": "Bedroom with a double bed and wooden floor at Hotel Maltezsky Kriz, Karlovy Vary",
+      "source": "https://www.hotelmaltezskykriz.cz/galerie/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "06-breakfast-room.jpg",
+      "shows": "Breakfast room on two levels with laid tables",
+      "alt": "Breakfast room on two levels with laid tables at Hotel Maltezsky Kriz, Karlovy Vary",
+      "source": "https://www.hotelmaltezskykriz.cz/galerie/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "07-fireplace.jpg",
+      "shows": "Hall with a fireplace and wooden stairs",
+      "alt": "Hall with a fireplace and wooden stairs at Hotel Maltezsky Kriz, Karlovy Vary",
+      "source": "https://www.hotelmaltezskykriz.cz/galerie/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "08-bathroom.jpg",
+      "shows": "Blue tiled bathroom with a bath and two washbasins",
+      "alt": "Blue tiled bathroom with a bath and two washbasins at Hotel Maltezsky Kriz, Karlovy Vary",
+      "source": "https://www.hotelmaltezskykriz.cz/galerie/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    }
+  ],
+  "verify": [
+    "The hotel says all rooms suit guests with reduced mobility, but it also has a two-floor attic apartment; left out. Ask the hotel.",
+    "Check-in and check-out times are not on the hotel's pages; left out.",
+    "Coordinates come from OpenStreetMap; confirm the pin.",
+    "The website link is the Czech homepage, because the hotel's English page is empty.",
+    "Photos: from the hotel's official website, use permitted by the property (confirmed by the user, 2026-12-30)."
+  ]
+}

@@ -35,3 +35,4 @@ The same joke, native in each language:
 | "After our dumplings you will need the diet treatment." | A joke about weight and health |
 | "The springs will cure your stomach in a week." | A medical promise |
 | "The cafe next door sells coffee for 65 CZK until 18:00." | Price and hours go stale |
+| "The house has stood here since 1706. If walls could talk, these would give you directions." | A cliche added only to have a joke; after three tips that all end like this, the reader sees the pattern |

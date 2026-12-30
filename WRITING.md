@@ -17,6 +17,25 @@ Write English, Czech, German, Russian and Ukrainian from the same facts, not wor
 - **Keep what is already good.** When reviewing a text, change only real problems and give the reason.
 - **No figurative phrases for a view or a route.** Name what the guest sees: "the castle on the hill behind you and the towers of the Old Town ahead", not "both halves of the day".
 
+### Sound like a person
+
+From the writing guidelines the user shared (2026-12-30):
+
+- **Write like a local who recommends something to a friend**, not like an advert. Not every sentence has to sell.
+- **Every sentence gives a fact, a picture or a smile.** Otherwise delete it.
+- **Each page has its own angle.** Before writing, look at the neighbouring texts, and don't repeat their openings, endings or favourite phrases.
+- **Avoid advertising words:**
+
+| Language | Not |
+|---|---|
+| EN | discover, unforgettable, magical, breathtaking, nestled, "experience" as praise ("an unforgettable experience") |
+| CS | objevte, nezapomenutelný, kouzelný, dechberoucí, jedinečný zážitek |
+| DE | entdecken Sie, unvergesslich, zauberhaft, atemberaubend, einzigartiges Erlebnis |
+| RU | откройте для себя, незабываемый, волшебный, захватывающий дух, уникальный |
+| UK | відкрийте для себе, незабутній, чарівний, що перехоплює подих, унікальний |
+
+- **Last test:** if a sentence could stand on a thousand other websites, rewrite it or delete it.
+
 ## 3. Answer what the customer needs to know
 
 - **Start:** when the product uses a meeting point (`meetingPoints`), the Plan does not name the spot (user, 2026-12-25): the page shows it with its map and description, and the text would go wrong when the point changes. Write "the meeting point in Karlovy Vary shown on the map", and word each product's meeting step differently, tied to its trip ("The long Saturday in Vienna starts early in the morning at the meeting point..."). The exact door or spot, inside or outside, belongs in the meeting point's own description.
@@ -67,7 +86,7 @@ English uses plain letters only (A-Z) and a normal hyphen. The one exception is 
 
 ## 7. Check before saving
 
-- [ ] Read each language aloud: does anything sound translated?
+- [ ] Read each language aloud: does anything sound translated, or like an advert?
 - [ ] Can a first-time visitor tell where it starts, where it ends and what to bring?
 - [ ] Is each practical fact said once, and the same in all five languages?
 - [ ] Is every promise confirmed, and every open point in `notes.md`?

@@ -1,0 +1,236 @@
+{
+  "kind": "Hotel",
+  "place": "karlovy-vary",
+  "stars": 4,
+  "address": "Nová Louka 21, 360 01 Karlovy Vary",
+  "latitude": 50.2204262,
+  "longitude": 12.879945,
+  "website": "https://embassy.cz/en",
+  "phone": "+420 353 221 161",
+  "email": "info@embassy.cz",
+  "name": {
+    "en": "Hotel Embassy",
+    "cs": "Hotel Embassy",
+    "de": "Hotel Embassy",
+    "ru": "Hotel Embassy",
+    "uk": "Hotel Embassy"
+  },
+  "shortDescription": {
+    "en": "Dine in the Dragon Cave or the Raven's Nest, and in summer on a bridge over the Tepla.",
+    "cs": "Večeře v Dračí jeskyni nebo Havraním hnízdě, v létě na mostě nad Teplou.",
+    "de": "Speisen in der Drachenhöhle oder im Rabennest, im Sommer auf einer Brücke über der Teplá.",
+    "ru": "Ужин в «Пещере дракона» или «Вороньем гнезде», а летом — на мосту над Теплой.",
+    "uk": "Вечеря в «Печері дракона» чи «Воронячому гнізді», а влітку — на мосту над Теплою."
+  },
+  "seoDescription": {
+    "en": "Hotel Embassy, Karlovy Vary: family hotel in the spa centre by the Tepla river, with a historic 1938 restaurant, free WiFi and free parking on request.",
+    "cs": "Hotel Embassy, Karlovy Vary: rodinný hotel v lázeňském centru u řeky Teplé, historická restaurace z roku 1938, Wi-Fi a parkování zdarma.",
+    "de": "Hotel Embassy in Karlsbad: Familienhotel im Kurzentrum an der Teplá, historisches Restaurant von 1938, WLAN und Parkplatz kostenlos.",
+    "ru": "Hotel Embassy, Карловы Вары: семейный отель в курортном центре у реки Тепла, исторический ресторан 1938 года, бесплатные Wi-Fi и парковка.",
+    "uk": "Hotel Embassy, Карлові Вари: сімейний готель у курортному центрі біля річки Тепла, історичний ресторан 1938 року, безкоштовні Wi-Fi та парковка."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Hotel Embassy is a family hotel at Nová Louka 21 in the spa centre of Karlovy Vary, by the Teplá river. The Hot Spring (Vřídlo) is about 5 minutes away on foot. The building was originally an apartment house and was converted into a hotel between 1993 and 1995."
+        ],
+        "cs": [
+          "Hotel Embassy je rodinný hotel na adrese Nová Louka 21 v lázeňském centru Karlových Varů, u řeky Teplé. K Vřídlu je to asi 5 minut pěšky. Budova byla původně bytový dům a na hotel se přestavěla v letech 1993 až 1995."
+        ],
+        "de": [
+          "Das Hotel Embassy ist ein Familienhotel in der Nová Louka 21 im Kurzentrum von Karlsbad (Karlovy Vary), am Fluss Teplá. Zum Sprudel (Vřídlo) sind es etwa 5 Minuten zu Fuß. Das Gebäude war ursprünglich ein Wohnhaus und wurde von 1993 bis 1995 zum Hotel umgebaut."
+        ],
+        "ru": [
+          "Hotel Embassy — семейный отель по адресу Nová Louka, 21, в курортном центре Карловых Вар, у реки Тепла. До Гейзера (Вржидло) около 5 минут пешком. Раньше это был жилой дом, а в 1993-1995 годах его перестроили в отель."
+        ],
+        "uk": [
+          "Hotel Embassy — сімейний готель за адресою Nová Louka, 21, у курортному центрі Карлових Вар, біля річки Тепла. До Гейзера (Вржидло) близько 5 хвилин пішки. Раніше це був житловий будинок, а в 1993-1995 роках його перебудували на готель."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Restaurant",
+        "cs": "Restaurace",
+        "de": "Restaurant",
+        "ru": "Ресторан",
+        "uk": "Ресторан"
+      },
+      "paragraphs": {
+        "en": [
+          "The hotel restaurant is one of the oldest in Karlovy Vary. Its rooms were designed in 1938 and each has its own theme: the Raven's Nest with a huge tiled stove, the Dutch Chamber, the Falcon Chamber and the Dragon Cave in a former stable. It serves Czech and international dishes and has its own wine cellar.",
+          "In summer, guests also sit in the garden on a bridge over the Teplá. The restaurant is open to the public too, so it is best to book a table."
+        ],
+        "cs": [
+          "Hotelová restaurace patří k nejstarším v Karlových Varech. Její prostory byly navrženy v roce 1938 a každý má své téma: Havraní hnízdo s velkými kachlovými kamny, Holandská světnice, Sokolí komora a Dračí jeskyně v bývalé stáji. Podává česká i mezinárodní jídla a má vlastní vinný sklep.",
+          "V létě se sedí i v zahrádce na mostě nad Teplou. Restaurace je otevřená i pro veřejnost, stůl je proto lepší si rezervovat."
+        ],
+        "de": [
+          "Das Hotelrestaurant gehört zu den ältesten in Karlsbad. Seine Räume wurden 1938 entworfen, und jeder hat sein eigenes Thema: das Rabennest mit einem riesigen Kachelofen, die Holländische Stube, die Falkenkammer und die Drachenhöhle in einem ehemaligen Stall. Serviert werden tschechische und internationale Gerichte, dazu gibt es einen eigenen Weinkeller.",
+          "Im Sommer sitzen die Gäste auch im Garten auf einer Brücke über der Teplá. Das Restaurant ist auch für andere Gäste geöffnet, reservieren Sie daher am besten einen Tisch."
+        ],
+        "ru": [
+          "Ресторан отеля — один из старейших в Карловых Варах. Его залы спроектировали в 1938 году, и у каждого своя тема: «Воронье гнездо» с огромной изразцовой печью, «Голландская комната», «Соколиная палата» и «Пещера дракона» в бывшей конюшне. Здесь подают чешские и международные блюда, есть собственный винный погреб.",
+          "Летом гости сидят и в саду на мосту над Теплой. Ресторан открыт не только для постояльцев, поэтому столик лучше забронировать."
+        ],
+        "uk": [
+          "Ресторан готелю — один із найстаріших у Карлових Варах. Його зали спроєктували 1938 року, і кожна має свою тему: «Вороняче гніздо» з величезною кахляною піччю, «Голландська кімната», «Соколина палата» та «Печера дракона» в колишній стайні. Тут подають чеські та міжнародні страви, є власний винний погріб.",
+          "Улітку гості сидять і в саду на мосту над Теплою. Ресторан відкритий не лише для мешканців готелю, тож столик краще забронювати."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Rooms",
+        "cs": "Pokoje",
+        "de": "Zimmer",
+        "ru": "Номера",
+        "uk": "Номери"
+      },
+      "paragraphs": {
+        "en": [
+          "There are single and double rooms, suites and family apartments, each with its own design. All have a bathroom, satellite TV, minibar, safe and free WiFi. Some face the river and the promenade, others a quiet side. The family apartment has two bedrooms, two bathrooms and a kitchenette. Breakfast includes homemade pastries."
+        ],
+        "cs": [
+          "Hotel nabízí jednolůžkové a dvoulůžkové pokoje, apartmá a rodinné apartmány, každý zařízený jinak. Všechny mají koupelnu, satelitní televizi, minibar, trezor a Wi-Fi zdarma. Některé mají výhled na řeku a promenádu, jiné do klidné strany. Rodinný apartmán má dvě ložnice, dvě koupelny a kuchyňku. Ke snídani je i domácí pečivo."
+        ],
+        "de": [
+          "Es gibt Einzel- und Doppelzimmer, Suiten und Familienapartments, jedes individuell eingerichtet. Alle haben Bad, Satelliten-TV, Minibar, Safe und kostenloses WLAN. Einige blicken auf den Fluss und die Promenade, andere liegen zur ruhigen Seite. Das Familienapartment hat zwei Schlafzimmer, zwei Bäder und eine Küchenzeile. Zum Frühstück gibt es auch hausgemachtes Gebäck."
+        ],
+        "ru": [
+          "Есть одноместные и двухместные номера, люксы и семейные апартаменты, все оформлены по-разному. В каждом ванная комната, спутниковое телевидение, мини-бар, сейф и бесплатный Wi-Fi. Одни номера смотрят на реку и променад, другие — на тихую сторону. В семейных апартаментах две спальни, две ванные и мини-кухня. На завтрак подают и домашнюю выпечку."
+        ],
+        "uk": [
+          "Є одномісні та двомісні номери, люкси й сімейні апартаменти, усі оформлені по-різному. У кожному ванна кімната, супутникове телебачення, мінібар, сейф і безкоштовний Wi-Fi. Одні номери дивляться на річку та променад, інші — на тихий бік. У сімейних апартаментах дві спальні, дві ванні кімнати та міні-кухня. На сніданок подають і домашню випічку."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "Check-in is from 14:00 to 22:00, check-out until 11:00. Guests park free of charge close to the hotel, but spaces are limited and must be reserved."
+        ],
+        "cs": [
+          "Příjezd od 14:00 do 22:00, odjezd do 11:00. Hosté parkují zdarma v blízkosti hotelu, míst je ale málo a je nutné je rezervovat."
+        ],
+        "de": [
+          "Check-in von 14:00 bis 22:00 Uhr, Check-out bis 11:00 Uhr. Gäste parken kostenlos in der Nähe des Hotels, die Plätze sind aber begrenzt und müssen reserviert werden."
+        ],
+        "ru": [
+          "Заезд с 14:00 до 22:00, выезд до 11:00. Парковка рядом с отелем для гостей бесплатная, но мест мало, и их нужно бронировать."
+        ],
+        "uk": [
+          "Заїзд з 14:00 до 22:00, виїзд до 11:00. Парковка поруч із готелем для гостей безкоштовна, але місць мало, і їх потрібно бронювати."
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "category": "Springs",
+      "title": {
+        "en": "Five minutes to the Hot Spring, without photos",
+        "cs": "K Vřídlu pět minut, když nebudete fotit",
+        "de": "Fünf Minuten zum Sprudel, ohne Fotopausen",
+        "ru": "Пять минут до Гейзера, если не фотографировать",
+        "uk": "П’ять хвилин до Гейзера, якщо не фотографувати"
+      },
+      "text": {
+        "en": "The Hot Spring is about 390 m from the hotel, 5 minutes on foot. The Charles IV Spring in the Market Colonnade is about a minute further, so one short walk covers both. That is without stopping for photos. With a camera, allow half an hour.",
+        "cs": "Vřídlo je od hotelu asi 390 m, tedy 5 minut pěšky. K prameni Karla IV. v Tržní kolonádě je to asi o minutu dál, takže obojí stihnete při jedné krátké procházce. Pokud ovšem nefotíte. S foťákem počítejte raději s půlhodinou.",
+        "de": "Der Sprudel ist etwa 390 m vom Hotel entfernt, 5 Minuten zu Fuß. Zur Quelle Karls IV. in der Marktkolonnade ist es etwa eine Minute mehr, ein kurzer Spaziergang reicht also für beide. Das gilt ohne Fotopausen. Mit Kamera planen Sie besser eine halbe Stunde ein.",
+        "ru": "До Гейзера от отеля около 390 м, 5 минут пешком. До источника Карла IV в Рыночной колоннаде примерно на минуту дольше, так что за одну короткую прогулку успеете к обоим. Это если не фотографировать. С камерой закладывайте полчаса.",
+        "uk": "До Гейзера від готелю близько 390 м, 5 хвилин пішки. До джерела Карла IV у Ринковій колонаді приблизно на хвилину довше, тож за одну коротку прогулянку встигнете до обох. Це якщо не фотографувати. З камерою закладайте пів години."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-exterior.jpg",
+      "shows": "Lit hotel facade with the Embassy Hotel sign and the entrance",
+      "alt": "Embassy Hotel facade with its sign and entrance lit up in the evening, Karlovy Vary",
+      "source": "https://embassy.cz/en",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1173x880"
+    },
+    {
+      "file": "02-lux-room.jpg",
+      "shows": "Lux room with a canopy bed and wooden ceiling",
+      "alt": "Lux room with a canopy bed and wooden ceiling at Hotel Embassy, Karlovy Vary",
+      "source": "https://embassy.cz/en/accommodation/lux",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1708x1281"
+    },
+    {
+      "file": "03-comfort-room.jpg",
+      "shows": "Comfort room with a double bed and ceiling beams",
+      "alt": "Comfort room with a double bed and ceiling beams at Hotel Embassy, Karlovy Vary",
+      "source": "https://embassy.cz/en/accommodation/comfort",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1708x1281"
+    },
+    {
+      "file": "04-apartment.jpg",
+      "shows": "Apartment living room with a white tiled stove",
+      "alt": "Apartment living room with striped sofas and a white tiled stove at Hotel Embassy, Karlovy Vary",
+      "source": "https://embassy.cz/en/accommodation/apartment",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1704x1278"
+    },
+    {
+      "file": "05-restaurant.jpg",
+      "shows": "Restaurant hall with a vaulted brick ceiling",
+      "alt": "Restaurant with a vaulted brick ceiling and red leather chairs at Hotel Embassy, Karlovy Vary",
+      "source": "https://embassy.cz/en/restaurant",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1173x880"
+    },
+    {
+      "file": "06-restaurant-stove.jpg",
+      "shows": "Restaurant tables beside a green tiled stove",
+      "alt": "Restaurant tables beside a green tiled stove at Hotel Embassy, Karlovy Vary",
+      "source": "https://embassy.cz/en",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1173x880"
+    },
+    {
+      "file": "07-reception.jpg",
+      "shows": "Reception desk and corridor",
+      "alt": "Bright reception with a desk and armchair at Hotel Embassy, Karlovy Vary",
+      "source": "https://embassy.cz/en",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1173x880"
+    },
+    {
+      "file": "08-bathroom.jpg",
+      "shows": "Marble bathroom with a shower and a bath",
+      "alt": "Marble bathroom with a glass shower and a bath at Hotel Embassy, Karlovy Vary",
+      "source": "https://embassy.cz/en/accommodation",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1173x880"
+    }
+  ],
+  "verify": [
+    "Pets: the hotel's restaurant page says they are not allowed, the town website calls the hotel pet-friendly; left out of the texts. Ask the hotel.",
+    "The hotel site calls the restaurant one of the oldest in Karlovy Vary; no independent source checked.",
+    "Coordinates come from OpenStreetMap; confirm the pin.",
+    "No spa or wellness is mentioned on the hotel's pages, so the kind is Hotel.",
+    "Photos: from the hotel's official website, use permitted by the property (confirmed by the user, 2026-12-30)."
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "kind": "WellnessHotel",
+  "place": "karlovy-vary",
+  "stars": 4,
+  "address": "Tržiště 31, 360 01 Karlovy Vary",
+  "latitude": 50.2230026,
+  "longitude": 12.8825404,
+  "website": "https://www.hotel-promenada.cz/en/",
+  "phone": "+420 353 225 648",
+  "email": "hotel@hotel-promenada.cz",
+  "name": {
+    "en": "Hotel Promenáda",
+    "cs": "Hotel Promenáda",
+    "de": "Hotel Promenáda",
+    "ru": "Hotel Promenáda",
+    "uk": "Hotel Promenáda"
+  },
+  "shortDescription": {
+    "en": "Run by the Pazderka family since 1997: a pool, a sauna and wine from the family winery.",
+    "cs": "Od roku 1997 ho vede rodina Pazderkových. Bazén, sauna a víno z vlastního vinařství.",
+    "de": "Seit 1997 von Familie Pazderka geführt: Pool, Sauna und Wein vom eigenen Weingut.",
+    "ru": "С 1997 года отель ведёт семья Паздерка: бассейн, сауна и вино со своей винодельни.",
+    "uk": "Із 1997 року готель веде родина Паздерка: басейн, сауна й вино з власної виноробні."
+  },
+  "seoDescription": {
+    "en": "Hotel Promenada, Karlovy Vary: family-run wellness hotel near the Hot Spring with a pool, sauna, French-inspired restaurant and its own garage.",
+    "cs": "Hotel Promenáda, Karlovy Vary: rodinný wellness hotel u Vřídla s bazénem, saunou, restaurací s francouzskou kuchyní a vlastní garáží.",
+    "de": "Hotel Promenáda in Karlsbad: familiengeführtes Wellnesshotel nahe dem Sprudel mit Pool, Sauna, französisch inspiriertem Restaurant und Garage.",
+    "ru": "Hotel Promenáda, Карловы Вары: семейный велнес-отель рядом с Вржидло, бассейн, сауна, ресторан с французской кухней и собственный гараж.",
+    "uk": "Hotel Promenáda, Карлові Вари: сімейний велнес-готель поруч із Вржидлом, басейн, сауна, ресторан із французькою кухнею та власний гараж."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Hotel Promenáda is a family-run wellness hotel at Tržiště 31, in the historic centre of Karlovy Vary, close to the Market Colonnade and the Hot Spring (Vřídlo). Svatopluk and Štěpánka Pazderka created it from two historic houses of the 16th and 17th centuries and have run it with their children since 1997."
+        ],
+        "cs": [
+          "Hotel Promenáda je rodinný wellness hotel na adrese Tržiště 31 v historickém centru Karlových Varů, blízko Tržní kolonády a Vřídla. Svatopluk a Štěpánka Pazderkovi ho vybudovali ze dvou historických domů ze 16. a 17. století a od roku 1997 ho vedou společně se svými dětmi."
+        ],
+        "de": [
+          "Das Hotel Promenáda ist ein familiengeführtes Wellnesshotel in der Straße Tržiště 31 im historischen Zentrum von Karlsbad (Karlovy Vary), nahe der Marktkolonnade und dem Sprudel (Vřídlo). Svatopluk und Štěpánka Pazderka haben es aus zwei historischen Häusern des 16. und 17. Jahrhunderts geschaffen und führen es seit 1997 zusammen mit ihren Kindern."
+        ],
+        "ru": [
+          "Hotel Promenáda — семейный велнес-отель по адресу Tržiště, 31, в историческом центре Карловых Вар, недалеко от Рыночной колоннады и Гейзера (Вржидло). Сватоплук и Штепанка Паздерка создали его из двух исторических домов XVI и XVII веков и с 1997 года ведут вместе с детьми."
+        ],
+        "uk": [
+          "Hotel Promenáda — сімейний велнес-готель за адресою Tržiště, 31, в історичному центрі Карлових Вар, неподалік від Ринкової колонади та Гейзера (Вржидло). Сватоплук і Штепанка Паздерка створили його з двох історичних будинків XVI та XVII століть і з 1997 року ведуть разом із дітьми."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Rooms and apartments",
+        "cs": "Pokoje a apartmány",
+        "de": "Zimmer und Apartments",
+        "ru": "Номера и апартаменты",
+        "uk": "Номери та апартаменти"
+      },
+      "paragraphs": {
+        "en": [
+          "The hotel has 20 double rooms and duplex suites, all air-conditioned and non-smoking, with WiFi, bathrobes and slippers. Some look out on the Hot Spring, others have a balcony over the garden.",
+          "Families can choose Apartments 35 in the house next door: 100-120 m2, two or three bedrooms, two bathrooms and a full kitchen with a washing machine. This house has no lift, and the minimum stay is two nights."
+        ],
+        "cs": [
+          "Hotel má 20 dvoulůžkových pokojů a mezonetová apartmá, vše klimatizované a nekuřácké, s Wi-Fi, župany a pantoflemi. Některé pokoje mají výhled na Vřídlo, jiné balkon do zahrady.",
+          "Pro rodiny jsou ve vedlejším domě Apartmány 35: 100-120 m², dvě nebo tři ložnice, dvě koupelny a plně vybavená kuchyň s pračkou. Tento dům nemá výtah a minimální délka pobytu jsou dvě noci."
+        ],
+        "de": [
+          "Das Hotel hat 20 Doppelzimmer und Maisonette-Suiten, alle klimatisiert und für Nichtraucher, mit WLAN, Bademänteln und Hausschuhen. Einige blicken auf den Sprudel, andere haben einen Balkon zum Garten.",
+          "Für Familien gibt es im Nachbarhaus die Apartments 35: 100-120 m², zwei oder drei Schlafzimmer, zwei Bäder und eine voll ausgestattete Küche mit Waschmaschine. Dieses Haus hat keinen Aufzug, der Mindestaufenthalt beträgt zwei Nächte."
+        ],
+        "ru": [
+          "В отеле 20 двухместных номеров и двухуровневые люксы, все с кондиционером, для некурящих, с Wi-Fi, халатами и тапочками. Одни выходят на Гейзер, у других есть балкон в сад.",
+          "Для семей в соседнем доме есть «Апартаменты 35»: 100-120 м², две или три спальни, две ванные и полностью оборудованная кухня со стиральной машиной. Лифта в этом доме нет, минимальный срок проживания — две ночи."
+        ],
+        "uk": [
+          "У готелі 20 двомісних номерів і дворівневі люкси, усі з кондиціонером, для некурців, з Wi-Fi, халатами й капцями. Одні виходять на Гейзер, інші мають балкон у сад.",
+          "Для сімей у сусідньому будинку є «Апартаменти 35»: 100-120 м², дві або три спальні, дві ванні кімнати та повністю обладнана кухня з пральною машиною. Ліфта в цьому будинку немає, мінімальний термін проживання — дві ночі."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Wellness",
+        "cs": "Wellness",
+        "de": "Wellness",
+        "ru": "Велнес",
+        "uk": "Велнес"
+      },
+      "paragraphs": {
+        "en": [
+          "The wellness area has a counter-current pool, a Finnish sauna, a steam bath, a whirlpool and a fitness room. Pool and sauna are free for hotel guests who book directly with the hotel. Massages are paid separately and need to be booked before arrival."
+        ],
+        "cs": [
+          "Ve wellness je bazén s protiproudem, finská sauna, parní lázeň, vířivka a fitness. Bazén a saunu mají zdarma hoteloví hosté, kteří si pobyt rezervují přímo u hotelu. Masáže se platí zvlášť a je potřeba je objednat před příjezdem."
+        ],
+        "de": [
+          "Der Wellnessbereich hat einen Pool mit Gegenstromanlage, eine finnische Sauna, ein Dampfbad, einen Whirlpool und einen Fitnessraum. Pool und Sauna sind für Hotelgäste kostenlos, die direkt beim Hotel buchen. Massagen sind extra zu bezahlen und vor der Anreise zu reservieren."
+        ],
+        "ru": [
+          "В велнес-зоне есть бассейн с противотоком, финская сауна, паровая баня, джакузи и фитнес-зал. Бассейн и сауна бесплатны для гостей отеля, которые бронируют напрямую. Массаж оплачивается отдельно, записаться нужно до приезда."
+        ],
+        "uk": [
+          "У велнес-зоні є басейн із протитечією, фінська сауна, парова лазня, джакузі та фітнес-зал. Басейн і сауна безкоштовні для гостей готелю, які бронюють напряму. Масаж оплачується окремо, записатися потрібно до приїзду."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Restaurant",
+        "cs": "Restaurace",
+        "de": "Restaurant",
+        "ru": "Ресторан",
+        "uk": "Ресторан"
+      },
+      "paragraphs": {
+        "en": [
+          "Mr. Pazderka, a former maitre d'hotel of the French restaurant at Grandhotel Pupp, leads the kitchen himself. The menu is international with a French accent, and the cellar has wines from the family winery in Bořetice, South Moravia. Tables are limited, so book ahead."
+        ],
+        "cs": [
+          "Kuchyni vede sám pan Pazderka, bývalý maître d’hôtel francouzské restaurace Grandhotelu Pupp. Jídelní lístek je mezinárodní s důrazem na francouzskou kuchyni a ve sklepě jsou i vína z rodinného vinařství v Bořeticích na jižní Moravě. Míst je málo, stůl si proto rezervujte předem."
+        ],
+        "de": [
+          "Die Küche leitet Herr Pazderka selbst, früher Maître d’hôtel im französischen Restaurant des Grandhotels Pupp. Die Karte ist international mit französischem Schwerpunkt, und im Keller lagern auch Weine vom Familienweingut in Bořetice in Südmähren. Die Plätze sind begrenzt, reservieren Sie daher im Voraus."
+        ],
+        "ru": [
+          "Кухней руководит сам пан Паздерка, бывший метрдотель французского ресторана Grandhotel Pupp. Меню международное, с акцентом на французскую кухню, а в погребе есть и вина семейной винодельни из Боржетице в Южной Моравии. Мест немного, поэтому столик лучше забронировать заранее."
+        ],
+        "uk": [
+          "Кухнею керує сам пан Паздерка, колишній метрдотель французького ресторану Grandhotel Pupp. Меню міжнародне, з акцентом на французьку кухню, а в погребі є й вина родинної виноробні з Боржетіце в Південній Моравії. Місць небагато, тож столик краще забронювати заздалегідь."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "Check-in is from 15:00 to 19:00 and check-out until 10:00. Reception closes at 19:00, so a later arrival must be agreed in advance. The hotel is in the restricted spa zone and emails guests how to drive in. The garage must be reserved, is about 1.8 m high and does not take cars with a roof box or bike rack. Pets are not allowed."
+        ],
+        "cs": [
+          "Příjezd od 15:00 do 19:00, odjezd do 10:00. Recepce zavírá v 19:00, pozdější příjezd je proto nutné domluvit předem. Hotel stojí v lázeňské zóně s omezeným vjezdem a pokyny k příjezdu posílá hostům e-mailem. Garáž je nutné rezervovat, je vysoká asi 1,8 m a nesmějí do ní auta se střešním boxem nebo nosičem kol. Domácí zvířata nejsou povolena."
+        ],
+        "de": [
+          "Check-in von 15:00 bis 19:00 Uhr, Check-out bis 10:00 Uhr. Die Rezeption schließt um 19:00 Uhr, eine spätere Ankunft muss vorher vereinbart werden. Das Hotel liegt in der Kurzone mit beschränkter Zufahrt und schickt seinen Gästen die Anfahrtshinweise per E-Mail. Die Garage muss reserviert werden, ist etwa 1,8 m hoch und nicht für Autos mit Dachbox oder Fahrradträger geeignet. Haustiere sind nicht erlaubt."
+        ],
+        "ru": [
+          "Заезд с 15:00 до 19:00, выезд до 10:00. Ресепшен закрывается в 19:00, поэтому о более позднем приезде нужно договориться заранее. Отель стоит в курортной зоне с ограниченным въездом и присылает гостям инструкции по электронной почте. Гараж нужно бронировать, его высота около 1,8 м, машины с багажником на крыше или креплением для велосипедов туда не пускают. С домашними животными нельзя."
+        ],
+        "uk": [
+          "Заїзд з 15:00 до 19:00, виїзд до 10:00. Рецепція зачиняється о 19:00, тож про пізніший приїзд потрібно домовитися заздалегідь. Готель стоїть у курортній зоні з обмеженим в’їздом і надсилає гостям інструкції електронною поштою. Гараж потрібно бронювати, його висота близько 1,8 м, автомобілі з багажником на даху або кріпленням для велосипедів туди не пускають. З домашніми тваринами не можна."
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "category": "Springs",
+      "title": {
+        "en": "Less than a minute to the spring",
+        "cs": "K prameni ani ne minuta",
+        "de": "Keine Minute bis zur Quelle",
+        "ru": "До источника меньше минуты",
+        "uk": "До джерела менше хвилини"
+      },
+      "text": {
+        "en": "The Charles IV Spring in the Market Colonnade is less than 60 m from the hotel, under a minute on foot, and the Hot Spring is about 2 minutes away. That makes an early cup before breakfast quite realistic.",
+        "cs": "Pramen Karla IV. v Tržní kolonádě je od hotelu necelých 60 m, tedy ani ne minutu pěšky, a k Vřídlu jsou to asi 2 minuty. Ranní pohárek ještě před snídaní je tak docela reálný plán.",
+        "de": "Die Quelle Karls IV. in der Marktkolonnade ist keine 60 m vom Hotel entfernt, also nicht einmal eine Minute zu Fuß, und bis zum Sprudel sind es etwa 2 Minuten. Ein früher Becher vor dem Frühstück ist damit gut machbar.",
+        "ru": "Источник Карла IV в Рыночной колоннаде меньше чем в 60 м от отеля, это даже не минута пешком, а до Гейзера около 2 минут. Так что выпить первую кружку ещё до завтрака вполне реально.",
+        "uk": "Джерело Карла IV у Ринковій колонаді менш ніж за 60 м від готелю, це навіть не хвилина пішки, а до Гейзера близько 2 хвилин. Тож випити перше горнятко ще до сніданку цілком реально."
+      }
+    },
+    {
+      "category": "Food",
+      "title": {
+        "en": "One of the best restaurants in town is downstairs",
+        "cs": "Jedna z nejlepších restaurací ve městě je přímo v hotelu",
+        "de": "Eines der besten Restaurants der Stadt ist im Haus",
+        "ru": "Один из лучших ресторанов города прямо в отеле",
+        "uk": "Один із найкращих ресторанів міста просто в готелі"
+      },
+      "text": {
+        "en": "In our opinion, the hotel's restaurant is one of the best in Karlovy Vary, and we are not alone: the Gault&Millau 2025 guide gave it two toques. The menu leans towards French cuisine. Book a table in advance, even if you are staying here: a room key is not a table reservation.",
+        "cs": "Podle nás patří hotelová restaurace k nejlepším v Karlových Varech a nejsme sami: průvodce Gault&Millau 2025 jí dal dvě čepice. Kuchyně má blízko k francouzské. Stůl si rezervujte předem, i když bydlíte přímo tady: klíč od pokoje jako rezervace neplatí.",
+        "de": "Für uns gehört das Hotelrestaurant zu den besten in Karlsbad, und damit sind wir nicht allein: Der Gault&Millau 2025 gab ihm zwei Hauben. Die Küche ist französisch geprägt. Reservieren Sie vorab, auch wenn Sie hier wohnen: Der Zimmerschlüssel gilt nicht als Tischreservierung.",
+        "ru": "На наш взгляд, ресторан отеля один из лучших в Карловых Варах, и так думаем не только мы: гид Gault&Millau 2025 дал ему два колпака. Кухня здесь ближе к французской. Столик лучше забронировать заранее, даже если вы живёте в этом отеле: ключ от номера бронь не заменяет.",
+        "uk": "На нашу думку, ресторан готелю один із найкращих у Карлових Варах, і так вважаємо не лише ми: гід Gault&Millau 2025 дав йому два ковпаки. Кухня тут ближча до французької. Столик краще забронювати заздалегідь, навіть якщо ви живете в цьому готелі: ключ від номера бронювання не замінює."
+      }
+    },
+    {
+      "category": "Practical",
+      "title": {
+        "en": "Read the email before you drive in",
+        "cs": "Než vyrazíte autem, přečtěte si e-mail",
+        "de": "Erst die E-Mail lesen, dann losfahren",
+        "ru": "Сначала письмо, потом за руль",
+        "uk": "Спочатку лист, потім за кермо"
+      },
+      "text": {
+        "en": "Security bollards close the spa zone to cars, so the hotel emails you how to drive through. Read it before you leave, and reserve the garage too: it is about 1.8 m high and does not take cars with a roof box or bike rack. Bollards are poor listeners, so it is no use arguing with them on the spot.",
+        "cs": "Vjezd do lázeňské zóny uzavírají bezpečnostní sloupky, hotel vám proto e-mailem pošle návod, jak projet. Přečtěte si ho před odjezdem a rezervujte si i garáž: je vysoká asi 1,8 m a nesmějí do ní auta se střešním boxem ani nosičem kol. Sloupky na místě nepřemluvíte, už to mají v povaze.",
+        "de": "Poller sperren die Kurzone für Autos, deshalb schickt Ihnen das Hotel per E-Mail, wie Sie durchkommen. Lesen Sie sie vor der Abfahrt und reservieren Sie auch die Garage: Sie ist etwa 1,8 m hoch und nichts für Autos mit Dachbox oder Fahrradträger. Mit Pollern lässt sich vor Ort schlecht verhandeln.",
+        "ru": "Въезд в курортную зону закрывают столбики, поэтому отель присылает по почте инструкцию, как проехать. Прочитайте её до выезда и забронируйте гараж: его высота около 1,8 м, машины с боксом на крыше или креплением для велосипедов туда не пускают. Уговорить столбики на месте не выйдет: характер у них твёрдый.",
+        "uk": "В’їзд до курортної зони закривають стовпчики, тому готель надсилає поштою інструкцію, як проїхати. Прочитайте її до виїзду й забронюйте гараж: його висота близько 1,8 м, автомобілі з боксом на даху або кріпленням для велосипедів туди не пускають. Умовити стовпчики на місці не вийде: характер у них твердий."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-exterior-evening.jpg",
+      "shows": "Hotel facade with its lit sign in the evening",
+      "alt": "Facade with its lit sign in the evening at Hotel Promenada, Karlovy Vary",
+      "source": "https://www.hotel-promenada.cz/en/restaurant/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "02-room-timber-wall.jpg",
+      "shows": "Room with a timber-framed wall",
+      "alt": "Room with a double bed and a timber-framed wall at Hotel Promenada, Karlovy Vary",
+      "source": "https://www.hotel-promenada.cz/en/restaurant/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "03-superior-room.jpg",
+      "shows": "Superior room with a brown bed and a red sofa",
+      "alt": "Superior room with a brown bed and a red sofa at Hotel Promenada, Karlovy Vary",
+      "source": "https://www.hotel-promenada.cz/en/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "04-restaurant.jpg",
+      "shows": "Restaurant hall with laid tables",
+      "alt": "Restaurant hall with arches and laid tables at Hotel Promenada, Karlovy Vary",
+      "source": "https://www.hotel-promenada.cz/en/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "05-pool.jpg",
+      "shows": "Indoor pool with a mosaic column",
+      "alt": "Indoor pool with a mosaic column and a painted wall at Hotel Promenada, Karlovy Vary",
+      "source": "https://www.hotel-promenada.cz/en/restaurant/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "06-breakfast-room.jpg",
+      "shows": "Two-storey breakfast room with arches",
+      "alt": "Two-storey breakfast room with white arches at Hotel Promenada, Karlovy Vary",
+      "source": "https://www.hotel-promenada.cz/en/restaurant/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "07-lobby.jpg",
+      "shows": "Lobby with a wooden cabinet and an armchair",
+      "alt": "Lobby with a carved wooden cabinet and an armchair at Hotel Promenada, Karlovy Vary",
+      "source": "https://www.hotel-promenada.cz/en/restaurant/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    },
+    {
+      "file": "08-bathroom.jpg",
+      "shows": "Bathroom with a bath and a separate shower",
+      "alt": "Bathroom with a bath and a separate shower at Hotel Promenada, Karlovy Vary",
+      "source": "https://www.hotel-promenada.cz/en/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    }
+  ],
+  "verify": [
+    "Stars: 4 from OpenStreetMap; the hotel's own pages read do not state it.",
+    "The site counts the suites differently: 2 family suites or apartments on most pages, 5 family suites on the Family hotel page; the text gives no number.",
+    "Coordinates come from OpenStreetMap; confirm the pin.",
+    "Photos: from the hotel's official website, use permitted by the property (confirmed by the user, 2026-12-30)."
+  ]
+}

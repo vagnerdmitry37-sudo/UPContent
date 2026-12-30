@@ -1,0 +1,313 @@
+{
+  "kind": "MedicalSpa",
+  "place": "karlovy-vary",
+  "stars": 4,
+  "address": "I. P. Pavlova 2001/11, 360 01 Karlovy Vary",
+  "latitude": 50.2287723,
+  "longitude": 12.87721,
+  "website": "https://www.thermal.cz/en/",
+  "phone": "+420 359 001 111",
+  "email": "reservation@thermal.cz",
+  "name": {
+    "en": "Hotel Thermal",
+    "cs": "Hotel Thermal",
+    "de": "Hotel Thermal",
+    "ru": "Hotel Thermal",
+    "uk": "Hotel Thermal"
+  },
+  "shortDescription": {
+    "en": "The film festival's home since 1977, with a 38 °C outdoor pool of hot spring water.",
+    "cs": "Od roku 1977 domov filmového festivalu. Venkovní bazén s termální vodou má 38 °C.",
+    "de": "Seit 1977 Zentrum des Filmfestivals, mit 38 °C warmem Thermalbecken im Freien.",
+    "ru": "Главная площадка кинофестиваля с 1977 года и открытый термальный бассейн, 38 °C.",
+    "uk": "Головний майданчик кінофестивалю з 1977 року й відкритий термальний басейн, 38 °C."
+  },
+  "seoDescription": {
+    "en": "Hotel Thermal, Karlovy Vary: spa hotel and home of the film festival, with outdoor thermal pools, sauna world, medical spa care and views of the town.",
+    "cs": "Hotel Thermal, Karlovy Vary: lázeňský hotel a centrum filmového festivalu s venkovními termálními bazény, saunovým světem a lékařskou péčí.",
+    "de": "Hotel Thermal in Karlsbad: Kurhotel und Zentrum des Filmfestivals mit Thermalbecken im Freien, Saunawelt, medizinischer Betreuung und Stadtblick.",
+    "ru": "Отель Thermal, Карловы Вары: курортный отель и центр кинофестиваля, открытые термальные бассейны, мир саун, лечение под наблюдением врачей.",
+    "uk": "Готель Thermal, Карлові Вари: курортний готель і центр кінофестивалю, відкриті термальні басейни, світ саун, лікування під наглядом лікарів."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "Hotel Thermal is a large spa hotel at I. P. Pavlova 2001/11 in Karlovy Vary, by the Teplá river. It was designed by the architects Mr. and Mrs. Machonin, mixes Brutalism with the international style and was built between 1968 and 1977. Since 1977 it has been the main venue of the Karlovy Vary International Film Festival."
+        ],
+        "cs": [
+          "Hotel Thermal je velký lázeňský hotel v ulici I. P. Pavlova 2001/11 v Karlových Varech, u řeky Teplé. Navrhli ho manželé Machoninovi, spojuje brutalismus s mezinárodním stylem a stavěl se v letech 1968 až 1977. Od roku 1977 je hlavním dějištěm Mezinárodního filmového festivalu Karlovy Vary."
+        ],
+        "de": [
+          "Das Hotel Thermal ist ein großes Kurhotel in der Straße I. P. Pavlova 2001/11 in Karlsbad (Karlovy Vary), am Fluss Teplá. Entworfen hat es das Architektenpaar Machonin; das Gebäude verbindet Brutalismus mit dem Internationalen Stil und entstand von 1968 bis 1977. Seit 1977 ist es der Hauptort des Internationalen Filmfestivals Karlsbad."
+        ],
+        "ru": [
+          "Отель Thermal — большой курортный отель на улице I. P. Pavlova, 2001/11, в Карловых Варах, у реки Тепла. Его спроектировали супруги-архитекторы Махонины, здание сочетает брутализм и интернациональный стиль и строилось с 1968 по 1977 год. С 1977 года здесь проходит Международный кинофестиваль в Карловых Варах."
+        ],
+        "uk": [
+          "Готель Thermal — великий курортний готель на вулиці I. P. Pavlova, 2001/11, у Карлових Варах, біля річки Тепла. Його спроєктувало подружжя архітекторів Махоніних, будівля поєднує бруталізм та інтернаціональний стиль і зводилася з 1968 до 1977 року. З 1977 року тут проходить Міжнародний кінофестиваль у Карлових Варах."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Pools and saunas",
+        "cs": "Bazény a sauny",
+        "de": "Pools und Saunen",
+        "ru": "Бассейны и сауны",
+        "uk": "Басейни та сауни"
+      },
+      "paragraphs": {
+        "en": [
+          "The outdoor pools above the town are open all year. One of them holds only hot spring water at 38 °C, and the hotel advises staying in it for no longer than 20 minutes at a time. The sauna world next to it has Finnish, salt, tropical and herbal saunas and is visited without swimwear. The hotel also has its own indoor wellness centre with a pool, whirlpool, sauna and steam bath."
+        ],
+        "cs": [
+          "Venkovní bazény nad městem jsou otevřené celý rok. V jednom z nich je jen termální voda o teplotě 38 °C a hotel doporučuje zůstat v něm najednou nejvýš 20 minut. Vedlejší saunový svět má finskou, solnou, tropickou a bylinkovou saunu a chodí se do něj bez plavek. Hotel má také vlastní vnitřní wellness centrum s bazénem, vířivkou, saunou a parní lázní."
+        ],
+        "de": [
+          "Die Außenbecken über der Stadt sind das ganze Jahr geöffnet. Eines davon ist nur mit 38 °C warmem Thermalwasser gefüllt; das Hotel empfiehlt, jeweils höchstens 20 Minuten darin zu bleiben. Die Saunawelt daneben hat eine finnische, eine Salz-, eine Tropen- und eine Kräutersauna und ist textilfrei. Im Haus gibt es außerdem ein eigenes Wellnesscenter mit Pool, Whirlpool, Sauna und Dampfbad."
+        ],
+        "ru": [
+          "Открытые бассейны над городом работают круглый год. В одном из них только термальная вода температурой 38 °C, и отель советует находиться в ней не дольше 20 минут подряд. Рядом — мир саун: финская, соляная, тропическая и травяная; туда ходят без купальников. В самом отеле есть и свой крытый велнес-центр с бассейном, джакузи, сауной и паровой баней."
+        ],
+        "uk": [
+          "Відкриті басейни над містом працюють цілий рік. В одному з них лише термальна вода температурою 38 °C, і готель радить бути в ній не довше ніж 20 хвилин поспіль. Поруч — світ саун: фінська, соляна, тропічна та трав’яна; туди ходять без купальників. У самому готелі є і власний критий велнес-центр із басейном, джакузі, сауною та паровою лазнею."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Spa treatment",
+        "cs": "Lázeňská léčba",
+        "de": "Kur und Anwendungen",
+        "ru": "Курортное лечение",
+        "uk": "Курортне лікування"
+      },
+      "paragraphs": {
+        "en": [
+          "The hotel is authorised to provide health services. The Therapeutic Stay starts with a medical check-up and a laboratory examination, and includes a treatment plan, the drinking cure and 18 treatments a week. Treatments include thermal, carbon dioxide and peat baths, massages, electrotherapy and exercise.",
+          "According to the hotel, it treats metabolic diseases, digestive disorders and problems of the spine and joints. Some conditions rule out spa treatment, so ask a doctor before you book."
+        ],
+        "cs": [
+          "Hotel má oprávnění poskytovat zdravotní služby. Léčebný pobyt začíná lékařskou prohlídkou a laboratorním vyšetřením a zahrnuje léčebný plán, pitnou kúru a 18 procedur týdně. Mezi procedury patří termální, uhličité a rašelinové koupele, masáže, elektroterapie a cvičení.",
+          "Podle hotelu se zde léčí nemoci látkové výměny, potíže trávicího ústrojí a problémy páteře a kloubů. Při některých onemocněních lázeňská léčba není možná, poraďte se proto před rezervací s lékařem."
+        ],
+        "de": [
+          "Das Hotel ist zur Erbringung von Gesundheitsleistungen zugelassen. Der Kuraufenthalt beginnt mit einer ärztlichen Untersuchung und Laborwerten und umfasst einen Behandlungsplan, die Trinkkur und 18 Anwendungen pro Woche. Dazu gehören Thermal-, Kohlensäure- und Moorbäder, Massagen, Elektrotherapie und Bewegungsübungen.",
+          "Nach Angaben des Hotels werden hier Stoffwechselerkrankungen, Verdauungsbeschwerden und Probleme der Wirbelsäule und der Gelenke behandelt. Bei manchen Erkrankungen ist eine Kur nicht möglich, fragen Sie daher vor der Buchung einen Arzt."
+        ],
+        "ru": [
+          "Отель имеет разрешение на оказание медицинских услуг. Лечебная программа начинается с осмотра врача и лабораторных анализов и включает план лечения, питьевое лечение и 18 процедур в неделю. Среди процедур — термальные, углекислые и торфяные ванны, массажи, электротерапия и гимнастика.",
+          "По словам отеля, здесь лечат болезни обмена веществ, нарушения пищеварения и проблемы позвоночника и суставов. При некоторых заболеваниях курортное лечение противопоказано, поэтому до бронирования посоветуйтесь с врачом."
+        ],
+        "uk": [
+          "Готель має дозвіл на надання медичних послуг. Лікувальна програма починається з огляду лікаря та лабораторних аналізів і охоплює план лікування, питне лікування та 18 процедур на тиждень. Серед процедур — термальні, вуглекислі й торф’яні ванни, масажі, електротерапія та гімнастика.",
+          "За словами готелю, тут лікують хвороби обміну речовин, порушення травлення та проблеми хребта й суглобів. За деяких захворювань курортне лікування протипоказане, тож перед бронюванням порадьтеся з лікарем."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Rooms and restaurants",
+        "cs": "Pokoje a restaurace",
+        "de": "Zimmer und Restaurants",
+        "ru": "Номера и рестораны",
+        "uk": "Номери та ресторани"
+      },
+      "paragraphs": {
+        "en": [
+          "Rooms range from doubles to family and superior suites. They are air-conditioned, have WiFi, and some still have armchairs designed by the hotel's architects. The varyo restaurant by the pools serves Czech and international dishes, the Film Cafe is in the lobby, and the Thermal 77 wine bar keeps its original interior."
+        ],
+        "cs": [
+          "Na výběr jsou dvoulůžkové pokoje i rodinná a luxusnější apartmá. Mají klimatizaci a Wi-Fi a v některých stojí křesla, která navrhli architekti hotelu. Restaurace varyo u bazénů nabízí českou i mezinárodní kuchyni, Film Café je v lobby a vinárna Thermal 77 si zachovala původní interiér."
+        ],
+        "de": [
+          "Zur Wahl stehen Doppelzimmer sowie Familien- und Superior-Suiten. Sie haben Klimaanlage und WLAN, und in einigen stehen noch Sessel, die die Architekten des Hotels entworfen haben. Das Restaurant varyo an den Pools serviert tschechische und internationale Gerichte, das Film Café liegt in der Lobby, und die Weinbar Thermal 77 hat ihre Originaleinrichtung behalten."
+        ],
+        "ru": [
+          "На выбор — двухместные номера, семейные и улучшенные люксы. В них есть кондиционер и Wi-Fi, а в некоторых стоят кресла, созданные архитекторами отеля. Ресторан varyo у бассейнов предлагает чешскую и международную кухню, Film Café находится в лобби, а винный бар Thermal 77 сохранил первоначальный интерьер."
+        ],
+        "uk": [
+          "На вибір — двомісні номери, сімейні та покращені люкси. У них є кондиціонер і Wi-Fi, а в деяких стоять крісла, створені архітекторами готелю. Ресторан varyo біля басейнів пропонує чеську та міжнародну кухню, Film Café розташоване в лобі, а винний бар Thermal 77 зберіг первісний інтер’єр."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "Parking is paid; the garage is only 1.8 m high, and the car park is not available during the film festival. There are charging stations for electric cars. Many rooms are dog-friendly, but pets are not allowed in the Suite Superior."
+        ],
+        "cs": [
+          "Parkování je placené, garáž má výšku jen 1,8 m a během filmového festivalu parkoviště není k dispozici. U hotelu jsou nabíjecí stanice pro elektromobily. Do mnoha pokojů smíte se psem, do Suite Superior však zvířata nesmějí."
+        ],
+        "de": [
+          "Parken ist kostenpflichtig, die Garage ist nur 1,8 m hoch, und während des Filmfestivals stehen die Parkplätze nicht zur Verfügung. Für Elektroautos gibt es Ladestationen. In vielen Zimmern sind Hunde erlaubt, in der Suite Superior sind Haustiere nicht gestattet."
+        ],
+        "ru": [
+          "Парковка платная, высота гаража всего 1,8 м, а во время кинофестиваля парковка недоступна. Есть зарядные станции для электромобилей. Во многие номера можно с собакой, но в Suite Superior с животными нельзя."
+        ],
+        "uk": [
+          "Парковка платна, висота гаража лише 1,8 м, а під час кінофестивалю парковка недоступна. Є зарядні станції для електромобілів. У багато номерів можна із собакою, але до Suite Superior з тваринами не можна."
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "category": "Springs",
+      "title": {
+        "en": "Swim here, drink six minutes away",
+        "cs": "Koupat se tady, pít o šest minut dál",
+        "de": "Hier baden, sechs Minuten weiter trinken",
+        "ru": "Купаться здесь, пить в шести минутах",
+        "uk": "Купатися тут, пити за шість хвилин"
+      },
+      "text": {
+        "en": "One outdoor pool is filled only with hot spring water, but it is for bathing. To drink, walk to the Snake Spring in the Park Colonnade, about 480 m or 6 minutes on foot. Please don't swap the two: the Snake Spring is far too small for swimming.",
+        "cs": "Jeden z venkovních bazénů je napuštěný jen termální vodou, ta je ale na koupání. Napít se můžete u Hadího pramene v Sadové kolonádě, asi 480 m neboli 6 minut pěšky. Jen si to nespleťte: na plavání je Hadí pramen přece jen malý.",
+        "de": "Eines der Außenbecken ist nur mit Thermalwasser gefüllt, doch das ist zum Baden da. Zum Trinken gehen Sie zur Schlangenquelle in der Parkkolonnade, etwa 480 m oder 6 Minuten zu Fuß. Bitte nicht verwechseln: Zum Schwimmen ist die Schlangenquelle viel zu klein.",
+        "ru": "Один из открытых бассейнов наполнен только термальной водой, но она для купания. Пить идите к Змеиному источнику в Садовой колоннаде: около 480 м, или 6 минут пешком. Главное, не перепутать: для заплыва Змеиный источник маловат.",
+        "uk": "Один із відкритих басейнів наповнений лише термальною водою, але вона для купання. Пити йдіть до Зміїного джерела в Садовій колонаді: близько 480 м, або 6 хвилин пішки. Головне, не переплутати: для запливу Зміїне джерело замале."
+      }
+    },
+    {
+      "category": "Location",
+      "title": {
+        "en": "Christmas tree and mulled wine at the door",
+        "cs": "Vánoční strom a svařák hned u hotelu",
+        "de": "Christbaum und Glühwein vor der Tür",
+        "ru": "Главная ёлка города и глинтвейн у входа",
+        "uk": "Головна ялинка міста й глінтвейн біля входу"
+      },
+      "text": {
+        "en": "In Advent, the town's Christmas tree stands on the square right in front of the hotel, a few steps from the door, so you can leave your own at home. Around it is a small Christmas market with mulled wine and local food. The main market, by the Mill Colonnade, is 10-12 minutes away on foot.",
+        "cs": "V adventu stojí městský vánoční strom na náměstí přímo před hotelem, pár kroků od vchodu, takže ten svůj můžete nechat doma. Kolem něj je menší vánoční trh se svařákem a místními dobrotami. Hlavní trhy u Mlýnské kolonády jsou 10-12 minut pěšky.",
+        "de": "Im Advent steht der Christbaum der Stadt auf dem Platz direkt vor dem Hotel, ein paar Schritte vom Eingang; Ihren eigenen können Sie also zu Hause lassen. Rundherum gibt es einen kleinen Weihnachtsmarkt mit Glühwein und regionalem Essen. Der große Markt an der Mühlbrunnkolonnade ist 10-12 Minuten zu Fuß entfernt.",
+        "ru": "Перед Рождеством и Новым годом главную ёлку города ставят на площади прямо перед отелем, в нескольких шагах от входа, так что свою можно не везти. Рядом работает небольшая ярмарка: киоски с глинтвейном и местной едой. До главной ярмарки у Мельничной колоннады 10-12 минут пешком.",
+        "uk": "Перед Різдвом і Новим роком головну ялинку міста ставлять на площі просто перед готелем, за кілька кроків від входу, тож свою можна не везти. Поруч працює невеликий ярмарок: кіоски з глінтвейном і місцевою їжею. До головного ярмарку біля Млинської колонади 10-12 хвилин пішки."
+      }
+    },
+    {
+      "category": "Food",
+      "title": {
+        "en": "Food festivals in front of the hotel",
+        "cs": "Festivaly jídla přímo před hotelem",
+        "de": "Food-Festivals direkt vor dem Hotel",
+        "ru": "Фестивали еды прямо перед отелем",
+        "uk": "Фестивалі їжі просто перед готелем"
+      },
+      "text": {
+        "en": "The square in front of the hotel is a regular festival ground, and many of the events are about food. Before you travel, look up what is on during your stay: you may find dinner a few steps from the door. If you come for peace and quiet, check the dates too.",
+        "cs": "Na náměstí před hotelem se často konají festivaly a mnohé z nich jsou o jídle. Před cestou se podívejte, co se tu během vašeho pobytu chystá: večeři pak možná najdete pár kroků od vchodu. Termíny si ověřte i tehdy, když jedete hlavně za klidem.",
+        "de": "Auf dem Platz vor dem Hotel finden oft Festivals statt, und bei vielen geht es ums Essen. Schauen Sie vor der Reise nach, was während Ihres Aufenthalts geplant ist: Vielleicht wartet das Abendessen ein paar Schritte vom Eingang. Auch wer vor allem Ruhe sucht, sollte die Termine prüfen.",
+        "ru": "На площади перед отелем часто проходят фестивали, и многие из них посвящены еде. Перед поездкой посмотрите, что запланировано на ваши даты: возможно, ужин найдётся в нескольких шагах от входа. Если едете за тишиной, даты тоже стоит проверить.",
+        "uk": "На площі перед готелем часто відбуваються фестивалі, і багато з них присвячені їжі. Перед поїздкою подивіться, що заплановано на ваші дати: можливо, вечеря знайдеться за кілька кроків від входу. Якщо їдете по тишу, дати теж варто перевірити."
+      }
+    },
+    {
+      "category": "Practical",
+      "title": {
+        "en": "Film festival? Come without a car",
+        "cs": "Filmový festival? Přijeďte bez auta",
+        "de": "Filmfestival? Kommen Sie ohne Auto",
+        "ru": "Едете на кинофестиваль? Лучше без машины",
+        "uk": "Їдете на кінофестиваль? Краще без авто"
+      },
+      "text": {
+        "en": "The hotel is the main venue of the film festival, and its garage and car park are not available on those days. If you stay here then, come by train or bus, or find a parking space elsewhere before you set off. The red carpet is for people, not for cars.",
+        "cs": "Hotel je hlavním dějištěm filmového festivalu a v těchto dnech není jeho garáž ani parkoviště k dispozici. Pokud tu v té době bydlíte, přijeďte vlakem nebo autobusem, nebo si před cestou najděte parkování jinde. Červený koberec je pro lidi, ne pro auta.",
+        "de": "Das Hotel ist der Hauptort des Filmfestivals, und an diesen Tagen stehen Garage und Parkplatz nicht zur Verfügung. Wenn Sie dann hier wohnen, kommen Sie mit Bahn oder Bus oder suchen Sie sich vor der Abfahrt einen anderen Parkplatz. Der rote Teppich ist für Menschen da, nicht für Autos.",
+        "ru": "Отель — главная площадка кинофестиваля, и в эти дни его гараж и парковка недоступны. Если вы живёте здесь в это время, приезжайте на поезде или автобусе либо заранее найдите другую стоянку. Красная дорожка всё-таки для людей, а не для машин.",
+        "uk": "Готель — головний майданчик кінофестивалю, і в ці дні його гараж і парковка недоступні. Якщо ви мешкаєте тут у цей час, приїздіть потягом чи автобусом або заздалегідь знайдіть іншу стоянку. Червона доріжка все-таки для людей, а не для автомобілів."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-exterior-evening.jpg",
+      "shows": "Hotel tower and round hall by the river in the evening",
+      "alt": "Lit tower above the river in the evening at Hotel Thermal, Karlovy Vary",
+      "source": "https://www.thermal.cz/en/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1600x1200"
+    },
+    {
+      "file": "02-outdoor-pool.jpg",
+      "shows": "Outdoor pool with the hotel tower behind it",
+      "alt": "Outdoor pool with the hotel tower behind it at Hotel Thermal, Karlovy Vary",
+      "source": "https://www.thermal.cz/en/rooms",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1440x1080"
+    },
+    {
+      "file": "03-superior-room.jpg",
+      "shows": "Superior room with a window view",
+      "alt": "White Superior room with a window view at Hotel Thermal, Karlovy Vary",
+      "source": "https://www.thermal.cz/en/rooms",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1440x1080"
+    },
+    {
+      "file": "04-suite-bedroom.jpg",
+      "shows": "Suite bedroom with a large window",
+      "alt": "Suite bedroom with a large window at Hotel Thermal, Karlovy Vary",
+      "source": "https://www.thermal.cz/en/rooms",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1125x844"
+    },
+    {
+      "file": "05-suite-view.jpg",
+      "shows": "Two armchairs by a window over the town",
+      "alt": "Two leather armchairs by a window over the town at Hotel Thermal, Karlovy Vary",
+      "source": "https://www.thermal.cz/ru/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1821x1366"
+    },
+    {
+      "file": "06-wellness-pool.jpg",
+      "shows": "Indoor wellness pool with loungers",
+      "alt": "Indoor wellness pool with a row of loungers at Hotel Thermal, Karlovy Vary",
+      "source": "https://www.thermal.cz/en/rooms",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1440x1080"
+    },
+    {
+      "file": "07-buffet.jpg",
+      "shows": "Restaurant buffet",
+      "alt": "Restaurant buffet with red counters at Hotel Thermal, Karlovy Vary",
+      "source": "https://www.thermal.cz/en/spa-vacation",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "1156x867"
+    },
+    {
+      "file": "08-grand-hall.jpg",
+      "shows": "Grand Hall with red seats",
+      "alt": "Grand Hall with rows of red seats at Hotel Thermal, Karlovy Vary",
+      "source": "https://www.thermal.cz/en/",
+      "photographer": null,
+      "license": "Property photo from the hotel's official website; use permitted by the property (confirmed by the user, 2026-12-30)",
+      "size": "2000x1500"
+    }
+  ],
+  "verify": [
+    "Coordinates come from OpenStreetMap (the hotel's own GPS, 50.2295208, 12.8758186, is given for the car park); confirm the pin.",
+    "The festival itself is older than the hotel: 1977 is the year the hotel became its main venue.",
+    "Access to the outdoor pools and saunas depends on the room and package (2 hours per night, or unlimited); left out of the texts because offers change.",
+    "Check-in and check-out times were not found on the pages read; left out.",
+    "Photos: from the hotel's official website, use permitted by the property (confirmed by the user, 2026-12-30)."
+  ]
+}

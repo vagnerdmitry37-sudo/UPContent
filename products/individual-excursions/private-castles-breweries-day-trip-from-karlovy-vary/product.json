@@ -1,0 +1,572 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "loket",
+    "becov-nad-teplou",
+    "chyse"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": [
+    "standard-car",
+    "minivan"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 250,
+    "USD": 278,
+    "CZK": 6200
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "activeFrom": "2027-05-01",
+    "activeTo": "2027-09-30",
+    "weekdayDepartures": [
+      {
+        "day": "Tuesday",
+        "departureTime": "09:30"
+      },
+      {
+        "day": "Wednesday",
+        "departureTime": "09:30"
+      },
+      {
+        "day": "Thursday",
+        "departureTime": "09:30"
+      },
+      {
+        "day": "Friday",
+        "departureTime": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "departureTime": "09:30"
+      },
+      {
+        "day": "Sunday",
+        "departureTime": "09:30"
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "castles day trip from Karlovy Vary",
+    "cs": "výlet na hrady a zámky z Karlových Varů",
+    "de": "Burgen und Schlösser ab Karlsbad",
+    "ru": "замки из Карловых Вар",
+    "uk": "замки з Карлових Вар"
+  },
+  "name": {
+    "en": "Private 3 Castles & 2 Breweries Day Trip from Karlovy Vary",
+    "cs": "Soukromý výlet z Karlových Varů: 3 hrady a zámky, 2 pivovary",
+    "de": "Privater Ausflug ab Karlsbad: 3 Burgen, 2 Brauereien",
+    "ru": "Индивидуальная поездка из Карловых Вар: 3 замка, 2 пивоварни",
+    "uk": "Індивідуальна поїздка з Карлових Вар: 3 замки, 2 пивоварні"
+  },
+  "shortDescription": {
+    "en": "Old prison cells, a golden shrine once buried under a chapel and beer where it is brewed.",
+    "cs": "Staré vězení, zlatý poklad ukrytý pod podlahou kaple a pivo přímo tam, kde se vaří.",
+    "de": "Alte Kerkerzellen, ein Goldschrein unter dem Kapellenboden und Bier frisch vom Brauer.",
+    "ru": "Старая тюрьма, золотой ларец из-под пола часовни и пиво там, где его варят.",
+    "uk": "Стара в’язниця, золота скриня з-під підлоги каплиці та пиво там, де його варять."
+  },
+  "seoDescription": {
+    "en": "Castles day trip from Karlovy Vary by private car: Loket, the Becov reliquary and Chyse, with two brewery stops and hotel pickup. Book your private car.",
+    "cs": "Výlet na hrady a zámky z Karlových Varů: Loket, relikviář v Bečově, Chyše a dva pivovary. Odvoz od hotelu soukromým vozem. Rezervujte si vůz s řidičem.",
+    "de": "Burgen und Schlösser ab Karlsbad: Loket, der Schrein in Petschau, Chyše und zwei Brauereien, mit Abholung am Hotel. Jetzt Auto mit Fahrer buchen.",
+    "ru": "Замки из Карловых Вар за один день: Локет, реликварий в Бечове, Хише и две пивоварни. Водитель заберёт вас у отеля. Забронируйте автомобиль.",
+    "uk": "Замки з Карлових Вар за один день: Локет, релікварій у Бечові, Хише та дві пивоварні. Водій забере вас біля готелю. Забронюйте автомобіль."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This private castles day trip from Karlovy Vary takes you to three very different places in one day: the medieval castle of Loket, the castle and chateau of Becov nad Teplou, and the family chateau of Chyse. Two of the stops also have a brewery with its own restaurant.",
+          "The car and driver are only for you and your travel companions, so everyone can have a beer."
+        ],
+        "cs": [
+          "Tento soukromý výlet na hrady a zámky z Karlových Varů vás během jednoho dne zavede na tři velmi odlišná místa: na středověký hrad Loket, na hrad a zámek Bečov nad Teplou a na rodinný zámek Chyše. Na dvou zastávkách je i pivovar s vlastní restaurací.",
+          "Vůz s řidičem je jen pro vás a vaše spolucestující, takže si pivo může dát každý."
+        ],
+        "de": [
+          "Dieser private Ausflug zu Burgen und Schlössern ab Karlsbad (Karlovy Vary) führt Sie an einem Tag an drei ganz unterschiedliche Orte: zur mittelalterlichen Burg Loket, zu Burg und Schloss Petschau (Bečov nad Teplou) und zum Familienschloss Chyše. An zwei Stationen gibt es auch eine Brauerei mit eigenem Restaurant.",
+          "Auto und Fahrer sind nur für Sie und Ihre Mitreisenden da, so können alle ein Bier trinken."
+        ],
+        "ru": [
+          "За один день вы увидите три совсем разных замка недалеко от Карловых Вар: средневековый Локет, крепость и дворец в Бечове-над-Теплой и родовой замок Хише. В двух местах есть и пивоварня с собственным рестораном.",
+          "Автомобиль с водителем забронирован только для вас и ваших спутников, поэтому пиво могут попробовать все."
+        ],
+        "uk": [
+          "За один день ви побачите три зовсім різні замки неподалік від Карлових Вар: середньовічний Локет, фортецю й палац у Бечові-над-Теплою та родовий замок Хише. У двох місцях є й пивоварня з власним рестораном.",
+          "Автомобіль із водієм заброньовано лише для вас і ваших супутників, тож пиво можуть скуштувати всі."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Loket: a castle above the river",
+        "cs": "Loket: hrad nad Ohří",
+        "de": "Loket: eine Burg über der Eger",
+        "ru": "Локет: замок над рекой",
+        "uk": "Локет: замок над річкою"
+      },
+      "paragraphs": {
+        "en": [
+          "Loket Castle stands on a granite rock in a bend of the Ohre river. Its museum shows a piece of a meteorite that, legend says, is a burgrave turned to iron. In the 19th century the castle became a prison, and its cold cells can still be visited.",
+          "In the town below, the St. Florian family brewery serves its own light and dark lagers in its restaurant."
+        ],
+        "cs": [
+          "Hrad Loket stojí na žulové skále v ohybu řeky Ohře. V muzeu je kus meteoritu, který je podle pověsti purkrabím proměněným v železo. V 19. století se z hradu stalo vězení a jeho studené cely si můžete prohlédnout dodnes.",
+          "Ve městě pod hradem čepuje rodinný pivovar Svatý Florian ve své restauraci vlastní světlé i tmavé ležáky."
+        ],
+        "de": [
+          "Die Burg Loket steht auf einem Granitfelsen in einer Schleife der Eger. Im Museum liegt ein Stück eines Meteoriten, der Legende nach ein zu Eisen verwandelter Burggraf. Im 19. Jahrhundert wurde die Burg zum Gefängnis, dessen kalte Zellen man heute noch besichtigen kann.",
+          "In der Stadt unterhalb der Burg schenkt die Familienbrauerei St. Florian in ihrem Restaurant eigenes helles und dunkles Lagerbier aus."
+        ],
+        "ru": [
+          "Замок Локет стоит на гранитной скале в излучине реки Огрже. В его музее хранится часть метеорита: по легенде, это бургграф, превращённый в железо. В XIX веке замок стал тюрьмой, и её холодные камеры можно осмотреть до сих пор.",
+          "В городе под замком работает семейная пивоварня «Святой Флориан»: в её ресторане подают собственное светлое и тёмное пиво."
+        ],
+        "uk": [
+          "Замок Локет стоїть на гранітній скелі у вигині річки Огрже. У його музеї зберігається частина метеорита: за легендою, це бургграф, перетворений на залізо. У XIX столітті замок став в’язницею, і її холодні камери можна оглянути й досі.",
+          "У місті під замком працює родинна пивоварня «Святий Флоріан»: у її ресторані подають власне світле й темне пиво."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Becov: a treasure under the floor",
+        "cs": "Bečov: poklad pod podlahou",
+        "de": "Petschau: ein Schatz unter dem Boden",
+        "ru": "Бечов: сокровище под полом",
+        "uk": "Бечов: скарб під підлогою"
+      },
+      "paragraphs": {
+        "en": [
+          "Becov keeps the Reliquary of St. Maurus, a richly decorated shrine from the 13th century. The Beaufort family hid it under the chapel floor at the end of the Second World War. Detectives found it only in 1985, following a hint from an American businessman. It is often called the most precious object of its kind in the country after the Crown Jewels."
+        ],
+        "cs": [
+          "V Bečově je vystaven relikviář svatého Maura, bohatě zdobená schránka ze 13. století. Rod Beaufortů ho na konci druhé světové války ukryl pod podlahou kaple. Teprve v roce 1985 ho našli kriminalisté, které na stopu přivedl americký obchodník. Často se označuje za nejcennější památku v zemi hned po korunovačních klenotech."
+        ],
+        "de": [
+          "In Petschau ist der Schrein des heiligen Maurus zu sehen, ein reich verziertes Reliquiar aus dem 13. Jahrhundert. Die Familie Beaufort versteckte ihn am Ende des Zweiten Weltkriegs unter dem Boden der Kapelle. Erst 1985 fanden ihn Kriminalisten, nach einem Hinweis eines amerikanischen Geschäftsmanns. Oft gilt er nach den Kronjuwelen als wertvollstes Kunstwerk dieser Art im Land."
+        ],
+        "ru": [
+          "В Бечове хранится реликварий святого Мавра — богато украшенный ларец XIII века. В конце Второй мировой войны семья Бофор спрятала его под полом часовни. Нашли его только в 1985 году следователи, которым дал подсказку американский предприниматель. Реликварий часто называют самым ценным сокровищем страны после королевских регалий."
+        ],
+        "uk": [
+          "У Бечові зберігається релікварій святого Мавра — багато оздоблена скриня XIII століття. Наприкінці Другої світової війни родина Бофор сховала його під підлогою каплиці. Знайшли його лише 1985 року слідчі, яким дав підказку американський підприємець. Релікварій часто називають найціннішим скарбом країни після королівських регалій."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Chyse: Capek and a chateau brewery",
+        "cs": "Chyše: Čapek a zámecký pivovar",
+        "de": "Chyše: Čapek und eine Schlossbrauerei",
+        "ru": "Хише: Чапек и замковая пивоварня",
+        "uk": "Хише: Чапек і замкова пивоварня"
+      },
+      "paragraphs": {
+        "en": [
+          "In 1917 the writer Karel Capek, whose play R.U.R. gave the world the word robot, worked as a tutor at Chyse. The chateau again belongs to the Lazansky family, who bought it back in 1996. In 2006 beer returned to the chateau brewery after 74 years. Today it brews the Prokop lagers, both semi-dark and dark."
+        ],
+        "cs": [
+          "V roce 1917 na zámku Chyše působil jako vychovatel Karel Čapek, jehož hra R.U.R. dala světu slovo robot. Zámek dnes opět patří rodu Lažanských, který ho v roce 1996 koupil zpět. Do zámeckého pivovaru se v roce 2006 po 74 letech vrátilo pivo. Dnes se tu vaří ležák Prokop, mimo jiné polotmavý a tmavý."
+        ],
+        "de": [
+          "1917 arbeitete der Schriftsteller Karel Čapek, dessen Stück „R.U.R.“ der Welt das Wort Roboter gab, als Hauslehrer in Chyše. Das Schloss gehört wieder der Familie Lažanský, die es 1996 zurückkaufte. In der Schlossbrauerei wird seit 2006 wieder Bier gebraut, nach 74 Jahren Pause. Das Lagerbier heißt Prokop, es gibt auch ein halbdunkles und ein dunkles."
+        ],
+        "ru": [
+          "В 1917 году в замке Хише работал воспитателем писатель Карел Чапек, чья пьеса «R.U.R.» подарила миру слово «робот». Замок снова принадлежит роду Лажанских, который выкупил его в 1996 году. В замковой пивоварне с 2006 года, после перерыва в 74 года, опять варят пиво. Сорт называется «Прокоп», есть полутёмное и тёмное."
+        ],
+        "uk": [
+          "1917 року в замку Хише працював вихователем письменник Карел Чапек, чия п’єса «R.U.R.» подарувала світові слово «робот». Замок знову належить роду Лажанських, який викупив його 1996 року. У замковій пивоварні з 2006 року, після перерви у 74 роки, знову варять пиво. Сорт називається «Прокоп», є напівтемне й темне."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The castles have their own tours. Loket offers guided tours in English, German, Russian and Czech. At Becov the exhibition texts are in Czech and English, and a German audio guide is sold at the ticket office. At Chyse a guide leads the tour, with printed texts in English, German and Russian.",
+          "There are many stairs, so wear comfortable shoes. Pets are not allowed in Loket Castle. Alcohol is served only to guests aged 18 and over."
+        ],
+        "cs": [
+          "Prohlídky zajišťují samotné hrady a zámky. Na Lokti provázejí česky, anglicky, německy a rusky. V Bečově jsou texty v expozici česky a anglicky. V Chyších vás zámkem provede průvodce.",
+          "Čeká vás hodně schodů, vezměte si pohodlné boty. Domácí mazlíčci na hrad Loket nesmějí. Alkohol se podává jen hostům od 18 let."
+        ],
+        "de": [
+          "Die Führungen bieten die Burgen und Schlösser selbst an. In Loket gibt es sie auf Deutsch, Englisch, Russisch und Tschechisch. In Petschau sind die Ausstellungstexte auf Tschechisch und Englisch, einen deutschen Audioguide gibt es an der Kasse. In Chyše führt Sie ein Guide, dazu gibt es Texte auf Deutsch, Englisch und Russisch.",
+          "Es gibt viele Treppen, tragen Sie bequeme Schuhe. Haustiere sind in der Burg Loket nicht erlaubt. Alkohol wird nur an Gäste ab 18 Jahren ausgeschenkt."
+        ],
+        "ru": [
+          "Экскурсии проводят сами замки. В Локете они идут на русском, английском, немецком и чешском языках. В Бечове тексты экспозиции — на чешском и английском. По замку Хише вас проведёт местный гид, к экскурсии есть тексты на русском, английском и немецком.",
+          "В замках много лестниц, поэтому наденьте удобную обувь. С домашними животными в замок Локет не пускают. Алкоголь подают только гостям старше 18 лет."
+        ],
+        "uk": [
+          "Екскурсії проводять самі замки. У Локеті вони є англійською, німецькою, російською та чеською мовами. У Бечові тексти експозиції — чеською та англійською. Замком Хише вас проведе місцевий гід, до екскурсії є тексти англійською, німецькою та російською.",
+          "У замках багато сходів, тому взуйте зручне взуття. Із домашніми тваринами до замку Локет не пускають. Алкоголь подають лише гостям від 18 років."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "durationMinutes": 0,
+      "title": {
+        "en": "Pickup at your hotel in Karlovy Vary",
+        "cs": "Vyzvednutí v hotelu v Karlových Varech",
+        "de": "Abholung an Ihrem Hotel in Karlsbad",
+        "ru": "Встреча у отеля в Карловых Варах",
+        "uk": "Зустріч біля готелю в Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "Your driver meets you at your hotel or another address in Karlovy Vary."
+        ],
+        "cs": [
+          "Řidič na vás počká u hotelu nebo na jiné adrese v Karlových Varech."
+        ],
+        "de": [
+          "Ihr Fahrer erwartet Sie an Ihrem Hotel oder einer anderen Adresse in Karlsbad."
+        ],
+        "ru": [
+          "Водитель встретит вас у отеля или по другому адресу в Карловых Варах."
+        ],
+        "uk": [
+          "Водій зустріне вас біля готелю або за іншою адресою в Карлових Варах."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 20,
+      "title": {
+        "en": "Drive to Loket",
+        "cs": "Cesta do Lokte",
+        "de": "Fahrt nach Loket",
+        "ru": "Дорога в Локет",
+        "uk": "Дорога до Локета"
+      },
+      "description": {
+        "en": [
+          "The first castle is about 12 km away."
+        ],
+        "cs": [
+          "První hrad je vzdálený asi 12 km."
+        ],
+        "de": [
+          "Die erste Burg liegt etwa 12 km entfernt."
+        ],
+        "ru": [
+          "До первого замка около 12 км."
+        ],
+        "uk": [
+          "До першого замку близько 12 км."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 135,
+      "title": {
+        "en": "Loket Castle and St. Florian Brewery",
+        "cs": "Hrad Loket a pivovar Svatý Florian",
+        "de": "Burg Loket und Brauerei St. Florian",
+        "ru": "Замок Локет и пивоварня «Святой Флориан»",
+        "uk": "Замок Локет і пивоварня «Святий Флоріан»"
+      },
+      "description": {
+        "en": [
+          "Tour the castle with its museum, tower and old prison. Then walk down to the town for a beer or a snack at the brewery restaurant."
+        ],
+        "cs": [
+          "Prohlédnete si hrad s muzeem, věží a starým vězením. Potom sejdete do města na pivo nebo něco malého v pivovarské restauraci."
+        ],
+        "de": [
+          "Sie besichtigen die Burg mit Museum, Turm und altem Gefängnis. Danach gehen Sie hinunter in die Stadt, auf ein Bier oder einen Imbiss im Brauereirestaurant."
+        ],
+        "ru": [
+          "Вы осмотрите замок с музеем, башней и старой тюрьмой. Потом спуститесь в город, чтобы выпить пива или перекусить в ресторане пивоварни."
+        ],
+        "uk": [
+          "Ви оглянете замок із музеєм, вежею та старою в’язницею. Потім спуститеся до міста, щоб випити пива або перекусити в ресторані пивоварні."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 30,
+      "title": {
+        "en": "Drive to Becov nad Teplou",
+        "cs": "Cesta do Bečova nad Teplou",
+        "de": "Fahrt nach Petschau",
+        "ru": "Дорога в Бечов-над-Теплой",
+        "uk": "Дорога до Бечова-над-Теплою"
+      },
+      "description": {
+        "en": [
+          "The drive takes about 30 minutes, depending on traffic."
+        ],
+        "cs": [
+          "Cesta trvá podle provozu asi 30 minut."
+        ],
+        "de": [
+          "Die Fahrt dauert je nach Verkehr etwa 30 Minuten."
+        ],
+        "ru": [
+          "Дорога занимает около 30 минут, в зависимости от движения."
+        ],
+        "uk": [
+          "Дорога триває близько 30 хвилин, залежно від руху."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Becov and the Reliquary of St. Maurus",
+        "cs": "Bečov a relikviář svatého Maura",
+        "de": "Petschau und der Schrein des heiligen Maurus",
+        "ru": "Бечов и реликварий святого Мавра",
+        "uk": "Бечов і релікварій святого Мавра"
+      },
+      "description": {
+        "en": [
+          "See the reliquary exhibition, which takes about an hour, and look at the castle and chateau from the outside."
+        ],
+        "cs": [
+          "Prohlédnete si expozici relikviáře, která zabere asi hodinu, a hrad se zámkem uvidíte zvenku."
+        ],
+        "de": [
+          "Sie besuchen die Ausstellung mit dem Schrein, etwa eine Stunde, und sehen Burg und Schloss von außen."
+        ],
+        "ru": [
+          "Вы посетите экспозицию реликвария, это займёт около часа, а крепость и дворец увидите снаружи."
+        ],
+        "uk": [
+          "Ви відвідаєте експозицію релікварія, це триватиме близько години, а фортецю й палац побачите ззовні."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 45,
+      "title": {
+        "en": "Drive to Chyse",
+        "cs": "Cesta do Chyší",
+        "de": "Fahrt nach Chyše",
+        "ru": "Дорога в Хише",
+        "uk": "Дорога до Хише"
+      },
+      "description": {
+        "en": [
+          "The drive takes about 45 minutes, depending on traffic."
+        ],
+        "cs": [
+          "Cesta trvá podle provozu asi 45 minut."
+        ],
+        "de": [
+          "Die Fahrt dauert je nach Verkehr etwa 45 Minuten."
+        ],
+        "ru": [
+          "Дорога занимает около 45 минут, в зависимости от движения."
+        ],
+        "uk": [
+          "Дорога триває близько 45 хвилин, залежно від руху."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 150,
+      "title": {
+        "en": "Chyse Chateau and its brewery",
+        "cs": "Zámek Chyše a zámecký pivovar",
+        "de": "Schloss Chyše und seine Brauerei",
+        "ru": "Замок Хише и его пивоварня",
+        "uk": "Замок Хише та його пивоварня"
+      },
+      "description": {
+        "en": [
+          "Tour the chateau rooms with a local guide, about 50 minutes. Then you have time for a meal and a beer at the brewery restaurant, or a walk in the park."
+        ],
+        "cs": [
+          "Zámeckými pokoji vás asi 50 minut provází místní průvodce. Potom máte čas na jídlo a pivo v pivovarské restauraci nebo na procházku parkem."
+        ],
+        "de": [
+          "Ein Guide des Schlosses führt Sie etwa 50 Minuten durch die Räume. Danach haben Sie Zeit für ein Essen und ein Bier im Brauereirestaurant oder einen Spaziergang im Park."
+        ],
+        "ru": [
+          "Местный гид около 50 минут проведёт вас по залам замка. Потом будет время пообедать и выпить пива в ресторане пивоварни или погулять по парку."
+        ],
+        "uk": [
+          "Місцевий гід близько 50 хвилин проведе вас залами замку. Потім буде час поїсти й випити пива в ресторані пивоварні або погуляти парком."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "durationMinutes": 40,
+      "title": {
+        "en": "Return to your hotel",
+        "cs": "Návrat do hotelu",
+        "de": "Rückfahrt zum Hotel",
+        "ru": "Возвращение в отель",
+        "uk": "Повернення до готелю"
+      },
+      "description": {
+        "en": [
+          "Your driver takes you from Chyse back to your hotel in Karlovy Vary."
+        ],
+        "cs": [
+          "Řidič vás z Chyší odveze zpět k hotelu v Karlových Varech."
+        ],
+        "de": [
+          "Ihr Fahrer bringt Sie von Chyše zurück zu Ihrem Hotel in Karlsbad."
+        ],
+        "ru": [
+          "Водитель отвезёт вас из Хише обратно в отель в Карловых Варах."
+        ],
+        "uk": [
+          "Водій відвезе вас із Хише назад до готелю в Карлових Варах."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to all three castles and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech na všechna tři místa a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad zu allen drei Orten und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах ко всем трём замкам и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до всіх трьох замків і назад"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Castle tickets",
+        "cs": "Vstupenky na hrady a zámky",
+        "de": "Eintrittskarten",
+        "ru": "Билеты в замки",
+        "uk": "Квитки до замків"
+      },
+      "text": {
+        "en": "You buy them on the spot. For all three castles with tours, count on about 700 CZK per adult and 370 CZK per child aged 6 to 15.",
+        "cs": "Koupíte si je na místě. Za všechna tři místa s prohlídkou počítejte asi 700 Kč za dospělého a 370 Kč za dítě od 6 do 15 let.",
+        "de": "Sie kaufen sie vor Ort. Rechnen Sie für alle drei Orte mit Führung mit etwa 700 CZK pro Erwachsenen und 370 CZK pro Kind von 6 bis 15 Jahren.",
+        "ru": "Вы покупаете их на месте. За все три замка с экскурсиями — примерно 700 крон за взрослого и 370 крон за ребёнка от 6 до 15 лет.",
+        "uk": "Ви купуєте їх на місці. За всі три замки з екскурсіями — приблизно 700 крон за дорослого та 370 крон за дитину від 6 до 15 років."
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You pay for the beer and meals you order at both breweries.",
+        "cs": "Pivo a jídlo v obou pivovarech si platíte sami.",
+        "de": "Bier und Essen in beiden Brauereien zahlen Sie selbst.",
+        "ru": "Пиво и блюда в обеих пивоварнях вы оплачиваете сами.",
+        "uk": "Пиво та страви в обох пивоварнях ви оплачуєте самі."
+      }
+    },
+    {
+      "title": {
+        "en": "Guide for the whole day",
+        "cs": "Průvodce na celý den",
+        "de": "Guide für den ganzen Tag",
+        "ru": "Гид на весь день",
+        "uk": "Гід на весь день"
+      },
+      "text": {
+        "en": "Your driver takes you from castle to castle but does not give tours.",
+        "cs": "Řidič vás vozí od místa k místu, ale neprovází.",
+        "de": "Ihr Fahrer bringt Sie von Ort zu Ort, macht aber keine Führungen.",
+        "ru": "Водитель возит вас от замка к замку, но не проводит экскурсии.",
+        "uk": "Водій возить вас від замку до замку, але не проводить екскурсій."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-becov-castle-garden-terraces.jpg",
+      "shows": "Becov chateau and castle above the garden terraces",
+      "alt": "Becov nad Teplou castle and chateau above stone garden terraces and a green lawn",
+      "source": "https://www.pexels.com/photo/l-andscape-photography-of-state-castle-becov-12343224/",
+      "photographer": "Rosy Yu",
+      "license": "Pexels License (Free)",
+      "size": "1908x1431"
+    },
+    {
+      "file": "02-loket-castle-evening-light.jpg",
+      "shows": "Castle above a wooded slope in warm light",
+      "alt": "Loket Castle above a wooded slope in warm low sunlight",
+      "source": "https://www.pexels.com/photo/aerial-view-of-loket-castle-in-karlovarsky-kraj-32795908/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "03-loket-castle-flowers.jpg",
+      "shows": "Castle on its rock with flowers in front",
+      "alt": "Loket Castle on its rock with pink and white flowers in the foreground",
+      "source": "https://www.pexels.com/photo/historic-loket-castle-with-colorful-blossoms-39474536/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "04-becov-town-hills.jpg",
+      "shows": "Town of Becov nad Teplou below wooded hills",
+      "alt": "Houses of Becov nad Teplou among trees below a wooded hill on a sunny day",
+      "source": "https://www.pexels.com/photo/scenic-view-of-becov-nad-teplou-landscape-32795909/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "05-loket-fountain-half-timbered-house.jpg",
+      "shows": "Fountain steps, flowers and a half-timbered house",
+      "alt": "Stone fountain, flowers and a half-timbered house in the old town of Loket",
+      "source": "https://www.pexels.com/photo/charming-street-view-in-loket-czechia-39474538/",
+      "photographer": "Alexey K.",
+      "license": "Pexels License (Free)",
+      "size": "2400x1800"
+    },
+    {
+      "file": "06-czech-beer-mug.jpg",
+      "shows": "Mug of beer on a wooden table (taken in Prague)",
+      "alt": "Glass mug of Czech beer with a thick head of foam on a wooden table",
+      "source": "https://www.pexels.com/photo/clear-glass-mug-on-black-wooden-table-3650616/",
+      "photographer": "Hana Mara",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "karlstejn",
+    "detenice"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": [
+    "standard-car",
+    "minivan"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 400,
+    "USD": 445,
+    "CZK": 9940
+  },
+  "schedule": {
+    "availability": "DaysOfWeek",
+    "activeFrom": "2027-01-01",
+    "activeTo": "2027-10-31",
+    "weekdayDepartures": [
+      {
+        "day": "Tuesday",
+        "departureTime": "12:00"
+      },
+      {
+        "day": "Wednesday",
+        "departureTime": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "departureTime": "12:00"
+      },
+      {
+        "day": "Friday",
+        "departureTime": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "departureTime": "12:00"
+      },
+      {
+        "day": "Sunday",
+        "departureTime": "12:00"
+      }
+    ],
+    "overrides": [
+      {
+        "from": "2027-01-05",
+        "to": "2027-01-07",
+        "departureTimes": []
+      },
+      {
+        "from": "2027-01-12",
+        "to": "2027-01-14",
+        "departureTimes": []
+      },
+      {
+        "from": "2027-01-19",
+        "to": "2027-01-21",
+        "departureTimes": []
+      },
+      {
+        "from": "2027-01-26",
+        "to": "2027-01-28",
+        "departureTimes": []
+      },
+      {
+        "from": "2027-02-02",
+        "to": "2027-02-04",
+        "departureTimes": []
+      },
+      {
+        "from": "2027-02-09",
+        "to": "2027-02-11",
+        "departureTimes": []
+      },
+      {
+        "from": "2027-02-16",
+        "to": "2027-02-18",
+        "departureTimes": []
+      },
+      {
+        "from": "2027-02-23",
+        "to": "2027-02-25",
+        "departureTimes": []
+      }
+    ]
+  },
+  "mainKeyword": {
+    "en": "Karlstejn Castle trip from Karlovy Vary",
+    "cs": "výlet na Karlštejn z Karlových Varů",
+    "de": "Ausflug zur Burg Karlštejn ab Karlsbad",
+    "ru": "экскурсия в Карлштейн из Карловых Вар",
+    "uk": "екскурсія до Карлштейна з Карлових Вар"
+  },
+  "name": {
+    "en": "Private Karlstejn Castle & Medieval Show from Karlovy Vary",
+    "cs": "Karlštejn a středověká krčma Dětenice z Karlových Varů",
+    "de": "Burg Karlštejn und Mittelalter-Show ab Karlsbad, privat",
+    "ru": "Карлштейн и средневековое шоу: экскурсия из Карловых Вар",
+    "uk": "Карлштейн і середньовічне шоу: екскурсія з Карлових Вар"
+  },
+  "shortDescription": {
+    "en": "Crown jewels once lay in the castle. By night, sword fights and supper with bare hands.",
+    "cs": "Ve dne hrad korunovačních klenotů, večer souboje a jídlo rukama u ohně.",
+    "de": "Tagsüber die Burg der Kronjuwelen, abends Schwertkämpfe und Essen mit den Händen.",
+    "ru": "Днём крепость королевских сокровищ, вечером бои на мечах и ужин руками.",
+    "uk": "Удень твердиня королівських скарбів, увечері бої на мечах і вечеря руками."
+  },
+  "seoDescription": {
+    "en": "Karlstejn Castle trip from Karlovy Vary by private car: see the castle of Charles IV, then spend the evening at the medieval show in Detenice tavern.",
+    "cs": "Výlet na Karlštejn z Karlových Varů soukromým vozem: odpoledne hrad Karla IV., večer středověký program v krčmě Dětenice a cesta zpět k hotelu.",
+    "de": "Ausflug zur Burg Karlštejn ab Karlsbad im privaten Auto: nachmittags die Burg Karls IV., abends die Mittelalter-Show in der Taverne von Dětenice.",
+    "ru": "Экскурсия в Карлштейн из Карловых Вар на автомобиле с водителем: днём замок Карла IV, вечером средневековое шоу в таверне Детенице и дорога до отеля.",
+    "uk": "Екскурсія до Карлштейна з Карлових Вар автомобілем із водієм: удень замок Карла IV, увечері середньовічне шоу в таверні Детеніце та дорога до готелю."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This Karlstejn Castle trip from Karlovy Vary has two halves of the same story: the castle of an emperor in the afternoon and a noisy medieval tavern at night. You travel in a private car with a driver, only with your own company.",
+          "You leave at noon, spend two and a half hours at Karlstejn and reach the village of Detenice before the show begins at 7 pm. After the last act your driver takes you back to your hotel."
+        ],
+        "cs": [
+          "Výlet na Karlštejn z Karlových Varů spojuje dvě tváře středověku: odpoledne císařský hrad a večer hlučnou krčmu. Jedete soukromým vozem s řidičem, jen se svými spolucestujícími.",
+          "Vyrážíte v poledne, na Karlštejně máte dvě a půl hodiny a do Dětenic dorazíte dřív, než v 19 hodin začne program. Po jeho skončení vás řidič odveze zpět do hotelu."
+        ],
+        "de": [
+          "Dieser Ausflug zur Burg Karlštejn ab Karlsbad (Karlovy Vary) zeigt Ihnen zwei Seiten des Mittelalters: am Nachmittag die Burg eines Kaisers, am Abend eine laute Taverne. Sie fahren im privaten Auto mit Fahrer, nur mit Ihren Mitreisenden.",
+          "Sie starten um 12 Uhr, haben zweieinhalb Stunden Zeit für Karlštejn und sind in Dětenice, bevor um 19 Uhr die Show beginnt. Danach bringt Ihr Fahrer Sie zurück zum Hotel."
+        ],
+        "ru": [
+          "Экскурсия в Карлштейн из Карловых Вар показывает Средневековье с двух сторон: днём замок императора, вечером шумная таверна. Вы едете на индивидуальном автомобиле с водителем, только со своими спутниками.",
+          "Выезд в полдень, два с половиной часа в Карлштейне, а в деревню Детенице вы приезжаете до начала шоу в 19 часов. После представления водитель отвезёт вас обратно в отель."
+        ],
+        "uk": [
+          "Екскурсія до Карлштейна з Карлових Вар показує Середньовіччя з двох боків: удень замок імператора, увечері гамірна таверна. Ви їдете індивідуальним автомобілем із водієм, лише зі своїми супутниками.",
+          "Виїзд опівдні, дві з половиною години в Карлштейні, а до села Детеніце ви приїжджаєте до початку шоу о 19 годині. Після вистави водій відвезе вас назад до готелю."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Karlstejn, the Castle of Charles IV",
+        "cs": "Karlštejn, hrad Karla IV.",
+        "de": "Karlštejn, die Burg Karls IV.",
+        "ru": "Карлштейн, замок Карла IV",
+        "uk": "Карлштейн, замок Карла IV"
+      },
+      "paragraphs": {
+        "en": [
+          "Charles IV, King of Bohemia and Holy Roman Emperor, founded Karlstejn in 1348. It was his private residence and a safe place for his holy relics and the imperial crown jewels. The castle rises in steps up a wooded hill, with the Great Tower at the top.",
+          "On the basic tour, which lasts 55 minutes, a castle guide leads you through the Imperial Palace and the first floor of the Marian Tower. You see the Knights' Hall, the emperor's bedchamber, the Audience Hall and a copy of the St Wenceslas Crown in the treasury. The rest of the time is for the courtyards, the views and the village below."
+        ],
+        "cs": [
+          "Karlštejn založil v roce 1348 český král a císař Svaté říše římské Karel IV. Hrad byl jeho soukromým sídlem a bezpečným místem pro svaté ostatky a říšské korunovační klenoty. Stavby stoupají po zalesněném kopci až k Velké věži na vrcholu.",
+          "Na základním okruhu, který trvá 55 minut, vás hradní průvodce provede Císařským palácem a prvním patrem Mariánské věže. Uvidíte Rytířský sál, císařovu ložnici, Audienční síň a v klenotnici kopii Svatováclavské koruny. Zbylý čas máte na nádvoří, výhledy a městečko pod hradem."
+        ],
+        "de": [
+          "Karl IV., böhmischer König und Kaiser des Heiligen Römischen Reiches, gründete Karlštejn 1348. Die Burg war sein privater Sitz und ein sicherer Ort für seine Reliquien und die Reichskleinodien. Stufenweise steigt sie einen bewaldeten Hügel hinauf, bis zum Großen Turm ganz oben.",
+          "Beim Grundrundgang von 55 Minuten führt Sie ein Burgführer durch den Kaiserpalast und das erste Stockwerk des Marienturms. Sie sehen den Rittersaal, das Schlafgemach des Kaisers, den Audienzsaal und in der Schatzkammer eine Kopie der Wenzelskrone. Die übrige Zeit gehört den Höfen, den Ausblicken und dem Ort unter der Burg."
+        ],
+        "ru": [
+          "Карлштейн основал в 1348 году Карл IV, король Чехии и император Священной Римской империи. Замок был его личной резиденцией и надёжным хранилищем реликвий и имперских регалий. Постройки поднимаются по лесистому холму до Большой башни на вершине.",
+          "На основной экскурсии, которая длится 55 минут, гид замка проведёт вас по Императорскому дворцу и первому этажу Марианской башни. Вы увидите Рыцарский зал, спальню императора, Аудиенц-зал и копию короны святого Вацлава в сокровищнице. Остальное время остаётся на дворы, виды и городок под замком."
+        ],
+        "uk": [
+          "Карлштейн заснував 1348 року Карл IV, король Чехії та імператор Священної Римської імперії. Замок був його особистою резиденцією та надійним сховищем реліквій та імперських регалій. Будівлі здіймаються лісистим пагорбом до Великої вежі на вершині.",
+          "На основній екскурсії, що триває 55 хвилин, гід замку проведе вас Імператорським палацом і першим поверхом Маріанської вежі. Ви побачите Лицарський зал, спальню імператора, Аудієнц-зал і копію корони святого Вацлава у скарбниці. Решта часу залишається на двори, краєвиди та містечко під замком."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "An Evening in the Detenice Tavern",
+        "cs": "Večer v krčmě Dětenice",
+        "de": "Ein Abend in der Taverne von Dětenice",
+        "ru": "Вечер в таверне Детенице",
+        "uk": "Вечір у таверні Детеніце"
+      },
+      "paragraphs": {
+        "en": [
+          "In Detenice you sit at stone tables under old vaults, and meat is roasted over an open fire. The staff speak to guests in a deliberately rough, old-fashioned way, and food is eaten with your hands. It is all part of the game.",
+          "From 7 to 10 pm the tavern fills with a live medieval band, sword fighters in armour, acrobats, jugglers, dancers and a fire show. The performance also plays out mock executions and an inquisition trial, so think twice before bringing sensitive children."
+        ],
+        "cs": [
+          "V Dětenicích sedíte u kamenných stolů pod starými klenbami a maso se peče na otevřeném ohni. Obsluha mluví na hosty schválně drsnou staročeštinou a jí se rukama. Patří to ke hře.",
+          "Od 19 do 22 hodin krčmu ovládne živá středověká kapela, šermíři ve zbroji, akrobaté, žongléři, tanečnice a ohňová show. K programu patří i hrané popravy a výslech inkvizice, citlivější děti proto raději nechte doma."
+        ],
+        "de": [
+          "In Dětenice sitzen Sie an Steintischen unter alten Gewölben, und das Fleisch brät über offenem Feuer. Die Bedienung spricht mit den Gästen absichtlich derb und altertümlich, und gegessen wird mit den Händen. Das gehört zum Spiel.",
+          "Von 19 bis 22 Uhr gehört die Taverne einer mittelalterlichen Live-Band, Schwertkämpfern in Rüstung, Akrobaten, Jongleuren, Tänzerinnen und einer Feuershow. Gespielt werden auch Hinrichtungen und ein Verhör der Inquisition, für empfindsame Kinder ist das nichts."
+        ],
+        "ru": [
+          "В Детенице вы сидите за каменными столами под старинными сводами, а мясо жарят на открытом огне. Прислуга нарочно говорит с гостями грубовато, на старинный лад, а едят здесь руками. Всё это часть игры.",
+          "С 19 до 22 часов в таверне играет средневековая музыка вживую, выступают бойцы в доспехах, акробаты, жонглёры и танцовщицы, проходит огненное шоу. В программе есть и сцены казней и допроса инквизиции, поэтому впечатлительным детям она не подойдёт."
+        ],
+        "uk": [
+          "У Детеніце ви сидите за кам’яними столами під старовинним склепінням, а м’ясо смажать на відкритому вогні. Прислуга навмисно говорить із гостями грубувато, на старовинний лад, а їдять тут руками. Усе це частина гри.",
+          "З 19 до 22 години в таверні наживо грає середньовічна музика, виступають бійці в обладунках, акробати, жонглери й танцівниці, відбувається вогняне шоу. У програмі є й сцени страт і допиту інквізиції, тому вразливим дітям вона не підійде."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "From the car park you walk about 15 minutes to the castle, so wear comfortable shoes. Seats for the show must be reserved in advance. The day ends late: you are back in Karlovy Vary at about 1 am."
+        ],
+        "cs": [
+          "Od parkoviště k hradu jdete asi 15 minut pěšky, vezměte si proto pohodlné boty. Místa na večerní program je nutné rezervovat předem. Den končí pozdě: do Karlových Varů se vrátíte kolem jedné hodiny ráno."
+        ],
+        "de": [
+          "Vom Parkplatz zur Burg gehen Sie etwa 15 Minuten zu Fuß, tragen Sie also bequeme Schuhe. Plätze für die Show müssen im Voraus reserviert werden. Der Tag endet spät: Gegen 1 Uhr nachts sind Sie wieder in Karlsbad."
+        ],
+        "ru": [
+          "От парковки до замка около 15 минут пешком, поэтому наденьте удобную обувь. Места на шоу нужно бронировать заранее. День заканчивается поздно: в Карловы Вары вы вернётесь около часа ночи."
+        ],
+        "uk": [
+          "Від паркінгу до замку близько 15 хвилин пішки, тому взуйте зручне взуття. Місця на шоу потрібно бронювати заздалегідь. День закінчується пізно: до Карлових Вар ви повернетеся близько першої години ночі."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "durationMinutes": 0,
+      "title": {
+        "en": "Pickup in Karlovy Vary",
+        "cs": "Vyzvednutí v Karlových Varech",
+        "de": "Abholung in Karlsbad",
+        "ru": "Встреча в Карловых Варах",
+        "uk": "Зустріч у Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "Your driver picks you up at your hotel or another address in Karlovy Vary. Have lunch before you leave: the next big meal is in the tavern."
+        ],
+        "cs": [
+          "Řidič vás vyzvedne u hotelu nebo na jiné adrese v Karlových Varech. Naobědvejte se před odjezdem, další velké jídlo vás čeká až v krčmě."
+        ],
+        "de": [
+          "Ihr Fahrer holt Sie an Ihrem Hotel oder einer anderen Adresse in Karlsbad ab. Essen Sie vorher zu Mittag, die nächste große Mahlzeit gibt es in der Taverne."
+        ],
+        "ru": [
+          "Водитель заберёт вас у отеля или по другому адресу в Карловых Варах. Пообедайте до выезда: следующая большая трапеза ждёт вас в таверне."
+        ],
+        "uk": [
+          "Водій забере вас біля готелю або за іншою адресою в Карлових Варах. Пообідайте до виїзду: наступна велика трапеза чекає на вас у таверні."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 120,
+      "title": {
+        "en": "Drive to Karlstejn",
+        "cs": "Cesta na Karlštejn",
+        "de": "Fahrt nach Karlštejn",
+        "ru": "Дорога в Карлштейн",
+        "uk": "Дорога до Карлштейна"
+      },
+      "description": {
+        "en": [
+          "The drive of about 145 km takes around two hours, depending on traffic."
+        ],
+        "cs": [
+          "Cesta měří asi 145 km a podle provozu trvá přibližně dvě hodiny."
+        ],
+        "de": [
+          "Die Fahrt über etwa 145 km dauert je nach Verkehr rund zwei Stunden."
+        ],
+        "ru": [
+          "Дорога длиной около 145 км занимает примерно два часа в зависимости от движения."
+        ],
+        "uk": [
+          "Дорога завдовжки близько 145 км триває приблизно дві години залежно від руху."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 150,
+      "title": {
+        "en": "Karlstejn Castle",
+        "cs": "Hrad Karlštejn",
+        "de": "Burg Karlštejn",
+        "ru": "Замок Карлштейн",
+        "uk": "Замок Карлштейн"
+      },
+      "description": {
+        "en": [
+          "You have two and a half hours for the walk up to the castle, the 55-minute tour with a castle guide and photos."
+        ],
+        "cs": [
+          "Máte dvě a půl hodiny na cestu k hradu, 55minutovou prohlídku s hradním průvodcem a fotografování."
+        ],
+        "de": [
+          "Sie haben zweieinhalb Stunden für den Weg zur Burg, die 55-minütige Führung und Fotos."
+        ],
+        "ru": [
+          "У вас два с половиной часа на подъём к замку, 55-минутную экскурсию с гидом замка и фотографии."
+        ],
+        "uk": [
+          "У вас дві з половиною години на підйом до замку, 55-хвилинну екскурсію з гідом замку та фотографії."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 110,
+      "title": {
+        "en": "Drive to Detenice",
+        "cs": "Cesta do Dětenic",
+        "de": "Fahrt nach Dětenice",
+        "ru": "Дорога в Детенице",
+        "uk": "Дорога до Детеніце"
+      },
+      "description": {
+        "en": [
+          "The drive of about 110 km takes a little under two hours and leaves you time to find your table before the show."
+        ],
+        "cs": [
+          "Cesta dlouhá asi 110 km trvá necelé dvě hodiny a ke stolu se posadíte ještě před začátkem programu."
+        ],
+        "de": [
+          "Die etwa 110 km dauern knapp zwei Stunden, so bleibt vor der Show Zeit, Ihren Tisch zu finden."
+        ],
+        "ru": [
+          "Дорога длиной около 110 км занимает чуть меньше двух часов, и вы успеете сесть за стол до начала шоу."
+        ],
+        "uk": [
+          "Дорога завдовжки близько 110 км триває трохи менше двох годин, і ви встигнете сісти за стіл до початку шоу."
+        ]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 220,
+      "title": {
+        "en": "Medieval tavern and show",
+        "cs": "Středověká krčma a program",
+        "de": "Mittelalterliche Taverne und Show",
+        "ru": "Средневековая таверна и шоу",
+        "uk": "Середньовічна таверна та шоу"
+      },
+      "description": {
+        "en": [
+          "You order food and drinks at your table. The show with music, sword fights and fire runs from 7 to 10 pm."
+        ],
+        "cs": [
+          "Jídlo a pití si objednáte u stolu. Program s hudbou, šermem a ohněm trvá od 19 do 22 hodin."
+        ],
+        "de": [
+          "Essen und Getränke bestellen Sie am Tisch. Die Show mit Musik, Schwertkämpfen und Feuer dauert von 19 bis 22 Uhr."
+        ],
+        "ru": [
+          "Еду и напитки вы заказываете за столом. Шоу с музыкой, боями на мечах и огнём идёт с 19 до 22 часов."
+        ],
+        "uk": [
+          "Їжу та напої ви замовляєте за столом. Шоу з музикою, боями на мечах і вогнем триває з 19 до 22 години."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Návrat do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Возвращение в Карловы Вары",
+        "uk": "Повернення до Карлових Вар"
+      },
+      "description": {
+        "en": [
+          "Your driver takes you back to your hotel. The night drive of about 200 km takes around three hours."
+        ],
+        "cs": [
+          "Řidič vás odveze zpět do hotelu. Noční cesta dlouhá asi 200 km trvá přibližně tři hodiny."
+        ],
+        "de": [
+          "Ihr Fahrer bringt Sie zurück zu Ihrem Hotel. Die nächtliche Fahrt über etwa 200 km dauert rund drei Stunden."
+        ],
+        "ru": [
+          "Водитель отвезёт вас обратно в отель. Ночная дорога длиной около 200 км занимает примерно три часа."
+        ],
+        "uk": [
+          "Водій відвезе вас назад до готелю. Нічна дорога завдовжки близько 200 км триває приблизно три години."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to Karlstejn, Detenice and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech na Karlštejn, do Dětenic a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad nach Karlštejn, Dětenice und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах до Карлштейна, Детенице и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до Карлштейна, Детеніце й назад"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Castle tickets",
+        "cs": "Vstupenky na hrad",
+        "de": "Eintritt in die Burg",
+        "ru": "Билеты в замок",
+        "uk": "Квитки до замку"
+      },
+      "text": {
+        "en": "Basic tour of Karlstejn with a castle guide, 300 CZK per adult",
+        "cs": "Základní okruh na Karlštejně s hradním průvodcem, 300 Kč za dospělého",
+        "de": "Grundrundgang auf Karlštejn mit Burgführer, 300 CZK pro Erwachsenen",
+        "ru": "Основная экскурсия по Карлштейну с гидом замка, 300 крон за взрослого",
+        "uk": "Основна екскурсія Карлштейном із гідом замку, 300 крон за дорослого"
+      }
+    },
+    {
+      "title": {
+        "en": "Admission to the show",
+        "cs": "Vstupné na program",
+        "de": "Eintritt zur Show",
+        "ru": "Вход на шоу",
+        "uk": "Вхід на шоу"
+      },
+      "text": {
+        "en": "225 CZK per person at the Detenice tavern, free for children under 120 cm",
+        "cs": "225 Kč na osobu v krčmě Dětenice, děti do 120 cm zdarma",
+        "de": "225 CZK pro Person in der Taverne von Dětenice, Kinder unter 120 cm frei",
+        "ru": "225 крон с человека в таверне Детенице, дети ростом до 120 см бесплатно",
+        "uk": "225 крон з особи в таверні Детеніце, діти зростом до 120 см безкоштовно"
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a nápoje",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You pay for what you order in the tavern",
+        "cs": "V krčmě zaplatíte, co si objednáte",
+        "de": "In der Taverne bezahlen Sie, was Sie bestellen",
+        "ru": "В таверне вы платите за то, что заказали",
+        "uk": "У таверні ви платите за те, що замовили"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-karlstejn-castle-from-above.jpg",
+      "shows": "Karlstejn Castle from above, wooded hills",
+      "alt": "Karlstejn Castle with its Great Tower on a wooded hill seen from above",
+      "source": "https://www.pexels.com/photo/aerial-view-of-historic-karlstejn-castle-in-czechia-37918876/",
+      "photographer": "Frank van Dijk",
+      "license": "Pexels License (Free)",
+      "size": "1800x1350"
+    },
+    {
+      "file": "02-detenice-tavern-fire-show.jpg",
+      "shows": "Fire breather and drummer in the Detenice tavern",
+      "alt": "Fire breather and drummer performing in the medieval tavern in Detenice",
+      "source": "https://www.krcmadetenice.cz/userfiles/img_0924-jpg_1498644332_1000x800_ff_95.jpg",
+      "photographer": "Not stated (Detenice resort)",
+      "license": "Resort's own photo, rights with the resort. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "size": "888x666"
+    },
+    {
+      "file": "03-karlstejn-castle-autumn.jpg",
+      "shows": "Karlstejn Castle above autumn trees",
+      "alt": "Karlstejn Castle above golden autumn trees under a cloudy sky",
+      "source": "https://www.pexels.com/photo/karlstejn-castle-in-autumn-20291113/",
+      "photographer": "Galina Kudryashova",
+      "license": "Pexels License (Free)",
+      "size": "2062x1547"
+    },
+    {
+      "file": "04-detenice-tavern-vaulted-hall.jpg",
+      "shows": "Vaulted hall of the Detenice tavern",
+      "alt": "Vaulted hall of the medieval tavern in Detenice with candles and long wooden tables",
+      "source": "https://www.krcmadetenice.cz/userfiles/6316085-706773_1502044074_1000x800_ff_95.jpg",
+      "photographer": "Not stated (Detenice resort)",
+      "license": "Resort's own photo, rights with the resort. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "size": "888x666"
+    },
+    {
+      "file": "05-karlstejn-castle-above-village.jpg",
+      "shows": "Castle above the houses of the village",
+      "alt": "Karlstejn Castle above the red roofs of the village on a clear day",
+      "source": "https://www.pexels.com/photo/castle-on-hill-in-town-12986296/",
+      "photographer": "TonyNojmanSK",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "06-karlstejn-castle-summer-meadow.jpg",
+      "shows": "Karlstejn Castle behind a summer meadow",
+      "alt": "Karlstejn Castle rising from green woods behind a summer meadow",
+      "source": "https://www.pexels.com/photo/karlstejn-castle-in-czech-republic-18719970/",
+      "photographer": "Vladimir Stransky",
+      "license": "Pexels License (Free)",
+      "size": "2133x1600"
+    },
+    {
+      "file": "07-detenice-tavern-roast-duck.jpg",
+      "shows": "Roast duck and Detenice beer by candlelight",
+      "alt": "Roast duck and a glass of Detenice beer on a candlelit wooden table",
+      "source": "https://www.krcmadetenice.cz/userfiles/detenice-jidlo_1_1527512880_1000x800_ff_95.jpg",
+      "photographer": "Not stated (Detenice resort)",
+      "license": "Resort's own photo, rights with the resort. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "size": "888x666"
+    }
+  ]
+}

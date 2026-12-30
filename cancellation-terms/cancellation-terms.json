@@ -4,6 +4,7 @@
       "IndividualTransfer",
       "GroupTransfer"
     ],
+    "freeCancellationHours": 24,
     "shortDescription": {
       "en": "Free cancellation up to 24 hours before departure. No refund for later cancellations or no-shows.",
       "cs": "Zrušení zdarma nejpozději 24 hodin před odjezdem. Pokud rezervaci zrušíte později nebo se nedostavíte, cena se nevrací.",
@@ -190,6 +191,7 @@
       "IndividualExcursion",
       "GroupExcursion"
     ],
+    "freeCancellationHours": 72,
     "shortDescription": {
       "en": "Free cancellation up to 72 hours before the start. No refund for later cancellations or no-shows.",
       "cs": "Zrušení zdarma nejpozději 72 hodin před začátkem. Pokud rezervaci zrušíte později nebo se nedostavíte, cena se nevrací.",

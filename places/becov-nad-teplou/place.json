@@ -1,0 +1,25 @@
+{
+  "name": {
+    "en": "Becov nad Teplou",
+    "cs": "Bečov nad Teplou",
+    "de": "Petschau (Bečov nad Teplou)",
+    "ru": "Бечов-над-Теплой",
+    "uk": "Бечов-над-Теплою"
+  },
+  "description": {
+    "en": "A small town south of Karlovy Vary with a medieval castle, a chateau and the Reliquary of St. Maurus from the 13th century.",
+    "cs": "Městečko jižně od Karlových Varů se středověkým hradem, zámkem a relikviářem svatého Maura ze 13. století.",
+    "de": "Kleine Stadt südlich von Karlsbad mit einer mittelalterlichen Burg, einem Schloss und dem Schrein des heiligen Maurus aus dem 13. Jahrhundert.",
+    "ru": "Небольшой городок к югу от Карловых Вар со средневековой крепостью, дворцом и реликварием святого Мавра XIII века.",
+    "uk": "Невелике містечко на південь від Карлових Вар із середньовічною фортецею, палацом і релікварієм святого Мавра XIII століття."
+  },
+  "images": [
+    {
+      "file": "01-becov-castle-garden-terraces.jpg",
+      "source": "https://www.pexels.com/photo/l-andscape-photography-of-state-castle-becov-12343224/",
+      "photographer": "Rosy Yu",
+      "license": "Pexels License (Free)",
+      "alt": "Becov nad Teplou castle and chateau above stone garden terraces and a green lawn"
+    }
+  ]
+}

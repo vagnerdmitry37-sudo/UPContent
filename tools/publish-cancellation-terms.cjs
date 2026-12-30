@@ -5,9 +5,10 @@ const { sectionsHtml } = require("./rich-text.cjs");
 const { LANGUAGES } = require("./languages.cjs");
 
 const TERMS_FILE = "cancellation-terms.json";
-const FIELDS = ["productTypes", "shortDescription", "description"];
+const FIELDS = ["productTypes", "freeCancellationHours", "shortDescription", "description"];
 const SECTION_FIELDS = ["title", "paragraphs"];
 const PRODUCT_TYPES = ["GroupExcursion", "IndividualExcursion", "GroupTransfer", "IndividualTransfer"];
+const MAX_FREE_CANCELLATION_HOURS = 720;
 const MAX_SHORT_DESCRIPTION = 200;
 const MAX_DESCRIPTION = 5000;
 
@@ -24,6 +25,7 @@ const groups = JSON.parse(fs.readFileSync(path.join(termsDir, TERMS_FILE), "utf8
 
 const isText = (value) => typeof value === "string" && value.trim() !== "";
 const isParagraphs = (value) => Array.isArray(value) && value.length > 0 && value.every(isText);
+const isFreeCancellationHours = (value) => Number.isInteger(value) && value >= 1 && value <= MAX_FREE_CANCELLATION_HOURS;
 const unknownKeys = (value, allowed) => Object.keys(value ?? {}).filter((key) => !allowed.includes(key));
 
 const translationProblems = (label, translations, isValid) => [
@@ -42,6 +44,9 @@ const groupProblems = (group, index) => {
   const label = group.productTypes?.join(" + ") || `group ${index + 1}`;
   const structure = [
     ...unknownKeys(group, FIELDS).map((field) => `${label}: unknown field "${field}"`),
+    ...(isFreeCancellationHours(group.freeCancellationHours)
+      ? []
+      : [`${label}: freeCancellationHours must be a whole number from 1 to ${MAX_FREE_CANCELLATION_HOURS}`]),
     ...translationProblems(`${label} shortDescription`, group.shortDescription, isText),
     ...(Array.isArray(group.description) && group.description.length
       ? group.description.flatMap((section, sectionIndex) => sectionProblems(`${label} description ${sectionIndex + 1}`, section))
@@ -66,9 +71,10 @@ if (problems.length) {
   process.exit(1);
 }
 
-const terms = groups.flatMap(({ productTypes, shortDescription, description }) =>
+const terms = groups.flatMap(({ productTypes, freeCancellationHours, shortDescription, description }) =>
   productTypes.map((productType) => ({
     productType,
+    freeCancellationHours,
     shortDescription,
     description: Object.fromEntries(LANGUAGES.map((code) => [code, sectionsHtml(description, code)])),
   })),

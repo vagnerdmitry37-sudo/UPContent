@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Detenice",
+    "cs": "Dětenice",
+    "de": "Dětenice",
+    "ru": "Детенице",
+    "uk": "Детеніце"
+  },
+  "description": {
+    "en": "A village near Jicin with a Baroque castle, a brewery and a medieval tavern known for its evening show.",
+    "cs": "Obec na Jičínsku s barokním zámkem, pivovarem a středověkou krčmou, známou večerním programem.",
+    "de": "Dorf bei Jičín mit Barockschloss, Brauerei und einer mittelalterlichen Taverne, die für ihre Abendshow bekannt ist.",
+    "ru": "Деревня недалеко от Йичина с барочным замком, пивоварней и средневековой таверной, известной вечерним шоу.",
+    "uk": "Село неподалік від Їчина з бароковим замком, пивоварнею та середньовічною таверною, відомою вечірнім шоу."
+  },
+  "images": [
+    {
+      "file": "01-detenice-chateau-park.jpg",
+      "source": "https://www.detenice.cz/userfiles/7t6a0993-jpg_1603381379_1000x800_ff_95.jpg",
+      "photographer": "Not stated (Detenice resort)",
+      "license": "Resort's own photo, rights with the resort. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "alt": "Red Baroque chateau in Detenice with its tower among green trees"
+    }
+  ],
+  "verify": [
+    "Get the resort's written permission for the photo and a larger file (info@detenice.cz)."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Karlstejn",
+    "cs": "Karlštejn",
+    "de": "Karlštejn",
+    "ru": "Карлштейн",
+    "uk": "Карлштейн"
+  },
+  "description": {
+    "en": "A village southwest of Prague below the Gothic castle that Charles IV founded in 1348 to protect the imperial crown jewels.",
+    "cs": "Městys jihozápadně od Prahy pod gotickým hradem, který v roce 1348 založil Karel IV. pro uložení říšských korunovačních klenotů.",
+    "de": "Ort südwestlich von Prag unter der gotischen Burg, die Karl IV. 1348 zum Schutz der Reichskleinodien gründete.",
+    "ru": "Городок к юго-западу от Праги под готическим замком, который Карл IV основал в 1348 году для хранения имперских регалий.",
+    "uk": "Містечко на південний захід від Праги під готичним замком, який Карл IV заснував 1348 року для зберігання імперських регалій."
+  },
+  "images": [
+    {
+      "file": "01-karlstejn-castle-woods.jpg",
+      "source": "https://www.pexels.com/photo/trees-around-a-castle-8104260/",
+      "photographer": "Radek Cerny",
+      "license": "Pexels License (Free), checked on the photo page on 2026-12-30",
+      "alt": "Karlstejn Castle among wooded hills in soft evening light"
+    }
+  ],
+  "verify": []
+}

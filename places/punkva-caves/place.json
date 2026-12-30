@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Punkva Caves",
+    "cs": "Punkevní jeskyně",
+    "de": "Punkva-Höhlen",
+    "ru": "Пунквенские пещеры",
+    "uk": "Пунквенські печери"
+  },
+  "description": {
+    "en": "Show caves in the Moravian Karst north of Brno, with stalactites and a boat ride on the underground river Punkva.",
+    "cs": "Zpřístupněné jeskyně v Moravském krasu severně od Brna, s krápníky a plavbou po podzemní říčce Punkvě.",
+    "de": "Schauhöhlen im Mährischen Karst nördlich von Brünn (Brno), mit Tropfsteinen und einer Bootsfahrt auf dem unterirdischen Fluss Punkva.",
+    "ru": "Пещеры в Моравском Красе к северу от Брно, со сталактитами и прогулкой на лодке по подземной реке Пунква.",
+    "uk": "Печери в Моравському Красі на північ від Брно, зі сталактитами та прогулянкою човном підземною річкою Пунква."
+  },
+  "images": [
+    {
+      "file": "01-punkva-caves-lake-reflection.jpg",
+      "source": "https://punkevni.caves.cz/sites/caves.cz/files/2026-06/Punkevnij20250828_164348.jpg",
+      "photographer": "Not stated (Sprava jeskyni CR)",
+      "license": "Caves' own photo, rights with the Cave Administration of the Czech Republic. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "alt": "Stalagmites reflected in a still underground lake in the Punkva Caves"
+    }
+  ],
+  "verify": [
+    "Get the caves' written permission for the photo (gejdos@caves.cz)."
+  ]
+}

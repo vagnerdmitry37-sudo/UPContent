@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Macocha Abyss",
+    "cs": "Propast Macocha",
+    "de": "Macocha-Schlucht",
+    "ru": "Пропасть Мацоха",
+    "uk": "Прірва Мацоха"
+  },
+  "description": {
+    "en": "A chasm about 138 metres deep in the Moravian Karst, with viewpoints at the top and the river Punkva at the bottom.",
+    "cs": "Propast v Moravském krasu hluboká asi 138 metrů, s vyhlídkami nahoře a říčkou Punkvou na dně.",
+    "de": "Eine rund 138 Meter tiefe Schlucht im Mährischen Karst, mit Aussichtspunkten am oberen Rand und dem Fluss Punkva am Grund.",
+    "ru": "Пропасть глубиной около 138 метров в Моравском Красе, со смотровыми площадками наверху и рекой Пунква на дне.",
+    "uk": "Прірва завглибшки близько 138 метрів у Моравському Красі, з оглядовими майданчиками нагорі та річкою Пунква на дні."
+  },
+  "images": [
+    {
+      "file": "01-macocha-abyss-bottom-from-cave.jpg",
+      "source": "https://punkevni.caves.cz/sites/caves.cz/files/2023-02/Punkevni2.jpg",
+      "photographer": "Not stated (Sprava jeskyni CR)",
+      "license": "Caves' own photo, rights with the Cave Administration of the Czech Republic. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "alt": "Green rock walls and the path at the bottom of the Macocha Abyss, seen from a cave opening"
+    }
+  ],
+  "verify": [
+    "Get the caves' written permission for the photo (gejdos@caves.cz)."
+  ]
+}

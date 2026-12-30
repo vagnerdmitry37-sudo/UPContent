@@ -1,0 +1,341 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": ["karlovy-vary"],
+  "toPlaces": ["punkva-caves", "macocha-abyss"],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": ["standard-car", "minivan"],
+  "attributes": [],
+  "prices": { "EUR": 450, "USD": 500, "CZK": 11190 },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": ["07:00"],
+    "activeFrom": "2027-04-01",
+    "activeTo": "2027-09-30"
+  },
+  "mainKeyword": {
+    "en": "private Punkva Caves day trip from Karlovy Vary",
+    "cs": "soukromý výlet do Punkevních jeskyní z Karlových Varů",
+    "de": "privater Tagesausflug zu den Punkva-Höhlen ab Karlsbad",
+    "ru": "индивидуальная экскурсия в Пунквенские пещеры из Карловых Вар",
+    "uk": "індивідуальна екскурсія до Пунквенських печер з Карлових Вар"
+  },
+  "name": {
+    "en": "Private Punkva Caves & Macocha Day Trip from Karlovy Vary",
+    "cs": "Soukromý výlet z Karlových Varů: Punkevní jeskyně a Macocha",
+    "de": "Privater Tagesausflug ab Karlsbad: Punkva-Höhlen und Macocha",
+    "ru": "Пунквенские пещеры и Мацоха: индивидуальная экскурсия из Карловых Вар",
+    "uk": "Пунквенські печери і Мацоха: індивідуальна екскурсія з Карлових Вар"
+  },
+  "shortDescription": {
+    "en": "Glide by boat along an underground river, then look down into a chasm 138 metres deep.",
+    "cs": "Proplujte lodí po podzemní říčce a pak se podívejte do hloubky 138 metrů.",
+    "de": "Mit dem Boot über einen unterirdischen Fluss, danach der Blick 138 Meter in die Tiefe.",
+    "ru": "На лодке по подземной реке, а потом взгляд с края обрыва в 138-метровую глубину.",
+    "uk": "Човном по підземній річці, а потім погляд із краю урвища у 138-метрову глибину."
+  },
+  "seoDescription": {
+    "en": "Private Punkva Caves day trip from Karlovy Vary: a guided cave tour with a boat ride, the Macocha Abyss and hotel pickup by car with driver. Book your tour.",
+    "cs": "Soukromý výlet do Punkevních jeskyní z Karlových Varů: prohlídka s plavbou po podzemní říčce, propast Macocha a vůz s řidičem od hotelu a zpět.",
+    "de": "Privater Tagesausflug zu den Punkva-Höhlen ab Karlsbad: Höhlenführung mit Bootsfahrt, Macocha-Schlucht und Abholung am Hotel im Auto mit Fahrer.",
+    "ru": "Индивидуальная экскурсия в Пунквенские пещеры из Карловых Вар: подземная река на лодке, пропасть Мацоха и автомобиль с водителем от отеля.",
+    "uk": "Індивідуальна екскурсія до Пунквенських печер з Карлових Вар: підземна річка на човні, прірва Мацоха й автомобіль із водієм від готелю."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": ["This private Punkva Caves day trip from Karlovy Vary takes you to the Moravian Karst, a limestone region north of Brno. You see its two best-known sights in one day: the caves with their underground river and the Macocha Abyss. The car is reserved only for you and your travel companions."],
+        "cs": ["Tento soukromý výlet do Punkevních jeskyní z Karlových Varů vás zavede do Moravského krasu, vápencové oblasti severně od Brna. Za jeden den uvidíte jeho dvě nejznámější místa: jeskyně s podzemní říčkou a propast Macocha. Vůz je rezervován jen pro vás a vaše spolucestující."],
+        "de": ["Dieser private Tagesausflug ab Karlsbad (Karlovy Vary) führt Sie zu den Punkva-Höhlen im Mährischen Karst, einer Kalksteinlandschaft nördlich von Brünn (Brno). An einem Tag sehen Sie die zwei bekanntesten Orte der Region: die Höhlen mit ihrem unterirdischen Fluss und die Macocha-Schlucht. Das Auto ist nur für Sie und Ihre Mitreisenden reserviert."],
+        "ru": ["Эта индивидуальная экскурсия из Карловых Вар приведёт вас в Пунквенские пещеры в Моравском Красе, известняковом крае к северу от Брно. За один день вы увидите два самых известных места этого края: пещеры с подземной рекой и пропасть Мацоха. Автомобиль забронирован только для вас и ваших спутников."],
+        "uk": ["Ця індивідуальна екскурсія з Карлових Вар приведе вас до Пунквенських печер у Моравському Красі, вапняковому краї на північ від Брно. За один день ви побачите два найвідоміші місця цього краю: печери з підземною річкою та прірву Мацоха. Автомобіль заброньовано лише для вас і ваших супутників."]
+      }
+    },
+    {
+      "title": {
+        "en": "Punkva Caves",
+        "cs": "Punkevní jeskyně",
+        "de": "Punkva-Höhlen",
+        "ru": "Пунквенские пещеры",
+        "uk": "Пунквенські печери"
+      },
+      "paragraphs": {
+        "en": [
+          "A guide from the caves leads you along a route of 1,250 metres, past stalactites and stalagmites that water has built up drop by drop. A tunnel then brings you out to the bottom of the Macocha Abyss, where rock walls rise on all sides.",
+          "From there you continue by boat on the Punkva, the river that flows through the caves and gave them their name."
+        ],
+        "cs": [
+          "Průvodce jeskyní vás provede trasou dlouhou 1 250 metrů kolem stalaktitů a stalagmitů, které voda vytvářela kapku po kapce. Tunelem pak vyjdete na dno propasti Macocha, kde se kolem vás ze všech stran zvedají skalní stěny.",
+          "Odtud pokračujete lodí po Punkvě, říčce, která jeskyněmi protéká a dala jim jméno."
+        ],
+        "de": [
+          "Ein Guide der Höhlen führt Sie auf einem 1.250 Meter langen Weg an Stalaktiten und Stalagmiten vorbei, die das Wasser Tropfen für Tropfen geformt hat. Durch einen Tunnel gelangen Sie auf den Grund der Macocha-Schlucht, wo ringsum Felswände aufragen.",
+          "Von dort geht es mit dem Boot weiter auf der Punkva, dem Fluss, der durch die Höhlen fließt und ihnen den Namen gab."
+        ],
+        "ru": [
+          "Гид пещер проведёт вас по маршруту длиной 1250 метров мимо сталактитов и сталагмитов, которые вода создавала капля за каплей. Затем по туннелю вы выйдете на дно пропасти Мацоха, где со всех сторон поднимаются скальные стены.",
+          "Оттуда вы продолжите путь на лодке по Пункве, реке, которая течёт через пещеры и дала им название."
+        ],
+        "uk": [
+          "Гід печер проведе вас маршрутом завдовжки 1250 метрів повз сталактити й сталагміти, які вода створювала крапля за краплею. Потім тунелем ви вийдете на дно прірви Мацоха, де з усіх боків здіймаються скельні стіни.",
+          "Звідти ви продовжите шлях човном по Пункві, річці, яка тече крізь печери й дала їм назву."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Macocha Abyss",
+        "cs": "Propast Macocha",
+        "de": "Macocha-Schlucht",
+        "ru": "Пропасть Мацоха",
+        "uk": "Прірва Мацоха"
+      },
+      "paragraphs": {
+        "en": ["After the caves you see the abyss again, this time from above. It is about 138 metres deep, and from the viewpoints you look down to the place where you stood earlier. Macocha means stepmother: according to legend, a woman threw her stepson into the abyss, but he caught hold of a branch and was saved."],
+        "cs": ["Po jeskyních uvidíte propast znovu, tentokrát shora. Je hluboká asi 138 metrů a z vyhlídek se díváte na místo, kde jste předtím stáli. Jméno má podle macechy: pověst vypráví, že do propasti shodila svého nevlastního syna, ten se ale zachytil na větvi a zachránil se."],
+        "de": ["Nach den Höhlen sehen Sie die Schlucht noch einmal, diesmal von oben. Sie ist rund 138 Meter tief, und von den Aussichtspunkten blicken Sie auf die Stelle hinunter, an der Sie vorher standen. Macocha bedeutet Stiefmutter: Der Sage nach stieß eine Frau ihren Stiefsohn in die Schlucht, doch er blieb an einem Ast hängen und wurde gerettet."],
+        "ru": ["После пещер вы увидите пропасть ещё раз, теперь сверху. Её глубина — около 138 метров, и со смотровых площадок видно место, где вы стояли раньше. «Мацоха» означает «мачеха»: по легенде, женщина столкнула в пропасть своего пасынка, но он зацепился за ветку и спасся."],
+        "uk": ["Після печер ви побачите прірву ще раз, тепер згори. Її глибина — близько 138 метрів, і з оглядових майданчиків видно місце, де ви стояли раніше. «Мацоха» означає «мачуха»: за легендою, жінка зіштовхнула в прірву свого пасинка, але він зачепився за гілку і врятувався."]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "It is only 7-8 degrees Celsius in the caves all year round, so bring a warm jacket and shoes with a firm grip. The route has 198 steps, is not barrier-free, and pushchairs are not allowed.",
+          "The boat ride depends on the water level. When the water is high, the caves shorten the ride or run the tour without it. The drive takes about four and a half hours each way with a break, so expect a long day."
+        ],
+        "cs": [
+          "V jeskyních je po celý rok jen 7-8 °C, vezměte si proto teplou bundu a pevné boty, které nekloužou. Na trase je 198 schodů, není bezbariérová a s kočárkem na ni nelze.",
+          "Plavba závisí na stavu vody. Když je hladina vysoká, jeskyně plavbu zkrátí nebo prohlídka proběhne bez ní. Cesta trvá i s přestávkou asi čtyři a půl hodiny tam a stejně dlouho zpět, počítejte tedy s dlouhým dnem."
+        ],
+        "de": [
+          "In den Höhlen sind es das ganze Jahr nur 7-8 °C. Nehmen Sie eine warme Jacke und rutschfeste Schuhe mit. Der Weg hat 198 Stufen, ist nicht barrierefrei, und Kinderwagen sind nicht erlaubt.",
+          "Die Bootsfahrt hängt vom Wasserstand ab. Bei hohem Wasser wird sie verkürzt, oder die Führung findet ohne Boot statt. Die Fahrt dauert mit Pause pro Strecke etwa viereinhalb Stunden, rechnen Sie also mit einem langen Tag."
+        ],
+        "ru": [
+          "В пещерах круглый год всего 7-8 °C, поэтому возьмите тёплую куртку и нескользящую обувь. На маршруте 198 ступеней, он не приспособлен для инвалидных колясок, с детской коляской пройти тоже нельзя.",
+          "Прогулка на лодке зависит от уровня воды. Когда вода высокая, её сокращают или проводят экскурсию без лодки. Дорога с остановкой занимает около четырёх с половиной часов в одну сторону, поэтому день будет долгим."
+        ],
+        "uk": [
+          "У печерах цілий рік лише 7-8 °C, тому візьміть теплу куртку та неслизьке взуття. На маршруті 198 сходинок, він не пристосований для інвалідних візків, з дитячим візочком пройти теж не можна.",
+          "Прогулянка човном залежить від рівня води. Коли вода висока, її скорочують або проводять екскурсію без човна. Дорога із зупинкою займає близько чотирьох з половиною годин в один бік, тому день буде довгим."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "title": {
+        "en": "Pickup in Karlovy Vary",
+        "cs": "Vyzvednutí v Karlových Varech",
+        "de": "Abholung in Karlsbad",
+        "ru": "Встреча в Карловых Варах",
+        "uk": "Зустріч у Карлових Варах"
+      },
+      "description": {
+        "en": ["Your day in the Moravian Karst starts at your hotel or another address in Karlovy Vary, where your driver picks you up."],
+        "cs": ["Den v Moravském krasu začíná u vašeho hotelu nebo na jiné adrese v Karlových Varech, kde vás vyzvedne řidič."],
+        "de": ["Ihr Tag im Mährischen Karst beginnt an Ihrem Hotel oder einer anderen Adresse in Karlsbad, wo Ihr Fahrer Sie abholt."],
+        "ru": ["День в Моравском Красе начинается у вашего отеля или по другому адресу в Карловых Варах, где вас заберёт водитель."],
+        "uk": ["День у Моравському Красі починається біля вашого готелю або за іншою адресою в Карлових Варах, де вас забере водій."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 270,
+      "title": {
+        "en": "Drive to the Punkva Caves",
+        "cs": "Cesta k Punkevním jeskyním",
+        "de": "Fahrt zu den Punkva-Höhlen",
+        "ru": "Дорога к Пунквенским пещерам",
+        "uk": "Дорога до Пунквенських печер"
+      },
+      "description": {
+        "en": ["You cross the Czech Republic from west to east, from the spa town to the Moravian Karst. The drive takes about four and a half hours with a break, depending on traffic."],
+        "cs": ["Projedete Českem ze západu na východ, z lázeňského města až do Moravského krasu. Cesta trvá i s přestávkou asi čtyři a půl hodiny podle provozu."],
+        "de": ["Sie fahren von West nach Ost durch Tschechien, von der Kurstadt bis in den Mährischen Karst. Die Fahrt dauert mit einer Pause je nach Verkehr etwa viereinhalb Stunden."],
+        "ru": ["Вы проезжаете Чехию с запада на восток, от курортного города до Моравского Краса. Дорога с остановкой занимает около четырёх с половиной часов в зависимости от движения."],
+        "uk": ["Ви проїжджаєте Чехію із заходу на схід, від курортного міста до Моравського Красу. Дорога із зупинкою триває близько чотирьох з половиною годин залежно від руху."]
+      }
+    },
+    {
+      "icon": "ticket",
+      "durationMinutes": 90,
+      "title": {
+        "en": "Cave tour and underground boat ride",
+        "cs": "Prohlídka jeskyní a podzemní plavba",
+        "de": "Höhlenführung und unterirdische Bootsfahrt",
+        "ru": "Экскурсия по пещерам и подземная река",
+        "uk": "Екскурсія печерами та підземна річка"
+      },
+      "description": {
+        "en": ["From the car park it is a level walk of 1.6 km to the caves. You go through them with a local guide, come out at the bottom of the Macocha Abyss and continue by boat on the underground river Punkva."],
+        "cs": ["Od parkoviště k jeskyním jdete 1,6 km po rovině. S místním průvodcem projdete jeskyně, vyjdete na dno propasti Macocha a pokračujete lodí po podzemní říčce Punkvě."],
+        "de": ["Vom Parkplatz gehen Sie 1,6 km auf ebenem Weg zu den Höhlen. Mit einem Guide der Höhlen gehen Sie durch die Tropfsteinhöhlen, kommen auf dem Grund der Macocha-Schlucht heraus und fahren mit dem Boot auf dem unterirdischen Fluss Punkva weiter."],
+        "ru": ["От парковки до пещер 1,6 км пешком по ровной дороге. С местным гидом вы проходите через пещеры, выходите на дно пропасти Мацоха и продолжаете путь на лодке по подземной реке Пунква."],
+        "uk": ["Від парковки до печер 1,6 км пішки рівною дорогою. З місцевим гідом ви проходите крізь печери, виходите на дно прірви Мацоха й продовжуєте шлях човном по підземній річці Пунква."]
+      }
+    },
+    {
+      "icon": "shop",
+      "durationMinutes": 45,
+      "title": {
+        "en": "Lunch break",
+        "cs": "Přestávka na oběd",
+        "de": "Mittagspause",
+        "ru": "Перерыв на обед",
+        "uk": "Перерва на обід"
+      },
+      "description": {
+        "en": ["You have 45 minutes for lunch before you go up to the abyss."],
+        "cs": ["Než se vydáte nahoru k propasti, máte 45 minut na oběd."],
+        "de": ["Bevor es hinauf zur Schlucht geht, haben Sie 45 Minuten Zeit für das Mittagessen."],
+        "ru": ["Перед подъёмом к краю пропасти у вас есть 45 минут на обед."],
+        "uk": ["Перед підйомом до краю прірви ви маєте 45 хвилин на обід."]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 60,
+      "title": {
+        "en": "Macocha Abyss viewpoints",
+        "cs": "Vyhlídky na propast Macocha",
+        "de": "Aussichtspunkte an der Macocha-Schlucht",
+        "ru": "Смотровые площадки пропасти Мацоха",
+        "uk": "Оглядові майданчики прірви Мацоха"
+      },
+      "description": {
+        "en": ["You look into the abyss from above and have time for photos."],
+        "cs": ["Podíváte se do propasti shora a máte čas na fotografie."],
+        "de": ["Sie blicken von oben in die Schlucht und haben Zeit für Fotos."],
+        "ru": ["Вы смотрите в пропасть сверху, и есть время на фотографии."],
+        "uk": ["Ви дивитеся в прірву згори й маєте час на фотографії."]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 270,
+      "title": {
+        "en": "Return to Karlovy Vary",
+        "cs": "Návrat do Karlových Varů",
+        "de": "Rückfahrt nach Karlsbad",
+        "ru": "Возвращение в Карловы Вары",
+        "uk": "Повернення до Карлових Вар"
+      },
+      "description": {
+        "en": ["Your driver takes you back to your hotel or address in Karlovy Vary. The arrival time depends on traffic."],
+        "cs": ["Řidič vás odveze zpět k hotelu nebo na vaši adresu v Karlových Varech. Čas příjezdu závisí na provozu."],
+        "de": ["Ihr Fahrer bringt Sie zurück zu Ihrem Hotel oder Ihrer Adresse in Karlsbad. Die Ankunftszeit hängt vom Verkehr ab."],
+        "ru": ["Водитель отвозит вас обратно к отелю или по вашему адресу в Карловых Варах. Время прибытия зависит от дорожной ситуации."],
+        "uk": ["Водій відвозить вас назад до готелю або за вашою адресою в Карлових Варах. Час прибуття залежить від дорожньої ситуації."]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to the caves, the abyss and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech k jeskyním, k propasti a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad zu den Höhlen, zur Schlucht und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах к пещерам, пропасти и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до печер, прірви й назад"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Cave tickets",
+        "cs": "Vstupenky do jeskyní",
+        "de": "Eintritt in die Höhlen",
+        "ru": "Билеты в пещеры",
+        "uk": "Квитки до печер"
+      },
+      "text": {
+        "en": "For the guided tour of the Punkva Caves with the boat ride",
+        "cs": "Na prohlídku Punkevních jeskyní s průvodcem a plavbou",
+        "de": "Für die Führung durch die Punkva-Höhlen mit Bootsfahrt",
+        "ru": "На экскурсию по Пунквенским пещерам с прогулкой на лодке",
+        "uk": "На екскурсію Пунквенськими печерами з прогулянкою човном"
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You pay for your lunch yourself. Bring water and a snack for the drive.",
+        "cs": "Oběd si platíte sami. Na cestu si vezměte vodu a svačinu.",
+        "de": "Das Mittagessen zahlen Sie selbst. Nehmen Sie Wasser und einen Snack für die Fahrt mit.",
+        "ru": "Обед вы оплачиваете сами. Возьмите в дорогу воду и перекус.",
+        "uk": "Обід ви оплачуєте самі. Візьміть у дорогу воду та перекус."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-punkva-caves-underground-boat-ride.jpg",
+      "shows": "Visitors in a boat on the underground river",
+      "alt": "Boat with visitors on the underground river Punkva inside the Punkva Caves",
+      "source": "https://punkevni.caves.cz/sites/caves.cz/files/2023-02/Punkevni3.jpg",
+      "photographer": "Not stated (Sprava jeskyni CR)",
+      "license": "Caves' own photo, rights with the Cave Administration of the Czech Republic. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "size": "1100x825"
+    },
+    {
+      "file": "02-macocha-abyss-bottom-from-cave.jpg",
+      "shows": "Bottom of the Macocha Abyss seen from the cave opening",
+      "alt": "Green rock walls and the path at the bottom of the Macocha Abyss, seen from a cave opening",
+      "source": "https://punkevni.caves.cz/sites/caves.cz/files/2023-02/Punkevni2.jpg",
+      "photographer": "Not stated (Sprava jeskyni CR)",
+      "license": "Caves' own photo, rights with the Cave Administration of the Czech Republic. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "size": "1100x825"
+    },
+    {
+      "file": "03-punkva-caves-lake-reflection.jpg",
+      "shows": "Dripstones reflected in a still cave lake",
+      "alt": "Stalagmites reflected in a still underground lake in the Punkva Caves",
+      "source": "https://punkevni.caves.cz/sites/caves.cz/files/2026-06/Punkevnij20250828_164348.jpg",
+      "photographer": "Not stated (Sprava jeskyni CR)",
+      "license": "Caves' own photo, rights with the Cave Administration of the Czech Republic. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "size": "2268x1701"
+    },
+    {
+      "file": "04-punkva-caves-stalactites-stalagmites.jpg",
+      "shows": "Wall with stalactites and stalagmites",
+      "alt": "White stalactites and stalagmites along a rock wall in the Punkva Caves",
+      "source": "https://punkevni.caves.cz/sites/caves.cz/files/2023-02/Punkevni4.jpg",
+      "photographer": "Not stated (Sprava jeskyni CR)",
+      "license": "Caves' own photo, rights with the Cave Administration of the Czech Republic. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "size": "1100x825"
+    },
+    {
+      "file": "05-punkva-caves-dripstone-column.jpg",
+      "shows": "Large lit dripstone column",
+      "alt": "Tall dripstone column lit in warm light in the Punkva Caves",
+      "source": "https://punkevni.caves.cz/sites/caves.cz/files/2023-02/Punkevni1.jpg",
+      "photographer": "Not stated (Sprava jeskyni CR)",
+      "license": "Caves' own photo, rights with the Cave Administration of the Czech Republic. Used on the user's decision (2026-12-30); written permission is not on file yet",
+      "size": "1100x825"
+    }
+  ]
+}

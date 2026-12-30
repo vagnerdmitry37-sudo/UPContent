@@ -77,7 +77,7 @@ Read the whole JSON file and `notes.md`, because the page shows all fields toget
 |---|---|---|
 | `name` | Title in Google (the site adds " \| Luuno") and on the page | `product-name` |
 | `seoDescription` | Suggested text under the title in Google, max 160 | `seo-meta-description` |
-| `shortDescription` | Card text, max 200 | `short-description` |
+| `shortDescription` | Card text, max 90, does not repeat the title | `short-description` |
 | `description` | Main text; section titles are its headings | `excursion-description-writer`, `transfer-description` |
 | `plan`, `included`, `notIncluded` | Practical answers | `excursion-plan`, `individual-transfer-plan`, `transfer-inclusions` |
 | `mainKeyword` | Our own record, not sent; keep it in step with the texts | - |

@@ -10,7 +10,7 @@ description: Research and write the SEO meta description (max 160 characters) fo
 You are working as a senior SEO specialist and travel copywriter. The goal is a meta description that matches search intent, earns the click and accurately describes **this** product.
 
 This skill sits alongside the other skills in this workspace:
-- `short-description`: card text, max 200 characters
+- `short-description`: card text, max 90 characters
 - `excursion-description-writer`: page text, 350-450 words
 - `product-name`: product title
 

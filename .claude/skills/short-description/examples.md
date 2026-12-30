@@ -1,21 +1,26 @@
 # Examples
 
-## Example 1
-**Input:** Walking tour Prague old town, 3 hours, Charles Bridge, Astronomical Clock, Jewish Quarter, guide tells legends, group up to 15, 25 EUR, meet at Powder Tower.
+## Guided day trip
+**Title:** Guided Prague Day Trip from Karlovy Vary: Castle & Old Town
 
-**Good:**
-`Explore Prague's Old Town on a 3-hour walking tour: cross Charles Bridge, see the Astronomical Clock and the Jewish Quarter, and hear the city's legends from a local guide.`
-Why: keyword first, concrete sights, benefit, no price or meeting point, under 200 characters.
+**Good:** `With a Russian-speaking guide: Prague Castle, Charles Bridge and two hours of free time.`
+Why: the guide's language, the main sights and the free time, in 3 lines.
 
-**Bad:**
-`AMAZING tour!!! The best experience in Prague you will never forget. Only 25 EUR, meet at Powder Tower.`
-Why: clickbait, no concrete content, includes the price and meeting point.
+**Bad:** `Prague day trip from Karlovy Vary by bus with a guide: Prague Castle and St Vitus Cathedral, Charles Bridge and the Astronomical Clock, plus two hours of free time in the city.`
+Why: repeats the title and is cut off on the card.
 
-## Example 2
-**Input:** Boat trip from Split to Blue Lagoon and Trogir, full day, swimming stops, snorkeling gear included, lunch on board.
+## Private transfer
+**Title:** Private Transfer from Karlovy Vary to Prague Airport
 
-**Good:**
-`Full-day boat trip from Split to the Blue Lagoon and Trogir with swimming and snorkeling stops, plus lunch on board. Relax on the Adriatic and explore a UNESCO-listed old town.`
-Note: only say "UNESCO-listed" when the input or a well-known fact supports it. When in doubt, leave it out.
+**Good:** `A car only for you, from your hotel or another address straight to your terminal.`
+
+## Trip with a choice
+**Title:** Private Beer Spa Trip from Karlovy Vary: Chodovar Brewery
+
+**Good:** `By car with driver. Choose a beer bath, a meal at the Ve Skale restaurant, or both.`
+
+## Clickbait
+**Bad:** `AMAZING tour!!! The best experience in Prague. Only 25 EUR, meet at Powder Tower.`
+Why: no concrete content, includes the price and meeting point.
 
 <!-- Add the user's approved and rejected variants here to refine the style. -->

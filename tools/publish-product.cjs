@@ -150,7 +150,7 @@ for (const links of [fromPlaces, toPlaces, meetingPoints, dropoffPoints, vehicle
 }
 for (const t of allTexts) {
   if (t.name.length > 200) problems.push(`${t.code}: name longer than 200`);
-  if (t.shortDescription.length > 200) problems.push(`${t.code}: short description longer than 200`);
+  if (t.shortDescription.length > 90) problems.push(`${t.code}: short description longer than 90`);
   if (t.seoDescription.length > 160) problems.push(`${t.code}: SEO description longer than 160`);
   for (const [index, step] of t.planSteps.entries()) {
     if (step.title.length > 200) problems.push(`${t.code}: plan step ${index + 1} title longer than 200`);

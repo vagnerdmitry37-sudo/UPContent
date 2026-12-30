@@ -1,6 +1,6 @@
 ---
 name: excursion-description-writer
-description: Turn a short excursion description (max 200 characters, e.g. from the short-description skill) into a detailed, researched, customer-facing excursion description of about 350–450 words for a tour operator's website. Use when the user asks for a "full description", "detailed description", "long description" or "product page text" for an excursion or tour, or wants to expand a short description.
+description: Turn a short excursion description (max 90 characters, e.g. from the short-description skill) into a detailed, researched, customer-facing excursion description of about 350–450 words for a tour operator's website. Use when the user asks for a "full description", "detailed description", "long description" or "product page text" for an excursion or tour, or wants to expand a short description.
 ---
 
 # Detailed excursion description
@@ -12,7 +12,7 @@ This skill complements `short-description`; it does not replace it. The short de
 ## 1. Input
 
 **Required**
-- Short excursion description (≤200 characters). If the user doesn't have one, offer to create it first with the `short-description` skill.
+- Short excursion description (≤90 characters). If the user doesn't have one, offer to create it first with the `short-description` skill.
 - Departure location (e.g. Karlovy Vary)
 - Destination (e.g. Bamberg, Germany)
 
@@ -67,7 +67,7 @@ If no research tool is available or research fails, write from the input and wel
 - No repetition between sections. Vary sentence openings.
 - Short paragraphs (2–4 sentences) that are easy to scan on mobile.
 - Length: **about 350–450 words** (user preference: the first 830-word version was "too long", half of that is right). Pick the 4–5 strongest highlights, one short paragraph each. Go shorter if material is thin; never pad.
-- Don't repeat the short description word for word. Expand on it, keeping its main keyword.
+- Don't repeat the short description word for word. Expand on it, and use the product's main keyword.
 - **SEO**: use the main keyword ("<destination> excursion/day trip from <departure>") naturally in the first paragraph and once or twice more. Mention related terms (landmark names, region, UNESCO) where they fit naturally. No keyword stuffing.
 - For a tour within one town, the keyword is "<town> walking tour", with no "from <departure>".
 - No price, meeting point, or booking or cancellation terms. Those belong in other product fields.
@@ -92,7 +92,7 @@ Skip or merge sections when the material is thin. Not every excursion needs all 
 
 ## 7. Workflow
 
-1. Check the inputs (section 1) and pull out the main keyword from the short description.
+1. Check the inputs (section 1) and take the main keyword from the product name (the short description leaves it out).
 2. Research (section 3) and build the fact list, sorted into **confirmed** and **destination highlights** (section 2).
 3. Outline the sections, then write the description.
 4. **Measure the word count.** Don't estimate it. Save the text to a file in the scratchpad and run:

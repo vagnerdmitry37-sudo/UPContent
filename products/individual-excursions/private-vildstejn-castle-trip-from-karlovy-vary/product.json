@@ -1,0 +1,459 @@
+{
+  "type": "IndividualExcursion",
+  "fromPlaces": [
+    "karlovy-vary"
+  ],
+  "toPlaces": [
+    "vildstejn-castle"
+  ],
+  "meetingPoints": [],
+  "dropoffPoints": [],
+  "vehicles": [
+    "standard-car",
+    "minivan"
+  ],
+  "attributes": [],
+  "prices": {
+    "EUR": 100,
+    "USD": 111,
+    "CZK": 2500
+  },
+  "schedule": {
+    "availability": "EveryDay",
+    "dailyDepartureTimes": []
+  },
+  "mainKeyword": {
+    "en": "Vildstejn Castle trip from Karlovy Vary",
+    "cs": "hrad Vildštejn z Karlových Varů",
+    "de": "Burg Wildstein ab Karlsbad",
+    "ru": "замок Вильдштейн из Карловых Вар",
+    "uk": "замок Вільдштейн з Карлових Вар"
+  },
+  "name": {
+    "en": "Private Vildstejn Castle Trip from Karlovy Vary: Feast Hall",
+    "cs": "Soukromý výlet na hrad Vildštejn z Karlových Varů",
+    "de": "Privater Ausflug zur Burg Wildstein ab Karlsbad",
+    "ru": "Индивидуальная поездка в замок Вильдштейн из Карловых Вар",
+    "uk": "Індивідуальна поїздка до замку Вільдштейн з Карлових Вар"
+  },
+  "shortDescription": {
+    "en": "Private trip from Karlovy Vary to Vildstejn Castle, by car with driver. Three hours for the Romanesque chapel, the castle museums and Czech food in the Medieval Feast Hall.",
+    "cs": "Soukromý výlet z Karlových Varů na hrad Vildštejn, autem s řidičem. Tři hodiny na románskou kapli, hradní muzea a českou kuchyni ve Středověké hodovně.",
+    "de": "Privater Ausflug von Karlsbad zur Burg Wildstein mit Auto und Fahrer. Drei Stunden für die romanische Kapelle, die Museen und böhmische Küche in der Burgtaverne.",
+    "ru": "Индивидуальная поездка из Карловых Вар в замок Вильдштейн на автомобиле с водителем. Три часа на романскую часовню, музеи замка и чешскую кухню в средневековом ресторане.",
+    "uk": "Індивідуальна поїздка з Карлових Вар до замку Вільдштейн автомобілем із водієм. Три години на романську каплицю, музеї замку та чеську кухню в середньовічному ресторані."
+  },
+  "seoDescription": {
+    "en": "Vildstejn Castle trip from Karlovy Vary with hotel pickup: see a 12th-century chapel at your own pace, then eat in a medieval hall. Book your private car.",
+    "cs": "Hrad Vildštejn z Karlových Varů s odvozem od hotelu: kaple z 12. století, hradní muzea a jídlo ve Středověké hodovně. Rezervujte si vůz s řidičem.",
+    "de": "Burg Wildstein ab Karlsbad mit Abholung am Hotel: Kapelle aus dem 12. Jahrhundert, Museen und Essen in der Burgtaverne. Jetzt Auto mit Fahrer buchen.",
+    "ru": "Замок Вильдштейн из Карловых Вар: водитель заберёт вас у отеля. Часовня XII века, музеи и обед в средневековом ресторане. Забронируйте автомобиль.",
+    "uk": "Замок Вільдштейн з Карлових Вар: водій забере вас біля готелю. Каплиця XII століття, музеї та обід у середньовічному ресторані. Забронюйте автомобіль."
+  },
+  "description": [
+    {
+      "paragraphs": {
+        "en": [
+          "This private Vildstejn Castle trip from Karlovy Vary takes you to Skalna, a small town near Cheb and the German border. The castle is among the oldest stone castles in Bohemia. It is small enough to see without hurrying, and it has its own restaurant, the Medieval Feast Hall (Stredoveka hodovna).",
+          "You have three hours at the castle. See the rooms and museums on your own, then sit down to a Czech meal, or start with the food. The car and driver are only for you and your travel companions, so everyone can have a beer or a glass of wine."
+        ],
+        "cs": [
+          "Soukromý výlet na hrad Vildštejn z Karlových Varů vede do Skalné, městečka nedaleko Chebu a hranic s Německem. Vildštejn patří k nejstarším kamenným hradům v Čechách. Je malý, takže si ho projdete bez spěchu, a má vlastní restauraci, Středověkou hodovnu.",
+          "Na hradě máte tři hodiny. Můžete si nejdřív sami projít komnaty a muzea a potom si dát české jídlo, nebo začít u stolu. Auto s řidičem je jen pro vás a vaše spolucestující, takže pivo nebo víno si může dát každý."
+        ],
+        "de": [
+          "Der private Ausflug zur Burg Wildstein ab Karlsbad (Karlovy Vary) führt Sie nach Skalná, in eine kleine Stadt bei Eger (Cheb) nahe der deutschen Grenze. Wildstein, tschechisch Vildštejn, gehört zu den ältesten Steinburgen Böhmens. Die Burg ist klein genug für einen Besuch ohne Eile und hat ein eigenes Restaurant, die mittelalterliche Burgtaverne (Středověká hodovna).",
+          "Auf der Burg haben Sie drei Stunden Zeit. Sehen Sie sich zuerst auf eigene Faust die Räume und Museen an und essen Sie danach böhmisch, oder beginnen Sie mit dem Essen. Auto und Fahrer sind nur für Sie und Ihre Mitreisenden da, also können alle ein Bier oder ein Glas Wein trinken."
+        ],
+        "ru": [
+          "Индивидуальная поездка в замок Вильдштейн из Карловых Вар приведёт вас в Скальну, небольшой городок недалеко от Хеба и границы с Германией. Вильдштейн — один из старейших каменных замков Чехии. Он невелик, поэтому его можно осмотреть без спешки, а внутри есть свой ресторан — «Средневековая трапезная» (Středověká hodovna).",
+          "В замке у вас будет три часа. Можно сначала самостоятельно осмотреть залы и музеи, а потом пообедать блюдами чешской кухни, или начать с ресторана. Автомобиль с водителем забронирован только для вас и ваших спутников, поэтому пиво или вино могут попробовать все."
+        ],
+        "uk": [
+          "Індивідуальна поїздка до замку Вільдштейн з Карлових Вар приведе вас до Скальної, невеликого містечка неподалік від Хеба й кордону з Німеччиною. Вільдштейн — один із найстаріших кам’яних замків Чехії. Він невеликий, тож його можна оглянути без поспіху, а всередині є власний ресторан — «Середньовічна трапезна» (Středověká hodovna).",
+          "У замку ви матимете три години. Можна спершу самостійно оглянути зали й музеї, а потім скуштувати страви чеської кухні, або почати з ресторану. Автомобіль із водієм заброньовано лише для вас і ваших супутників, тому пиво чи вино можуть скуштувати всі."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "From the chapel to the Royal Hall",
+        "cs": "Od kaple po Královský sál",
+        "de": "Von der Kapelle zum Königssaal",
+        "ru": "От часовни до Королевского зала",
+        "uk": "Від каплиці до Королівської зали"
+      },
+      "paragraphs": {
+        "en": [
+          "The oldest part of the castle is the Romanesque chapel, first mentioned in writing in 1166. Old wooden stairs lead down to it, and weddings are still held there.",
+          "In the Royal Hall, lords once received guests and held feasts. Today hunting trophies and portraits of the Czech rulers hang on its walls. The bedroom of the knight Helmfeld is furnished as it might have looked in the first half of the 19th century, when his family owned the castle.",
+          "By the end of the 20th century Vildstejn was a ruin. A new owner bought it in 1999, rebuilt it and opened it to visitors in 2001."
+        ],
+        "cs": [
+          "Nejstarší částí hradu je románská kaple, poprvé písemně zmíněná roku 1166. Vedou k ní staré dřevěné schody a dodnes se v ní konají svatby.",
+          "V Královském sále se kdysi přijímali hosté a pořádaly hostiny. Dnes tu visí lovecké trofeje a portréty českých panovníků. Ložnice rytíře Helmfelda je zařízená tak, jak mohla vypadat v první polovině 19. století, kdy hrad patřil jeho rodu.",
+          "Na konci 20. století byl Vildštejn zříceninou. Nový majitel ho v roce 1999 koupil, opravil a roku 2001 otevřel návštěvníkům."
+        ],
+        "de": [
+          "Der älteste Teil der Burg ist die romanische Kapelle, 1166 erstmals schriftlich erwähnt. Eine alte Holztreppe führt hinunter, und bis heute wird hier geheiratet.",
+          "Im Königssaal wurden früher Gäste empfangen und Feste gefeiert. Heute hängen dort Jagdtrophäen und Bilder der böhmischen Herrscher. Das Schlafzimmer des Ritters Helmfeld ist so eingerichtet, wie es in der ersten Hälfte des 19. Jahrhunderts ausgesehen haben könnte, als die Burg seiner Familie gehörte.",
+          "Ende des 20. Jahrhunderts war Wildstein eine Ruine. Ein neuer Besitzer kaufte die Burg 1999, baute sie wieder auf und öffnete sie 2001 für Besucher."
+        ],
+        "ru": [
+          "Самая старая часть замка — романская часовня, впервые упомянутая в 1166 году. К ней ведёт старинная деревянная лестница, и здесь до сих пор проводят свадьбы.",
+          "В Королевском зале когда-то принимали гостей и устраивали пиры. Сегодня на его стенах висят охотничьи трофеи и портреты чешских правителей. Спальня рыцаря Хельмфельда обставлена так, как могла выглядеть в первой половине XIX века, когда замок принадлежал его семье.",
+          "К концу XX века от Вильдштейна остались руины. В 1999 году замок купил новый владелец, восстановил его и в 2001 году открыл для посетителей."
+        ],
+        "uk": [
+          "Найстаріша частина замку — романська каплиця, уперше згадана 1166 року. До неї ведуть старовинні дерев’яні сходи, і тут досі відбуваються весілля.",
+          "У Королівській залі колись приймали гостей і влаштовували бенкети. Сьогодні на її стінах висять мисливські трофеї та портрети чеських правителів. Спальню лицаря Гельмфельда облаштовано так, як вона могла виглядати в першій половині XIX століття, коли замок належав його родині.",
+          "Наприкінці XX століття від Вільдштейна залишилися руїни. 1999 року замок купив новий власник, відбудував його і 2001 року відчинив для відвідувачів."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Two small museums",
+        "cs": "Dvě malá muzea",
+        "de": "Zwei kleine Museen",
+        "ru": "Два небольших музея",
+        "uk": "Два невеликі музеї"
+      },
+      "paragraphs": {
+        "en": [
+          "The firefighting museum has equipment mostly from the second half of the 19th century, including a ladder used at the fire of the National Theatre in Prague in 1881. The museum of justice and prisons is in the building where the district court sat from 1850 to 1950."
+        ],
+        "cs": [
+          "Muzeum hasičské techniky vystavuje hlavně předměty z druhé poloviny 19. století, mimo jiné žebřík použitý při požáru Národního divadla v roce 1881. Muzeum justice a vězeňství najdete v budově, kde v letech 1850 až 1950 sídlil okresní soud."
+        ],
+        "de": [
+          "Das Feuerwehrmuseum zeigt vor allem Geräte aus der zweiten Hälfte des 19. Jahrhunderts, darunter eine Leiter vom Brand des Prager Nationaltheaters 1881. Das Museum für Justiz und Strafvollzug befindet sich in dem Gebäude, in dem von 1850 bis 1950 das Bezirksgericht saß."
+        ],
+        "ru": [
+          "В музее пожарной техники собраны в основном экспонаты второй половины XIX века, в том числе лестница, которую использовали при пожаре Национального театра в Праге в 1881 году. Музей правосудия и тюрьмы занимает здание, где с 1850 по 1950 год работал окружной суд."
+        ],
+        "uk": [
+          "У музеї пожежної техніки зібрано переважно експонати другої половини XIX століття, зокрема драбину, яку використовували під час пожежі Національного театру в Празі 1881 року. Музей правосуддя та в’язниці розташований у будівлі, де з 1850 до 1950 року працював окружний суд."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "The Medieval Feast Hall",
+        "cs": "Středověká hodovna",
+        "de": "Die mittelalterliche Burgtaverne",
+        "ru": "Средневековый ресторан",
+        "uk": "Середньовічний ресторан"
+      },
+      "paragraphs": {
+        "en": [
+          "The castle restaurant cooks traditional Czech food with meat from its own butcher. The menu includes duck with cabbage and dumplings, pork knuckle, and several venison dishes, such as venison steak with rosehip sauce."
+        ],
+        "cs": [
+          "Hradní restaurace vaří tradiční česká jídla z masa z vlastního řeznictví. Na jídelním lístku najdete kachnu se zelím a knedlíky, vepřové koleno i několik jídel ze zvěřiny, například jelení steak se šípkovou omáčkou."
+        ],
+        "de": [
+          "Das Burgrestaurant serviert traditionelle böhmische Gerichte mit Fleisch aus der eigenen Metzgerei. Auf der Karte stehen Ente mit Kraut und Knödeln, Schweinshaxe und mehrere Hirschgerichte, zum Beispiel Hirschsteak mit Hagebuttensoße."
+        ],
+        "ru": [
+          "В ресторане замка готовят традиционные чешские блюда из мяса собственной мясной лавки. В меню есть утка с капустой и кнедликами, свиная рулька и несколько блюд из оленины, например стейк с соусом из шиповника."
+        ],
+        "uk": [
+          "У ресторані замку готують традиційні чеські страви з м’яса власної м’ясної крамниці. У меню є качка з капустою та кнедликами, свиняча рулька й кілька страв з оленини, наприклад стейк із соусом із шипшини."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Good to Know",
+        "cs": "Dobré vědět",
+        "de": "Gut zu wissen",
+        "ru": "Полезно знать",
+        "uk": "Корисно знати"
+      },
+      "paragraphs": {
+        "en": [
+          "The castle rooms and museums are open daily from 10:00 to 17:00 and the restaurant from 8:00 to 22:00. To have time for both, leave Karlovy Vary between 9:30 and 14:00.",
+          "There are stairs on the route, so wear comfortable shoes. Alcohol is served only to guests aged 18 and over."
+        ],
+        "cs": [
+          "Hradní expozice jsou otevřené denně od 10 do 17 hodin, restaurace od 8 do 22 hodin. Abyste stihli obojí, vyjeďte z Karlových Varů mezi 9:30 a 14:00.",
+          "Na prohlídkové trase jsou schody, vezměte si proto pohodlné boty. Alkohol se podává jen hostům od 18 let."
+        ],
+        "de": [
+          "Die Räume und Museen der Burg sind täglich von 10 bis 17 Uhr geöffnet, das Restaurant von 8 bis 22 Uhr. Damit Sie Zeit für beides haben, fahren Sie zwischen 9:30 und 14:00 Uhr in Karlsbad ab.",
+          "Auf dem Rundgang gibt es Treppen, tragen Sie deshalb bequeme Schuhe. Alkohol wird nur an Gäste ab 18 Jahren ausgeschenkt."
+        ],
+        "ru": [
+          "Залы и музеи замка открыты ежедневно с 10:00 до 17:00, ресторан — с 8:00 до 22:00. Чтобы успеть и то и другое, выезжайте из Карловых Вар с 9:30 до 14:00.",
+          "На маршруте осмотра есть лестницы, поэтому наденьте удобную обувь. Алкоголь подают только гостям старше 18 лет."
+        ],
+        "uk": [
+          "Зали й музеї замку відчинені щодня з 10:00 до 17:00, ресторан — з 8:00 до 22:00. Щоб устигнути і те, і друге, виїжджайте з Карлових Вар між 9:30 і 14:00.",
+          "На маршруті огляду є сходи, тому взуйте зручне взуття. Алкоголь подають лише гостям від 18 років."
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "icon": "building",
+      "durationMinutes": 0,
+      "title": {
+        "en": "Pickup at your hotel in Karlovy Vary",
+        "cs": "Vyzvednutí v hotelu v Karlových Varech",
+        "de": "Abholung an Ihrem Hotel in Karlsbad",
+        "ru": "Встреча у отеля в Карловых Варах",
+        "uk": "Зустріч біля готелю в Карлових Варах"
+      },
+      "description": {
+        "en": [
+          "Your driver meets you at your hotel or another address in Karlovy Vary."
+        ],
+        "cs": [
+          "Řidič na vás počká u hotelu nebo na jiné adrese v Karlových Varech."
+        ],
+        "de": [
+          "Ihr Fahrer erwartet Sie an Ihrem Hotel oder einer anderen Adresse in Karlsbad."
+        ],
+        "ru": [
+          "Водитель встретит вас у отеля или по другому адресу в Карловых Варах."
+        ],
+        "uk": [
+          "Водій зустріне вас біля готелю або за іншою адресою в Карлових Варах."
+        ]
+      }
+    },
+    {
+      "icon": "car",
+      "durationMinutes": 50,
+      "title": {
+        "en": "Drive to Vildstejn Castle",
+        "cs": "Cesta na hrad Vildštejn",
+        "de": "Fahrt zur Burg Wildstein",
+        "ru": "Дорога в замок Вильдштейн",
+        "uk": "Дорога до замку Вільдштейн"
+      },
+      "description": {
+        "en": [
+          "The castle in Skalna is about 55 km away. The drive takes about 50 minutes, depending on traffic."
+        ],
+        "cs": [
+          "Hrad ve Skalné je vzdálený asi 55 km. Cesta trvá podle provozu asi 50 minut."
+        ],
+        "de": [
+          "Die Burg in Skalná liegt etwa 55 km entfernt. Die Fahrt dauert je nach Verkehr etwa 50 Minuten."
+        ],
+        "ru": [
+          "До замка в Скальне около 55 км. Дорога занимает около 50 минут, в зависимости от движения."
+        ],
+        "uk": [
+          "До замку в Скальній близько 55 км. Дорога триває близько 50 хвилин, залежно від руху."
+        ]
+      }
+    },
+    {
+      "icon": "camera",
+      "durationMinutes": 180,
+      "title": {
+        "en": "Three hours at the castle",
+        "cs": "Tři hodiny na hradě",
+        "de": "Drei Stunden auf der Burg",
+        "ru": "Три часа в замке",
+        "uk": "Три години в замку"
+      },
+      "description": {
+        "en": [
+          "Walk through the chapel, the Royal Hall, the knight's bedroom and the museums at your own pace, with a printed guide.",
+          "Have a meal in the Medieval Feast Hall before or after, and order what you like from the menu. You decide how to divide the time, and you can also come only for the restaurant."
+        ],
+        "cs": [
+          "Kaplí, Královským sálem, rytířovou ložnicí a muzei projdete vlastním tempem s tištěným průvodcem.",
+          "Předtím nebo potom si dáte jídlo ve Středověké hodovně a vyberete si z jídelního lístku podle chuti. Čas si rozdělíte sami a můžete přijet i jen do restaurace."
+        ],
+        "de": [
+          "Kapelle, Königssaal, Ritterschlafzimmer und Museen besichtigen Sie in Ihrem eigenen Tempo mit einem gedruckten Führer.",
+          "Davor oder danach essen Sie in der Burgtaverne und bestellen nach Lust und Laune von der Karte. Die Zeit teilen Sie sich selbst ein. Sie können auch nur zum Essen kommen."
+        ],
+        "ru": [
+          "Часовню, Королевский зал, спальню рыцаря и музеи вы осмотрите в своём темпе, с печатным путеводителем.",
+          "До или после осмотра вы пообедаете в средневековом ресторане, выбрав блюда из меню на свой вкус. Время вы распределяете сами. Можно приехать и только в ресторан."
+        ],
+        "uk": [
+          "Каплицю, Королівську залу, спальню лицаря та музеї ви оглянете у власному темпі, з друкованим путівником.",
+          "До або після огляду ви пообідаєте в середньовічному ресторані, обравши страви з меню на свій смак. Час ви розподіляєте самі. Можна приїхати й лише до ресторану."
+        ]
+      }
+    },
+    {
+      "icon": "home",
+      "durationMinutes": 50,
+      "title": {
+        "en": "Return to your hotel",
+        "cs": "Návrat do hotelu",
+        "de": "Rückfahrt zum Hotel",
+        "ru": "Возвращение в отель",
+        "uk": "Повернення до готелю"
+      },
+      "description": {
+        "en": [
+          "Your driver takes you from the castle back to your hotel in Karlovy Vary."
+        ],
+        "cs": [
+          "Řidič vás odveze z hradu zpět k hotelu v Karlových Varech."
+        ],
+        "de": [
+          "Ihr Fahrer bringt Sie von der Burg zurück zu Ihrem Hotel in Karlsbad."
+        ],
+        "ru": [
+          "Водитель отвезёт вас из замка обратно в ваш отель в Карловых Варах."
+        ],
+        "uk": [
+          "Водій відвезе вас із замку назад до вашого готелю в Карлових Варах."
+        ]
+      }
+    }
+  ],
+  "included": [
+    {
+      "title": {
+        "en": "Private car with driver",
+        "cs": "Soukromý vůz s řidičem",
+        "de": "Privates Auto mit Fahrer",
+        "ru": "Индивидуальный автомобиль с водителем",
+        "uk": "Індивідуальний автомобіль із водієм"
+      },
+      "text": {
+        "en": "Only for you and your travel companions, from your hotel or another address in Karlovy Vary to the castle and back",
+        "cs": "Jen pro vás a vaše spolucestující, od hotelu nebo z jiné adresy v Karlových Varech na hrad a zpět",
+        "de": "Nur für Sie und Ihre Mitreisenden, von Ihrem Hotel oder einer anderen Adresse in Karlsbad zur Burg und zurück",
+        "ru": "Только для вас и ваших спутников: от отеля или другого адреса в Карловых Варах до замка и обратно",
+        "uk": "Лише для вас і ваших супутників: від готелю або іншої адреси в Карлових Варах до замку й назад"
+      }
+    }
+  ],
+  "notIncluded": [
+    {
+      "title": {
+        "en": "Castle tickets",
+        "cs": "Vstupenky na hrad",
+        "de": "Eintrittskarten für die Burg",
+        "ru": "Билеты в замок",
+        "uk": "Квитки до замку"
+      },
+      "text": {
+        "en": "You buy them at the castle. You need them for the rooms and museums, not for the restaurant.",
+        "cs": "Koupíte si je na místě. Potřebujete je do hradních expozic, ne do restaurace.",
+        "de": "Sie kaufen sie vor Ort. Sie brauchen sie für die Räume und Museen, nicht für das Restaurant.",
+        "ru": "Вы покупаете их на месте. Они нужны для осмотра залов и музеев, но не для ресторана.",
+        "uk": "Ви купуєте їх на місці. Вони потрібні для огляду залів і музеїв, але не для ресторану."
+      }
+    },
+    {
+      "title": {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití",
+        "de": "Essen und Getränke",
+        "ru": "Еда и напитки",
+        "uk": "Їжа та напої"
+      },
+      "text": {
+        "en": "You pay for what you order at the restaurant.",
+        "cs": "V restauraci platíte to, co si objednáte.",
+        "de": "Im Restaurant bezahlen Sie, was Sie bestellen.",
+        "ru": "В ресторане вы оплачиваете то, что закажете.",
+        "uk": "У ресторані ви оплачуєте те, що замовите."
+      }
+    },
+    {
+      "title": {
+        "en": "Guide",
+        "cs": "Průvodce",
+        "de": "Guide",
+        "ru": "Гид",
+        "uk": "Гід"
+      },
+      "text": {
+        "en": "Your driver does not give a tour of the castle.",
+        "cs": "Řidič vás hradem neprovází.",
+        "de": "Ihr Fahrer führt Sie nicht durch die Burg.",
+        "ru": "Водитель не проводит экскурсию по замку.",
+        "uk": "Водій не проводить екскурсію замком."
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "01-vildstejn-castle-tower-courtyard.jpg",
+      "shows": "Castle tower and courtyard in summer",
+      "alt": "Vildstejn Castle tower above the cobbled courtyard under a blue sky",
+      "source": "https://staticsites.previo.cz/uploads/sl1-5.jpg",
+      "photographer": "Not stated (Hrad Vildstejn)",
+      "license": "Castle's own photo, all rights reserved. Used on the user's decision (2026-12-30); the castle's permission is not on file yet",
+      "size": "1600x1200"
+    },
+    {
+      "file": "02-vildstejn-castle-medieval-feast-hall.jpg",
+      "shows": "Medieval Feast Hall with painted vaults",
+      "alt": "Medieval Feast Hall at Vildstejn Castle with painted vaults, wooden tables and sheepskin benches",
+      "source": "https://staticsites.previo.cz/uploads/hodovna-3-scaled.jpg",
+      "photographer": "Not stated (Hrad Vildstejn)",
+      "license": "Castle's own photo, all rights reserved. Used on the user's decision (2026-12-30); the castle's permission is not on file yet",
+      "size": "1820x1365"
+    },
+    {
+      "file": "03-vildstejn-castle-royal-hall.jpg",
+      "shows": "Royal Hall with hunting trophies and portraits",
+      "alt": "Royal Hall of Vildstejn Castle with a long table, antlers and portraits of Czech rulers",
+      "source": "https://staticsites.previo.cz/uploads/sal-scaled.jpg",
+      "photographer": "Not stated (Hrad Vildstejn)",
+      "license": "Castle's own photo, all rights reserved. Used on the user's decision (2026-12-30); the castle's permission is not on file yet",
+      "size": "1820x1365"
+    },
+    {
+      "file": "04-vildstejn-castle-romanesque-chapel.jpg",
+      "shows": "Romanesque chapel with display cases",
+      "alt": "Romanesque chapel of Vildstejn Castle with stone walls and display cases",
+      "source": "https://staticsites.previo.cz/uploads/kaple-scaled.jpg",
+      "photographer": "Not stated (Hrad Vildstejn)",
+      "license": "Castle's own photo, all rights reserved. Used on the user's decision (2026-12-30); the castle's permission is not on file yet",
+      "size": "1820x1365"
+    },
+    {
+      "file": "05-vildstejn-castle-knight-bedroom.jpg",
+      "shows": "Bedroom of the knight Helmfeld",
+      "alt": "Knight's bedroom at Vildstejn Castle with carved wooden beds and a cradle",
+      "source": "https://staticsites.previo.cz/uploads/museum-7-scaled.jpg",
+      "photographer": "Not stated (Hrad Vildstejn)",
+      "license": "Castle's own photo, all rights reserved. Used on the user's decision (2026-12-30); the castle's permission is not on file yet",
+      "size": "1820x1365"
+    },
+    {
+      "file": "06-vildstejn-castle-firefighting-museum.jpg",
+      "shows": "Historic fire engine in the firefighting museum",
+      "alt": "Horse-drawn fire engine with red wheels in the Vildstejn Castle firefighting museum",
+      "source": "https://staticsites.previo.cz/uploads/museum-46-scaled.jpg",
+      "photographer": "Not stated (Hrad Vildstejn)",
+      "license": "Castle's own photo, all rights reserved. Used on the user's decision (2026-12-30); the castle's permission is not on file yet",
+      "size": "1820x1365"
+    },
+    {
+      "file": "07-vildstejn-castle-roast-duck-dumplings.jpg",
+      "shows": "Duck with cabbage and dumplings from the castle restaurant",
+      "alt": "Roast duck with red cabbage and dumplings at the Vildstejn Castle restaurant",
+      "source": "https://staticsites.previo.cz/uploads/DSC05422-scaled.jpg",
+      "photographer": "Not stated (Hrad Vildstejn)",
+      "license": "Castle's own photo, all rights reserved. Used on the user's decision (2026-12-30); the castle's permission is not on file yet",
+      "size": "1820x1365"
+    },
+    {
+      "file": "08-vildstejn-castle-winter-tower.jpg",
+      "shows": "Castle tower in snow",
+      "alt": "Vildstejn Castle tower and courtyard covered in snow, with an old lantern",
+      "source": "https://staticsites.previo.cz/uploads/exterier-20-scaled-zima.jpg",
+      "photographer": "Not stated (Hrad Vildstejn)",
+      "license": "Castle's own photo, all rights reserved. Used on the user's decision (2026-12-30); the castle's permission is not on file yet",
+      "size": "1365x1024"
+    }
+  ]
+}

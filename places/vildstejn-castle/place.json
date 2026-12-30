@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Vildstejn Castle",
+    "cs": "Hrad Vildštejn",
+    "de": "Burg Wildstein (Vildštejn)",
+    "ru": "Замок Вильдштейн",
+    "uk": "Замок Вільдштейн"
+  },
+  "description": {
+    "en": "A small medieval castle in Skalna near Cheb, with a Romanesque chapel, museums and a restaurant in the old feast hall.",
+    "cs": "Malý středověký hrad ve Skalné u Chebu s románskou kaplí, muzei a restaurací Středověká hodovna.",
+    "de": "Kleine mittelalterliche Burg in Skalná bei Eger (Cheb), mit romanischer Kapelle, Museen und einer mittelalterlichen Burgtaverne.",
+    "ru": "Небольшой средневековый замок в городке Скальна недалеко от Хеба, с романской часовней, музеями и средневековым рестораном.",
+    "uk": "Невеликий середньовічний замок у містечку Скальна неподалік від Хеба, з романською каплицею, музеями та середньовічним рестораном."
+  },
+  "images": [
+    {
+      "file": "01-vildstejn-castle-entrance.jpg",
+      "source": "https://staticsites.previo.cz/uploads/exterier-2-3-scaled.jpg",
+      "photographer": "Not stated (Hrad Vildstejn)",
+      "license": "Castle's own photo, all rights reserved. Used on the user's decision (2026-12-30); the castle's permission is not on file yet",
+      "alt": "Stone entrance building of Vildstejn Castle with a bridge leading to the gate"
+    }
+  ],
+  "verify": [
+    "Get the castle's written permission for the photo (marketing@vildstejn.cz)."
+  ]
+}

@@ -5,7 +5,7 @@ description: Create or improve a vehicle class (the kind of car, van or coach a 
 
 # Vehicle
 
-A vehicle is one **class** of transport that many products reuse (`api/vehicles` in the UP API), not one physical car. It has a translatable **Name** and **Description**, three numbers (**passenger capacity**, **large suitcases**, **small suitcases**) and optional **photos**. Its job is to let a traveller pick the class that fits their group and luggage. Every rule below serves that job.
+A vehicle is one **class** of transport that many products reuse (`api/vehicles` in the API), not one physical car. It has a translatable **Name** and **Description**, three numbers (**passenger capacity**, **large suitcases**, **small suitcases**) and optional **photos**. Its job is to let a traveller pick the class that fits their group and luggage. Every rule below serves that job.
 
 **Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
 
@@ -16,14 +16,14 @@ Ask in **one** short question for whatever is missing:
 - Passengers and luggage it really takes: large suitcases (checked-in size) and small suitcases (cabin size).
 - A photo of the real vehicle, if the user has one.
 
-To check an existing vehicle, read it from the API by its ID (`GET /api/vehicles/by-ids?ids=<id>`); the ID is the `id` in the UPAdmin editor URL. Compare it with the rules below, then report what to fix before changing anything.
+To check an existing vehicle, read it from the API by its ID (`GET /api/vehicles/by-ids?ids=<id>`); the ID is the `id` in the admin editor URL. Compare it with the rules below, then report what to fix before changing anything.
 
 ## 2. Facts rule
 
 - Capacity is a business fact: use the user's numbers. If the user asks you to propose them, use conservative typical values (table below) and list them under `verify` as "a proposal, not confirmed".
 - Never promise a `TBD` row of [service-standards.md](../individual-transfer-plan/service-standards.md), for example air conditioning, Wi-Fi, water or the driver's languages. List it under `verify` instead.
 - No prices, times or booking terms. They depend on the product, not the vehicle.
-- Don't repeat the capacity numbers in the description. They are separate fields, and UPWeb shows them next to the name, so a number in the text would drift out of date.
+- Don't repeat the capacity numbers in the description. They are separate fields, and web shows them next to the name, so a number in the text would drift out of date.
 
 Typical values, used only as a proposal:
 
@@ -96,9 +96,9 @@ Each vehicle is one folder: `vehicles/<slug>/` with `vehicle.json` and `images/`
 }
 ```
 
-Save with `node tools/publish-vehicle.cjs vehicles/<slug> [--env local|stage|production] [--dry-run]` (local by default: the UP API must be running at `https://localhost:7215`; see "Environments" in `CLAUDE.md`):
+Save with `node tools/publish-vehicle.cjs vehicles/<slug> [--env local|stage|production] [--dry-run]` (local by default: the API must be running at `https://localhost:7215`; see "Environments" in `CLAUDE.md`):
 - **No ID for the environment yet:** refuses a duplicate English name, creates the vehicle, uploads `images/` in file order, and saves the new ID in `database-ids/<environment>.json`.
-- **ID present:** updates name, description and capacity. Photos missing there (compared by file name) are uploaded and **added** to the existing ones. To replace a photo, give the new file a new name and delete the old one in UPAdmin.
+- **ID present:** updates name, description and capacity. Photos missing there (compared by file name) are uploaded and **added** to the existing ones. To replace a photo, give the new file a new name and delete the old one in admin.
 
 Products link to vehicles by slug in `vehicles` of their `product.json`, sent by `publish-product.cjs`. A vehicle used by a product can't be deleted.
 

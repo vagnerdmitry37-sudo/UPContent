@@ -1,10 +1,10 @@
-// Crop product photos to 4:3 so they fit the UPWeb ProductGallery frame (aspect-[4/3], object-cover)
+// Crop product photos to 4:3 so they fit the web ProductGallery frame (aspect-[4/3], object-cover)
 // without being cut off by the browser. Crops the files IN PLACE: the images folder keeps only the
 // final photos (high-quality JPEG, full crop resolution; further web optimization happens in the app).
 //
-// Usage: node crop-4x3.cjs <imagesDir> <crops.json> <path-to-UPWeb> [--width 2400]
+// Usage: node crop-4x3.cjs <imagesDir> <crops.json> <path-to-web> [--width 2400]
 // crops.json: { "<file>.jpg": { "left": 0, "top": 0, "width": 1600, "height": 1200 } }
-// Each box must be 4:3 and inside the source image. Uses sharp from UPWeb's node_modules.
+// Each box must be 4:3 and inside the source image. Uses sharp from web's node_modules.
 // --width: optionally scale the cropped photo down to this width (height = width * 3/4), e.g. for very large originals.
 const path = require("path");
 const fs = require("fs");
@@ -12,7 +12,7 @@ const { createRequire } = require("module");
 
 const [imagesDir, cropsFile, upweb] = process.argv.slice(2);
 if (!imagesDir || !cropsFile || !upweb) {
-  console.error("Usage: node crop-4x3.cjs <imagesDir> <crops.json> <path-to-UPWeb> [--width 2400]");
+  console.error("Usage: node crop-4x3.cjs <imagesDir> <crops.json> <path-to-web> [--width 2400]");
   process.exit(1);
 }
 const widthIndex = process.argv.indexOf("--width");

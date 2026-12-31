@@ -7,7 +7,7 @@ description: Create or improve a meeting point (the reusable place where a drive
 
 **Read [WRITING.md](../../../WRITING.md) first.** It holds the writing rules and approved wording shared by all product texts.
 
-A meeting point is one place that many products reuse (`api/meeting-points` in the UP API). It has a translatable **Name** and **Description**, **coordinates** and optional **photos**. Its only job is to get a traveller who has never been there to the exact spot. Every rule below serves that job.
+A meeting point is one place that many products reuse (`api/meeting-points` in the API). It has a translatable **Name** and **Description**, **coordinates** and optional **photos**. Its only job is to get a traveller who has never been there to the exact spot. Every rule below serves that job.
 
 A **drop-off point** (where a transfer ends, such as an airport's departures level) is the same kind of entry in the same `meeting-points/` folder; a product lists it in `dropoffPoints` instead of `meetingPoints`. Follow `meeting-points/prague-airport-terminal-1-departures/`: the description says where the driver drops the traveller off and helps them choose the right point, and nobody waits there. An arrivals spot is never reused for a drop-off.
 
@@ -19,7 +19,7 @@ Ask in **one** short question for whatever is missing:
 - Who waits there (driver or guide) and how the traveller recognises them.
 - The coordinates of that exact spot (see section 6).
 
-To check an existing meeting point, read it from the API by its ID. The ID is the `id` in the UPAdmin editor URL (`/meeting-points/editor?id=<id>`). Compare it with the rules below, then report what to fix before changing anything.
+To check an existing meeting point, read it from the API by its ID. The ID is the `id` in the admin editor URL (`/meeting-points/editor?id=<id>`). Compare it with the rules below, then report what to fix before changing anything.
 
 ## 2. Facts rule
 
@@ -69,7 +69,7 @@ Always English (`en`, the default language), Czech (`cs`), German (`de`), Russia
 
 ## 6. Coordinates
 
-- `latitude` and `longitude` of the exact spot from the name, the only location data. UPAdmin and UPWeb build the map and the "Open in Google Maps" link from them.
+- `latitude` and `longitude` of the exact spot from the name, the only location data. admin and web build the map and the "Open in Google Maps" link from them.
 - Get them from Google Maps: right-click the spot and copy the coordinates (`50.0909, 14.4005`). From a place link, take the `!3d<latitude>!4d<longitude>` values, never the `@` ones (the centre of the view).
 - A point without a fixed spot (pickup at the client's hotel) has `null` for both and shows no map.
 - If the coordinates are not from the user or an exact pin, say where they come from in `verify`.
@@ -101,9 +101,9 @@ Each meeting point is one folder: `meeting-points/<slug>/` with `meeting-point.j
 }
 ```
 
-Save with `node tools/publish-meeting-point.cjs meeting-points/<slug> [--env local|stage|production] [--dry-run]` (local by default: the UP API must be running at `https://localhost:7215`; see "Environments" in `CLAUDE.md`):
+Save with `node tools/publish-meeting-point.cjs meeting-points/<slug> [--env local|stage|production] [--dry-run]` (local by default: the API must be running at `https://localhost:7215`; see "Environments" in `CLAUDE.md`):
 - **No ID for the environment yet:** creates the meeting point, uploads `images/` in file order, and saves the new ID in `database-ids/<environment>.json`.
-- **ID present:** updates name, description and coordinates. Photos missing there (compared by file name) are uploaded and **added** to the existing ones. To replace a photo, give the new file a new name and delete the old one in UPAdmin.
+- **ID present:** updates name, description and coordinates. Photos missing there (compared by file name) are uploaded and **added** to the existing ones. To replace a photo, give the new file a new name and delete the old one in admin.
 
 ## 9. Checklist before saving
 

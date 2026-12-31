@@ -42,4 +42,4 @@ Not for publication. The texts (EN, CS, RU) are in [legal-texts.json](legal-text
 - [ČOI contacts](https://coi.gov.cz/kontakty/) and [ČOI on out-of-court settlement](https://coi.gov.cz/informace-o-adr/).
 - The EU online dispute platform [closed on 20 July 2025](https://consumer-redress.ec.europa.eu/site-relocation_en), so the terms do not mention it.
 - [§ 31 of Act 563/1991](https://www.zakonyprolidi.cz/cs/1991-563): accounting documents, 5 years from the end of the period. Whether it applies to a sole trader without double-entry accounting is for the lawyer. The 10 years for VAT documents do not apply to a non-payer.
-- Storage, cookies and recipients: read from the code of `UPWeb`, `UP` and `UPInfra` on 2026-12-21. Update the privacy policy when analytics, online payment or automatic emails are added.
+- Storage, cookies and recipients: read from the code of `web`, `api` and `infra` on 2026-12-21. Update the privacy policy when analytics, online payment or automatic emails are added.

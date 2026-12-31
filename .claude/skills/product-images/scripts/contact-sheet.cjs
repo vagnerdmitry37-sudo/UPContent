@@ -1,5 +1,5 @@
 // Build a labelled contact sheet (4 per row) to compare candidate previews in one image.
-// Usage: node contact-sheet.cjs <dir> <out.jpg> <path-to-UPWeb> <name1> <name2> ...  (names without .jpg)
+// Usage: node contact-sheet.cjs <dir> <out.jpg> <path-to-web> <name1> <name2> ...  (names without .jpg)
 const path=require("path"),fs=require("fs"),{createRequire}=require("module");
 const [dir,out,upweb,...names]=process.argv.slice(2);
 const sharp=createRequire(path.join(upweb,"package.json"))("sharp");

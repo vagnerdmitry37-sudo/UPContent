@@ -93,8 +93,8 @@ Read the whole JSON file and `notes.md`, because the page shows all fields toget
 2. Report the result for each language, also when nothing is wrong. Show the proposed changes as before / after in the language the user named (otherwise English), with a reason for each, and list what differs in the others. Wait for approval, unless the user asked to apply them directly.
 3. Write the approved changes in all languages natively, each with its own keyword and the same facts.
 4. Measure the length in every language exactly, never by estimating.
-5. Save to the JSON file in `content/`, never in UPAdmin or in the website's code. Update `published.md` of `seo-meta-description` when the meta description changed. Add the date, keywords and open questions to `notes.md`.
-6. Run the folder's publish tool with `--dry-run` (`node tools/publish-product.cjs <productDir> --dry-run` for products). Publish only when the user asks: it overwrites texts edited in UPAdmin.
+5. Save to the JSON file in `content/`, never in admin or in the website's code. Update `published.md` of `seo-meta-description` when the meta description changed. Add the date, keywords and open questions to `notes.md`.
+6. Run the folder's publish tool with `--dry-run` (`node tools/publish-product.cjs <productDir> --dry-run` for products). Publish only when the user asks: it overwrites texts edited in admin.
 
 **Several products at once:** audit all of them first and give one table (product, primary keyword, main problem, priority). Rewrite in that order after the user agrees.
 

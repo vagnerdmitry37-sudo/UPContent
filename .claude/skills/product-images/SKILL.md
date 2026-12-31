@@ -77,17 +77,17 @@ products/<type>/<product-slug>/
    - For each pick, estimate where the subject's top and bottom edges fall (in preview pixels) and check the 20-30 / 50-60 / 20-30 split inside a 4:3 frame.
    - Pexels previews can be fetched by ID alone: `https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&w=800`.
    - **Search for beautiful light, not just the place.** Besides `<place>`, also search `<place> sunset`, `<place> golden hour`, `<place> autumn`, `<landmark> blue sky`, `<place> panorama`. The most beautiful shots are often not on the first results page.
-   - Compare candidates side by side: `node .claude/skills/product-images/scripts/contact-sheet.cjs <previewDir> <scratchpad>/sheet.jpg <UPWeb> <name1> <name2> ...`, then Read the sheet and score each photo against the art direction.
+   - Compare candidates side by side: `node .claude/skills/product-images/scripts/contact-sheet.cjs <previewDir> <scratchpad>/sheet.jpg <web> <name1> <name2> ...`, then Read the sheet and score each photo against the art direction.
 5. **Download the finals** into `images/` (at most 2400 px on the long side; this keeps files small enough for web pages):
    - Unsplash: `https://images.unsplash.com/photo-<id>?w=2400&q=85&fm=jpg`
    - Pexels: `https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&cs=tinysrgb&w=2400`
    - Pixabay: the largest `cdn.pixabay.com` URL shown on the page
    - File names: `NN-<destination>-<subject>.jpg`, lowercase with hyphens, ASCII only.
 6. Check every file: HTTP 200, opens as an image, and its pixel size (PowerShell `System.Drawing.Image`).
-7. **Crop every photo to 4:3.** The UPWeb gallery (`UPWeb/app/products/[id]/_components/ProductGallery.tsx`) shows each slide in a **4:3 frame with `object-cover`**, so any other shape gets cut off by the browser. Tall photos suffer most.
+7. **Crop every photo to 4:3.** The web gallery (`web/app/products/[id]/_components/ProductGallery.tsx`) shows each slide in a **4:3 frame with `object-cover`**, so any other shape gets cut off by the browser. Tall photos suffer most.
    - Photos that are already 4:3 with a good composition need no crop.
    - For the others, choose a 4:3 crop box (`width / height = 1.333`) that keeps the whole subject and leaves **20-30% background above and below it** (rule 6). Usually: keep the full height and trim the sides, centred on the subject. Write the boxes to a `crops.json` **in the scratchpad**.
-   - Run `node .claude/skills/product-images/scripts/crop-4x3.cjs <imagesDir> <scratchpad>/crops.json C:/Users/DmitryVagner/Projects/my-projects/UPWeb`. It overwrites the photos in place as high-quality JPEGs and prints the sizes and total MB. For very large originals, add `--width 2400` to scale the cropped photo down to 2400x1800.
+   - Run `node .claude/skills/product-images/scripts/crop-4x3.cjs <imagesDir> <scratchpad>/crops.json C:/Users/DmitryVagner/Projects/my-projects/up-travel-agency/web`. It overwrites the photos in place as high-quality JPEGs and prints the sizes and total MB. For very large originals, add `--width 2400` to scale the cropped photo down to 2400x1800.
    - **Photos the user adds by hand** (e.g. a file named like `pexels-<author>-<id>.jpg`) are handled the same way: rename the file to `NN-<destination>-<subject>.jpg`, choose its crop box, run the script, then add its record to `images`.
    - **Look at every result** (Read the jpg) and check the composition. If the subject touches an edge or there is no background below it, re-download that original and fix the box, or replace the photo with a better-composed one.
    - Check the total is at most 10 MB and that `images/` holds only the 6-8 photos.
